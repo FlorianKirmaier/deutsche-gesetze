@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deutsche Gesetze – versioniert</title>
+<style>
+  :root {
+    --bg: #f7f5f0; --surface: #fffdf8; --ink: #1c1b19; --muted: #6b665d;
+    --line: #dcd6c8; --accent: #8a5a00; --accent-soft: #f1e6cf; --add: #1f6b3a; --del: #9b2c2c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151412; --surface: #1d1c19; --ink: #ece8df; --muted: #a09a8d;
+      --line: #35322c; --accent: #e0b25a; --accent-soft: #33290f; --add: #7fcf98; --del: #f09a9a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid var(--line); }
+  .top { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; gap: 16px; flex-wrap: wrap; }
+  .brand { font-family: Georgia, "Times New Roman", serif; font-size: 20px; font-weight: 700; }
+  .brand span { color: var(--accent); }
+  nav { display: flex; gap: 20px; font-size: 14px; flex-wrap: wrap; }
+  .badge { font-size: 12px; border: 1px solid var(--line); border-radius: 99px; padding: 2px 10px; color: var(--muted); }
+  .hero { padding: 64px 0 40px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(34px, 6vw, 56px); line-height: 1.08; margin: 0 0 16px; text-wrap: balance; }
+  .lead { font-size: 19px; color: var(--muted); max-width: 62ch; margin: 0 0 32px; }
+  .search { position: relative; max-width: 640px; }
+  .search input {
+    width: 100%; padding: 14px 16px; font: inherit; font-size: 17px; color: var(--ink);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+  }
+  .search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  #results { list-style: none; margin: 8px 0 0; padding: 0; max-width: 640px; }
+  #results li a {
+    display: flex; gap: 12px; align-items: baseline; padding: 9px 12px; text-decoration: none; color: var(--ink);
+    border: 1px solid var(--line); border-top: 0; background: var(--surface);
+  }
+  #results li:first-child a { border-top: 1px solid var(--line); border-radius: 8px 8px 0 0; }
+  #results li:last-child a { border-radius: 0 0 8px 8px; }
+  #results li:only-child a { border-radius: 8px; }
+  #results li a:hover { background: var(--accent-soft); }
+  .abk { font-weight: 650; white-space: nowrap; min-width: 6.5em; flex: none; }
+  .ttl { color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+  .hint { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin: 40px 0 0; }
+  .stat { background: var(--surface); padding: 18px 20px; }
+  .stat b { display: block; font-family: Georgia, serif; font-size: 30px; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 13px; color: var(--muted); }
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 26px; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 24px; max-width: 68ch; }
+  .cols { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; }
+  @media (max-width: 780px) { .cols { grid-template-columns: 1fr; } }
+  .list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .list li { display: grid; grid-template-columns: 6.2em 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .list time { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 14px; }
+  .list small { display: block; color: var(--muted); overflow-wrap: anywhere; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips a { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 6px 12px; text-decoration: none; color: var(--ink); font-size: 15px; }
+  .chips a:hover { border-color: var(--accent); }
+  pre { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; overflow-x: auto; font: 13.5px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  pre .c { color: var(--muted); }
+  .add { color: var(--add); } .del { color: var(--del); }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; counter-reset: step; }
+  .step { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; counter-increment: step; }
+  .step::before { content: counter(step); display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 14px; margin-bottom: 10px; }
+  .step h3 { margin: 0 0 4px; font-size: 16px; }
+  .step p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 13.5px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div class="brand">Deutsche <span>Gesetze</span></div>
+    <nav>
+      <a href="#aenderungen">Änderungen</a>
+      <a href="#aufbau">Aufbau</a>
+      <a href="#versionierung">Versionierung</a>
+      <a href="https://github.com/FlorianKirmaier/deutsche-gesetze">GitHub</a>
+    </nav>
+    <span class="badge">Proof of Concept</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Das Bundesrecht als Git-Repository</h1>
+    <p class="lead">Alle Bundesgesetze und -verordnungen, täglich gespiegelt von gesetze-im-internet.de. Jede Änderung ist ein Commit: nachlesbar, vergleichbar, zitierbar.</p>
+    <div class="search">
+      <input id="q" type="search" placeholder="Gesetz suchen, z. B. BGB, Grundgesetz, Datenschutz …" autocomplete="off" aria-label="Gesetz suchen">
+    </div>
+    <ul id="results"></ul>
+    <div class="hint" id="hint"></div>
+
+    <div class="stats">
+      <div class="stat"><b id="s-count">6.151</b><span>Gesetze und Verordnungen</span></div>
+      <div class="stat"><b id="s-norms">124.249</b><span>Paragrafen und Artikel</span></div>
+      <div class="stat"><b id="s-year">526</b><span>davon 2026 geändert</span></div>
+      <div class="stat"><b>täglich</b><span>automatischer Abgleich</span></div>
+    </div>
+  </div>
+
+  <section id="aenderungen">
+    <div class="cols">
+      <div>
+        <h2>Zuletzt geändert</h2>
+        <p class="sub">Nach dem Datum der letzten Änderungsvorschrift. Die vollständige Liste steht in <a href="LETZTE-AENDERUNGEN.md">LETZTE-AENDERUNGEN.md</a>, der Verlauf des Spiegels in <a href="CHANGELOG.md">CHANGELOG.md</a>.</p>
+        <ul class="list" id="recent"></ul>
+      </div>
+      <div>
+        <h2>Häufig gebraucht</h2>
+        <p class="sub">Direkt zur Markdown-Fassung.</p>
+        <div class="chips" id="chips"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="aufbau">
+    <h2>Aufbau des Repositories</h2>
+    <p class="sub">Ein Ordner pro Gesetz. Das Original-XML bleibt unverändert, das Markdown wird daraus erzeugt.</p>
+<pre>deutsche-gesetze/
+├── gesetze/
+│   ├── gg/
+│   │   ├── BJNR000010949.xml     <span class="c">Original des Portals</span>
+│   │   └── README.md             <span class="c">lesbare Fassung, ein Absatz pro Zeile</span>
+│   ├── bgb/
+│   ├── stgb/
+│   └── …                         <span class="c">6.151 Ordner</span>
+├── data/index.json               <span class="c">Titel, Abkürzung, Stand, letzte Änderung</span>
+├── CHANGELOG.md                  <span class="c">was sich wann geändert hat</span>
+├── LETZTE-AENDERUNGEN.md         <span class="c">die 300 zuletzt geänderten Gesetze</span>
+├── scripts/update.py             <span class="c">Download, Rendering, Index, Changelog</span>
+└── .github/workflows/update.yml  <span class="c">täglicher Lauf</span></pre>
+  </section>
+
+  <section id="versionierung">
+    <h2>Versionierung</h2>
+    <p class="sub">Das Portal zeigt nur die aktuelle Fassung. Die Historie entsteht dadurch, dass jeder Tagesstand eingecheckt wird.</p>
+    <div class="steps">
+      <div class="step"><h3>Abgleich</h3><p>Ein täglicher Lauf lädt alle Gesetze und vergleicht sie mit dem letzten Stand.</p></div>
+      <div class="step"><h3>Commit</h3><p>Unterschiede werden eingecheckt, mit Datum und Anzahl der betroffenen Gesetze.</p></div>
+      <div class="step"><h3>Changelog</h3><p>Jeder Lauf ergänzt, welche Gesetze neu, geändert oder entfallen sind und durch welche Vorschrift.</p></div>
+    </div>
+<pre><span class="c">$ git log -p --word-diff -- gesetze/beispielg/README.md   # erfundenes Beispiel</span>
+<span class="c">Update 2026-12-03: 4 geändert, 1 neu, 0 entfernt</span>
+
+ ### § 3 Fristen
+<span class="del">-(1) Die Frist beträgt zwei Wochen.</span>
+<span class="add">+(1) Die Frist beträgt einen Monat.</span></pre>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Quelle: <a href="https://www.gesetze-im-internet.de">gesetze-im-internet.de</a>. Gesetze sind amtliche Werke und nach § 5 UrhG gemeinfrei. Kein amtliches Angebot; maßgeblich ist die Verkündung im Bundesgesetzblatt. Landes- und EU-Recht sind nicht enthalten.
+  </div>
+</footer>
+
+<script>
+const REPO = "https://github.com/FlorianKirmaier/deutsche-gesetze/tree/main/gesetze/";
+const FAVS = ["gg", "bgb", "stgb", "stpo", "zpo", "hgb", "estg", "ao_1977", "ustg_1980", "sgb_5", "vwgo", "betrvg", "stvo_2013", "aufenthg_2004"];
+// Ausschnitt für den Fall, dass data/index.json nicht geladen werden kann (z. B. file://)
+const SAMPLE = [
+  ["tkg_2021", "TKG 2021", "Telekommunikationsgesetz", "2026-11-20"],
+  ["tabstg_2009", "TabStG 2009", "Tabaksteuergesetz", "2026-11-20"],
+  ["enwg_2005", "EnWG 2005", "Gesetz über die Elektrizitäts- und Gasversorgung", "2026-11-20"],
+  ["finausglg_2005", "FinAusglG 2005", "Gesetz über den Finanzausgleich zwischen Bund und Ländern", "2026-11-20"],
+  ["ao_1977", "AO 1977", "Abgabenordnung", "2026-10-22"],
+  ["vwgo", "VwGO", "Verwaltungsgerichtsordnung", "2026-10-22"],
+  ["aufenthg_2004", "AufenthG 2004", "Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet", "2026-10-22"],
+  ["estg", "EStG", "Einkommensteuergesetz", "2026-10-15"],
+  ["sgb_5", "SGB 5", "Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung", "2026-10-06"],
+  ["bgb", "BGB", "Bürgerliches Gesetzbuch", "2026-07-23"],
+  ["stpo", "StPO", "Strafprozeßordnung", "2026-07-03"],
+  ["ustg_1980", "UStG 1980", "Umsatzsteuergesetz", "2026-06-29"],
+  ["zpo", "ZPO", "Zivilprozessordnung", "2026-05-20"],
+  ["stgb", "StGB", "Strafgesetzbuch", "2026-03-20"],
+  ["hgb", "HGB", "Handelsgesetzbuch", "2026-02-04"],
+  ["stvo_2013", "StVO 2013", "Straßenverkehrs-Ordnung", "2026-01-30"],
+  ["gg", "GG", "Grundgesetz für die Bundesrepublik Deutschland", "2025-03-22"],
+  ["betrvg", "BetrVG", "Betriebsverfassungsgesetz", "2024-07-19"]
+].map(([slug, jurabk, titel, letzte_aenderung]) => ({ slug, jurabk, titel, letzte_aenderung }));
+
+let laws = SAMPLE;
+const $ = id => document.getElementById(id);
+const nf = new Intl.NumberFormat("de-DE");
+const fmtDate = iso => iso ? iso.split("-").reverse().join(".") : "";
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+function link(law) {
+  const a = el("a");
+  a.href = REPO + encodeURIComponent(law.slug);
+  return a;
+}
+
+function renderRecent() {
+  const recent = laws.filter(l => l.letzte_aenderung)
+    .sort((a, b) => b.letzte_aenderung.localeCompare(a.letzte_aenderung) || a.slug.localeCompare(b.slug)).slice(0, 10);
+  $("recent").replaceChildren(...recent.map(l => {
+    const li = el("li");
+    const t = el("time", null, fmtDate(l.letzte_aenderung));
+    t.dateTime = l.letzte_aenderung;
+    const d = el("div");
+    const a = link(l);
+    a.textContent = l.jurabk || l.slug;
+    d.append(a, el("small", null, l.titel));
+    li.append(t, d);
+    return li;
+  }));
+}
+
+function renderChips() {
+  const by = new Map(laws.map(l => [l.slug, l]));
+  $("chips").replaceChildren(...FAVS.filter(s => by.has(s)).map(s => {
+    const a = link(by.get(s));
+    a.textContent = by.get(s).jurabk;
+    a.title = by.get(s).titel;
+    return a;
+  }));
+}
+
+function search() {
+  const q = $("q").value.trim().toLowerCase();
+  if (!q) { $("results").replaceChildren(); return; }
+  const score = l => {
+    const abk = (l.jurabk || "").toLowerCase();
+    if (abk === q || l.slug === q) return 0;
+    if (abk.startsWith(q)) return 1;
+    if ((l.titel || "").toLowerCase().includes(q)) return 2;
+    if (abk.includes(q)) return 3;
+    return -1;
+  };
+  const hits = laws.map(l => [score(l), l]).filter(h => h[0] >= 0)
+    .sort((a, b) => a[0] - b[0] || a[1].titel.length - b[1].titel.length).slice(0, 8);
+  $("results").replaceChildren(...hits.map(([, l]) => {
+    const li = el("li");
+    const a = link(l);
+    a.append(el("span", "abk", l.jurabk || l.slug), el("span", "ttl", l.titel));
+    li.append(a);
+    return li;
+  }));
+}
+
+function renderAll(full) {
+  renderRecent();
+  renderChips();
+  if (full) {
+    $("s-count").textContent = nf.format(laws.length);
+    $("s-norms").textContent = nf.format(laws.reduce((n, l) => n + (l.normen || 0), 0));
+    $("s-year").textContent = nf.format(laws.filter(l => (l.letzte_aenderung || "").startsWith("2026")).length);
+    $("hint").textContent = "";
+  } else {
+    $("hint").textContent = "Vorschau mit Beispieldaten – die Suche über alle Gesetze braucht data/index.json (über einen Webserver ausliefern).";
+  }
+  search();
+}
+
+$("q").addEventListener("input", search);
+renderAll(false);
+fetch("data/index.json").then(r => r.ok ? r.json() : Promise.reject()).then(d => { laws = d; renderAll(true); }).catch(() => {});
+</script>
+</body>
+</html>
