@@ -1,0 +1,40 @@
+# Gesetz zur Neuregelung des Asylverfahrens
+
+- **Abkürzung:** AsylVfGNG
+- **Ausfertigung:** 1992-06-26
+- **Fundstelle:** BGBl I 1992, 1126
+- **Quelle:** <https://www.gesetze-im-internet.de/asylvfgng/> (BJNR011260992.xml)
+
+Art. 1: AsylVfG 1992 26-7 <br>(+++ Textnachweis ab: 1. 7.1992 +++)
+
+### Eingangsformel
+
+Der Bundestag hat mit der Mehrheit seiner Mitglieder und mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
+
+### Art 1 Asylverfahrensgesetz (AsylVfG)
+
+-
+
+### (XXXX) Art 2 und Art 3 (weggefallen)
+
+-
+
+### Art 4 Verweisung auf aufgehobene Vorschriften
+
+Soweit in Gesetzen und Verordnungen auf Vorschriften verwiesen wird, die durch dieses Gesetz außer Kraft treten oder aufgehoben werden, treten an ihre Stelle die entsprechenden Vorschriften dieses Gesetzes.
+
+### Art 5 Übergangsregelungen
+
+A.
+
+- B. Übergangsvorschrift zu A.:
+
+  Bei Ausländern, die in der Zeit vom 1. Juli 1992 bis zum 31. März 1993 einen Asylantrag gestellt haben, richtet sich die Verteilung auf die Länder nach A. Nummer 14.
+
+### Art 6
+
+-
+
+### Art 7 Inkrafttreten
+
+Dieses Gesetz tritt am 1. Juli 1992 in Kraft.

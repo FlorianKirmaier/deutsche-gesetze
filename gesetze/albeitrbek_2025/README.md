@@ -1,0 +1,18 @@
+# Bekanntmachung des Beitrags in der Alterssicherung der Landwirte für das Jahr 2025
+
+- **Abkürzung:** ALBeitrBek 2025
+- **Ausfertigung:** 2024-12-05
+- **Fundstelle:** BGBl. I 2024, Nr. 404
+- **Quelle:** <https://www.gesetze-im-internet.de/albeitrbek_2025/> (BJNR1940A0024.xml)
+
+> (+++ Textnachweis ab: 11.12.2024 +++)
+
+### (XXXX)
+
+Auf Grund des § 68 Satz 1 bis 3 des Gesetzes über die Alterssicherung der Landwirte, der zuletzt durch Artikel 17 Nummer 23 Buchstabe a und b des Gesetzes vom 20. April 2007 (BGBl. I S. 554) geändert worden ist, wird bekannt gemacht:
+
+Der Beitrag in der Alterssicherung der Landwirte beträgt für das Kalenderjahr 2025 bundeseinheitlich monatlich 312 Euro.
+
+### Schlussformel
+
+Bundesministerium für Arbeit und Soziales
