@@ -1,0 +1,440 @@
+# Gesetz zur Kennzeichnung von energieverbrauchsrelevanten Produkten, Personenkraftwagen und Reifen mit Angaben über den Verbrauch an Energie und an anderen wichtigen Ressourcen
+
+- **Abkürzung:** EnVKG 2012
+- **Ausfertigung:** 2012-05-10
+- **Fundstelle:** BGBl I 2012, 1070
+- **Stand:** Zuletzt geändert durch Art. 8 Abs. 7 G v. 23.7.2026 I Nr. 226
+- **Quelle:** <https://www.gesetze-im-internet.de/envkg_2012/> (BJNR107010012.xml)
+
+> (+++ Textnachweis ab: 17.5.2012 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EUV 2017/1369 (CELEX Nr: 32017L1369) Umsetzung der EGRL 94/1999 (CELEX Nr: 399L0094) +++) (+++ Zur Anwendung vgl. § 1 +++)
+
+Das G wurde als Artikel 1 des G v. 10.5.2012 I 1070 vom Bundestag beschlossen. Es ist gem. Art. 5 Satz 1 dieses G am 17.5.2012 in Kraft getreten.
+
+Amtliche Langüberschrift: IdF d. Art. 2 Nr. 1 G v. 22.6.2026 I Nr. 191 mWv 1.11.2026
+
+### Inhaltsübersicht
+
+Abschnitt 1
+
+Allgemeine Vorschriften
+
+| § 1 | Anwendungsbereich |
+| --- | --- |
+| § 2 | Begriffsbestimmungen und damit zusammenhängende Regelungen |
+
+Abschnitt 2
+
+Neu in Verkehr gebrachte Produkte
+
+| § 3 | Allgemeine Anforderungen an die Verbrauchskennzeichnung, an sonstige Produktinformationen sowie an Informationen in der Werbung und in sonstigen Werbeinformationen |
+| --- | --- |
+| § 4 | Ermächtigung zum Erlass von Rechtsverordnungen |
+| § 5 | Zuständigkeit für die Marktüberwachung und Zusammenarbeit; Verordnungsermächtigung |
+| § 6 | Marktüberwachungskonzept |
+| § 7 | Vermutungswirkung |
+| § 8 | Stichprobenkontrollen und Marktüberwachungsmaßnahmen |
+| § 9 | Adressaten der Stichprobenkontrollen und Marktüberwachungsmaßnahmen |
+| § 10 | Befugnisse und Duldungspflichten |
+| § 11 | Meldeverfahren |
+| § 12 | Berichtspflichten |
+| § 13 | Beauftragte Stelle |
+| § 14 | Aufgaben der beauftragten Stelle |
+| § 15 | Bußgeldvorschriften; Verordnungsermächtigung |
+
+Abschnitt 3
+
+Übergangsregelung
+
+| § 16 | Berechtigung zum Abrechnen von Etiketten |
+| --- | --- |
+
+| Anlage | Poster zum Energiekostenvergleich |
+| --- | --- |
+
+## Abschnitt 1 – Allgemeine Vorschriften
+
+### § 1 Anwendungsbereich
+
+(1) Dieses Gesetz ist anzuwenden für die Kennzeichnung von neu in Verkehr gebrachten Produkten mit Angaben über den Verbrauch an Energie und an anderen wichtigen Ressourcen sowie Kohlendioxid-Emissionen mittels Verbrauchskennzeichnung, sonstigen Produktinformationen und Angaben in der Werbung und in sonstigen Werbeinformationen. Neben den Angaben im Sinne des Satzes 1 sind auch Angaben über die Auswirkungen von Produkten auf den Verbrauch an Energie und auf andere wichtige Ressourcen vom Anwendungsbereich dieses Gesetzes erfasst.
+
+(2) Dieses Gesetz ist nicht anzuwenden auf
+
+- 1. gebrauchte Produkte,
+
+- 2. Etiketten, Beschriftungen, Leistungsschilder oder sonstige Informationen und Zeichen, die aus Sicherheitsgründen an Produkten angebracht werden, und
+
+- 3. Produkte, die einzig der Verteidigung oder der nationalen Sicherheit dienen.
+
+### § 2 Begriffsbestimmungen und damit zusammenhängende Regelungen
+
+(1) Im Sinne dieses Gesetzes ist beziehungsweise sind
+
+- 1. „Produkt“:
+
+  der Oberbegriff für
+
+  - a) energieverbrauchsrelevante Produkte nach Artikel 2 Nummer 1 der Verordnung (EU) 2017/1369,
+
+  - b) Personenkraftwagen nach Artikel 2 Nummer 1 der Richtlinie 1999/94/EG und
+
+  - c) Reifen nach den Artikeln 2 und 3 Nummer 1 der Verordnung (EU) 2020/740,
+
+- 2. „Verordnung der Europäischen Union“:
+
+  - a) die Verordnung (EU) 2017/1369,
+
+  - b) ein delegierter Rechtsakt in der Rechtsform einer Verordnung auf Grund von Artikel 16 der Verordnung (EU) 2017/1369 und
+
+  - c) die Verordnung (EU) 2020/740,
+
+- 3. „Verbrauchskennzeichnung“:
+
+  die Kennzeichnung eines Produkts mit Angaben über den Verbrauch an Energie und an anderen wichtigen Ressourcen sowie über Kohlenstoffdioxid-Emissionen und mit sonstigen zusätzlichen Angaben mittels einheitlicher Etiketten, Aufkleber oder Hinweise,
+
+- 4. „sonstige Produktinformationen“:
+
+  Materialien, wie Datenblätter, Aushänge am Verkaufsort oder Leitfäden, die Informationen über den Verbrauch an Energie und an anderen wichtigen Ressourcen sowie über Kohlenstoffdioxid-Emissionen oder zusätzliche Angaben enthalten,
+
+- 5. „zusätzliche Angaben“:
+
+  weitere Angaben über die Leistung und die Merkmale eines Produkts, die sich auf dessen Verbrauch an Energie, den Verbrauch an anderen wichtigen Ressourcen oder den Kohlenstoffdioxid-Ausstoß beziehen oder die für die Beurteilung des Verbrauchers von Nutzen sind und auf messbaren Daten beruhen,
+
+- 6. „sonstige Werbeinformationen“:
+
+  - a) technisches Werbematerial nach Artikel 3 Nummer 7 der Verordnung (EU) 2020/740 und
+
+  - b) sonstige Werbung, soweit sie visuell wahrnehmbar ist,
+
+- 7. „Hersteller eines Personenkraftwagens“:
+
+  der in der Übereinstimmungsbescheinigung genannte Hersteller oder, wenn dieser Hersteller nicht in Deutschland ansässig ist, dessen bevollmächtigter Vertreter in Deutschland,
+
+- 8. „Händler eines Personenkraftwagens“:
+
+  jede natürliche oder juristische Person, die gewerblich Personenkraftwagen nach Nummer 1 Buchstabe b ausstellt, zum Kauf, zur Langzeitmiete oder zum Leasing anbietet,
+
+- 9. „Anbieten“:
+
+  das Anbieten eines Produkts zum Kauf, zum Abschluss eines Mietvertrages oder ähnlicher entgeltlicher Gebrauchsüberlassungen an den Kunden, Errichter oder Endnutzer,
+
+- 10. „Ausstellen“:
+
+  das Aufstellen oder Vorführen von Produkten für den Kunden, Errichter oder Endnutzer am Verkaufsort zu Werbezwecken,
+
+- 11. „akkreditierte Konformitätsbewertungsstelle“:
+
+  eine Stelle nach Artikel 2 Nummer 13 der Verordnung (EG) Nr. 765/2008, die über eine Akkreditierung nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 765/2008 verfügt,
+
+- 12. „notifizierte Stelle“:
+
+  eine Stelle, die Konformitätsbewertungen durchführt und der Europäischen Kommission von einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum auf Grund eines europäischen Rechtsaktes mitgeteilt worden ist,
+
+- 13. „öffentlich bestellte und vereidigte Sachverständige“:
+
+  Sachverständige im Sinne der §§ 36 und 36a der Gewerbeordnung,
+
+- 14. „die für die Kontrolle der Außengrenzen zuständigen Behörden“:
+
+  die Zollbehörden nach § 17 Absatz 2 des Zollverwaltungsgesetzes,
+
+- 15. „Tankstelle“:
+
+  eine Anlage nach Artikel 2 Nummer 59 der Verordnung (EU) 2023/1804,
+
+- 16. „Zapfstelle“:
+
+  eine Einrichtung nach Artikel 2 Nummer 56 der Verordnung (EU) 2023/1804,
+
+- 17. „Energiekostenvergleich“:
+
+  die Darstellung der auf Kostenbasis normierten Energieverbrauchsangaben,
+
+- 18. „Betreiber einer Tankstelle“:
+
+  eine Stelle nach Artikel 2 Nummer 40 der Verordnung (EU) 2023/1804,
+
+- 19. „Anbieter einer Hosting-Plattform im Internet“:
+
+  jede natürliche oder juristische Person, die Dienste der Informationsgesellschaft im Sinne von Artikel 3 Buchstabe g Ziffer iii der Verordnung (EU) 2022/2065 anbietet,
+
+- 20. „KI-System“:
+
+  ein System nach Artikel 3 Nummer 1 der Verordnung (EU) 2024/1689.
+
+(2) Ergänzend zu den Begriffsbestimmungen nach Absatz 1 gelten
+
+- 1. für Produkte nach Absatz 1 Nummer 1 Buchstabe a die Begriffsbestimmungen nach Artikel 2 der Verordnung (EU) 2017/1369 und nach Artikel 3 der Verordnung (EU) 2019/1020 und
+
+- 2. für Produkte nach Absatz 1 Nummer 1 Buchstabe c die Begriffsbestimmungen nach Artikel 3 der Verordnung (EU) 2020/740.
+
+## Abschnitt 2 – Neu in Verkehr gebrachte Produkte
+
+### § 3 Allgemeine Anforderungen an die Verbrauchskennzeichnung, an sonstige Produktinformationen sowie an Informationen in der Werbung und in sonstigen Werbeinformationen
+
+(1) Ein Produkt darf nur dann angeboten oder ausgestellt werden, wenn
+
+- 1. die nach einer Rechtsverordnung gemäß § 4 oder einer Verordnung der Europäischen Union erforderlichen Angaben über den Verbrauch an Energie und an anderen wichtigen Ressourcen sowie Kohlenstoffdioxid-Emissionen und gegebenenfalls diesbezügliche zusätzliche Angaben dem Kunden oder Endnutzer mittels Verbrauchskennzeichnung beim Anbieten oder Ausstellen des Produkts zur Kenntnis gebracht werden, indem
+
+  - a) der Händler die Verbrauchskennzeichnung an der in einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union vorgeschriebenen Stelle deutlich sichtbar anbringt,
+
+  - b) der Hersteller des Personenkraftwagens oder der Lieferant die Verbrauchskennzeichnung nach Maßgabe einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union mitliefert, anbringt, dem Händler zur Verfügung stellt oder dem Händler die erforderlichen Angaben zur Verfügung stellt;
+
+- 2. Informationen über den Verbrauch an Energie und an anderen wichtigen Ressourcen sowie Kohlenstoffdioxid-Emissionen und gegebenenfalls diesbezügliche zusätzliche Angaben vom Hersteller des Personenkraftwagens, vom Lieferanten oder vom Händler nach Maßgabe einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union mittels Verbrauchskennzeichnung oder in anderer Form in den Fällen bereitgestellt werden, in denen der Kunde oder Endnutzer das Produkt nicht ausgestellt sieht; dies umfasst insbesondere das Anbieten von Produkten über den Versandhandel, in Katalogen, über das Internet oder Telefonmarketing.
+
+(2) Sind in einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union Anforderungen an sonstige Produktinformationen festgelegt, haben der Hersteller des Personenkraftwagens, der Lieferant oder der Händler diese in der vorgeschriebenen Form und zu dem vorgeschriebenen Zeitpunkt bereitzustellen, indem
+
+- a) der Lieferant produktbezogene Datenblätter bereitstellt oder diese in Produktbroschüren aufnimmt,
+
+- b) der Hersteller oder Händler eines Personenkraftwagens einen Aushang am Verkaufsort anbringt und einen Leitfaden am Verkaufsort auf Anfrage unverzüglich und unentgeltlich zur Verfügung stellt,
+
+- c) der Lieferant und der Händler Informationen im Sinne der Artikel 6 und 7 der Verordnung (EU) 2020/740 zur Verfügung stellen.
+
+(3) Soweit in einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union Anforderungen an die Werbung festgelegt sind, haben der Hersteller des Personenkraftwagens, der Lieferant und der Händler die hierin genannten Angaben zu machen. Das gilt entsprechend für sonstige Werbeinformationen.
+
+(4) Betreiber von öffentlichen Tankstellen mit mehr als zwölf Zapfstellen haben sicherzustellen, dass während der Geschäftszeiten der Tankstelle ein Energiekostenvergleich nach Maßgabe des Artikels 1 der Durchführungsverordnung (EU) 2018/732 und gemäß dem Muster in der Anlage durch sichtbaren Aushang angebracht ist entweder
+
+- 1. an mindestens der Hälfte der Zapfstellen dieser Tankstelle oder
+
+- 2. an einer gut sichtbaren Stelle im Bereich des Zahlungsortes dieser Tankstelle.
+
+Der Aushang des Energiekostenvergleichs sollte im Falle des Satzes 1 Nummer 1 mindestens im Format DIN A3 und im Falle des Satzes 1 Nummer 2 mindestens im Format DIN A2 erfolgen. Erfolgt der Aushang durch eine digitale Darstellung, muss eine Bildschirmgröße von mindestens 19 Zoll sichergestellt werden, wobei der Energiekostenvergleich mindestens alle 2,5 Minuten für jeweils 30 Sekunden angezeigt werden muss. Der Energiekostenvergleich ist jeweils bis zum Ablauf des vierten Werktags nach einem Quartalsbeginn zu aktualisieren. Die amtliche Veröffentlichung des Energiekostenvergleiches erfolgt auf der Internetseite des Bundesministeriums für Wirtschaft und Energie jeweils spätestens vier Wochen vor Quartalsbeginn. Der nach Landesrecht zuständigen Behörde obliegt die Überwachung der Erfüllung der Pflichten nach Satz 1.
+
+(5) Der Händler hat dazu beizutragen, dass ein Produkt, das von der Verordnung (EU) 2017/1369 erfasst wird, nur auf dem Markt bereitgestellt wird, wenn es die Voraussetzungen nach Absatz 1 erfüllt. Er darf insbesondere kein Produkt auf dem Markt bereitstellen, von dem er weiß oder auf Grund der ihm vorliegenden Informationen oder seiner Erfahrung wissen muss, dass das Produkt die Angaben der Verbrauchskennzeichnung nach Absatz 1 nicht erfüllt.
+
+### § 4 Ermächtigung zum Erlass von Rechtsverordnungen
+
+(1) Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, in Rechtsverordnungen mit Zustimmung des Bundesrates Folgendes festzulegen:
+
+- 1. produktspezifische Anforderungen an die Kennzeichnung von Produkten mit Angaben über den Verbrauch an Energie und an anderen wichtigen Ressourcen sowie über Kohlenstoffdioxid-Emissionen und zusätzliche Angaben,
+
+- 2. Anforderungen zur Umsetzung, Konkretisierung und Durchführung der von der Europäischen Union auf dem Gebiet der Verbrauchskennzeichnung erlassenen Rechtsvorschriften,
+
+um Verbraucher besser zu informieren und sie dadurch zu sparsamerem Verbrauch an Energie und an anderen wichtigen Ressourcen sowie zur Reduktion der Kohlenstoffdioxid-Emissionen anzuhalten.
+
+(2) Durch Rechtsverordnung nach Absatz 1 kann bestimmt werden, dass
+
+- 1. bei energieverbrauchsrelevanten Produkten und Bestandteilen von energieverbrauchsrelevanten Produkten Angaben über den Verbrauch an Energie und an anderen wichtigen Ressourcen oder Angaben über die Auswirkungen dieser Produkte auf den Verbrauch an Energie und auf andere wichtige Ressourcen sowie zusätzliche Angaben über die energieverbrauchsrelevanten Produkte zu machen sind,
+
+- 2. bei Personenkraftwagen Angaben über den Kraftstoffverbrauch und die Kohlenstoffdioxid-Emissionen, über den Verbrauch an Energie und an anderen wichtigen Ressourcen und zusätzliche Angaben über die Personenkraftwagen zu machen sind,
+
+- 3. bei Reifen Angaben in Bezug auf die Kraftstoffeffizienz und zusätzliche Angaben zu machen sind.
+
+(3) Rechtsverordnungen nach den Absätzen 1 und 2 können insbesondere Folgendes regeln:
+
+- 1. die Arten der erfassten energieverbrauchsrelevanten Produkte, Personenkraftwagen und Reifen,
+
+- 2. bei energieverbrauchsrelevanten Produkten
+
+  - a) Inhalt und Form der Verbrauchskennzeichnung, der sonstigen Produktinformationen, der zusätzlichen Angaben sowie sonstiger Nachweise,
+
+  - b) Aufbewahrungs- und Mitteilungspflichten von technischen Dokumentationen,
+
+  - c) die Angaben, die nach Absatz 2 in der Werbung und in technischen Werbeschriften zu machen sind,
+
+- 3. bei Personenkraftwagen Inhalt und Form der Verbrauchskennzeichnung, der sonstigen Produktinformationen und der zusätzlichen Angaben wie
+
+  - a) Hinweisschilder oder Bildschirmanzeigen am Personenkraftwagen oder in dessen Nähe am Angebots- oder Verkaufsort,
+
+  - b) die Zusammenstellung von Angaben über verschiedene Personenkraftwagen oder Personenkraftwagengruppen durch Aushänge, Schautafeln oder Bildschirmanzeigen am Angebots- oder Verkaufsort,
+
+  - c) die Zusammenstellung von Angaben über am Markt angebotene Personenkraftwagen in regelmäßigen Abständen sowie deren Veröffentlichung und Verteilung,
+
+  - d) die Angaben, die nach Absatz 2 in der Werbung und in sonstigen Werbeinformationen zu machen sind,
+
+- 4. bei Reifen
+
+  - a) Inhalt und Form der Verbrauchskennzeichnung, der sonstigen Produktinformationen, der zusätzlichen Angaben sowie sonstiger Nachweise,
+
+  - b) Aufbewahrungs- und Mitteilungspflichten von technischen Unterlagen,
+
+  - c) die Angaben, die nach Absatz 2 in technischem Werbematerial zu machen sind,
+
+- 5. die Messnormen und -verfahren, die zur Feststellung und Überprüfung der Konformität der nach den Absätzen 2 und 3 Nummer 1 bis 4 gemachten Angaben anzuwenden sind, sowie die vom jeweils betroffenen Wirtschaftsakteur bereitzuhaltenden Unterlagen,
+
+- 6. die Bestimmung von zuständigen Stellen und Behörden sowie deren Befugnisse, insbesondere Befugnisse zur Verhinderung einer missbräuchlichen Verwendung von Bezeichnungen,
+
+- 7. die Festlegung der Pflichten der Wirtschaftsakteure, die im Zusammenhang mit dem Inverkehrbringen von Produkten, der Bereitstellung von Produkten auf dem Markt oder der Inbetriebnahme von Produkten sowie beim Anbieten oder Ausstellen von Produkten einzuhalten sind.
+
+(4) Rechtsverordnungen nach den Absätzen 1 bis 3 werden erlassen
+
+- 1. im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales, dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit sowie dem Bundesministerium für Verkehr, wenn sie Regelungen über energieverbrauchsrelevante Produkte enthalten,
+
+- 2. im Einvernehmen mit dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit sowie dem Bundesministerium für Verkehr, wenn sie Regelungen über Personenkraftwagen enthalten.
+
+### § 5 Zuständigkeit für die Marktüberwachung und Zusammenarbeit; Verordnungsermächtigung
+
+(1) Die Marktüberwachung obliegt vorbehaltlich des Satzes 3 den nach Landesrecht zuständigen Behörden. Im Anwendungsbereich der Pkw-Energieverbrauchskennzeichnungsverordnung hat das Kraftfahrt-Bundesamt den zuständigen Marktüberwachungsbehörden die für die Marktüberwachung erforderlichen Informationen auf Anfrage zu übermitteln. Zuständigkeiten des Kraftfahrt-Bundesamtes nach dem Gesetz über die Errichtung eines Kraftfahrt-Bundesamtes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9230-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 26 des Gesetzes vom 8. November 2011 (BGBl. I S. 2178) geändert worden ist, bleiben unberührt.
+
+(2) Die in Absatz 1 genannten Marktüberwachungsbehörden arbeiten mit den für die Kontrolle der Außengrenzen zuständigen Behörden gemäß Kapitel III Abschnitt 3 der Verordnung (EG) Nr. 765/2008 zusammen. Im Rahmen dieser Zusammenarbeit können die für die Kontrolle der Außengrenzen zuständigen Behörden auf Ersuchen den Marktüberwachungsbehörden die Informationen, die sie bei der Überführung von Produkten in den zollrechtlich freien Verkehr erlangt haben und die für die Aufgabenerfüllung der Marktüberwachungsbehörden erforderlich sind, übermitteln.
+
+(3) Die Marktüberwachungsbehörden und die für die Kontrolle der Außengrenzen zuständigen Behörden wahren Betriebs- und Geschäftsgeheimnisse und unterliegen den für sie geltenden Vorschriften zum Schutz personenbezogener Daten.
+
+(4) Die Marktüberwachungsbehörden können, soweit das Landesrecht nichts Gegenteiliges bestimmt, für Aufgaben bei der Durchführung von Verfahren zur Feststellung der Übereinstimmung mit den Anforderungen dieses Gesetzes, einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union folgende Stellen und Personen heranziehen oder beauftragen:
+
+- 1. akkreditierte Konformitätsbewertungsstellen,
+
+- 2. nach anderen Rechtsvorschriften notifizierte Stellen,
+
+- 3. sonstige in gleicher Weise kompetente Stellen,
+
+- 4. öffentlich bestellte und vereidigte Sachverständige oder
+
+- 5. sonstige in gleicher Weise geeignete Sachverständige.
+
+Absatz 1 Satz 2 sowie die Absätze 2 und 3 gelten für die in Absatz 4 genannten Stellen entsprechend.
+
+(5) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die in Absatz 4 Nummer 1 bis 5 genannten Stellen mit der teilweisen oder vollständigen Überwachung der Anforderungen dieses Gesetzes, einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union zu beleihen.
+
+### § 6 Marktüberwachungskonzept
+
+(1) Die Marktüberwachungsbehörden haben für die in einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union genannten Produkte in Bezug auf die in diesen Rechtsvorschriften genannten Anforderungen und den Anforderungen dieses Gesetzes mit Ausnahme von § 3 Absatz 4 eine wirksame Marktüberwachung auf der Grundlage eines Marktüberwachungskonzepts zu gewährleisten. Das Marktüberwachungskonzept soll insbesondere Folgendes umfassen:
+
+- 1. die Erhebung und Auswertung von Informationen zur Ermittlung von Mängelschwerpunkten und Warenströmen,
+
+- 2. die Aufstellung, regelmäßige Anpassung und Durchführung von Marktüberwachungsprogrammen, auf deren Grundlage die Produkte überprüft werden können, und
+
+- 3. die regelmäßige, mindestens alle vier Jahre erfolgende Überprüfung und Bewertung der Wirksamkeit des Überwachungskonzepts.
+
+(2) Die zuständigen obersten Landesbehörden stellen die Koordinierung der Marktüberwachung sowie die Entwicklung und Fortschreibung des Marktüberwachungskonzepts sicher.
+
+(3) Die Länder stellen die Marktüberwachungsprogramme nach Absatz 1 Nummer 2 der Öffentlichkeit in nicht personenbezogener Form auf elektronischem Weg und gegebenenfalls in anderer Form zur Verfügung.
+
+### § 7 Vermutungswirkung
+
+Werden die in diesem Gesetz, einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union festgelegten Verbrauchskennzeichnungen für Produkte und sonstige Produktinformationen verwendet, so wird bis zum Beweis des Gegenteils vermutet, dass diese den dort genannten Anforderungen entsprechen.
+
+### § 8 Stichprobenkontrollen und Marktüberwachungsmaßnahmen
+
+(1) Die Marktüberwachungsbehörden haben anhand angemessener Stichproben nach Artikel 11 Absatz 3 Satz 1 der Verordnung (EU) 2019/1020 zu kontrollieren, ob folgende Anforderungen erfüllt sind:
+
+- 1. Anforderungen dieses Gesetzes mit Ausnahme von § 3 Absatz 4,
+
+- 2. Anforderungen der Rechtsverordnungen nach § 4,
+
+- 3. Anforderungen der Verordnungen der Europäischen Union (§ 2 Absatz 1 Nummer 2), soweit diese Anforderungen die Verbrauchskennzeichnung, sonstige Produktinformationen, Werbung und sonstige Werbeinformationen betreffen.
+
+Soweit es im Einzelfall angezeigt und erforderlich ist, haben die Marktüberwachungsbehörden auch die erforderlichen Unterlagen zu überprüfen oder physische Kontrollen und Laborprüfungen durchzuführen. Nach anderen Rechtsvorschriften bestehende Befugnisse der Marktüberwachung bleiben unberührt.
+
+(2) Hat die Marktüberwachungsbehörde den begründeten Verdacht, dass eine Anforderung nach Absatz 1 Satz 1 nicht erfüllt ist, so hat sie Maßnahmen nach Artikel 16 der Verordnung (EU) 2019/1020 zu ergreifen. Die Marktüberwachungsbehörde kann dabei insbesondere anordnen, dass ein Produkt von einer der in § 5 Absatz 4 Satz 1 genannten Stellen oder Personen überprüft wird.
+
+(3) Stellt die Marktüberwachungsbehörde anhand der nach Absatz 1 oder Absatz 2 oder § 10 erfolgten Überprüfungen fest, dass die Verbrauchskennzeichnung oder sonstige Produktinformationen nicht den Anforderungen nach Absatz 1 Satz 1 entsprechen, so hat sie die erforderlichen Maßnahmen nach Artikel 16 der Verordnung (EU) 2019/1020 zu ergreifen. Die Marktüberwachungsbehörde kann dabei insbesondere anordnen, dass eine unrichtige oder unvollständige Verbrauchskennzeichnung oder sonstige Produktinformationen berichtigt wird.
+
+(4) Die Marktüberwachungsbehörden haben sich gegenseitig bei Marktüberwachungsmaßnahmen nach den Absätzen 1 bis 3 zu informieren und zu unterstützen.
+
+### § 9 Adressaten der Stichprobenkontrollen und Marktüberwachungsmaßnahmen
+
+Die Stichprobenkontrollen nach § 8 Absatz 1 sind bei den Wirtschaftsakteuren vorzunehmen. Die Maßnahmen nach § 8 Absatz 2 und 3 sind gegenüber den Wirtschafsakteuren zu treffen, die die Anforderungen nach § 8 Absatz 1 Satz 1 nicht erfüllen.
+
+### § 10 Befugnisse und Duldungspflichten
+
+(1) Die Befugnisse der Marktüberwachungsbehörden ergeben sich aus § 7 des Marktüberwachungsgesetzes. Die anlasslose Probenentnahme von Produkten im Anwendungsbereich dieses Gesetzes gilt dabei als verhältnismäßig im Sinne des § 7 Absatz 2 Satz 3 des Marktüberwachungsgesetzes. Für Besichtigungen und Prüfungen können gegenüber den betroffenen Wirtschaftsakteuren und Ausstellern, die das Produkt herstellen, zum Zwecke der Bereitstellung auf dem Markt lagern, anbieten oder ausstellen, Gebühren und Auslagen erhoben werden, wenn die Prüfung ergibt, dass eine Anforderung nach § 8 Absatz 1 Satz 1 nicht erfüllt ist. Für Gebühren und Auslagen nach Satz 3 gilt § 11 Satz 2 des Marktüberwachungsgesetzes entsprechend.
+
+(2) Hinsichtlich der Verfahrensrechte und -pflichten der Wirtschaftsakteure, Aussteller und Anbieter der Informationsgesellschaft gilt § 10 des Marktüberwachungsgesetzes. Die Pflicht zur Unterstützung der Marktüberwachungsbehörden nach § 10 Absatz 1 Satz 1 des Marktüberwachungsgesetzes umfasst auch die Duldung des Einsatzes von Software, einschließlich KI-Systemen, durch die Marktüberwachungsbehörden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
+
+(3) Die Duldungspflicht und Auskunftspflicht nach § 10 Absatz 1 des Marktüberwachungsgesetzes gilt entsprechend für Geschäftsräume oder Betriebsgrundstücke, in oder auf denen im Rahmen einer Geschäftstätigkeit energieverbrauchsrelevante Produkte nach Artikel 2 Nummer 9 der Verordnung (EU) 2017/1369 in Betrieb genommen werden.
+
+### § 11 Meldeverfahren
+
+(1) Trifft die Marktüberwachungsbehörde eine Maßnahme nach Artikel 16 Absatz 5 der Verordnung (EU) 2019/1020, durch die die Bereitstellung eines Produkts auf dem Markt untersagt oder eingeschränkt oder die Rücknahme oder der Rückruf eines Produkts angeordnet wird, so gilt für das Meldeverfahren abweichend von § 17 Absatz 2 Satz 1 und § 18 Absatz 1 Satz 1 des Marktüberwachungsgesetzes:
+
+- 1. für den Bereich der Verbrauchskennzeichnung von energieverbrauchsrelevanten Produkten hat
+
+  - a) die Marktüberwachungsbehörde die nach § 13 beauftragte Stelle zu unterrichten,
+
+  - b) die beauftragte Stelle
+
+    - aa) eine eingegangene Meldung auf Vollständigkeit und Schlüssigkeit zu überprüfen,
+
+    - bb) das Bundesministerium für Wirtschaft und Energie über die eingegangene Meldung zu unterrichten und
+
+    - cc) die eingegangene Meldung der Bundesanstalt für Arbeitsschutz und Arbeitsmedizin zuzuleiten und
+
+  - c) die beauftragte Stelle die Marktüberwachungsbehörden sowie das Bundesministerium für Wirtschaft und Energie über solche Meldungen der Bundesanstalt für Arbeitsschutz und Arbeitsmedizin, der Europäischen Kommission, der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zu unterrichten, die mit der Marktüberwachung für energieverbrauchsrelevante Produkte zusammenhängen und ihr bekannt werden;
+
+- 2. für den Bereich der Verbrauchskennzeichnung von Personenkraftwagen und Reifen hat
+
+  - a) die Marktüberwachungsbehörde das Bundesministerium für Wirtschaft und Energie zu unterrichten,
+
+  - b) das Bundesministerium für Wirtschaft und Energie
+
+    - aa) eine eingegangene Meldung auf Vollständigkeit und Schlüssigkeit zu überprüfen und
+
+    - bb) die eingegangene Meldung der Europäischen Kommission und den Mitgliedstaaten der Europäischen Union und den Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zuzuleiten und
+
+  - c) das Bundesministerium für Wirtschaft und Energie die Marktüberwachungsbehörden über solche Meldungen der Europäischen Kommission oder eines anderen Mitgliedstaates der Europäischen Union oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum zu unterrichten, die mit der Marktüberwachung für Personenkraftwagen oder Reifen zusammenhängen und ihr bekannt werden.
+
+(2) Die in Absatz 1 genannten Stellen dürfen bei der Durchführung des Meldeverfahrens nach Absatz 1 auch personenbezogene Daten verarbeiten, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist. § 19 Absatz 1 Satz 2 und Absatz 2 Satz 4 des Marktüberwachungsgesetzes ist entsprechend anzuwenden. Die Unterrichtungen und Zuleitungen nach Absatz 1 sollen jeweils unverzüglich und auf elektronischem Weg erfolgen.
+
+### § 12 Berichtspflichten
+
+(1) Die zuständigen obersten Landesbehörden berichten jährlich in nicht personenbezogener Form über die ergriffenen Vollzugsmaßnahmen und Tätigkeiten zur Durchsetzung der in diesem Gesetz oder auf Grund dieses Gesetzes festgelegten Anforderungen. Sie übermitteln diese Berichte
+
+- 1. der beauftragten Stelle im Sinne des § 13 für den Bereich der Verbrauchskennzeichnung von energieverbrauchsrelevanten Produkten,
+
+- 2. dem Bundesministerium für Wirtschaft und Energie für den Bereich der Verbrauchskennzeichnung von Personenkraftwagen und Reifen sowie des Energiekostenvergleiches gemäß § 3 Absatz 4.
+
+(2) Die zuständigen obersten Landesbehörden überprüfen regelmäßig die Funktionsweise der Marktüberwachungstätigkeiten und informieren hierüber in nicht personenbezogener Form
+
+- 1. die beauftragte Stelle im Sinne des § 13 für den Bereich der Verbrauchskennzeichnung von energieverbrauchsrelevanten Produkten,
+
+- 2. das Bundesministerium für Wirtschaft und Energie für den Bereich der Verbrauchskennzeichnung von Personenkraftwagen und Reifen.
+
+(3) Die beauftragte Stelle im Sinne des § 13 erstellt alle vier Jahre einen Bericht, in dem sie in nicht personenbezogener Form Folgendes zusammenfasst:
+
+- 1. die ihr übermittelten Informationen über die ergriffenen Vollzugsmaßnahmen sowie
+
+- 2. die Überprüfung und Bewertung der Funktionsweise der Überwachungstätigkeiten für den Bereich der Verbrauchskennzeichnung von energieverbrauchsrelevanten Produkten.
+
+(4) Die beauftragte Stelle übermittelt den Bericht an die Europäische Kommission und stellt ihn der Öffentlichkeit in nicht personenbezogener Form auf elektronischem Weg und gegebenenfalls in anderer Form zur Verfügung. Der erste Bericht muss spätestens bis zum 19. Juni 2014 der Europäischen Kommission übermittelt werden.
+
+(5) Den Pflichten nach den Absätzen 1 und 2 soll so weit wie möglich auf elektronischem Weg nachgekommen werden.
+
+### § 13 Beauftragte Stelle
+
+Beauftragte Stelle für die Verbrauchskennzeichnung von energieverbrauchsrelevanten Produkten im Anwendungsbereich der Verordnung (EU) 2017/1369 ist die Bundesanstalt für Materialforschung und -prüfung.
+
+### § 14 Aufgaben der beauftragten Stelle
+
+(1) Die Aufgaben der beauftragten Stelle umfassen
+
+- 1. das Meldeverfahren im Sinne des § 11 Absatz 2,
+
+- 2. die Berichtspflichten im Sinne des § 12 Absatz 3 und 4.
+
+(2) Die beauftragte Stelle unterstützt die Marktüberwachungsbehörden bei der Entwicklung und Durchführung des Überwachungskonzepts nach § 6 Absatz 1 sowie bei technischen oder wissenschaftlichen Fragestellungen für den Bereich der Verbrauchskennzeichnung von energieverbrauchsrelevanten Produkten.
+
+(3) Die beauftragte Stelle stellt ein umfassendes Informationsangebot zu den Anforderungen an die Energieverbrauchskennzeichnung zusammen, um Wirtschaftsakteure, insbesondere kleine und mittlere Unternehmen sowie Kleinstunternehmen, dabei zu unterstützen, die Anforderungen einer Rechtsverordnung nach § 4 oder einer Verordnung der Europäischen Union zu erfüllen. Sie stellt ferner Informationen zu Anforderungen an die Energieverbrauchskennzeichnung von Produkten bereit, um die interessierte Öffentlichkeit über den aktuellen Stand der Regulierung zu informieren.
+
+(4) Die beauftragte Stelle unterstützt das Bundesministerium für Wirtschaft und Energie bei dessen Mitwirkung an der Verabschiedung von Verordnungen der Europäischen Union auf der Grundlage von Artikel 10 Absatz 1, Artikel 12 Absatz 12 und Artikel 16 der Verordnung (EU) 2017/1369.
+
+### § 15 Bußgeldvorschriften; Verordnungsermächtigung
+
+(1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
+
+- 1. entgegen § 3 Absatz 4 Satz 1 nicht sicherstellt, dass ein Energiekostenvergleich angebracht ist,
+
+- 2. einer Rechtsverordnung nach § 4 Absatz 1 oder 2 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
+
+- 3. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich einer Regelung entspricht, zu der die in Nummer 2 genannten Vorschriften ermächtigen, soweit eine Rechtsverordnung nach Absatz 3 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+
+(2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
+
+(3) Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Union erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeit nach Absatz 1 Nummer 3 geahndet werden können.
+
+## Abschnitt 3 – Übergangsregelung
+
+### § 16 Berechtigung zur Abrechnung von Etiketten
+
+Ein Bezirksschornsteinfeger, der nach § 17 Absatz 3 dieses Gesetzes in der bis zum Ablauf des 29. Juli 2026 geltenden Fassung einen Anspruch auf eine Aufwandsentschädigung erworben hat, kann diesen Anspruch bis zum Ablauf des 23. August 2026 beim Bundesamt für Wirtschaft und Ausfuhrkontrolle geltend machen.
+
+### Anlage (zu § 3 Absatz 4)Poster zum Energiekostenvergleich
+
+(Fundstelle: BGBl. I 3062, 3063)<br>
+
+Vorlage DIN A2
+
+![](bgbl1_2021_j3026-1_0010.jpg)
+
+Vorlage DIN A3
+
+![](bgbl1_2021_j3026-1_0020.jpg)
