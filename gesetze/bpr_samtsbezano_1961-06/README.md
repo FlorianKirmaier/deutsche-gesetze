@@ -1,0 +1,16 @@
+# Anordnung des Bundespräsidenten über die Festsetzung von Amtsbezeichnungen
+
+- **Abkürzung:** BPräsAmtsbezAnO 1961-06
+- **Ausfertigung:** 1961-06-12
+- **Fundstelle:** BGBl I 1961, 734
+- **Quelle:** <https://www.gesetze-im-internet.de/bpr_samtsbezano_1961-06/> (BJNR007340961.xml)
+
+(+++ Textnachweis Geltung ab: 1. 1.1964 +++)
+
+### (XXXX)
+
+Gemäß § 2 des Bundespolizeibeamtengesetzes vom 19. Juli 1960 (Bundesgesetzbl. I S. 569) in Verbindung mit § 81 Abs. 1 des Bundesbeamtengesetzes setze ich die Amtsbezeichnung
+
+-  Leitender Regierungskriminaldirektor
+
+fest.
