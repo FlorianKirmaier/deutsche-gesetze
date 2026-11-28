@@ -1,0 +1,14 @@
+# Erlaß über die Genehmigung der Neufassung der Satzung des Johanniterordens
+
+- **Abkürzung:** JohOrdenNFErl 1994
+- **Ausfertigung:** 1994-04-19
+- **Fundstelle:** BGBl I 1994, 954
+- **Quelle:** <https://www.gesetze-im-internet.de/johordennferl_1994/> (BJNR095400994.xml)
+
+(+++ Textnachweis ab: 6. 5.1994 +++)
+
+### (XXXX)
+
+Die Balley Brandenburg des Ritterlichen Ordens St. Johannis vom Spital zu Jerusalem, genannt der Johanniterorden, hat eine Neufassung ihrer Satzung beschlossen.<br>Nach Artikel 4 des Zweiten Erlasses über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen in der im Bundesgesetzblatt Teil III, Gliederungsnummer 1134-5, veröffentlichten bereinigten Fassung genehmige ich die Neufassung der Satzung. Die Neufassung wird vom Bundesminister des Innern im Bundesanzeiger veröffentlicht.
+
+Der Bundespräsident
