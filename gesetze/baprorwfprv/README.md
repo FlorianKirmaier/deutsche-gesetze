@@ -6,7 +6,7 @@
 - **Sonst:** Ersetzt V 806-21-7-61 v. 23.8.2001 I 2250 (RechtsfachwPrV)
 - **Quelle:** <https://www.gesetze-im-internet.de/baprorwfprv/> (BJNR0F40B0026.xml)
 
-> (+++ Nachgewiesener Text noch nicht dokumentarisch bearbeitet +++)
+> (+++ Textnachweis ab: 3.9.2026 +++)
 
 Die V wurde als Artikel 1 der V v. 24.8.2026 I Nr. 244 vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und nach Anhörung des Hauptausschusses des Bundesinstituts für Berufsbildung erlassen. Sie tritt gem. Art. 3 dieser V am 3.9.2026 in Kraft.
 

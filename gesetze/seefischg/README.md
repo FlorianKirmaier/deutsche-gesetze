@@ -4,8 +4,7 @@
 - **Ausfertigung:** 1984-07-12
 - **Fundstelle:** BGBl I 1984, 876
 - **Neuf:** Neugefasst durch Bek. v. 6.7.1998 I 1791;
-- **Stand:** zuletzt geändert durch Art. 2 Abs. 31 G v. 20.12.2022 I 2752
-- **Hinweis:** Änderung durch Art. 8 G v. 18.6.2026 I Nr. 184 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** zuletzt geändert durch Art. 8 G v. 18.6.2026 I Nr. 184
 - **Quelle:** <https://www.gesetze-im-internet.de/seefischg/> (BJNR008760984.xml)
 
 > (+++ Textnachweis ab: 1.8.1984 +++)(+++ Zur Anwendung d. § 14b vgl. § 22a +++)

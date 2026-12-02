@@ -3,11 +3,10 @@
 - **Abkürzung:** EMVG 2016
 - **Ausfertigung:** 2016-12-14
 - **Fundstelle:** BGBl I 2016, 2879
-- **Stand:** Zuletzt geändert durch Art. 51 G v. 23.6.2021 I 1858
-- **Hinweis:** Änderung durch Art. 1 G v. 20.7.2026 I Nr. 214 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 214
 - **Quelle:** <https://www.gesetze-im-internet.de/emvg_2016/> (BJNR287910016.xml)
 
-> (+++ Textnachweis ab: 22.12.2016 +++)(+++ Zur Anwendung vgl. §§ 1 Abs. 3, 2 Abs. 1, 2 u. 3 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 30/2014 (CELEX Nr: 32014L0030) +++)
+> (+++ Textnachweis ab: 22.12.2016 +++)(+++ Zur Anwendung vgl. §§ 1 Abs. 3, 2 Abs. 1, 2 u. 3 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 30/2014 (CELEX Nr: 32014L0030) +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 20.7.2026 I Nr. 214 +++)
 
 Das G wurde als Artikel 1 des G v. 14.12.2016 I 2879 vom Bundestag beschlossen. Es ist gem. Art. 3 Satz 1 dieses G am 22.12.2016 in Kraft getreten.
 

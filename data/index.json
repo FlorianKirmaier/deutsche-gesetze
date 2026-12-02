@@ -2198,17 +2198,17 @@
 {
 "amtabk": "AgrarZahlVerpflG",
 "ausfertigung": "2014-12-02",
-"builddate": "20230106",
+"builddate": "20261201",
 "doknr": "BJNR192810014",
 "fundstelle": "BGBl I 2014, 1928",
 "jurabk": "AgrarZahlVerpflG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2022-12-20",
 "normen": 7,
 "slug": "agrarzahlverpflg",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 2 Abs. 28 G v. 20.12.2022 I 2752",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz zur Regelung der Einhaltung von Anforderungen und Standards im Rahmen unionsrechtlicher Vorschriften über Agrarzahlungen"
@@ -2344,17 +2344,17 @@
 {
 "amtabk": "AHStatDV",
 "ausfertigung": "2021-07-07",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR258000021",
 "fundstelle": "BGBl I 2021, 2580",
 "jurabk": "AHStatDV 2022",
-"letzte_aenderung": null,
+"letzte_aenderung": "2025-03-06",
 "normen": 46,
 "slug": "ahstatdv_2022",
 "stand": [
 {
 "text": "Geändert durch Art. 1 V v. 6.3.2025 I Nr. 74",
-"typ": "Hinweis"
+"typ": "Stand"
 },
 {
 "text": "Ersetzt V 7402-1-1 v. 2.4.1962 I 206 (AHStatDV)",
@@ -2366,17 +2366,17 @@
 {
 "amtabk": "AHStatG",
 "ausfertigung": "2021-06-14",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR175110021",
 "fundstelle": "BGBl I 2021, 1751",
 "jurabk": "AHStatG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2025-02-27",
 "normen": 19,
 "slug": "ahstatg",
 "stand": [
 {
 "text": "Geändert durch Art. 1 G v. 27.2.2025 I Nr. 71",
-"typ": "Hinweis"
+"typ": "Stand"
 },
 {
 "text": "Ersetzt G 7402-1 v. 1.5.1957 I 413 (AHStatGes)",
@@ -2414,7 +2414,7 @@
 {
 "amtabk": "AIVBLehrV",
 "ausfertigung": "2026-09-17",
-"builddate": "20260924",
+"builddate": "20261201",
 "doknr": "BJNR1100A0026",
 "fundstelle": "BGBl. I 2026, Nr. 272",
 "jurabk": "AIVBLehrV",
@@ -4941,17 +4941,17 @@
 {
 "amtabk": "AsylZBV",
 "ausfertigung": "2026-04-30",
-"builddate": "20260611",
+"builddate": "20261130",
 "doknr": "BJNR07F0B0026",
 "fundstelle": "BGBl. I 2026, Nr. 127",
 "jurabk": "AsylZBV 2026",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-04-30",
 "normen": 8,
 "slug": "asylzbv_2026",
 "stand": [
 {
 "text": "Geändert durch Art. 2 V v. 30.4.2026 I Nr. 127",
-"typ": "Hinweis"
+"typ": "Stand"
 },
 {
 "text": "Ersetzt V 26-7-3 v. 11.4.2008 I 645 (AsylZBV 2008)",
@@ -8052,6 +8052,19 @@
 "titel": "Gesetz über die Errichtung einer Bundesanstalt für Post und Telekommunikation Deutsche Bundespost"
 },
 {
+"amtabk": "BAProFinBFPrV",
+"ausfertigung": "2026-11-04",
+"builddate": "20261130",
+"doknr": "BJNR14D0C0026",
+"fundstelle": "BGBl. I 2026, Nr. 333, 10",
+"jurabk": "BAProFinBFPrV",
+"letzte_aenderung": null,
+"normen": 28,
+"slug": "baprofinbfprv",
+"stand": [],
+"titel": "Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachwirt für Finanzberatung – Bachelor Professional in Finanzberatung oder Geprüfte Fachwirtin für Finanzberatung – Bachelor Professional in Finanzberatung"
+},
+{
 "amtabk": "BAProITFPrV",
 "ausfertigung": "2024-09-24",
 "builddate": "20241119",
@@ -8085,7 +8098,7 @@
 {
 "amtabk": "BAProRWFPrV",
 "ausfertigung": "2026-08-24",
-"builddate": "20260902",
+"builddate": "20261130",
 "doknr": "BJNR0F40B0026",
 "fundstelle": "BGBl. I 2026, Nr. 244",
 "jurabk": "BAProRWFPrV",
@@ -8168,7 +8181,7 @@
 {
 "amtabk": "BArtSchV",
 "ausfertigung": "2005-02-16",
-"builddate": "20261129",
+"builddate": "20261201",
 "doknr": "BJNR025810005",
 "fundstelle": "BGBl I 2005, 258 (896)",
 "jurabk": "BArtSchV 2005",
@@ -9155,17 +9168,17 @@
 {
 "amtabk": "BBFestV 2019",
 "ausfertigung": "2019-07-01",
-"builddate": "20200514",
+"builddate": "20261201",
 "doknr": "BJNR090600019",
 "fundstelle": "BGBl I 2019, 906",
 "jurabk": "BBFestV 2019",
-"letzte_aenderung": null,
+"letzte_aenderung": "2019-12-09",
 "normen": 6,
 "slug": "bbfestv_2019",
 "stand": [
 {
 "text": "Geändert durch Art. 4 G v. 9.12.2019 I 2051",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Festlegung und Anpassung der Bundesbeteiligung an den Leistungen für Unterkunft und Heizung für das Jahr 2019"
@@ -11684,7 +11697,7 @@
 {
 "amtabk": "BErpG",
 "ausfertigung": "2026-10-06",
-"builddate": "20261009",
+"builddate": "20261130",
 "doknr": "BJNR1210B0026",
 "fundstelle": "BGBl. I 2026, Nr. 289",
 "jurabk": "BErpG",
@@ -13397,17 +13410,17 @@
 {
 "amtabk": "BGleiSV",
 "ausfertigung": "2016-11-25",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR265910016",
 "fundstelle": "BGBl I 2016, 2659",
 "jurabk": "BGleiSV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2021-06-02",
 "normen": 15,
 "slug": "bgleisv",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 10 G v. 2.6.2021 I 1387",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung über die Schlichtungsstelle nach § 16 des Behindertengleichstellungsgesetzes und ihr Verfahren"
@@ -13635,17 +13648,17 @@
 {
 "amtabk": "",
 "ausfertigung": "2013-10-19",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR383800013",
 "fundstelle": "BGBl I 2013, 3836, 3838",
 "jurabk": "BGVPLTErG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2020-06-12",
 "normen": 19,
 "slug": "bgvplterg",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 16 G v. 12.6.2020 I 1248",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz zur Errichtung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation"
@@ -15499,7 +15512,7 @@
 {
 "amtabk": "BKAG",
 "ausfertigung": "2017-06-01",
-"builddate": "20261119",
+"builddate": "20261130",
 "doknr": "BJNR135410017",
 "fundstelle": "BGBl I 2017, 1354 (2019 I 400)",
 "jurabk": "BKAG 2018",
@@ -15508,12 +15521,8 @@
 "slug": "bkag_2018",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 318",
+"text": "Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 320",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 2 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 },
 {
 "text": "Ersetzt 2190-2 G v. 7.7.1997 I 1650 (BKAG 1997)",
@@ -24527,21 +24536,17 @@
 {
 "amtabk": "DDG",
 "ausfertigung": "2024-05-06",
-"builddate": "20260630",
+"builddate": "20261201",
 "doknr": "BJNR0950B0024",
 "fundstelle": "BGBl. I 2024, Nr. 149",
 "jurabk": "DDG",
-"letzte_aenderung": "2026-03-25",
+"letzte_aenderung": "2026-05-12",
 "normen": 49,
 "slug": "ddg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 26 Abs. 2 G v. 25.3.2026 I Nr. 81",
+"text": "Zuletzt geändert durch Art. 1 G v. 12.5.2026 I Nr. 138",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 1 G v. 12.5.2026 I Nr. 138 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Digitale-Dienste-Gesetz"
@@ -25242,17 +25247,17 @@
 {
 "amtabk": "DiPAV",
 "ausfertigung": "2022-09-29",
-"builddate": "20260921",
+"builddate": "20261201",
 "doknr": "BJNR156800022",
 "fundstelle": "BGBl I 2022, 1568",
 "jurabk": "DiPAV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-06-22",
 "normen": 50,
 "slug": "dipav",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Prüfung der Erstattungsfähigkeit digitaler Pflegeanwendungen nach dem Elften Buch Sozialgesetzbuch"
@@ -25376,17 +25381,17 @@
 {
 "amtabk": "DL-InfoV",
 "ausfertigung": "2010-03-12",
-"builddate": "20260630",
+"builddate": "20261201",
 "doknr": "BJNR026700010",
 "fundstelle": "BGBl I 2010, 267",
 "jurabk": "DLInfoV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-05-12",
 "normen": 9,
 "slug": "dlinfov",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 138",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung über Informationspflichten für Dienstleistungserbringer"
@@ -25527,17 +25532,17 @@
 {
 "amtabk": "DPAGÜbertrAnO",
 "ausfertigung": "2015-12-03",
-"builddate": "20260506",
+"builddate": "20261130",
 "doknr": "BJNR218900015",
 "fundstelle": "BGBl I 2015, 2189",
 "jurabk": "DPAGÜbertrAnO 2016",
-"letzte_aenderung": null,
+"letzte_aenderung": "2025-09-18",
 "normen": 8,
 "slug": "dpag_bertrano_2016",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 1 AnO v. 18.9.2025 I Nr. 217",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Anordnung zur Übertragung beamtenrechtlicher Befugnisse und Zuständigkeiten im Bereich der Deutschen Post AG"
@@ -27170,17 +27175,17 @@
 {
 "amtabk": "",
 "ausfertigung": "1997-06-05",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR108620997",
 "fundstelle": "BGBl II 1997, 1086",
 "jurabk": "EhefZeugnÜbkG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2020-06-19",
 "normen": 4,
 "slug": "ehefzeugn_bkg",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 183 V v. 19.6.2020 I 1328",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen"
@@ -28278,21 +28283,17 @@
 {
 "amtabk": "EMVG",
 "ausfertigung": "2016-12-14",
-"builddate": "20260723",
+"builddate": "20261130",
 "doknr": "BJNR287910016",
 "fundstelle": "BGBl I 2016, 2879",
 "jurabk": "EMVG 2016",
-"letzte_aenderung": "2021-06-23",
+"letzte_aenderung": "2026-07-20",
 "normen": 50,
 "slug": "emvg_2016",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 51 G v. 23.6.2021 I 1858",
+"text": "Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 214",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 1 G v. 20.7.2026 I Nr. 214 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz über die elektromagnetische Verträglichkeit von Betriebsmitteln"
@@ -31275,17 +31276,17 @@
 {
 "amtabk": "EVV",
 "ausfertigung": "2023-11-06",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR12E0A0023",
 "fundstelle": "BGBl I 2023, Nr. 302",
 "jurabk": "EVV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-01-16",
 "normen": 6,
 "slug": "evv",
 "stand": [
 {
 "text": "Geändert durch Art. 16 G v. 16.1.2026 I Nr. 14",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Berechnung von Einkommen sowie zur Nichtberücksichtigung von Einkommen und Vermögen bei den Besonderen Leistungen im Einzelfall im Sozialen Entschädigungsrecht"
@@ -33320,6 +33321,19 @@
 "titel": "Verordnung über die Satzung der Bundesanstalt für Finanzdienstleistungsaufsicht"
 },
 {
+"amtabk": "FinDFachbFPrV",
+"ausfertigung": "2026-11-04",
+"builddate": "20261130",
+"doknr": "BJNR14D0B0026",
+"fundstelle": "BGBl. I 2026, Nr. 333",
+"jurabk": "FinDFachbFPrV",
+"letzte_aenderung": null,
+"normen": 18,
+"slug": "findfachbfprv",
+"stand": [],
+"titel": "Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachberater für Finanzdienstleistungen – Geprüfter Berufsspezialist für die Finanzberatung von privaten Haushalten oder Geprüfte Fachberaterin für Finanzdienstleistungen – Geprüfte Berufsspezialistin für die Finanzberatung von privaten Haushalten"
+},
+{
 "amtabk": "FinDiszErstV",
 "ausfertigung": "2022-12-22",
 "builddate": "20230127",
@@ -33331,32 +33345,6 @@
 "slug": "findiszerstv",
 "stand": [],
 "titel": "Verordnung zur Durchführung der Erstattung von Mitteln aus der Finanzdisziplin des Europäischen Garantiefonds für die Landwirtschaft an die Empfänger von Direktzahlungen"
-},
-{
-"amtabk": "",
-"ausfertigung": "2012-02-09",
-"builddate": "20261109",
-"doknr": "BJNR027400012",
-"fundstelle": "BGBl I 2012, 274 (510)",
-"jurabk": "FinDPrV",
-"letzte_aenderung": "2026-11-04",
-"normen": 30,
-"slug": "findprv",
-"stand": [
-{
-"text": "V aufgeh. durch § 22 dieser V, dieser idF d. Art. 3 V v. 4.11.2026 I Nr. 333, mit Ablauf des 30.11.2026",
-"typ": "Aufh"
-},
-{
-"text": "Zuletzt geändert durch Art. 3 V v. 4.11.2026 I Nr. 333",
-"typ": "Stand"
-},
-{
-"text": "Ersetzt durch V 806-22-6-95 v. 4.11.2026 I Nr. 333 (FinDFachbFPrV) u. V 806-22-6-96 v. 4.11.2026 I Nr. 333 (BAProFinBFPrV)",
-"typ": "Sonst"
-}
-],
-"titel": "Verordnung über die Prüfung zu anerkannten Fortbildungsabschlüssen in der Finanzdienstleistungswirtschaft"
 },
 {
 "amtabk": "",
@@ -41338,11 +41326,11 @@
 {
 "amtabk": "GVG",
 "ausfertigung": "1950-09-12",
-"builddate": "20261103",
+"builddate": "20261130",
 "doknr": "BJNR005130950",
 "fundstelle": "BGBl 1950, 455, 513",
 "jurabk": "GVG",
-"letzte_aenderung": "2026-07-02",
+"letzte_aenderung": "2026-10-22",
 "normen": 239,
 "slug": "gvg",
 "stand": [
@@ -41351,12 +41339,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 5 G v. 2.7.2026 I Nr. 198",
+"text": "zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 3 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Gerichtsverfassungsgesetz"
@@ -42932,17 +42916,17 @@
 {
 "amtabk": "HkNRG",
 "ausfertigung": "2023-01-04",
-"builddate": "20240221",
+"builddate": "20261201",
 "doknr": "BJNR0090B0023",
 "fundstelle": "BGBl I 2023, Nr. 9",
 "jurabk": "HkNRG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2024-02-05",
 "normen": 9,
 "slug": "hknrg",
 "stand": [
 {
 "text": "Geändert durch Art. 2 G v. 5.2.2024 I Nr. 32",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz zur Ausstellung, Übertragung und Entwertung von Herkunftsnachweisen sowie zur Schaffung von Herkunftsnachweisregistern für Gas, Wärme oder Kälte aus erneuerbaren Energien"
@@ -47553,17 +47537,17 @@
 {
 "amtabk": "KARBV",
 "ausfertigung": "2013-07-16",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR248300013",
 "fundstelle": "BGBl I 2013, 2483",
 "jurabk": "KARBV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2021-06-03",
 "normen": 45,
 "slug": "karbv",
 "stand": [
 {
 "text": "Geändert durch Art. 18 Abs. 2 G v. 3.6.2021 I 1498",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung über Inhalt, Umfang und Darstellung der Rechnungslegung von Sondervermögen, Investmentaktiengesellschaften und Investmentkommanditgesellschaften sowie über die Bewertung der zu dem Investmentvermögen gehörenden Vermögensgegenstände"
@@ -49974,17 +49958,17 @@
 {
 "amtabk": "",
 "ausfertigung": "1970-04-27",
-"builddate": "20260924",
+"builddate": "20261201",
 "doknr": "BJNR201970970",
 "fundstelle": "BGBl II 1970, 197",
 "jurabk": "KOVZusVtrAUTG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2021-08-20",
 "normen": 7,
 "slug": "kovzusvtrautg",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 22 G v. 20.8.2021 I 3932",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz zu dem Zusatzvertrag vom 7. Februar 1969 zur Durchführung und Ergänzung des Vertrags vom 7. Mai 1963 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Kriegsopferversorgung und Beschäftigung Schwerbeschädigter"
@@ -50433,17 +50417,17 @@
 {
 "amtabk": "",
 "ausfertigung": "2014-01-30",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR032310014",
 "fundstelle": "BGBl I 2014, 322, 323",
 "jurabk": "KredWGAUSFreistV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2020-12-09",
 "normen": 2,
 "slug": "kredwgausfreistv",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 11 Abs. 2 G v. 9.12.2020 I 2773",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung über die Freistellung der Zweigstellen von Kreditinstituten mit Sitz in Australien von Vorschriften des Gesetzes über das Kreditwesen"
@@ -50469,17 +50453,17 @@
 {
 "amtabk": "",
 "ausfertigung": "2014-01-30",
-"builddate": "20221231",
+"builddate": "20261201",
 "doknr": "BJNR032210014",
 "fundstelle": "BGBl I 2014, 322",
 "jurabk": "KredWGUSAFreistV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2020-12-09",
 "normen": 2,
 "slug": "kredwgusafreistv",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 11 Abs. 1 G v. 9.12.2020 I 2773",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung über die Freistellung der Zweigstellen von Kreditinstituten mit Sitz in den Vereinigten Staaten von Amerika von Vorschriften des Gesetzes über das Kreditwesen"
@@ -55258,7 +55242,7 @@
 {
 "amtabk": "LuftVZO",
 "ausfertigung": "1964-06-19",
-"builddate": "20261129",
+"builddate": "20261201",
 "doknr": "BJNR003700964",
 "fundstelle": "BGBl I 1964, 370",
 "jurabk": "LuftVZO",
@@ -67100,17 +67084,17 @@
 {
 "amtabk": "PauschAV",
 "ausfertigung": "2004-04-26",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR064410004",
 "fundstelle": "BGBl I 2004, 644",
 "jurabk": "PauschAV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2019-12-12",
 "normen": 6,
 "slug": "pauschav",
 "stand": [
 {
 "text": "Geändert durch Art. 57 Abs. 25 G v. 12.12.2019 I 2652",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung über die Verteilung der pauschalen Abgeltung für Aufwendungen der Krankenkassen für versicherungsfremde Leistungen durch den Bund"
@@ -73811,17 +73795,17 @@
 {
 "amtabk": "RStruktFV",
 "ausfertigung": "2015-07-14",
-"builddate": "20171231",
+"builddate": "20261130",
 "doknr": "BJNR126800015",
 "fundstelle": "BGBl I 2015, 1268",
 "jurabk": "RStruktFV 2015",
-"letzte_aenderung": null,
+"letzte_aenderung": "2016-12-23",
 "normen": 11,
 "slug": "rstruktfv_2015",
 "stand": [
 {
 "text": "Geändert durch Art. 9 G v. 23.12.2016 I 3171",
-"typ": "Hinweis"
+"typ": "Stand"
 },
 {
 "text": "Ersetzt V 660-8-1 v. 20.7.2011 I 1406 (RStruktFV)",
@@ -77162,11 +77146,11 @@
 {
 "amtabk": "SeeFischG",
 "ausfertigung": "1984-07-12",
-"builddate": "20260630",
+"builddate": "20261130",
 "doknr": "BJNR008760984",
 "fundstelle": "BGBl I 1984, 876",
 "jurabk": "SeeFischG",
-"letzte_aenderung": "2022-12-20",
+"letzte_aenderung": "2026-06-18",
 "normen": 29,
 "slug": "seefischg",
 "stand": [
@@ -77175,12 +77159,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 2 Abs. 31 G v. 20.12.2022 I 2752",
+"text": "zuletzt geändert durch Art. 8 G v. 18.6.2026 I Nr. 184",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 8 G v. 18.6.2026 I Nr. 184 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz zur Regelung der Seefischerei und zur Durchführung des Fischereirechts der Europäischen Union"
@@ -78289,17 +78269,17 @@
 {
 "amtabk": "",
 "ausfertigung": "2013-05-21",
-"builddate": "20200527",
+"builddate": "20261201",
 "doknr": "BJNR137700013",
 "fundstelle": "BGBl I 2013, 1377",
 "jurabk": "SGB5§252PrüfV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2019-12-12",
 "normen": 14,
 "slug": "sgb5_252pr_fv",
 "stand": [
 {
 "text": "Geändert durch Art. 57 Abs. 30 G v. 12.12.2019 I 2652",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung gemäß § 252 Absatz 5 des Fünften Buches Sozialgesetzbuch zur Prüfung der Beiträge nach § 252 Absatz 2 Satz 2 des Fünften Buches Sozialgesetzbuch (Prüfverordnung sonstige Beiträge)"
@@ -78346,17 +78326,17 @@
 {
 "amtabk": "SGB V-ÜbV",
 "ausfertigung": "2010-02-12",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR008800010",
 "fundstelle": "BGBl I 2010, 88",
 "jurabk": "SGB5ÜbV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2020-03-22",
 "normen": 4,
 "slug": "sgb5_bv",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 8 G v. 22.3.2020 I 604",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Übertragung der Befugnis zum Erlass von Rechtsverordnungen nach dem Fünften Buch Sozialgesetzbuch auf das Bundesamt für Soziale Sicherung"
@@ -81997,11 +81977,11 @@
 {
 "amtabk": "StPO",
 "ausfertigung": "1950-09-12",
-"builddate": "20261103",
+"builddate": "20261130",
 "doknr": "BJNR006290950",
 "fundstelle": "BGBl 1950, 455, 629",
 "jurabk": "StPO",
-"letzte_aenderung": "2026-07-03",
+"letzte_aenderung": "2026-10-22",
 "normen": 738,
 "slug": "stpo",
 "stand": [
@@ -82010,12 +81990,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 15 Abs. 16 G v. 3.7.2026 I Nr. 199",
+"text": "zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 4 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 },
 {
 "text": "Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war",
@@ -84222,17 +84198,17 @@
 {
 "amtabk": "SVLFG-AltRückV",
 "ausfertigung": "2017-11-06",
-"builddate": "20200527",
+"builddate": "20261201",
 "doknr": "BJNR376500017",
 "fundstelle": "BGBl I 2017, 3765",
 "jurabk": "SVLFG-AltRückV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2019-12-12",
 "normen": 6,
 "slug": "svlfg-altr_ckv",
 "stand": [
 {
 "text": "Geändert durch Art. 57 Abs. 35 G v. 12.12.2019 I 2652",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Bildung von Altersrückstellungen durch die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau"
@@ -84258,17 +84234,17 @@
 {
 "amtabk": "SVLFGGÜbV",
 "ausfertigung": "2016-10-06",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR221600016",
 "fundstelle": "BGBl I 2016, 2216",
 "jurabk": "SVLFGGÜbV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2019-12-12",
 "normen": 3,
 "slug": "svlfgg_bv",
 "stand": [
 {
 "text": "Geändert durch Art. 57 Abs. 34 G v. 12.12.2019 I 2652",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Übertragung der Ermächtigung zum Erlass einer Rechtsverordnung nach dem Gesetz zur Errichtung der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau"
@@ -86931,17 +86907,17 @@
 {
 "amtabk": "TrZollV",
 "ausfertigung": "2009-08-24",
-"builddate": "20160202",
+"builddate": "20261130",
 "doknr": "BJNR294700009",
 "fundstelle": "BGBl I 2009, 2947",
 "jurabk": "TrZollV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2015-12-03",
 "normen": 43,
 "slug": "trzollv",
 "stand": [
 {
 "text": "Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Durchführung des Truppenzollgesetzes"
@@ -87820,7 +87796,7 @@
 {
 "amtabk": "UMS-VO",
 "ausfertigung": "2026-11-19",
-"builddate": "20261125",
+"builddate": "20261201",
 "doknr": "BJNR1600C0026",
 "fundstelle": "BGBl. I 2026, Nr. 352, 29",
 "jurabk": "UMS-VO",
@@ -89728,17 +89704,17 @@
 {
 "amtabk": "VergStatVO",
 "ausfertigung": "2016-04-12",
-"builddate": "20260630",
+"builddate": "20261201",
 "doknr": "BJNR069100016",
 "fundstelle": "BGBl I 2016, 624, 691",
 "jurabk": "VergStatVO",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-05-12",
 "normen": 16,
 "slug": "vergstatvo",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 12 G v. 12.5.2026 I Nr. 137",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Statistik über die Vergabe öffentlicher Aufträge und Konzessionen"
@@ -98713,17 +98689,17 @@
 {
 "amtabk": "ZIdPrüfV",
 "ausfertigung": "2016-07-05",
-"builddate": "20260506",
+"builddate": "20261201",
 "doknr": "BJNR618800016",
 "fundstelle": "BAnz AT 06.07.2016 V1",
 "jurabk": "ZIdPrüfV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2017-07-17",
 "normen": 3,
 "slug": "zidpr_fv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446 bearbeitet",
-"typ": "Hinweis"
+"text": "Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446",
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung über die Bestimmung von Dokumenten, die zur Überprüfung der Identität einer nach dem Geldwäschegesetz zu identifizierenden Person zum Zwecke des Abschlusses eines Zahlungskontovertrags zugelassen werden"
@@ -99079,7 +99055,7 @@
 {
 "amtabk": "ZLBBLehrV",
 "ausfertigung": "2026-09-17",
-"builddate": "20260924",
+"builddate": "20261201",
 "doknr": "BJNR10F0A0026",
 "fundstelle": "BGBl. I 2026, Nr. 271",
 "jurabk": "ZLBBLehrV",
@@ -99355,7 +99331,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1950-09-12",
-"builddate": "20261127",
+"builddate": "20261130",
 "doknr": "BJNR005330950",
 "fundstelle": "BGBl 1950, 455, 533",
 "jurabk": "ZPO",
@@ -99368,7 +99344,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert Art. 3 G v. 20.5.2026 I Nr. 152",
+"text": "zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152",
 "typ": "Stand"
 },
 {

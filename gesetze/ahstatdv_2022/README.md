@@ -3,7 +3,7 @@
 - **Abkürzung:** AHStatDV 2022
 - **Ausfertigung:** 2021-07-07
 - **Fundstelle:** BGBl I 2021, 2580
-- **Hinweis:** Geändert durch Art. 1 V v. 6.3.2025 I Nr. 74
+- **Stand:** Geändert durch Art. 1 V v. 6.3.2025 I Nr. 74
 - **Sonst:** Ersetzt V 7402-1-1 v. 2.4.1962 I 206 (AHStatDV)
 - **Quelle:** <https://www.gesetze-im-internet.de/ahstatdv_2022/> (BJNR258000021.xml)
 

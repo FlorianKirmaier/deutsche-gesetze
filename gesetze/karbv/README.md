@@ -3,7 +3,7 @@
 - **Abkürzung:** KARBV
 - **Ausfertigung:** 2013-07-16
 - **Fundstelle:** BGBl I 2013, 2483
-- **Hinweis:** Geändert durch Art. 18 Abs. 2 G v. 3.6.2021 I 1498
+- **Stand:** Geändert durch Art. 18 Abs. 2 G v. 3.6.2021 I 1498
 - **Quelle:** <https://www.gesetze-im-internet.de/karbv/> (BJNR248300013.xml)
 
 > (+++ Textnachweis ab: 22.7.2013 +++) (+++ Zur Anwendung vgl. § 35 Abs. 3 +++)

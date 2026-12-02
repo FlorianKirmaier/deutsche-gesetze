@@ -3,7 +3,7 @@
 - **Abkürzung:** BBFestV 2019
 - **Ausfertigung:** 2019-07-01
 - **Fundstelle:** BGBl I 2019, 906
-- **Hinweis:** Geändert durch Art. 4 G v. 9.12.2019 I 2051
+- **Stand:** Geändert durch Art. 4 G v. 9.12.2019 I 2051
 - **Quelle:** <https://www.gesetze-im-internet.de/bbfestv_2019/> (BJNR090600019.xml)
 
 > (+++ Textnachweis ab: 5.7.2019 +++)

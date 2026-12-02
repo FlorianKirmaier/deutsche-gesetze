@@ -3,7 +3,7 @@
 - **Abkürzung:** AgrarZahlVerpflG
 - **Ausfertigung:** 2014-12-02
 - **Fundstelle:** BGBl I 2014, 1928
-- **Hinweis:** Zuletzt geändert durch Art. 2 Abs. 28 G v. 20.12.2022 I 2752
+- **Stand:** Zuletzt geändert durch Art. 2 Abs. 28 G v. 20.12.2022 I 2752
 - **Quelle:** <https://www.gesetze-im-internet.de/agrarzahlverpflg/> (BJNR192810014.xml)
 
 > (+++ Textnachweis ab: 1.1.2015 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EUV 1306/2013 (CELEX Nr: 32013R1306) vgl. § 1 +++)(+++ Zur Anwendung vgl. § 7 Abs 1 +++)

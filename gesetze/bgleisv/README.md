@@ -3,7 +3,7 @@
 - **Abkürzung:** BGleiSV
 - **Ausfertigung:** 2016-11-25
 - **Fundstelle:** BGBl I 2016, 2659
-- **Hinweis:** Zuletzt geändert durch Art. 10 G v. 2.6.2021 I 1387
+- **Stand:** Zuletzt geändert durch Art. 10 G v. 2.6.2021 I 1387
 - **Quelle:** <https://www.gesetze-im-internet.de/bgleisv/> (BJNR265910016.xml)
 
 > (+++ Textnachweis ab: 3.12.2016 +++)(+++ Zur Anwendung vgl. § 11 +++)

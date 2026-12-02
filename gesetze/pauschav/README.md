@@ -3,10 +3,10 @@
 - **Abkürzung:** PauschAV
 - **Ausfertigung:** 2004-04-26
 - **Fundstelle:** BGBl I 2004, 644
-- **Hinweis:** Geändert durch Art. 57 Abs. 25 G v. 12.12.2019 I 2652
+- **Stand:** Geändert durch Art. 57 Abs. 25 G v. 12.12.2019 I 2652
 - **Quelle:** <https://www.gesetze-im-internet.de/pauschav/> (BJNR064410004.xml)
 
-> (+++ Textnachweis ab: 1. 1.2004 +++)
+> (+++ Textnachweis ab: 1.1.2004 +++)
 
 Die V wurde als Artikel 1 der V v. 26.4.2004 vom Bundesministerium für Gesundheit und Soziale Sicherung mit Zustimmung des Bundesrates erlassen. Sie ist gem. Art. 3 dieser V mWv 1.1.2004 in Kraft gesetzt.
 

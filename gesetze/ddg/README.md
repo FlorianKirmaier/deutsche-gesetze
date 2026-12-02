@@ -3,8 +3,7 @@
 - **Abkürzung:** DDG
 - **Ausfertigung:** 2024-05-06
 - **Fundstelle:** BGBl. I 2024, Nr. 149
-- **Stand:** Zuletzt geändert durch Art. 26 Abs. 2 G v. 25.3.2026 I Nr. 81
-- **Hinweis:** Änderung durch Art. 1 G v. 12.5.2026 I Nr. 138 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 1 G v. 12.5.2026 I Nr. 138
 - **Quelle:** <https://www.gesetze-im-internet.de/ddg/> (BJNR0950B0024.xml)
 
 > (+++ Textnachweis ab: 14.5.2024 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 31/2000 (CELEX Nr: 32000L0031) EURL 13/2010 (CELEX Nr: 32010L0013) EGRL 29/2001 (CELEX Nr: 32001L0029) EGRL 48/2004 (CELEX Nr: 32004L0048) +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 3.2.2026 I Nr. 29, G v. 12.5.2026 I Nr. 138 +++)
@@ -618,8 +617,6 @@ Das Abhilfeverlangen nach Satz 1 Nummer 2 kann nur gleichzeitig mit der Anordnun
 (3) Die Absätze 1 und 2 *gelten* entsprechend für die Bundesnetzagentur, sofern diese nach § 22, § 22b Absatz 1 oder § 22c Absatz 1 zuständig ist.
 
 (4) Sofern die Bundesnetzagentur nach § 22 Absatz 1 oder nach § 22c Absatz 1 zuständig ist, kann sie nach § 30 Absatz 4 erhaltene Zusagen, einen Verstoß einzustellen, veröffentlichen. Dies kann auch die Offenlegung der Identität des für den Verstoß verantwortlichen Unternehmens unter Wahrung des Schutzes personenbezogener Daten im Übrigen umfassen. Soweit bei der Veröffentlichung einer Zusage durch die Offenlegung der Identität des für den Verstoß verantwortlichen Unternehmens personenbezogene Daten betroffen sind, ist die Veröffentlichung der Zusage in der Regel nach spätestens 12 Monaten zu löschen.
-
-§ 28 Abs. 3 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wurde das Wort "geltend" durch das Wort "gelten" ersetzt
 
 ### § 29 Maßnahmen nach Artikel 51 Absatz 3 der Verordnung (EU) 2022/2065
 

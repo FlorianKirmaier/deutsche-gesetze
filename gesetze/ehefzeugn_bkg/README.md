@@ -3,7 +3,7 @@
 - **Abkürzung:** EhefZeugnÜbkG
 - **Ausfertigung:** 1997-06-05
 - **Fundstelle:** BGBl II 1997, 1086
-- **Hinweis:** Zuletzt geändert durch Art. 183 V v. 19.6.2020 I 1328
+- **Stand:** Zuletzt geändert durch Art. 183 V v. 19.6.2020 I 1328
 - **Quelle:** <https://www.gesetze-im-internet.de/ehefzeugn_bkg/> (BJNR108620997.xml)
 
 (+++ Textnachweis ab: 13.6.1997 +++)

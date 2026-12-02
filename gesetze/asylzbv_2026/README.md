@@ -3,7 +3,7 @@
 - **Abkürzung:** AsylZBV 2026
 - **Ausfertigung:** 2026-04-30
 - **Fundstelle:** BGBl. I 2026, Nr. 127
-- **Hinweis:** Geändert durch Art. 2 V v. 30.4.2026 I Nr. 127
+- **Stand:** Geändert durch Art. 2 V v. 30.4.2026 I Nr. 127
 - **Sonst:** Ersetzt V 26-7-3 v. 11.4.2008 I 645 (AsylZBV 2008)
 - **Quelle:** <https://www.gesetze-im-internet.de/asylzbv_2026/> (BJNR07F0B0026.xml)
 

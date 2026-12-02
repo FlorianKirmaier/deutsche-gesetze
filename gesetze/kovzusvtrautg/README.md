@@ -3,7 +3,7 @@
 - **Abkürzung:** KOVZusVtrAUTG
 - **Ausfertigung:** 1970-04-27
 - **Fundstelle:** BGBl II 1970, 197
-- **Hinweis:** Zuletzt geändert durch Art. 22 G v. 20.8.2021 I 3932
+- **Stand:** Zuletzt geändert durch Art. 22 G v. 20.8.2021 I 3932
 - **Quelle:** <https://www.gesetze-im-internet.de/kovzusvtrautg/> (BJNR201970970.xml)
 
 Überschrift u. Art. 1 Satz 1 Kursivdruck: "Schwerbeschädigter" jetzt "Schwerbehinderter" gem. Art. III § 4 G v. 24.4.1974 I 981 <br> <br>(+++ Textnachweis ab: 1.9.1964 +++)

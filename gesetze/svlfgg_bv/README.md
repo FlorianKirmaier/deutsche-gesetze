@@ -3,7 +3,7 @@
 - **Abkürzung:** SVLFGGÜbV
 - **Ausfertigung:** 2016-10-06
 - **Fundstelle:** BGBl I 2016, 2216
-- **Hinweis:** Geändert durch Art. 57 Abs. 34 G v. 12.12.2019 I 2652
+- **Stand:** Geändert durch Art. 57 Abs. 34 G v. 12.12.2019 I 2652
 - **Quelle:** <https://www.gesetze-im-internet.de/svlfgg_bv/> (BJNR221600016.xml)
 
 > (+++ Textnachweis ab: 12.10.2016 +++)

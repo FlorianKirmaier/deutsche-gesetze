@@ -3,7 +3,7 @@
 - **Abkürzung:** HkNRG
 - **Ausfertigung:** 2023-01-04
 - **Fundstelle:** BGBl I 2023, Nr. 9
-- **Hinweis:** Geändert durch Art. 2 G v. 5.2.2024 I Nr. 32
+- **Stand:** Geändert durch Art. 2 G v. 5.2.2024 I Nr. 32
 - **Quelle:** <https://www.gesetze-im-internet.de/hknrg/> (BJNR0090B0023.xml)
 
 > (+++ Textnachweis ab: 14.1.2023 +++)

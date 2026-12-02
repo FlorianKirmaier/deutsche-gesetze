@@ -3,12 +3,11 @@
 - **Abkürzung:** BKAG 2018
 - **Ausfertigung:** 2017-06-01
 - **Fundstelle:** BGBl I 2017, 1354 (2019 I 400)
-- **Stand:** Zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 318
-- **Hinweis:** Änderung durch Art. 2 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 320
 - **Sonst:** Ersetzt 2190-2 G v. 7.7.1997 I 1650 (BKAG 1997)
 - **Quelle:** <https://www.gesetze-im-internet.de/bkag_2018/> (BJNR135410017.xml)
 
-> (+++ Textnachweis ab: 25.5.2018 +++) (+++ Zur Anwendung vgl. §§ 16 Abs. 5, 17 Abs. 3, 22 Abs. 1, 25 Abs. 7, 26 Abs. 1, 27 Abs. 7, 29 Abs. 4, 39 Abs. 3, 45 Abs. 6, 51 Abs. 2, 52 Abs. 3, 53 Abs. 3, 64 Abs. 4, 65 Abs. 2, 66 Abs. 1, 67 u. 78 Abs. 5 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EUV 2018/1860 (CELEX Nr: 32018R1860) vgl. G v. 19.12.2022 I 2632 EUV 2018/1861 (CELEX Nr: 32018R1861) vgl. G v. 19.12.2022 I 2632 EUV 2018/1862 (CELEX Nr: 32018R1862) vgl. G v. 19.12.2022 I 2632 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 10.2.2026 I Nr. 39 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 23.4.2026 I Nr. 111 +++)
+> (+++ Textnachweis ab: 25.5.2018 +++) (+++ Zur Anwendung vgl. §§ 16 Abs. 5, 17 Abs. 3, 22 Abs. 1, 25 Abs. 7, 26 Abs. 1, 27 Abs. 7, 29 Abs. 4, 39 Abs. 3, 45 Abs. 6, 51 Abs. 2, 52 Abs. 3, 53 Abs. 3, 64 Abs. 4, 65 Abs. 2, 66 Abs. 1, 67 u. 78 Abs. 5 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EUV 2018/1860 (CELEX Nr: 32018R1860) vgl. G v. 19.12.2022 I 2632 EUV 2018/1861 (CELEX Nr: 32018R1861) vgl. G v. 19.12.2022 I 2632 EUV 2018/1862 (CELEX Nr: 32018R1862) vgl. G v. 19.12.2022 I 2632 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 10.2.2026 I Nr. 39, G v. 23.4.2026 I Nr. 111 u. G v. 22.10.2026 I Nr. 320 +++)
 
 Das G wurde als Artikel 1 des G v. 1.6.2017 I 1354 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 13 Abs 1 Satz 1 dieses G am 25.5.2018 in Kraft getreten. § 20 dieses G ist gem. Art. 13 Abs. 2 des G v. 1.6.2017 I 1354 am 9.6.2017 in Kraft getreten.
 

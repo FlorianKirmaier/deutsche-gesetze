@@ -19,7 +19,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-11-11 | [PassV 2007](gesetze/passv_2007/) | Verordnung zur Durchführung des Passgesetzes | Zuletzt geändert Art. 3 G v. 11.11.2026 I Nr. 339 |
 | 2026-11-09 | [PpUGV 2021](gesetze/ppugv_2021/) | Verordnung zur Festlegung von Pflegepersonaluntergrenzen in pflegesensitiven Bereichen in Krankenhäusern für das Jahr 2021 | Zuletzt geändert durch Art. 1 V v. 9.11.2026 I Nr. 334 |
 | 2026-11-06 | [LwAusbStEignV](gesetze/lwausbsteignv/) | Verordnung über die Eignung der Ausbildungsstätte für die Berufsausbildung zum Landwirt/zur Landwirtin | Geändert durch Art. 2 V v. 6.11.2026 I Nr. 336 |
-| 2026-11-04 | [FinDPrV](gesetze/findprv/) | Verordnung über die Prüfung zu anerkannten Fortbildungsabschlüssen in der Finanzdienstleistungswirtschaft | Zuletzt geändert durch Art. 3 V v. 4.11.2026 I Nr. 333 |
 | 2026-11-04 | [BibuBAProFPrV](gesetze/bibubaprofprv/) | Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Bilanzbuchhalter und Geprüfte Bilanzbuchhalterin-Bachelor Professional in Bilanzbuchhaltung | Geändert durch Art. 1 V v. 4.11.2026 I Nr. 332 |
 | 2026-11-04 | [AkkStelleGebV](gesetze/akkstellegebv/) | Gebührenverordnung der Akkreditierungsstelle | Zuletzt geändert durch Art. 1 V v. 4.11.2026 I Nr. 335 |
 | 2026-11-03 | [SeeArbG§119Abs4V](gesetze/seearbg_119abs4v/) | Verordnung nach § 119 Absatz 4 des Seearbeitsgesetzes | Geändert durch Art. 1 V v. 3.11.2026 I Nr. 329 |
@@ -37,6 +36,7 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-10-22 | [StVG](gesetze/stvg/) | Straßenverkehrsgesetz | zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 320 |
 | 2026-10-22 | [StrlSchG](gesetze/strlschg/) | Gesetz zum Schutz vor der schädlichen Wirkung ionisierender Strahlung | Zuletzt geändert durch Art. 12 Abs. 4 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [StPOEG](gesetze/stpoeg/) | Einführungsgesetz zur Strafprozeßordnung | Zuletzt geändert durch Art. 5 G v. 22.10.2026 I Nr. 321 |
+| 2026-10-22 | [StPO](gesetze/stpo/) | Strafprozeßordnung | zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320 |
 | 2026-10-22 | [SGG](gesetze/sgg/) | Sozialgerichtsgesetz | zuletzt geändert durch Art. 12 G v. 22.10.2026 I Nr. 321 |
 | 2026-10-22 | [SÜG](gesetze/s_g/) | Gesetz über die Voraussetzungen und das Verfahren von Sicherheitsüberprüfungen des Bundes und den Schutz von Verschlusssachen | Zuletzt geändert durch Art. 11 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [RED-G](gesetze/red-g/) | Gesetz zur Errichtung einer standardisierten zentralen Datei von Polizeibehörden und Nachrichtendiensten von Bund und Ländern zur Bekämpfung des gewaltbezogenen Rechtsextremismus | Zuletzt geändert Art. 12 Abs. 5 G v. 22.10.2026 I Nr. 318 |
@@ -50,6 +50,7 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-10-22 | [KCanG](gesetze/kcang/) | Gesetz zum Umgang mit Konsumcannabis | Zuletzt geändert durch Art. 12 Abs. 2 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [HSeeZG](gesetze/hseezg/) | Gesetz über die internationale Zusammenarbeit zur Durchführung von Sanktionsrecht der Vereinten Nationen und über die internationale strafrechtliche Zusammenarbeit auf Hoher See | Zuletzt geändert durch Art. 12 Abs. 19 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [HGBEG](gesetze/hgbeg/) | Einführungsgesetz zum Handelsgesetzbuch | Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 321 |
+| 2026-10-22 | [GVG](gesetze/gvg/) | Gerichtsverfassungsgesetz | zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320 |
 | 2026-10-22 | [GeschmMG 2004](gesetze/geschmmg_2004/) | Gesetz über den rechtlichen Schutz von Design | Zuletzt geändert durch Art. 1 G v. 22.10.2026 I Nr. 322 |
 | 2026-10-22 | [GenTG](gesetze/gentg/) | Gesetz zur Regelung der Gentechnik | zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 321 |
 | 2026-10-22 | [GenDG](gesetze/gendg/) | Gesetz über genetische Untersuchungen bei Menschen | Zuletzt geändert durch Art. 12 Abs. 14 G v. 22.10.2026 I Nr. 318 |
@@ -61,7 +62,7 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-10-22 | [DesignV](gesetze/designv/) | Verordnung zur Ausführung des Designgesetzes | Zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 322 |
 | 2026-10-22 | [BtMG 1981](gesetze/btmg_1981/) | Gesetz über den Verkehr mit Betäubungsmitteln | zuletzt geändert durch Art. 12 Abs. 1 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [BPolZV 2008](gesetze/bpolzv_2008/) | Verordnung über die Zuständigkeit der Bundespolizeibehörden | Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 318 |
-| 2026-10-22 | [BKAG 2018](gesetze/bkag_2018/) | Gesetz über das Bundeskriminalamt und die Zusammenarbeit des Bundes und der Länder in kriminalpolizeilichen Angelegenheiten | Zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 318 |
+| 2026-10-22 | [BKAG 2018](gesetze/bkag_2018/) | Gesetz über das Bundeskriminalamt und die Zusammenarbeit des Bundes und der Länder in kriminalpolizeilichen Angelegenheiten | Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 320 |
 | 2026-10-22 | [BinSchG](gesetze/binschg/) | Gesetz über die Aufgaben des Bundes auf dem Gebiet der Binnenschiffahrt | Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320 |
 | 2026-10-22 | [BGBEG](gesetze/bgbeg/) | Einführungsgesetz zum Bürgerlichen Gesetzbuche | zuletzt geändert durch Art. 16 G v. 22.10.2026 I Nr. 321 |
 | 2026-10-22 | [BeschussV](gesetze/beschussv/) | Allgemeine Verordnung zum Beschussgesetz | Zuletzt geändert durch Art. 12 Abs. 10 G v. 22.10.2026 I Nr. 318 |
@@ -209,6 +210,7 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-20 | [GewO](gesetze/gewo/) | Gewerbeordnung | Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 215 |
 | 2026-07-20 | [GewAnzV 2014](gesetze/gewanzv_2014/) | Verordnung zur Ausgestaltung des Gewerbeanzeigeverfahrens | Zuletzt geändert durch Art. 7 G v. 20.7.2026 I Nr. 215 |
 | 2026-07-20 | [FuAG](gesetze/fuag/) | Gesetz über die Bereitstellung von Funkanlagen auf dem Markt | Zuletzt geändert durch Art. 2 G v. 20.7.2026 I Nr. 214 |
+| 2026-07-20 | [EMVG 2016](gesetze/emvg_2016/) | Gesetz über die elektromagnetische Verträglichkeit von Betriebsmitteln | Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 214 |
 | 2026-07-20 | [BBPlG](gesetze/bbplg/) | Gesetz über den Bundesbedarfsplan | Zuletzt geändert durch Art. 4 G v. 20.7.2026 I Nr. 215 |
 | 2026-07-16 | [PAuswG](gesetze/pauswg/) | Gesetz über Personalausweise und den elektronischen Identitätsnachweis | Zuletzt geändert durch Art. 3 G v. 16.7.2026 I Nr. 213 |
 | 2026-07-16 | [BNotO](gesetze/bnoto/) | Bundesnotarordnung | Zuletzt geändert durch Art. 3 G v. 16.7.2026 I Nr. 212 |
@@ -228,7 +230,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-03 | [WRegV](gesetze/wregv/) | Verordnung über den Betrieb des Registers zum Schutz des Wettbewerbs um öffentliche Aufträge und Konzessionen | Zuletzt geändert durch Art. 15 Abs. 8 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [VIBBestV](gesetze/vibbestv/) | Verordnung zur Durchführung des § 15 Absatz 4 des Vermögensanlagengesetzes | Zuletzt geändert durch Art. 15 Abs. 5 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [VDG](gesetze/vdg/) | Vertrauensdienstegesetz | Zuletzt geändert durch Art. 15 Abs. 14 G v. 3.7.2026 I Nr. 199 |
-| 2026-07-03 | [StPO](gesetze/stpo/) | Strafprozeßordnung | zuletzt geändert durch Art. 15 Abs. 16 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [InVeKoSV 2015](gesetze/invekosv_2015/) | Verordnung über die Durchführung von Stützungsregelungen und des Integrierten Verwaltungs- und Kontrollsystems | Zuletzt geändert durch Art. 15 Abs. 10 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [EuWO 1988](gesetze/euwo_1988/) | Europawahlordnung | zuletzt geändert durch Art. 10 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [De-Mail-G](gesetze/de-mail-g/) | De-Mail-Gesetz | Zuletzt geändert durch Art. 4 G v. 3.7.2026 I Nr. 199 |
@@ -241,7 +242,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-03 | [BfJG](gesetze/bfjg/) | Gesetz über die Errichtung des Bundesamts für Justiz | Zuletzt geändert durch Art. 15 Abs. 1 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BBG 2009](gesetze/bbg_2009/) | Bundesbeamtengesetz | Zuletzt geändert durch Art. 2 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-02 | [WaffRG](gesetze/waffrg/) | Gesetz über das Nationale Waffenregister | Geändert durch Art. 8 G v. 2.7.2026 I Nr. 198 |
-| 2026-07-02 | [GVG](gesetze/gvg/) | Gerichtsverfassungsgesetz | zuletzt geändert durch Art. 5 G v. 2.7.2026 I Nr. 198 |
 | 2026-07-02 | [GewSchG](gesetze/gewschg/) | Gesetz zum zivilrechtlichen Schutz vor Gewalttaten und Nachstellungen | Zuletzt geändert durch Art. 1 G v. 2.7.2026 I Nr. 198 |
 | 2026-07-01 | [AbgG10u11AbschnABestBek](gesetze/abgg10u11abschnabestbek/) | Bekanntmachung der Ausführungsbestimmungen zu den Vorschriften des Zehnten und Elften Abschnitts des Abgeordnetengesetzes | Geändert durch Bek. v. 1.7.2026 I Nr. 203 |
 | 2026-06-29 | [UStG 1980](gesetze/ustg_1980/) | Umsatzsteuergesetz | zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197 |
@@ -273,10 +273,12 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-06-22 | [ERVV](gesetze/ervv/) | Verordnung über die technischen Rahmenbedingungen des elektronischen Rechtsverkehrs und über das besondere elektronische Behördenpostfach | Zuletzt geändert durch Art. 2 G v. 22.6.2026 I Nr. 192 |
 | 2026-06-22 | [ErbStG 1974](gesetze/erbstg_1974/) | Erbschaftsteuer- und Schenkungsteuergesetz | zuletzt geändert durch Art. 10 G v. 22.6.2026 I Nr. 192 |
 | 2026-06-22 | [ErbStDV 1998](gesetze/erbstdv_1998/) | Erbschaftsteuer-Durchführungsverordnung | Zuletzt geändert durch Art. 11 G v. 22.6.2026 I Nr. 192 |
+| 2026-06-22 | [DiPAV](gesetze/dipav/) | Verordnung zur Prüfung der Erstattungsfähigkeit digitaler Pflegeanwendungen nach dem Elften Buch Sozialgesetzbuch | Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190 |
 | 2026-06-22 | [BewG](gesetze/bewg/) | Bewertungsgesetz | zuletzt geändert durch Art. 19 G v. 22.6.2026 I Nr. 192 |
 | 2026-06-19 | [InfoElekAusbErprbV](gesetze/infoelekausberprbv/) | Verordnung über die Erprobung abweichender Prüfungsbestimmungen in der Berufsausbildung zum Informationselektroniker und zur Informationselektronikerin | Geändert durch Art. 1 V v. 19.6.2026 I Nr. 187 |
 | 2026-06-18 | [SoldRehaHomG](gesetze/soldrehahomg/) | Gesetz zur Rehabilitierung der wegen einvernehmlicher homosexueller Handlungen, wegen ihrer homosexuellen Orientierung oder wegen ihrer geschlechtlichen Identität dienstrechtlich benachteiligten Soldatinnen und Soldaten | Geändert durch Art. 6 G v. 18.6.2026 I Nr. 183 |
 | 2026-06-18 | [SEG](gesetze/seg/) | Gesetz über die Entschädigung der Soldatinnen und Soldaten | Zuletzt geändert durch Art. 1 V v. 18.6.2026 I Nr. 185 |
+| 2026-06-18 | [SeeFischG](gesetze/seefischg/) | Gesetz zur Regelung der Seefischerei und zur Durchführung des Fischereirechts der Europäischen Union | zuletzt geändert durch Art. 8 G v. 18.6.2026 I Nr. 184 |
 | 2026-06-18 | [SchRegO](gesetze/schrego/) | Schiffsregisterordnung | zuletzt geändert durch Art. 4 G v. 18.6.2026 I Nr. 184 |
 | 2026-06-18 | [SchRegDV](gesetze/schregdv/) | Verordnung zur Durchführung der Schiffsregisterordnung | zuletzt geändert durch Art. 5 G v. 18.6.2026 I Nr. 184 |
 | 2026-06-18 | [NotFV](gesetze/notfv/) | Verordnung über die notarielle Fachprüfung | Zuletzt geändert durch Art. 2 G v. 18.6.2026 I Nr. 183 |
@@ -302,5 +304,3 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-05-26 | [AltvDV](gesetze/altvdv/) | Verordnung zur Durchführung der steuerlichen Vorschriften des Einkommensteuergesetzes zur Altersvorsorge und zum Rentenbezugsmitteilungsverfahren sowie zum weiteren Datenaustausch mit der zentralen Stelle | zuletzt geändert durch Art. 10 G v. 26.5.2026 I Nr. 156 |
 | 2026-05-21 | [OGVermNormDV](gesetze/ogvermnormdv/) | Verordnung zur Durchführung der unionsrechtlichen Regelungen für Vermarktungsnormen für Obst und Gemüse | geändert durch Art. 2 V v. 21.5.2026 I Nr. 168 |
 | 2026-05-21 | [MilchPQV](gesetze/milchpqv/) | Verordnung über Qualitätsanforderungen an Milchprodukte | Geändert durch Art. 3 V v. 21.5.2026 I Nr. 168 |
-| 2026-05-21 | [EiMarktV](gesetze/eimarktv/) | Verordnung über Vermarktungsnormen für Eier | zuletzt geändert durch Art. 1 V v. 21.5.2026 I Nr. 168 |
-| 2026-05-20 | [ZVG](gesetze/zvg/) | Gesetz über die Zwangsversteigerung und die Zwangsverwaltung | Zuletzt geändert durch Art. 5 G v. 20.5.2026 I Nr. 152 |

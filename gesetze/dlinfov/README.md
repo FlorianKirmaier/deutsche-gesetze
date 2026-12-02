@@ -3,7 +3,7 @@
 - **Abkürzung:** DLInfoV
 - **Ausfertigung:** 2010-03-12
 - **Fundstelle:** BGBl I 2010, 267
-- **Hinweis:** Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 138
+- **Stand:** Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 138
 - **Quelle:** <https://www.gesetze-im-internet.de/dlinfov/> (BJNR026700010.xml)
 
 > (+++ Textnachweis ab: 17.5.2010 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 123/2006 (CELEX Nr: 306L0123) +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 12.5.2026 I Nr. 138 +++)

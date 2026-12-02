@@ -3,7 +3,7 @@
 - **Abkürzung:** AHStatG
 - **Ausfertigung:** 2021-06-14
 - **Fundstelle:** BGBl I 2021, 1751
-- **Hinweis:** Geändert durch Art. 1 G v. 27.2.2025 I Nr. 71
+- **Stand:** Geändert durch Art. 1 G v. 27.2.2025 I Nr. 71
 - **Sonst:** Ersetzt G 7402-1 v. 1.5.1957 I 413 (AHStatGes)
 - **Quelle:** <https://www.gesetze-im-internet.de/ahstatg/> (BJNR175110021.xml)
 

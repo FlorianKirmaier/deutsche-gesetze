@@ -3,7 +3,7 @@
 - **Abkürzung:** BGVPLTErG
 - **Ausfertigung:** 2013-10-19
 - **Fundstelle:** BGBl I 2013, 3836, 3838
-- **Hinweis:** Zuletzt geändert durch Art. 16 G v. 12.6.2020 I 1248
+- **Stand:** Zuletzt geändert durch Art. 16 G v. 12.6.2020 I 1248
 - **Quelle:** <https://www.gesetze-im-internet.de/bgvplterg/> (BJNR383800013.xml)
 
 > (+++ Textnachweis ab: 1.1.2016 +++)

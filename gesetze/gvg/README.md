@@ -4,11 +4,10 @@
 - **Ausfertigung:** 1950-09-12
 - **Fundstelle:** BGBl 1950, 455, 513
 - **Neuf:** Neugefasst durch Bek. v. 9.5.1975 I 1077;
-- **Stand:** zuletzt geändert durch Art. 5 G v. 2.7.2026 I Nr. 198
-- **Hinweis:** Änderung durch Art. 3 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320
 - **Quelle:** <https://www.gesetze-im-internet.de/gvg/> (BJNR005130950.xml)
 
-> (+++ Textnachweis Geltung ab: 1.1.1979 +++)(+++ Maßgaben aufgrund EinigVtr vgl. GVG Anhang EV; teilweise nicht mehr anzuwenden +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2016/800 (CELEX Nr: 32016L0800) vgl. Nr. 2 Bek. v. 27.2.2024 I Nr. 69 +++)
+> (+++ Textnachweis Geltung ab: 1.1.1979 +++) (+++ Maßgaben aufgrund EinigVtr vgl. GVG Anhang EV; teilweise nicht mehr anzuwenden +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2016/800 (CELEX Nr: 32016L0800) vgl. Nr. 2 Bek. v. 27.2.2024 I Nr. 69 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.10.2026 I Nr. 320 +++)
 
 Neufassung des Gerichtsverfassungsgesetzes vom 27.1.1877, RGBl. S. 41, durch Art. 9 d. G v. 12.9.1950 I 455
 

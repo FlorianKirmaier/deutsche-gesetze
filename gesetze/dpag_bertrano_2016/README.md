@@ -3,7 +3,7 @@
 - **Abkürzung:** DPAGÜbertrAnO 2016
 - **Ausfertigung:** 2015-12-03
 - **Fundstelle:** BGBl I 2015, 2189
-- **Hinweis:** Zuletzt geändert durch Art. 1 AnO v. 18.9.2025 I Nr. 217
+- **Stand:** Zuletzt geändert durch Art. 1 AnO v. 18.9.2025 I Nr. 217
 - **Quelle:** <https://www.gesetze-im-internet.de/dpag_bertrano_2016/> (BJNR218900015.xml)
 
 > (+++ Textnachweis ab: 1.1.2016 +++)

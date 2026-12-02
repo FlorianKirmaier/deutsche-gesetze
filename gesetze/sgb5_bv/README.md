@@ -3,7 +3,7 @@
 - **Abkürzung:** SGB5ÜbV
 - **Ausfertigung:** 2010-02-12
 - **Fundstelle:** BGBl I 2010, 88
-- **Hinweis:** Zuletzt geändert durch Art. 8 G v. 22.3.2020 I 604
+- **Stand:** Zuletzt geändert durch Art. 8 G v. 22.3.2020 I 604
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb5_bv/> (BJNR008800010.xml)
 
 > (+++ Textnachweis ab: 23.2.2010 +++) Amtliche Überschrift: IdF d. Art. 57 Abs. 27 Nr. 1 G v. 12.12.2019 I 2652 mWv 1.1.2020

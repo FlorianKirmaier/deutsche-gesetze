@@ -3,7 +3,7 @@
 - **Abkürzung:** RStruktFV 2015
 - **Ausfertigung:** 2015-07-14
 - **Fundstelle:** BGBl I 2015, 1268
-- **Hinweis:** Geändert durch Art. 9 G v. 23.12.2016 I 3171
+- **Stand:** Geändert durch Art. 9 G v. 23.12.2016 I 3171
 - **Sonst:** Ersetzt V 660-8-1 v. 20.7.2011 I 1406 (RStruktFV)
 - **Quelle:** <https://www.gesetze-im-internet.de/rstruktfv_2015/> (BJNR126800015.xml)
 

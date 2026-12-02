@@ -3,7 +3,7 @@
 - **Abkürzung:** ZIdPrüfV
 - **Ausfertigung:** 2016-07-05
 - **Fundstelle:** BAnz AT 06.07.2016 V1
-- **Hinweis:** Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446 bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446
 - **Quelle:** <https://www.gesetze-im-internet.de/zidpr_fv/> (BJNR618800016.xml)
 
 > (+++ Textnachweis ab: 7.7.2016 +++)

@@ -3,7 +3,7 @@
 - **Abkürzung:** KredWGAUSFreistV
 - **Ausfertigung:** 2014-01-30
 - **Fundstelle:** BGBl I 2014, 322, 323
-- **Hinweis:** Zuletzt geändert durch Art. 11 Abs. 2 G v. 9.12.2020 I 2773
+- **Stand:** Zuletzt geändert durch Art. 11 Abs. 2 G v. 9.12.2020 I 2773
 - **Quelle:** <https://www.gesetze-im-internet.de/kredwgausfreistv/> (BJNR032310014.xml)
 
 > (+++ Textnachweis ab: 15.4.2014 +++)(+++ Zur Anwendung vgl. § 2 +++)

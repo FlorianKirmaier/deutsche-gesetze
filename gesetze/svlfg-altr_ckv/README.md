@@ -3,7 +3,7 @@
 - **Abkürzung:** SVLFG-AltRückV
 - **Ausfertigung:** 2017-11-06
 - **Fundstelle:** BGBl I 2017, 3765
-- **Hinweis:** Geändert durch Art. 57 Abs. 35 G v. 12.12.2019 I 2652
+- **Stand:** Geändert durch Art. 57 Abs. 35 G v. 12.12.2019 I 2652
 - **Quelle:** <https://www.gesetze-im-internet.de/svlfg-altr_ckv/> (BJNR376500017.xml)
 
 > (+++ Textnachweis ab: 15.11.2017 +++)(+++ Zur Anwendung vgl. § 4 Abs. 2 +++)

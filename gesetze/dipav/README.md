@@ -3,7 +3,7 @@
 - **Abkürzung:** DiPAV
 - **Ausfertigung:** 2022-09-29
 - **Fundstelle:** BGBl I 2022, 1568
-- **Hinweis:** Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
+- **Stand:** Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
 - **Quelle:** <https://www.gesetze-im-internet.de/dipav/> (BJNR156800022.xml)
 
 > (+++ Textnachweis ab: 7.10.2022 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 22.6.2026 I Nr. 190 +++)

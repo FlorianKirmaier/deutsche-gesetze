@@ -3,7 +3,7 @@
 - **Abkürzung:** SGB5§252PrüfV
 - **Ausfertigung:** 2013-05-21
 - **Fundstelle:** BGBl I 2013, 1377
-- **Hinweis:** Geändert durch Art. 57 Abs. 30 G v. 12.12.2019 I 2652
+- **Stand:** Geändert durch Art. 57 Abs. 30 G v. 12.12.2019 I 2652
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb5_252pr_fv/> (BJNR137700013.xml)
 
 > (+++ Textnachweis ab: 28.5.2013 +++)

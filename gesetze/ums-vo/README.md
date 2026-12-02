@@ -5,7 +5,7 @@
 - **Fundstelle:** BGBl. I 2026, Nr. 352, 29
 - **Quelle:** <https://www.gesetze-im-internet.de/ums-vo/> (BJNR1600C0026.xml)
 
-> (+++ Nachgewiesener Text dokumentarisch noch nicht bearbeitet +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 19.11.2026 I Nr. 352 +++)
+> (+++ Textnachweis ab: 25.11.2026 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 19.11.2026 I Nr. 352 +++)
 
 Die V wurde als Artikel 3 der V v. 19.11.2026 I Nr. 352 von der Bundesregierung nach Anhörung der beteiligten Kreise mit Zustimmung des Bundesrates beschlossen. Sie ist gem. Art. 10 dieser V am 25.11.2026 in Kraft getreten.
 

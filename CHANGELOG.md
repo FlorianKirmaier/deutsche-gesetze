@@ -2,6 +2,60 @@
 
 Was sich wann im Spiegel geändert hat. Automatisch erzeugt.
 
+## 2026-12-02
+
+### Neu (2)
+
+- [BAProFinBFPrV](gesetze/baprofinbfprv/) – Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachwirt für Finanzberatung – Bachelor Professional in Finanzberatung oder Geprüfte Fachwirtin für Finanzberatung – Bachelor Professional in Finanzberatung
+- [FinDFachbFPrV](gesetze/findfachbfprv/) – Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Fachberater für Finanzdienstleistungen – Geprüfter Berufsspezialist für die Finanzberatung von privaten Haushalten oder Geprüfte Fachberaterin für Finanzdienstleistungen – Geprüfte Berufsspezialistin für die Finanzberatung von privaten Haushalten
+
+### Geändert (40)
+
+- [AgrarZahlVerpflG](gesetze/agrarzahlverpflg/) – Gesetz zur Regelung der Einhaltung von Anforderungen und Standards im Rahmen unionsrechtlicher Vorschriften über Agrarzahlungen — Zuletzt geändert durch Art. 2 Abs. 28 G v. 20.12.2022 I 2752
+- [AHStatDV 2022](gesetze/ahstatdv_2022/) – Verordnung zur Durchführung des Gesetzes über die Statistik des Warenverkehrs mit dem Ausland — Geändert durch Art. 1 V v. 6.3.2025 I Nr. 74
+- [AHStatG](gesetze/ahstatg/) – Gesetz über die Statistik des Warenverkehrs mit dem Ausland — Geändert durch Art. 1 G v. 27.2.2025 I Nr. 71
+- [AIVBLehrV](gesetze/aivblehrv/) – Verordnung über die besondere Lehrverpflichtung des hauptberuflichen wissenschaftlichen Personals im Fachbereich Allgemeine Innere Verwaltung der Hochschule des Bundes für öffentliche Verwaltung
+- [AsylZBV 2026](gesetze/asylzbv_2026/) – Asylzuständigkeitsbestimmungsverordnung — Geändert durch Art. 2 V v. 30.4.2026 I Nr. 127
+- [BAProRWFPrV](gesetze/baprorwfprv/) – Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Bachelor Professional im Rechtswesen, Fachrichtung Recht und über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Bachelor Professional im Rechtswesen, Fachrichtung Gewerblicher Rechtsschutz
+- [BArtSchV 2005](gesetze/bartschv_2005/) – Verordnung zum Schutz wild lebender Tier- und Pflanzenarten — Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- [BBFestV 2019](gesetze/bbfestv_2019/) – Verordnung zur Festlegung und Anpassung der Bundesbeteiligung an den Leistungen für Unterkunft und Heizung für das Jahr 2019 — Geändert durch Art. 4 G v. 9.12.2019 I 2051
+- [BErpG](gesetze/berpg/) – Gesetz zur Förderung der Erprobung von Innovationen und neuer Verwaltungsverfahren in Reallaboren und zur Förderung des regulatorischen Lernens
+- [BGleiSV](gesetze/bgleisv/) – Verordnung über die Schlichtungsstelle nach § 16 des Behindertengleichstellungsgesetzes und ihr Verfahren — Zuletzt geändert durch Art. 10 G v. 2.6.2021 I 1387
+- [BGVPLTErG](gesetze/bgvplterg/) – Gesetz zur Errichtung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation — Zuletzt geändert durch Art. 16 G v. 12.6.2020 I 1248
+- [BKAG 2018](gesetze/bkag_2018/) – Gesetz über das Bundeskriminalamt und die Zusammenarbeit des Bundes und der Länder in kriminalpolizeilichen Angelegenheiten — Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 320
+- [DDG](gesetze/ddg/) – Digitale-Dienste-Gesetz — Zuletzt geändert durch Art. 1 G v. 12.5.2026 I Nr. 138
+- [DiPAV](gesetze/dipav/) – Verordnung zur Prüfung der Erstattungsfähigkeit digitaler Pflegeanwendungen nach dem Elften Buch Sozialgesetzbuch — Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
+- [DLInfoV](gesetze/dlinfov/) – Verordnung über Informationspflichten für Dienstleistungserbringer — Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 138
+- [DPAGÜbertrAnO 2016](gesetze/dpag_bertrano_2016/) – Anordnung zur Übertragung beamtenrechtlicher Befugnisse und Zuständigkeiten im Bereich der Deutschen Post AG — Zuletzt geändert durch Art. 1 AnO v. 18.9.2025 I Nr. 217
+- [EhefZeugnÜbkG](gesetze/ehefzeugn_bkg/) – Gesetz zu dem Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen — Zuletzt geändert durch Art. 183 V v. 19.6.2020 I 1328
+- [EMVG 2016](gesetze/emvg_2016/) – Gesetz über die elektromagnetische Verträglichkeit von Betriebsmitteln — Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 214
+- [EVV](gesetze/evv/) – Verordnung zur Berechnung von Einkommen sowie zur Nichtberücksichtigung von Einkommen und Vermögen bei den Besonderen Leistungen im Einzelfall im Sozialen Entschädigungsrecht — Geändert durch Art. 16 G v. 16.1.2026 I Nr. 14
+- [GVG](gesetze/gvg/) – Gerichtsverfassungsgesetz — zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320
+- [HkNRG](gesetze/hknrg/) – Gesetz zur Ausstellung, Übertragung und Entwertung von Herkunftsnachweisen sowie zur Schaffung von Herkunftsnachweisregistern für Gas, Wärme oder Kälte aus erneuerbaren Energien — Geändert durch Art. 2 G v. 5.2.2024 I Nr. 32
+- [KARBV](gesetze/karbv/) – Verordnung über Inhalt, Umfang und Darstellung der Rechnungslegung von Sondervermögen, Investmentaktiengesellschaften und Investmentkommanditgesellschaften sowie über die Bewertung der zu dem Investmentvermögen gehörenden Vermögensgegenstände — Geändert durch Art. 18 Abs. 2 G v. 3.6.2021 I 1498
+- [KOVZusVtrAUTG](gesetze/kovzusvtrautg/) – Gesetz zu dem Zusatzvertrag vom 7. Februar 1969 zur Durchführung und Ergänzung des Vertrags vom 7. Mai 1963 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Kriegsopferversorgung und Beschäftigung Schwerbeschädigter — Zuletzt geändert durch Art. 22 G v. 20.8.2021 I 3932
+- [KredWGAUSFreistV](gesetze/kredwgausfreistv/) – Verordnung über die Freistellung der Zweigstellen von Kreditinstituten mit Sitz in Australien von Vorschriften des Gesetzes über das Kreditwesen — Zuletzt geändert durch Art. 11 Abs. 2 G v. 9.12.2020 I 2773
+- [KredWGUSAFreistV](gesetze/kredwgusafreistv/) – Verordnung über die Freistellung der Zweigstellen von Kreditinstituten mit Sitz in den Vereinigten Staaten von Amerika von Vorschriften des Gesetzes über das Kreditwesen — Zuletzt geändert durch Art. 11 Abs. 1 G v. 9.12.2020 I 2773
+- [LuftVZO](gesetze/luftvzo/) – Luftverkehrs-Zulassungs-Ordnung — Neufassung durch Bek. v. 10.7.2008 I 1229;
+- [PauschAV](gesetze/pauschav/) – Verordnung über die Verteilung der pauschalen Abgeltung für Aufwendungen der Krankenkassen für versicherungsfremde Leistungen durch den Bund — Geändert durch Art. 57 Abs. 25 G v. 12.12.2019 I 2652
+- [RStruktFV 2015](gesetze/rstruktfv_2015/) – Verordnung über die Erhebung der Beiträge zum Restrukturierungsfonds für Kreditinstitute — Geändert durch Art. 9 G v. 23.12.2016 I 3171
+- [SeeFischG](gesetze/seefischg/) – Gesetz zur Regelung der Seefischerei und zur Durchführung des Fischereirechts der Europäischen Union — zuletzt geändert durch Art. 8 G v. 18.6.2026 I Nr. 184
+- [SGB5§252PrüfV](gesetze/sgb5_252pr_fv/) – Verordnung gemäß § 252 Absatz 5 des Fünften Buches Sozialgesetzbuch zur Prüfung der Beiträge nach § 252 Absatz 2 Satz 2 des Fünften Buches Sozialgesetzbuch (Prüfverordnung sonstige Beiträge) — Geändert durch Art. 57 Abs. 30 G v. 12.12.2019 I 2652
+- [SGB5ÜbV](gesetze/sgb5_bv/) – Verordnung zur Übertragung der Befugnis zum Erlass von Rechtsverordnungen nach dem Fünften Buch Sozialgesetzbuch auf das Bundesamt für Soziale Sicherung — Zuletzt geändert durch Art. 8 G v. 22.3.2020 I 604
+- [StPO](gesetze/stpo/) – Strafprozeßordnung — zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320
+- [SVLFG-AltRückV](gesetze/svlfg-altr_ckv/) – Verordnung zur Bildung von Altersrückstellungen durch die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau — Geändert durch Art. 57 Abs. 35 G v. 12.12.2019 I 2652
+- [SVLFGGÜbV](gesetze/svlfgg_bv/) – Verordnung zur Übertragung der Ermächtigung zum Erlass einer Rechtsverordnung nach dem Gesetz zur Errichtung der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau — Geändert durch Art. 57 Abs. 34 G v. 12.12.2019 I 2652
+- [TrZollV](gesetze/trzollv/) – Verordnung zur Durchführung des Truppenzollgesetzes — Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
+- [UMS-VO](gesetze/ums-vo/) – Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes, des Wasserhaushaltsgesetzes, des Kreislaufwirtschaftsgesetzes und des Bundesberggesetzes
+- [VergStatVO](gesetze/vergstatvo/) – Verordnung zur Statistik über die Vergabe öffentlicher Aufträge und Konzessionen — Zuletzt geändert durch Art. 12 G v. 12.5.2026 I Nr. 137
+- [ZIdPrüfV](gesetze/zidpr_fv/) – Verordnung über die Bestimmung von Dokumenten, die zur Überprüfung der Identität einer nach dem Geldwäschegesetz zu identifizierenden Person zum Zwecke des Abschlusses eines Zahlungskontovertrags zugelassen werden — Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446
+- [ZLBBLehrV](gesetze/zlbblehrv/) – Verordnung über die besondere Lehrverpflichtung des hauptberuflichen wissenschaftlichen Personals am Zentralen Lehrbereich der Hochschule des Bundes für öffentliche Verwaltung
+- [ZPO](gesetze/zpo/) – Zivilprozessordnung — zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152
+
+### Entfernt (1)
+
+- `findprv` – Verordnung über die Prüfung zu anerkannten Fortbildungsabschlüssen in der Finanzdienstleistungswirtschaft
+
 ## 2026-11-30
 
 ### Geändert (2)

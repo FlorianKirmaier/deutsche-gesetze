@@ -5,7 +5,7 @@
 - **Fundstelle:** BGBl. I 2026, Nr. 289
 - **Quelle:** <https://www.gesetze-im-internet.de/berpg/> (BJNR1210B0026.xml)
 
-> (+++ Nachgewiesener Text noch nicht dokumentarisch bearbeitet +++)
+> (+++ Textnachweis ab: 10.10.2026 +++)
 
 Das G wurde als Artikel 1 des G v. 6.10.2026 I Nr. 289 vom Bundestag mit Zustimmung des Bundesrates beschlossen.. Es ist gem. Art. 8 dieses G am 10.10.2026 in Kraft getreten.
 
@@ -21,7 +21,7 @@ Das G wurde als Artikel 1 des G v. 6.10.2026 I Nr. 289 vom Bundestag mit Zustimm
 
 - 3. trägt zur Verbesserung und Beschleunigung des regulatorischen Lernens bei, für das die Evaluation von Reallaboren eine wichtige Voraussetzung ist,
 
-- 4. schafft die rechtlichen Grundlagen für einen strukturierten Wissenstransfer im Zusammenhang mit Reallaboren,
+- 4. schafft die rechtlichen Grundlagen für einen strukturierten Wissenstransfer im Zusammenhang mit Reallaboren.
 
 (2) Dieses Gesetz gilt für bundesrechtliche Regelungen und für Reallabore, die aufgrund bundesrechtlicher Regelungen ermöglicht werden.
 

@@ -3,7 +3,7 @@
 - **Abkürzung:** VergStatVO
 - **Ausfertigung:** 2016-04-12
 - **Fundstelle:** BGBl I 2016, 624, 691
-- **Hinweis:** Zuletzt geändert durch Art. 12 G v. 12.5.2026 I Nr. 137
+- **Stand:** Zuletzt geändert durch Art. 12 G v. 12.5.2026 I Nr. 137
 - **Quelle:** <https://www.gesetze-im-internet.de/vergstatvo/> (BJNR069100016.xml)
 
 > (+++ Textnachweis ab: 2.4.2020 +++)(+++ Zur Anwendung vgl. § Abs. 3 u. § 6 Abs. 2 +++)

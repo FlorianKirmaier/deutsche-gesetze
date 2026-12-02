@@ -4,8 +4,7 @@
 - **Ausfertigung:** 1950-09-12
 - **Fundstelle:** BGBl 1950, 455, 629
 - **Neuf:** Neugefasst durch Bek. v. 7.4.1987 I 1074, 1319;
-- **Stand:** zuletzt geändert durch Art. 15 Abs. 16 G v. 3.7.2026 I Nr. 199
-- **Hinweis:** Änderung durch Art. 4 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/stpo/> (BJNR006290950.xml)
 

@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1950-09-12
 - **Fundstelle:** BGBl 1950, 455, 533
 - **Neuf:** Neugefasst durch Bek. v. 5.12.2005 I 3202; 2006 I 431; 2007 I 1781;
-- **Stand:** zuletzt geändert Art. 3 G v. 20.5.2026 I Nr. 152
+- **Stand:** zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/zpo/> (BJNR005330950.xml)
 

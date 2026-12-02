@@ -3,7 +3,7 @@
 - **Abkürzung:** TrZollV
 - **Ausfertigung:** 2009-08-24
 - **Fundstelle:** BGBl I 2009, 2947
-- **Hinweis:** Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
+- **Stand:** Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
 - **Quelle:** <https://www.gesetze-im-internet.de/trzollv/> (BJNR294700009.xml)
 
 > (+++ Textnachweis ab: 1.11.2009 +++)

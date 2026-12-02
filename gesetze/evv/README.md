@@ -3,7 +3,7 @@
 - **Abkürzung:** EVV
 - **Ausfertigung:** 2023-11-06
 - **Fundstelle:** BGBl I 2023, Nr. 302
-- **Hinweis:** Geändert durch Art. 16 G v. 16.1.2026 I Nr. 14
+- **Stand:** Geändert durch Art. 16 G v. 16.1.2026 I Nr. 14
 - **Quelle:** <https://www.gesetze-im-internet.de/evv/> (BJNR12E0A0023.xml)
 
 > (+++ Textnachweis ab: 1.1.2024 +++)
