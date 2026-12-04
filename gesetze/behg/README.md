@@ -3,7 +3,7 @@
 - **Abkürzung:** BEHG
 - **Ausfertigung:** 2019-12-12
 - **Fundstelle:** BGBl I 2019, 2728 (2022 I 2098)
-- **Stand:** Zuletzt geändert durch Art. 2 G v. 27.2.2025 I Nr. 70
+- **Stand:** Zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 359
 - **Sonst:** § 11 Abs. 1 u. 2 tritt gem. § 24 Abs. 2 dieses G am ersten Tag des Monats in Kraft, der auf den Tag folgt, an dem die Europäische Kommission die zu § 11 Abs. 1 und 2 erforderliche beihilferechtliche Genehmigung erteilt hat. Frühestens jedoch am Tag nach der Verkündung dieses G. § 11 Abs. 2 ist gem. § 24 Abs. 2 dieses G iVm Bek. v. 24.11.2022 I 2098 mWv 1.12.2022 in Kraft getreten. § 24 gem. Art. 2 Nr. 14 G v. 27.2.2025 I Nr. 70 mWv 6.3.2025 neu gefasst, dadurch ist die bedingte Inkraftsetzung des § 11 Abs. 1 aufgehoben. § 11 Abs. 1 idF d. Art. 2 Nr. 6 G v. 27.2.2025 I Nr. 70 mWv 6.3.2025 in Kraft getreten.
 - **Quelle:** <https://www.gesetze-im-internet.de/behg/> (BJNR272800019.xml)
 
@@ -77,14 +77,14 @@ Abschnitt 7
 
 Evaluierung
 
-| § 23 | Erfahrungsbericht |
+| § 23 | (weggefallen) |
 | --- | --- |
 
 Abschnitt 8
 
 Schlussvorschriften
 
-| § 24 | Übergangsbestimmungen |
+| § 24 | Überleitungsregelung; Verordnungsermächtigung |
 | --- | --- |
 
 | Anlage 1 | Brennstoffe |
@@ -109,7 +109,7 @@ Zweck dieses Gesetzes ist es, die Grundlagen für den Handel mit Emissionszertif
 
 - 2. Nummer 8.1.2 mit dem Hauptbrennstoff Altöl
 
-des Anhangs 1 zu der Verordnung über genehmigungsbedürftige Anlagen einer Genehmigung bedürfen, und der Betreiber einer solchen Anlage nicht der Pflicht zur Abgabe von Berechtigungen nach § 7 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes unterliegt.
+des Anhangs 1 zu der Verordnung über genehmigungsbedürftige Anlagen in der Fassung der Bekanntmachung vom 31. Mai 2017 (BGBl. I S. 1440), die zuletzt durch Artikel 1 der Verordnung vom 12. November 2024 (BGBl. 2024 I Nr. 355) geändert worden ist einer Genehmigung bedürfen, und der Betreiber einer solchen Anlage nicht der Pflicht zur Abgabe von Berechtigungen nach § 7 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes unterliegt.
 
 (3) Dieses Gesetz gilt auch für Aufgaben im Zusammenhang mit Maßnahmen nach diesem Gesetz zur Kompensation der Doppelerfassung von Emissionen im EU-Emissionshandel und mit Maßnahmen zum Erhalt der internationalen Wettbewerbsfähigkeit sowie zum Ausgleich unzumutbarer Härten.
 
@@ -166,10 +166,6 @@ Im Sinne dieses Gesetzes ist oder sind:
 - 10. Energiesteuergesetz:
 
   das Energiesteuergesetz vom 15. Juli 2006 (BGBl. I S. 1534; 2008 I S. 660, 1007), das zuletzt durch Artikel 3 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 107) geändert worden ist, in der jeweils geltenden Fassung;
-
-- 11. Verordnung über genehmigungsbedürftige Anlagen:
-
-  die Verordnung über genehmigungsbedürftige Anlagen in der Fassung der Bekanntmachung vom 31. Mai 2017 (BGBl. I S. 1440), die zuletzt durch Artikel 1 der Verordnung vom 12. Oktober 2022 (BGBl. I S. 1799) geändert worden ist.
 
 ## Abschnitt 2 – Mengenplanung
 
@@ -285,7 +281,7 @@ Der Verantwortliche hat jährlich bis zum 30. September an die zuständige Behö
 
 - 5. im Zeitraum vom 1. Januar 2025 bis zum 31. Dezember 2025: 55 Euro.
 
-Verantwortliche können bis zu 10 Prozent der in einem der Jahre 2021 bis 2025 erworbenen Emissionszertifikate bis zum 30. September des jeweiligen Folgejahres zur Erfüllung der Abgabepflicht nach § 8 für das Vorjahr zu dem für dieses Jahr festgelegten Festpreis erwerben. Für das Jahr 2026 wird ein Preiskorridor mit einem Mindestpreis von 55 Euro pro Emissionszertifikat und einem Höchstpreis von 65 Euro pro Emissionszertifikat festgelegt.
+Verantwortliche können bis zu 10 Prozent der in einem der Jahre 2021 bis 2025 erworbenen Emissionszertifikate bis zum 30. September des jeweiligen Folgejahres zur Erfüllung der Abgabepflicht nach § 8 für das Vorjahr zu dem für dieses Jahr festgelegten Festpreis erwerben. Für die Jahre 2026 und 2027 wird ein Preiskorridor mit einem Mindestpreis von 55 Euro pro Emissionszertifikat und einem Höchstpreis von 65 Euro pro Emissionszertifikat festgelegt.
 
 (3) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, das Versteigerungsverfahren sowie Einzelheiten zum Verkauf zum Festpreis zu regeln. In der Rechtsverordnung können insbesondere festgelegt werden:
 
@@ -295,13 +291,7 @@ Verantwortliche können bis zu 10 Prozent der in einem der Jahre 2021 bis 2025 e
 
 - 3. von Absatz 2 Satz 4 abweichende Preisregelungen für den zusätzlichen Bedarf nach § 5 Absatz 1 sowie Regelungen für den Erwerb von Emissionszertifikaten im Folgejahr;
 
-- 4. für den Fall, dass gemäß einer Rechtsverordnung nach § 24 Absatz 2 Nummer 2 für die Jahre ab 2027 eine jährliche Emissionsmenge nach § 4 Absatz 1 Satz 1 verbleibt, abweichend von Absatz 1 Satz 1 und 2 die Fortführung des Verkaufs zu einem marktbasierten Preis, der folgendem Bezugspreis entspricht:
-
-  - a) in den ersten beiden Quartalen des Jahres 2027 dem mengengewichteten Durchschnittspreis der Versteigerungen von Berechtigungen nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal und
-
-  - b) ab dem dritten Quartal 2027 dem mengengewichteten Durchschnittspreis der Versteigerungen von Emissionszertifikaten nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal;
-
-- 5. im Fall von Artikel 30k Absatz 2 der Richtlinie 2003/87/EG für das Jahr 2027 abweichend von Absatz 1 Satz 1 und 2 die Fortführung des Verkaufs zum Festpreis, der in jedem Quartal des Jahres 2027 dem mengengewichteten Durchschnittspreis der Versteigerungen von Berechtigungen nach § 10 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal entspricht.
+- 4. für den Fall, dass gemäß einer Rechtsverordnung nach § 24 Absatz 2 für die Jahre ab 2028 eine jährliche Emissionsmenge nach § 4 Absatz 1 Satz 1 verbleibt, abweichend von Absatz 1 Satz 1 und 2 die Fortführung des Verkaufs zu einem marktbasierten Preis, der dem mengengewichteten Durchschnittspreis der Versteigerungen von Emissionszertifikaten nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal entspricht.
 
 (4) Die Erlöse aus der Veräußerung stehen dem Bund zu. Die Kosten, die dem Bund durch die Wahrnehmung der ihm im Rahmen dieses Gesetzes zugewiesenen Aufgaben, einschließlich der gemäß § 11 entstehenden Ausgaben, entstehen und nicht durch Gebühren nach § 16 gedeckt sind, werden aus den Erlösen nach Satz 1 gedeckt, mit Ausnahme der Kosten nach § 5.
 
@@ -417,11 +407,15 @@ Kommt ein Verantwortlicher nach Ende der Einführungsphase nach § 10 Absatz 2 S
 
 (1) Kommt ein Verantwortlicher seiner Abgabepflicht nach § 8 nicht nach, so setzt die zuständige Behörde für jede Tonne Kohlendioxidäquivalent, für die der Verantwortliche kein Emissionszertifikat abgegeben hat, eine Zahlungspflicht fest. Die Höhe der Zahlungspflicht entspricht
 
-- 1. in der Einführungsphase nach § 10 Absatz 2 Satz 1 und 2 für die Jahre mit einem Verkauf zum Festpreis für jedes nicht abgegebene Emissionszertifikat dem Doppelten des jeweiligen Festpreises,
+- 1. in der Einführungsphase nach § 10 Absatz 2 Satz 1 und 2 für jedes nicht abgegebene Emissionszertifikat für die Jahre mit einem Verkauf zum Festpreis dem jeweiligen Festpreis sowie für jedes nicht abgegebene Emissionszertifikat in der Preiskorridorphase nach § 10 Absatz 2 Satz 4 dem Höchstpreis von 65 Euro,
 
 - 2. ansonsten der Höhe der für das entsprechende Jahr festzusetzenden Zahlungspflicht nach § 46 Absatz 1 Satz 1 und 2 des Treibhausgas-Emissionshandelsgesetzes.
 
 Von einem Leistungsbescheid nach Satz 1 kann abgesehen werden, wenn der Verantwortliche seiner Abgabepflicht nach § 8 aufgrund höherer Gewalt nicht nachkommen konnte. Hat der Verantwortliche über die Brennstoffemissionen nach § 7 berichtet, ist die Festsetzung der Zahlungspflicht nur zulässig, soweit die Menge der abgegebenen Emissionszertifikate geringer ist als die Höhe der verifizierten Brennstoffemissionen im Emissionsbericht.
+
+(1a) Abweichend von Absatz 1 kann die zuständige Behörde gegenüber einem Verantwortlichen für die jeweils ersten beiden Kalenderjahre, in denen der Verantwortliche der Abgabepflicht nach § 8 unterliegt, eine reduzierte Zahlungspflicht in Höhe von 10 Prozent der Höhe der Zahlungspflicht nach Absatz 1 Satz 2 Nummer 1 festsetzen, wenn der Verstoß gegen die Abgabepflicht auf Umständen beruht, die mit der Neuartigkeit der Abgabepflicht zusammenhängen.
+
+(1b) In den Fällen der Festsetzung einer Zahlungspflicht nach Absatz 1 Satz 1 oder Absatz 1a ist eine bereits im Rahmen der Abgabepflicht nach § 8 festgesetzte Zahlungspflicht von der zuständigen Behörde zu widerrufen und die geleistete Zahlung zurückzuerstatten.
 
 (2) Soweit ein Verantwortlicher nicht ordnungsgemäß über die Brennstoffemissionen berichtet hat, schätzt die zuständige Behörde die dem Verantwortlichen zuzurechnenden Brennstoffemissionen. Die Schätzung ist Basis für die Abgabepflicht nach § 8. Die Schätzung unterbleibt, wenn der Verantwortliche im Rahmen der Anhörung zum Leistungsbescheid nach Absatz 1 seiner Berichtspflicht ordnungsgemäß nachkommt.
 
@@ -445,29 +439,15 @@ Von einem Leistungsbescheid nach Satz 1 kann abgesehen werden, wenn der Verantwo
 
 ## Abschnitt 7 – Evaluierung
 
-### § 23 Erfahrungsbericht
-
-(1) Die Bundesregierung evaluiert dieses Gesetz und legt dem Bundestag bis zum 30. November 2022 sowie bis zum 30. November 2024 und dann alle vier Jahre einen Erfahrungsbericht vor. In dem Bericht berichtet sie insbesondere über den Stand der Implementierung und die Wirksamkeit des nationalen Emissionshandelssystems, über Auswirkungen der Festpreise und Preiskorridore nach § 10 Absatz 2 und macht auf dieser Basis erforderlichenfalls Vorschläge für gesetzliche Änderungen zur Anpassung und Fortentwicklung des Emissionshandelssystems. Dabei berücksichtigt sie die jährlichen Klimaschutzberichte nach § 10 des Bundes-Klimaschutzgesetzes. Die Möglichkeit zur gesetzlichen Anpassung der Festpreise und Preiskorridore bleibt unberührt.
-
-(2) Das Umweltbundesamt unterstützt das Bundesministerium für Wirtschaft und Klimaschutz bei der Erstellung des Erfahrungsberichts. Die betroffenen Bundesministerien werden durch das Bundesministerium für Wirtschaft und Klimaschutz frühzeitig beteiligt und unterstützen das Bundesministerium für Wirtschaft und Klimaschutz bei der Erarbeitung des Erfahrungsberichts.
+### § 23 (weggefallen)
 
 ## Abschnitt 8 – Schlussvorschriften
 
-### § 24 Übergangsbestimmungen
+### § 24 Überleitungsregelung; Verordnungsermächtigung
 
-(1) Die Verpflichtungen nach § 7 Absatz 1 und § 8 entfallen in Bezug auf Brennstoffemissionen aus Brennstoffen, die nach dem 31. Dezember 2026
+(1) Die Verpflichtungen nach § 7 Absatz 1 und § 8 entfallen in Bezug auf Brennstoffemissionen aus Brennstoffen, die nach dem 31. Dezember 2027 nach § 2 Absatz 2 oder 2a in Verkehr gebracht werden und ab dem 1. Januar 2028 einer Abgabeverpflichtung nach § 7 des Treibhausgas-Emissionshandelsgesetzes unterliegen.
 
-- 1. nach § 2 Absatz 2 in Verkehr gebracht werden und ab dem 1. Januar 2027 einer Abgabeverpflichtung nach § 7 Absatz 2 des Treibhausgas-Emissionshandelsgesetzes unterliegen,
-
-- 2. nach § 2 Absatz 2a als in Verkehr gebracht gelten und einer Abgabeverpflichtung nach § 7 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes unterliegen.
-
-In dem in § 10 Absatz 3 Satz 2 Nummer 5 genannten Fall gilt anstelle des in Satz 1 Nummer 1 angegebenen Kalenderjahres das Kalenderjahr 2028.
-
-(2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
-
-- 1. für den Fall, dass die Voraussetzungen nach Absatz 1 Satz 1 Nummer 2 vorliegen, zu regeln, dass die Verpflichtungen nach § 7 Absatz 1 und § 8 auch für Brennstoffemissionen aus Brennstoffen, die nach § 2 Absatz 2a als in Verkehr gebracht gelten und in Anlagen mit einer Gesamtfeuerungswärmeleistung von nicht mehr als 20 Megawatt eingesetzt werden, entfallen,
-
-- 2. die jährliche Emissionsmenge nach § 4 Absatz 1 Satz 1 für die Jahre ab 2027 anteilig um die Menge der Brennstoffemissionen zu verringern, für die nach Maßgabe von Absatz 1 und Nummer 1 die Abgabepflicht nach § 8 entfällt.
+(2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die jährliche Emissionsmenge nach § 4 Absatz 1 Satz 1 für die Jahre ab 2028 anteilig um die Menge der Brennstoffemissionen zu verringern, für die nach Maßgabe von Absatz 1 die Abgabepflicht nach § 8 entfällt.
 
 ### Anlage 1 (zu § 2 Absatz 1)Brennstoffe
 

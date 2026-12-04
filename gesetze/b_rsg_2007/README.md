@@ -110,7 +110,8 @@ Das G wurde als Artikel 2 des G v. 16.7.2007 I 1330 vom Bundestag erlassen. Es i
 |  |  |
 | § 48 | Freiverkehr |
 | § 48a | KMU-Wachstumsmarkt |
-| § 48b | Organisiertes Handelssystem an einer Börse |
+| § 48b | Transparenzanforderungen an Freiverkehre beim Handel von Aktien, deren Emittenten über Mehrstimmrechtsaktienstrukturen verfügen |
+| § 48c | Organisiertes Handelssystem an einer Börse |
 |  |  |
 | Abschnitt 6 |  |
 | Straf- und Bußgeldvorschriften; Schlussvorschriften |  |
@@ -1093,6 +1094,8 @@ und sich die in den Nummern 1 und 2 bezeichneten Verstöße auf den nach Satz 3 
 
 (5) Der Börsenträger kann von einem Emittenten die Übermittlung von Referenzdaten in Bezug auf dessen Finanzinstrumente verlangen, soweit dies zur Erfüllung der Anforderungen aus Artikel 4 der Verordnung (EU) Nr. 596/2014 erforderlich ist.
 
+(6) Der Börsenträger darf die Einbeziehung der Aktien eines Emittenten zum Handel in den Freiverkehr nicht mit der Begründung verhindern, dass die Gesellschaft eine Struktur mit Mehrstimmrechtsaktien eingeführt oder geändert hat.
+
 ### § 48a KMU-Wachstumsmarkt
 
 (1) Der Börsenträger kann einen Freiverkehr oder ein Segment eines Freiverkehrs bei der Börsenaufsichtsbehörde als Wachstumsmarkt für kleine und mittlere Unternehmen (KMU-Wachstumsmarkt) registrieren lassen, sofern folgende Anforderungen erfüllt sind:
@@ -1127,7 +1130,27 @@ Die Möglichkeit des Börsenträgers, zusätzliche Anforderungen festzulegen, bl
 
 (3) Ein Finanzinstrument, das zum Handel in den Freiverkehr einbezogen ist, kann nur dann in einem anderen KMU-Wachstumsmarkt gehandelt werden, wenn der Emittent des Finanzinstruments hierüber unterrichtet wurde und dem nicht widersprochen hat. In einem solchen Fall entstehen dem Emittenten im Hinblick auf diesen anderen KMU-Wachstumsmarkt keine Verpflichtungen in Bezug auf die Unternehmensführung und -kontrolle oder erstmalige, laufende oder punktuelle Veröffentlichungspflichten.
 
-### § 48b Organisiertes Handelssystem an einer Börse
+### § 48b Transparenzanforderungen an Freiverkehre beim Handel von Aktien,deren Emittenten über Mehrstimmrechtsaktienstrukturen verfügen
+
+(1) Börsenträger, die einen Freiverkehr betreiben, der als KMU-Wachstumsmarkt registriert ist, machen die Einbeziehung von Aktien von Emittenten, die über eine Mehrstimmrechtsaktienstruktur verfügen, davon abhängig, dass die nach Absatz 3 genannten Angaben in das nach § 48a Absatz 1 Nummer 3 geforderte Dokument aufgenommen werden, sofern sie nicht in einem Prospekt nach Artikel 6 der Verordnung (EU) 2017/1129 oder EU-Wachstumsemissionsprospekt nach Artikel 15a der Verordnung (EU) 2017/1129 veröffentlicht werden. Sämtliche Änderungen der nach Absatz 3 geforderten Angaben sind im Jahresfinanzbericht nach Artikel 78 Absatz 2 Buchstabe g der Delegierten Verordnung (EU) 2017/565 zu veröffentlichen.
+
+(2) Börsenträger, die einen Freiverkehr betreiben, der nicht als KMU-Wachstumsmarkt registriert ist, machen die Einbeziehung von Aktien von Emittenten, die über eine Mehrstimmrechtsaktienstruktur verfügen, davon abhängig, dass die nach Absatz 3 genannten Angaben in das nach den Regeln des nicht als KMU-Wachstumsmarkt registrierten Freiverkehrs geforderte Zulassungsdokument aufgenommen werden, sofern sie nicht in einem Prospekt nach Artikel 6 der Verordnung (EU) 2017/1129 oder EU-Wachstumsemissionsprospekt nach Artikel 15a der Verordnung (EU) 2017/1129 veröffentlicht werden. Diese Verpflichtung gilt nur, sofern der Emittent ein nach den Regeln des nicht als KMU-Wachstumsmarkt registrierten Freiverkehrs gefordertes Zulassungsdokument veröffentlicht. Sofern der Emittent nach inländischem Recht zur regelmäßigen Finanzberichterstattung verpflichtet ist, stellt der Börsenträger, der den nicht als KMU-Wachstumsmarkt registrierten Freiverkehr betreibt, sicher, dass sämtliche nach Absatz 3 geforderten Angaben in der Finanzberichterstattung veröffentlicht werden, sofern diese nicht bereits in den nach Satz 1 geforderten Dokumenten veröffentlicht wurden. Zudem hat ein Emittent, der nach inländischem Recht der Pflicht zur regelmäßigen Finanzberichterstattung unterliegt, sämtliche Änderungen an den nach Absatz 3 geforderten Angaben in der Finanzberichterstattung zu veröffentlichen.
+
+(3) Die in den Absätzen 1 und 2 genannten Angaben umfassen detaillierte Angaben
+
+- 1. zur Aktienstruktur der Gesellschaft unter Angabe der verschiedenen Aktiengattungen, einschließlich der nicht zum Handel zugelassenen Aktien, und für jede Aktiengattung, Angaben zu den mit den Aktien jener Gattung verbundenen Rechten und Pflichten, dem prozentualen Anteil am Gesamtkapital oder an der Gesamtzahl der Aktien, den die Aktien in jener Gattung repräsentieren, sowie der Gesamtzahl der von den Aktien jener repräsentierten Stimmrechte;
+
+- 2. zu jeder etwaigen Beschränkung für die Übertragung der Aktien, einschließlich der Vereinbarungen zwischen Aktionären, die der Gesellschaft bekannt sind und die solche Beschränkungen nach sich ziehen könnten;
+
+- 3. zu jeder etwaigen Beschränkung der Stimmrechte der Aktien, einschließlich der Vereinbarungen zwischen Aktionären, die der Gesellschaft bekannt sind und die solche Beschränkungen nach sich ziehen könnten;
+
+- 4. zur Identität der Inhaber von Mehrstimmrechtsaktien, die mehr als 5 Prozent der Stimmrechte aller Aktien der Gesellschaft ausmachen, sowie gegebenenfalls der natürlichen oder juristischen Personen, die zur Ausübung von Stimmrechten in deren Namen berechtigt sind, sofern sie jeweils der Gesellschaft bekannt sind; für den Fall, dass es sich bei den Aktionären oder den zur Ausübung des Stimmrechts in ihrem Namen berechtigten Personen um natürliche Personen handelt, erfordert die Offenlegung ihrer Identität nur die Angabe ihrer Namen.
+
+(4) Börsenträger, die einen Freiverkehr betreiben, stellen sicher, dass sie von den Emittenten mit Strukturen mit Mehrstimmrechtsaktien, die an dem Freiverkehr gehandelt werden, über das Vorliegen solcher Strukturen mit Mehrstimmrechtsaktien unterrichtet werden. Die Unterrichtung hat den Vorgaben einer nach Artikel 5 Absatz 5 der Richtlinie (EU) 2024/2810 erlassenen Delegierten Verordnung zu entsprechen.
+
+(5) Börsenträger, die einen Freiverkehr betreiben, stellen sicher, dass die Aktien von Gesellschaften mit Strukturen mit Mehrstimmrechtsaktien, die an dem multilateralen Handelssystem gehandelt werden, eindeutig als solche gekennzeichnet werden. Die Kennzeichnung hat den Vorgaben einer nach Artikel 5 Absatz 5 der Richtlinie (EU) 2024/2810 erlassenen Delegierten Verordnung zu entsprechen.
+
+### § 48c Organisiertes Handelssystem an einer Börse
 
 (1) Der Betrieb eines organisierten Handelssystems an einer Börse bedarf der schriftlichen Erlaubnis der Börsenaufsichtsbehörde. Der Börsenträger legt der Börsenaufsichtsbehörde eine ausführliche Beschreibung der Funktionsweise des organisierten Handelssystems vor, einschließlich etwaiger Verbindungen zu einem anderen organisierten oder multilateralen Handelssystem oder einem systematischen Internalisierer in seinem Eigentum, sowie eine Liste der Handelsteilnehmer. Die Börsenaufsichtsbehörde stellt diese Informationen der Bundesanstalt und auf deren Verlangen der Europäischen Wertpapier- und Marktaufsichtsbehörde zur Verfügung und teilt diesen jede Zulassung eines organisierten Handelssystems mit. Soweit die Absätze 2 bis 9 keine abweichende Regelung treffen, sind die für den Freiverkehr geltenden Vorschriften dieses Gesetzes entsprechend anzuwenden.
 

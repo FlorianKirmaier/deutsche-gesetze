@@ -3,7 +3,7 @@
 - **Abkürzung:** AktG
 - **Ausfertigung:** 1965-09-06
 - **Fundstelle:** BGBl I 1965, 1089
-- **Stand:** Zuletzt geändert durch Art. 23 G v. 4.2.2026 I Nr. 33
+- **Stand:** Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 361
 - **Quelle:** <https://www.gesetze-im-internet.de/aktg/> (BJNR010890965.xml)
 
 > (+++ Textnachweis ab: 1.1.1986 +++)(+++ Zur Anwendung d. §§ 58, 152, 160, 209, 240, 256 u. 261 vgl. § 26g AktGEG +++)(+++ Zur Anwendung d. § 93 vgl. § 24 G v. 6.9.1965 I 1185 +++) (+++ Zur Anwendung d. §§ 247 u. 260 vgl. § 72 GNotKG +++)(+++ Zur Anwendung d. § 139 Abs. 2 vgl. § 109 Abs. 3 Satz 3 KAGB +++)(+++ Zur Anwendung d. § 23 Abs. 5, §§ 150 bis 158, § 278 u. §§ 278 bis 290 vgl. § 140 Abs. 2 KAGB +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 58/2003 (CELEX Nr: 303L0058) vgl. V v. 10.11.2006 I 2553 Umsetzung der EGRL 43/2006 (CELEX Nr: 306L0043) EGRL 46/2006 (CELEX Nr: 306L0046) vgl. G v. 25. 5.2009 I 1102 EURL 2019/2121 (CELEX Nr: 32019L2121) vgl. G v. 22.2.2023 I Nr. 51 +++)

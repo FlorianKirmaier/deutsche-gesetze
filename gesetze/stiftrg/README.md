@@ -3,8 +3,7 @@
 - **Abkürzung:** StiftRG
 - **Ausfertigung:** 2021-07-16
 - **Fundstelle:** BGBl I 2021, 2947, 2953
-- **Stand:** Geändert durch Art. 34 G v. 8.12.2025 I Nr. 319
-- **Sonst:** Mittelbare Änderung durch Art. 33 G v. 8.12.2025 I Nr. 319 ist berücksichtigt
+- **Stand:** Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 361
 - **Quelle:** <https://www.gesetze-im-internet.de/stiftrg/> (BJNR295300021.xml)
 
 > (+++ Textnachweis ab: 23.7.2021 +++)

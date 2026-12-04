@@ -5,7 +5,7 @@
 - **Fundstelle:** BGBl. I 2026, Nr. 245
 - **Quelle:** <https://www.gesetze-im-internet.de/bsinsofprv/> (BJNR0F50A0026.xml)
 
-> (+++ Nachgewiesener Text noch nicht dokumentarisch bearbeitet +++)
+> (+++ Textnachweis ab: 3.9.2026 +++)
 
 ### Eingangsformel
 

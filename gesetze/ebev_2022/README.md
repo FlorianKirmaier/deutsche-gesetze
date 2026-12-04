@@ -3,7 +3,7 @@
 - **Abkürzung:** EBeV 2022
 - **Ausfertigung:** 2020-12-17
 - **Fundstelle:** BGBl I 2020, 3016
-- **Hinweis:** Geändert durch Art. 2 V v. 20.2.2023 I Nr. 47
+- **Stand:** Geändert durch Art. 2 V v. 20.2.2023 I Nr. 47
 - **Quelle:** <https://www.gesetze-im-internet.de/ebev_2022/> (BJNR301600020.xml)
 
 > (+++ Textnachweis ab: 24.12.2020 +++)

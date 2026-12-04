@@ -3,6 +3,7 @@
 - **Abkürzung:** EWKFondsV
 - **Ausfertigung:** 2023-10-11
 - **Fundstelle:** BGBl I 2023, Nr. 274
+- **Stand:** Geändert durch Art. 1 V v. 24.11.2026 I Nr. 363
 - **Quelle:** <https://www.gesetze-im-internet.de/ewkfondsv/> (BJNR1120A0023.xml)
 
 > (+++ Textnachweis ab: 1.1.2024 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2019/904 (CELEX Nr: 32019L0904) Notifizierung gem. der EURL 2015/1535 (CELEX Nr: 32015L1535) +++)

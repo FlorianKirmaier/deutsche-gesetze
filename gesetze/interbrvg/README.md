@@ -3,7 +3,7 @@
 - **Abkürzung:** IntErbRVG
 - **Ausfertigung:** 2015-06-29
 - **Fundstelle:** BGBl I 2015, 1042
-- **Hinweis:** Geändert durch Art. 9 G v. 10.12.2025 I Nr. 320
+- **Stand:** Geändert durch Art. 9 G v. 10.12.2025 I Nr. 320
 - **Quelle:** <https://www.gesetze-im-internet.de/interbrvg/> (BJNR104210015.xml)
 
 > (+++ Textnachweis ab: 17.8.2015 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 10.12.2025 I Nr. 320 +++)

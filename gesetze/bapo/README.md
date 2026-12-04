@@ -4,11 +4,10 @@
 - **Ausfertigung:** 1968-06-05
 - **Fundstelle:** BGBl I 1968, 601
 - **Neuf:** Neugefasst durch Bek. v. 19.7.1989 I 1478, 1842;
-- **Stand:** zuletzt geändert durch Art. 8 Abs. 3a G v. 27.9.2021 I 4530
-- **Hinweis:** Änderung durch Art. 2 G v. 22.7.2026 I Nr. 225 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** zuletzt geändert durch Art. 2 G v. 22.7.2026 I Nr. 225
 - **Quelle:** <https://www.gesetze-im-internet.de/bapo/> (BJNR006010968.xml)
 
-> (+++ Textnachweis Geltung ab: 20.8.1982 +++)
+> (+++ Textnachweis Geltung ab: 20.8.1982 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.7.2026 I Nr. 225 +++)
 
 (+++ Änderungen aufgrund EinigVtr vgl. §§ 4, 12 u. 14 +++)
 

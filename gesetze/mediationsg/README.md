@@ -3,7 +3,7 @@
 - **Abkürzung:** MediationsG
 - **Ausfertigung:** 2012-07-21
 - **Fundstelle:** BGBl I 2012, 1577
-- **Hinweis:** Geändert durch Art. 135 V v. 31.8.2015 I 1474
+- **Stand:** Geändert durch Art. 135 V v. 31.8.2015 I 1474
 - **Quelle:** <https://www.gesetze-im-internet.de/mediationsg/> (BJNR157710012.xml)
 
 > (+++ Textnachweis ab: 26.7.2012 +++) Das G wurde als Artikel 1 des G v. 21.7.2012 I 1577 vom Bundestag beschlossen.Es ist gem. Art. 9 dieses G am 26.7.2012 in Kraft getreten.

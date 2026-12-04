@@ -3,6 +3,7 @@
 - **Abkürzung:** PsychPbG
 - **Ausfertigung:** 2015-12-21
 - **Fundstelle:** BGBl I 2015, 2525, 2529
+- **Stand:** Geändert durch Art. 2 G v. 30.11.2026 I Nr. 360
 - **Quelle:** <https://www.gesetze-im-internet.de/psychpbg/> (BJNR252900015.xml)
 
 Dieses Gesetz dient der Umsetzung der Richtlinie 2012/29/EU des Europäischen Parlaments und des Rates vom 25. Oktober 2012 über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI (ABl. L 315 vom 14.11.2012, S. 57).

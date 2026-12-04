@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2006-09-19
 - **Fundstelle:** BGBl I 2006, 2136
 - **Neuf:** Neugefasst durch Bek. v. 9.5.2017 I 1170; 2018 I 1389;
-- **Hinweis:** Zuletzt geändert durch Art. 1 V v. 19.4.2023 I Nr. 114
+- **Stand:** Zuletzt geändert durch Art. 1 V v. 19.4.2023 I Nr. 114
 - **Quelle:** <https://www.gesetze-im-internet.de/lmrstv_2006/> (BJNR213600006.xml)
 
 > (+++ Textnachweis ab: 22.9.2006 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EGV 999/2001 (CELEX Nr: 301R0999) EGV 852/2004 (CELEX Nr: 304R0852) EGV 853/2004 (CELEX Nr: 304R0853) EGV 2073/2005 (CELEX Nr: 305R2073) EGV 2074/2005 (CELEX Nr: 305R2074) EGV 2075/2005 (CELEX Nr: 305R2075) +++)

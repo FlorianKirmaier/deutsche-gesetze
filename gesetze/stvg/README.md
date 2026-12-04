@@ -4,8 +4,7 @@
 - **Ausfertigung:** 1909-05-03
 - **Fundstelle:** RGBl 1909, 437
 - **Neuf:** Neugefasst durch Bek. v. 5.3.2003 I 310, 919;
-- **Stand:** zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 320
-- **Hinweis:** Änderung durch Art. 1 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 356
 - **Hinweis:** Entfristung durch Art. 1 G v. 3.12.2020 I 2667 ist berücksichtigt
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 (Nr. 41) ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/stvg/> (BJNR004370909.xml)

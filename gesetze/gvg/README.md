@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1950-09-12
 - **Fundstelle:** BGBl 1950, 455, 513
 - **Neuf:** Neugefasst durch Bek. v. 9.5.1975 I 1077;
-- **Stand:** zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320
+- **Stand:** zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360
 - **Quelle:** <https://www.gesetze-im-internet.de/gvg/> (BJNR005130950.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1979 +++) (+++ Maßgaben aufgrund EinigVtr vgl. GVG Anhang EV; teilweise nicht mehr anzuwenden +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2016/800 (CELEX Nr: 32016L0800) vgl. Nr. 2 Bek. v. 27.2.2024 I Nr. 69 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.10.2026 I Nr. 320 +++)

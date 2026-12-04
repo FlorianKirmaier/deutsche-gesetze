@@ -3,7 +3,7 @@
 - **Abkürzung:** EGMRKHG
 - **Ausfertigung:** 2013-04-20
 - **Fundstelle:** BGBl I 2013, 829
-- **Hinweis:** Geändert durch Art. 148 V v. 31.8.2015 I 1474
+- **Stand:** Geändert durch Art. 148 V v. 31.8.2015 I 1474
 - **Quelle:** <https://www.gesetze-im-internet.de/egmrkhg/> (BJNR082910013.xml)
 
 > (+++ Textnachweis ab: 25.4.2013 +++)

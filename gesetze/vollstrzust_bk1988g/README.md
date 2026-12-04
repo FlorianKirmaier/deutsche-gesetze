@@ -3,7 +3,7 @@
 - **Abkürzung:** VollstrZustÜbk1988G
 - **Ausfertigung:** 1994-09-30
 - **Fundstelle:** BGBl II 1994, 2658 (3772)
-- **Hinweis:** Geändert durch Art. 164 V v. 31.8.2015 I 1474
+- **Stand:** Geändert durch Art. 164 V v. 31.8.2015 I 1474
 - **Quelle:** <https://www.gesetze-im-internet.de/vollstrzust_bk1988g/> (BJNR265820994.xml)
 
 > (+++ Textnachweis ab: 15.10.1994 +++)

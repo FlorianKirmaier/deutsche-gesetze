@@ -1341,11 +1341,11 @@ Allgemeiner Datenbestand
 | d) | Daueraufenthaltskarte nach § 5 Absatz 7 Satz 3 FreizügG/EU (nahestehende Personen von EU-Bürgern)<br>ausgestellt am<br>gültig bis | (2)\* |  |  |  |
 | e) | Aufenthaltsdokument-GB nach § 16 Absatz 2 Satz 1 FreizügG/EU (britische Staatsangehörige und ihre Familienangehörigen nach Artikel 18 Absatz 4 des Austrittsabkommens)<br>ausgestellt am<br>gültig bis | (2)\* |  |  |  |
 | f) | Aufenthaltsdokument für Grenzgänger-GB nach § 16 Absatz 3 FreizügG/EU (britische Staatsangehörige nach Teil Zwei<br> Titel II Kapitel 2 des Austrittsabkommens)<br>ausgestellt am<br>gültig bis | (2)\* |  |  |  |
-| g) | Dokument nach § 78 Absatz 1 Satz 2 AufenthG (nach dem Abkommen EU/Schweiz freizügigkeitsberechtigte Schweizer Bürger)<br>ausgestellt am<br>ausgestellt am |  | (2)\* |  |  |
+| g) | Dokument nach § 78 Absatz 1 Satz 2 AufenthG (nach dem Abkommen EU/Schweiz freizügigkeitsberechtigte Schweizer Bürger)<br>ausgestellt am<br>gültig bis |  | (2)\* |  |  |
 | h) | Dokument nach § 78 Absatz 1 Satz 2 AufenthG (Angehörige von nach dem Abkommen EU/Schweiz freizügigkeitsberechtigten Schweizer Bürgern)<br>ausgestellt am<br>gültig bis |  | (2)\* |  |  |
 | § 3 Absatz 4 Nummer 3 und 7 in Verbindung mit § 2 Absatz 3 Nummer 3 |  |  |  | § 15 Absatz 1 Satz 1 Nummer 1 und 6, § 18 Absatz 1, §§ 21, 23 des AZR-Gesetzes |  |
 | Aufenthaltsrechte nach dem FreizügG/EU |  |  |  |  |  |
-| Bescheinigung des Daueraufenthaltsrechts EU-/EWR-Bürger ausgestellt am | (3) | – wie vorstehend – | – wie vorstehend – | – nur die zu Personenkreis (1) in Spalte D Nummer I genannten Stellen |  |
+| Bescheinigung des Daueraufenthaltsrechts EU-/EWR-Bürger <br>ausgestellt am | (3) | – wie vorstehend – | – wie vorstehend – | – nur die zu Personenkreis (1) in Spalte D Nummer I genannten Stellen |  |
 
 \* In diesen Fällen ist zugleich die Einreise in das Bundesgebiet zu melden, wenn die Einreise im Register noch nicht erfasst ist.
 

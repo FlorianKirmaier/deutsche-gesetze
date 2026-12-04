@@ -3,7 +3,7 @@
 - **Abkürzung:** OpfBG
 - **Ausfertigung:** 2021-04-09
 - **Fundstelle:** BGBl I 2021, 750, 757
-- **Hinweis:** Zuletzt geändert durch Art. 12 G v. 22.12.2023 I Nr. 414
+- **Stand:** Zuletzt geändert durch Art. 12 G v. 22.12.2023 I Nr. 414
 - **Quelle:** <https://www.gesetze-im-internet.de/opfbg/> (BJNR075700021.xml)
 
 > (+++ Textnachweis ab: 17.6.2021 +++)

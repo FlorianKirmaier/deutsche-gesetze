@@ -3,7 +3,7 @@
 - **Abkürzung:** GmbHG
 - **Ausfertigung:** 1892-04-20
 - **Fundstelle:** RGBl 1892, 477
-- **Stand:** Zuletzt geändert durch Art. 21 G v. 23.10.2024 I Nr. 323
+- **Stand:** Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361
 - **Quelle:** <https://www.gesetze-im-internet.de/gmbhg/> (BJNR004770892.xml)
 
 > (+++ Textnachweis Geltung ab: 1.8.1986 +++)(+++ Zur Anwendung d. § 29 vgl. § 6 EGGmbHG +++)(+++ Zur Nichtanwendung d. § 77a Abs. 2 vgl. § 38 Abs. 3 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 58/2003 (CELEX Nr: 303L0058) vgl. V v. 10.11.2006 I 2553 Umsetzung der EGRL 43/2006 (CELEX Nr: 306L0043) vgl. G v. 25. 5.2009 I 1102 EURL 2019/2121 (CELEX Nr: 32019L2121) vgl. G v. 22.2.2023 I Nr. 51 +++)

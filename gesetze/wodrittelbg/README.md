@@ -3,10 +3,10 @@
 - **Abkürzung:** WODrittelbG
 - **Ausfertigung:** 2004-06-23
 - **Fundstelle:** BGBl I 2004, 1393
-- **Hinweis:** Zuletzt geändert durch Art. 22 G v. 7.8.2021 I 3311
+- **Stand:** Zuletzt geändert durch Art. 22 G v. 7.8.2021 I 3311
 - **Quelle:** <https://www.gesetze-im-internet.de/wodrittelbg/> (BJNR139310004.xml)
 
-> (+++ Textnachweis ab: 1. 7.2004 +++)
+> (+++ Textnachweis ab: 1.7.2004 +++)
 
 Die Verordnung wurde als Artikel 1 d. V v. 23.6.2004 I 1393 von der Bundesregierung erlassen. Sie ist gem. Art. 3 Satz 1 dieser V am 1.7.2004 in Kraft getreten.
 

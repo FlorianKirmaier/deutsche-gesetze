@@ -3,7 +3,7 @@
 - **Abkürzung:** ÜSchuldStatG
 - **Ausfertigung:** 2011-12-22
 - **Fundstelle:** BGBl I 2011, 3083
-- **Hinweis:** Geändert durch Art. 3 Abs. 3 G v. 22.11.2020 I 2466
+- **Stand:** Geändert durch Art. 3 Abs. 3 G v. 22.11.2020 I 2466
 - **Quelle:** <https://www.gesetze-im-internet.de/_schuldstatg/> (BJNR308300011.xml)
 
 > (+++ Textnachweis ab: 1.1.2012 +++)

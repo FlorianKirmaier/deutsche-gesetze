@@ -3,7 +3,7 @@
 - **Abkürzung:** TAMG
 - **Ausfertigung:** 2021-09-27
 - **Fundstelle:** BGBl I 2021, 4530
-- **Neuf:** Neufassung durch Bek. v. 21.5.2026 I Nr. 160
+- **Neuf:** Neugefasst durch Bek. v. 21.5.2026 I Nr. 160
 - **Quelle:** <https://www.gesetze-im-internet.de/tamg/> (BJNR453010021.xml)
 
 > (+++ Textnachweis ab: 28.1.2022 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EUV 2019/6 (CELEX Nr: 32019R0006) Durchführung der EUV 2021/578 (CELEX Nr: 32021L0578) EUV 2022/209 (CELEX Nr: 32022L0209) vgl. G v. 21.12.2022 I 2852 +++)(+++ EU-Vollzitate Stand Geltungsbeginn Neufassung v. 21.5.2026: vgl. Liste EU-Rechtsakte Bek. v. 21.5.2026 I Nr. 160 +++)

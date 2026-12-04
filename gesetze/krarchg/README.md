@@ -3,7 +3,7 @@
 - **Abkürzung:** KrArchG
 - **Ausfertigung:** 1988-01-06
 - **Fundstelle:** BGBl I 1988, 65
-- **Hinweis:** Geändert durch Art. 155 V v. 19.6.2020 I 1328
+- **Stand:** Geändert durch Art. 155 V v. 19.6.2020 I 1328
 - **Quelle:** <https://www.gesetze-im-internet.de/krarchg/> (BJNR000650988.xml)
 
 (+++ Textnachweis ab: 15. 1.1988 +++)

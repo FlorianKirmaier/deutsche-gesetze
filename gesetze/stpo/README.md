@@ -4,11 +4,11 @@
 - **Ausfertigung:** 1950-09-12
 - **Fundstelle:** BGBl 1950, 455, 629
 - **Neuf:** Neugefasst durch Bek. v. 7.4.1987 I 1074, 1319;
-- **Stand:** zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320
+- **Stand:** zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/stpo/> (BJNR006290950.xml)
 
-> (+++ Textnachweis Geltung ab: 1.1.1981 +++) (+++ Maßgaben aufgrund EinigVtr vgl. StPO Anhang EV; teilweise nicht mehr anzuwenden +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EWGRL 439/91 (CELEX Nr: 391L0439) vgl. G v. 24.4.1998 I 747 EURL 48/2013 (CELEX Nr: 32013L0048) vgl. G v. 27.8.2017 I 3295 EURL 2016/343 (CELEX Nr: 32016L0343) vgl. Art. 1 G v. 17.12.2018 I 2571 EURL 2016/680 (CELEX Nr: 32016L0680) vgl. Art. 1 G v. 20.11.2019 I 1724 EURL 2016/800 (CELEX Nr: 32016L0800) vgl. Art. 1 G v. 10.12.2019 I 2128 und Nr. 3 Bek. v. 27.2.2024 I Nr. 69 +++) (+++ Zur Anwendung d. § 100c vgl. OrgKVerbG Art. 5 +++)
+> (+++ Textnachweis Geltung ab: 1.1.1981 +++) (+++ Maßgaben aufgrund EinigVtr vgl. StPO Anhang EV; teilweise nicht mehr anzuwenden +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EWGRL 439/91 (CELEX Nr: 391L0439) vgl. G v. 24.4.1998 I 747 EURL 48/2013 (CELEX Nr: 32013L0048) vgl. G v. 27.8.2017 I 3295 EURL 2016/343 (CELEX Nr: 32016L0343) vgl. Art. 1 G v. 17.12.2018 I 2571 EURL 2016/680 (CELEX Nr: 32016L0680) vgl. Art. 1 G v. 20.11.2019 I 1724 EURL 2016/800 (CELEX Nr: 32016L0800) vgl. Art. 1 G v. 10.12.2019 I 2128 und Nr. 3 Bek. v. 27.2.2024 I Nr. 69 EURL 2024/1385 (CELEX Nr: 32025L1385 vgl. Art. 1 G v. 30.11.2026 I Nr. 360 +++) (+++ Zur Anwendung d. § 100c vgl. OrgKVerbG Art. 5 +++)
 
 Neufassung der Strafprozeßordnung vom 1.2.1877 RGBl. S. 253 durch Art. 9 d. G v. 12.9.1950 I 455
 

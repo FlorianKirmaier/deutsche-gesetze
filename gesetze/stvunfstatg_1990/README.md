@@ -3,8 +3,7 @@
 - **Abkürzung:** StVUnfStatG 1990
 - **Ausfertigung:** 1990-06-15
 - **Fundstelle:** BGBl I 1990, 1078
-- **Stand:** Zuletzt geändert durch Art. 1 G v. 11.11.2026 I Nr. 338
-- **Hinweis:** Änderung durch Art. 4 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 4 G v. 20.11.2026 I Nr. 356
 - **Quelle:** <https://www.gesetze-im-internet.de/stvunfstatg_1990/> (BJNR010780990.xml)
 
 > (+++ Textnachweis ab: 1.1.1991 +++)

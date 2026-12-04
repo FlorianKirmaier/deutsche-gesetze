@@ -3,7 +3,7 @@
 - **Abkürzung:** SEDDiktStiftG
 - **Ausfertigung:** 1998-06-05
 - **Fundstelle:** BGBl I 1998, 1226
-- **Hinweis:** Geändert durch Art. 156 V v. 19.6.2020 I 1328
+- **Stand:** Geändert durch Art. 156 V v. 19.6.2020 I 1328
 - **Quelle:** <https://www.gesetze-im-internet.de/seddiktstiftg/> (BJNR122600998.xml)
 
 (+++ Textnachweis ab: 13. 6.1998 +++)

@@ -568,17 +568,17 @@
 {
 "amtabk": "ÜSchuldStatG",
 "ausfertigung": "2011-12-22",
-"builddate": "20260506",
+"builddate": "20261203",
 "doknr": "BJNR308300011",
 "fundstelle": "BGBl I 2011, 3083",
 "jurabk": "ÜSchuldStatG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2020-11-22",
 "normen": 10,
 "slug": "_schuldstatg",
 "stand": [
 {
 "text": "Geändert durch Art. 3 Abs. 3 G v. 22.11.2020 I 2466",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz über die Statistik der Überschuldung privater Personen"
@@ -1615,7 +1615,7 @@
 {
 "amtabk": "AEntG",
 "ausfertigung": "2009-04-20",
-"builddate": "20260630",
+"builddate": "20261203",
 "doknr": "BJNR079900009",
 "fundstelle": "BGBl I 2009, 799",
 "jurabk": "AEntG 2009",
@@ -2535,16 +2535,16 @@
 {
 "amtabk": "",
 "ausfertigung": "1965-09-06",
-"builddate": "20260506",
+"builddate": "20261202",
 "doknr": "BJNR010890965",
 "fundstelle": "BGBl I 1965, 1089",
 "jurabk": "AktG",
-"letzte_aenderung": "2026-02-04",
+"letzte_aenderung": "2026-11-30",
 "normen": 462,
 "slug": "aktg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 23 G v. 4.2.2026 I Nr. 33",
+"text": "Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 361",
 "typ": "Stand"
 }
 ],
@@ -2553,7 +2553,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1965-09-06",
-"builddate": "20260209",
+"builddate": "20261203",
 "doknr": "BJNR011850965",
 "fundstelle": "BGBl I 1965, 1185",
 "jurabk": "AktGEG",
@@ -4190,7 +4190,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1953-09-03",
-"builddate": "20261109",
+"builddate": "20261203",
 "doknr": "BJNR012670953",
 "fundstelle": "BGBl I 1953, 1267",
 "jurabk": "ArbGG",
@@ -7113,7 +7113,7 @@
 {
 "amtabk": "AZRG-DV",
 "ausfertigung": "1995-05-17",
-"builddate": "20261119",
+"builddate": "20261203",
 "doknr": "BJNR069500995",
 "fundstelle": "BGBl I 1995, 695",
 "jurabk": "AZRG-DV",
@@ -7331,12 +7331,12 @@
 {
 "amtabk": "BörsG",
 "ausfertigung": "2007-07-16",
-"builddate": "20260506",
+"builddate": "20261203",
 "doknr": "BJNR135100007",
 "fundstelle": "BGBl I 2007, 1330, 1351",
 "jurabk": "BörsG 2007",
 "letzte_aenderung": "2026-02-04",
-"normen": 85,
+"normen": 86,
 "slug": "b_rsg_2007",
 "stand": [
 {
@@ -7997,11 +7997,11 @@
 {
 "amtabk": "",
 "ausfertigung": "1968-06-05",
-"builddate": "20261031",
+"builddate": "20261202",
 "doknr": "BJNR006010968",
 "fundstelle": "BGBl I 1968, 601",
 "jurabk": "BApO",
-"letzte_aenderung": "2021-09-27",
+"letzte_aenderung": "2026-07-22",
 "normen": 27,
 "slug": "bapo",
 "stand": [
@@ -8010,12 +8010,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 8 Abs. 3a G v. 27.9.2021 I 4530",
+"text": "zuletzt geändert durch Art. 2 G v. 22.7.2026 I Nr. 225",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 2 G v. 22.7.2026 I Nr. 225 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Bundes-Apothekerordnung"
@@ -8181,7 +8177,7 @@
 {
 "amtabk": "BArtSchV",
 "ausfertigung": "2005-02-16",
-"builddate": "20261201",
+"builddate": "20261203",
 "doknr": "BJNR025810005",
 "fundstelle": "BGBl I 2005, 258 (896)",
 "jurabk": "BArtSchV 2005",
@@ -10660,16 +10656,16 @@
 {
 "amtabk": "BEDV",
 "ausfertigung": "2023-01-27",
-"builddate": "20231231",
+"builddate": "20261202",
 "doknr": "BJNR01D0A0023",
 "fundstelle": "BGBl I 2023, Nr. 29",
 "jurabk": "BEDV",
-"letzte_aenderung": "2023-12-04",
-"normen": 18,
+"letzte_aenderung": "2026-11-30",
+"normen": 17,
 "slug": "bedv",
 "stand": [
 {
-"text": "Geändert durch Art. 2 Abs. 3 G v. 4.12.2023 I Nr. 344",
+"text": "Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 359",
 "typ": "Stand"
 }
 ],
@@ -11272,16 +11268,16 @@
 {
 "amtabk": "BEHG",
 "ausfertigung": "2019-12-12",
-"builddate": "20250723",
+"builddate": "20261202",
 "doknr": "BJNR272800019",
 "fundstelle": "BGBl I 2019, 2728 (2022 I 2098)",
 "jurabk": "BEHG",
-"letzte_aenderung": "2025-02-27",
+"letzte_aenderung": "2026-11-30",
 "normen": 36,
 "slug": "behg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 2 G v. 27.2.2025 I Nr. 70",
+"text": "Zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 359",
 "typ": "Stand"
 },
 {
@@ -11294,16 +11290,16 @@
 {
 "amtabk": "BEHV",
 "ausfertigung": "2020-12-17",
-"builddate": "20260527",
+"builddate": "20261202",
 "doknr": "BJNR302600020",
 "fundstelle": "BGBl I 2020, 3026",
 "jurabk": "BEHV",
-"letzte_aenderung": "2025-09-11",
+"letzte_aenderung": "2026-11-30",
 "normen": 70,
 "slug": "behv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1 V v. 11.9.2025 I Nr. 209",
+"text": "Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 359",
 "typ": "Stand"
 }
 ],
@@ -13199,11 +13195,11 @@
 {
 "amtabk": "BGB",
 "ausfertigung": "1896-08-18",
-"builddate": "20261120",
+"builddate": "20261202",
 "doknr": "BJNR001950896",
 "fundstelle": "RGBl 1896, 195",
 "jurabk": "BGB",
-"letzte_aenderung": "2026-07-23",
+"letzte_aenderung": "2026-11-30",
 "normen": 2838,
 "slug": "bgb",
 "stand": [
@@ -13212,7 +13208,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 6 G v. 23.7.2026 I Nr. 226",
+"text": "zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 361",
 "typ": "Stand"
 }
 ],
@@ -15512,16 +15508,16 @@
 {
 "amtabk": "BKAG",
 "ausfertigung": "2017-06-01",
-"builddate": "20261130",
+"builddate": "20261202",
 "doknr": "BJNR135410017",
 "fundstelle": "BGBl I 2017, 1354 (2019 I 400)",
 "jurabk": "BKAG 2018",
-"letzte_aenderung": "2026-10-22",
-"normen": 118,
+"letzte_aenderung": "2026-11-30",
+"normen": 129,
 "slug": "bkag_2018",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 320",
+"text": "Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 364",
 "typ": "Stand"
 },
 {
@@ -18681,14 +18677,18 @@
 {
 "amtabk": "BPolG",
 "ausfertigung": "2026-10-22",
-"builddate": "20261119",
+"builddate": "20261202",
 "doknr": "BJNR13E0B0026",
 "fundstelle": "BGBl. I 2026, Nr. 318",
 "jurabk": "BPolG",
 "letzte_aenderung": null,
-"normen": 124,
+"normen": 125,
 "slug": "bpolg",
 "stand": [
+{
+"text": "Änderung durch Art. 1 G v. 30.11.2026 I Nr. 364 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
+},
 {
 "text": "Ersetzt G 13-7-2 v. 19.10.1994 I 2978, 2979 (BGSG 1994)",
 "typ": "Sonst"
@@ -20556,16 +20556,16 @@
 {
 "amtabk": "BSIG",
 "ausfertigung": "2025-12-02",
-"builddate": "20261125",
+"builddate": "20261202",
 "doknr": "BJNR12D0B0025",
 "fundstelle": "BGBl. I 2025, Nr. 301, 2",
 "jurabk": "BSIG 2025",
-"letzte_aenderung": "2026-11-20",
-"normen": 84,
+"letzte_aenderung": "2026-11-30",
+"normen": 85,
 "slug": "bsig_2025",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 355",
+"text": "Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 364",
 "typ": "Stand"
 },
 {
@@ -20591,7 +20591,7 @@
 {
 "amtabk": "BSInsoFPrV",
 "ausfertigung": "2026-08-24",
-"builddate": "20260902",
+"builddate": "20261202",
 "doknr": "BJNR0F50A0026",
 "fundstelle": "BGBl. I 2026, Nr. 245",
 "jurabk": "BSInsoFPrV",
@@ -26373,17 +26373,17 @@
 {
 "amtabk": "EBeV 2022",
 "ausfertigung": "2020-12-17",
-"builddate": "20260506",
+"builddate": "20261202",
 "doknr": "BJNR301600020",
 "fundstelle": "BGBl I 2020, 3016",
 "jurabk": "EBeV 2022",
-"letzte_aenderung": null,
+"letzte_aenderung": "2023-02-20",
 "normen": 21,
 "slug": "ebev_2022",
 "stand": [
 {
 "text": "Geändert durch Art. 2 V v. 20.2.2023 I Nr. 47",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung über die Emissionsberichterstattung nach dem Brennstoffemissionshandelsgesetz für die Jahre 2021 und 2022"
@@ -26954,17 +26954,17 @@
 {
 "amtabk": "EGMRKHG",
 "ausfertigung": "2013-04-20",
-"builddate": "20260506",
+"builddate": "20261203",
 "doknr": "BJNR082910013",
 "fundstelle": "BGBl I 2013, 829",
 "jurabk": "EGMRKHG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2015-08-31",
 "normen": 4,
 "slug": "egmrkhg",
 "stand": [
 {
 "text": "Geändert durch Art. 148 V v. 31.8.2015 I 1474",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz zur Einführung von Kostenhilfe für Drittbetroffene in Verfahren vor dem Europäischen Gerichtshof für Menschenrechte"
@@ -28894,16 +28894,16 @@
 {
 "amtabk": "EnWG",
 "ausfertigung": "2005-07-07",
-"builddate": "20261125",
+"builddate": "20261203",
 "doknr": "BJNR197010005",
 "fundstelle": "BGBl I 2005, 1970 (3621)",
 "jurabk": "EnWG 2005",
-"letzte_aenderung": "2026-11-20",
-"normen": 362,
+"letzte_aenderung": "2026-11-30",
+"normen": 363,
 "slug": "enwg_2005",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 20.11.2026 I Nr. 355",
+"text": "Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 364",
 "typ": "Stand"
 },
 {
@@ -31464,14 +31464,19 @@
 {
 "amtabk": "EWKFondsV",
 "ausfertigung": "2023-10-11",
-"builddate": "20231231",
+"builddate": "20261202",
 "doknr": "BJNR1120A0023",
 "fundstelle": "BGBl I 2023, Nr. 274",
 "jurabk": "EWKFondsV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-11-24",
 "normen": 5,
 "slug": "ewkfondsv",
-"stand": [],
+"stand": [
+{
+"text": "Geändert durch Art. 1 V v. 24.11.2026 I Nr. 363",
+"typ": "Stand"
+}
+],
 "titel": "Verordnung über die Abgabesätze und das Punktesystem des Einwegkunststofffonds"
 },
 {
@@ -39532,16 +39537,16 @@
 {
 "amtabk": "GmbHG",
 "ausfertigung": "1892-04-20",
-"builddate": "20241231",
+"builddate": "20261202",
 "doknr": "BJNR004770892",
 "fundstelle": "RGBl 1892, 477",
 "jurabk": "GmbHG",
-"letzte_aenderung": "2024-10-23",
+"letzte_aenderung": "2026-11-30",
 "normen": 134,
 "slug": "gmbhg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 21 G v. 23.10.2024 I Nr. 323",
+"text": "Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361",
 "typ": "Stand"
 }
 ],
@@ -41326,11 +41331,11 @@
 {
 "amtabk": "GVG",
 "ausfertigung": "1950-09-12",
-"builddate": "20261130",
+"builddate": "20261202",
 "doknr": "BJNR005130950",
 "fundstelle": "BGBl 1950, 455, 513",
 "jurabk": "GVG",
-"letzte_aenderung": "2026-10-22",
+"letzte_aenderung": "2026-11-30",
 "normen": 239,
 "slug": "gvg",
 "stand": [
@@ -41339,7 +41344,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 320",
+"text": "zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360",
 "typ": "Stand"
 }
 ],
@@ -42645,16 +42650,16 @@
 {
 "amtabk": "",
 "ausfertigung": "1897-05-10",
-"builddate": "20260709",
+"builddate": "20261202",
 "doknr": "BJNR002190897",
 "fundstelle": "RGBl 1897, 219",
 "jurabk": "HGB",
-"letzte_aenderung": "2026-02-04",
+"letzte_aenderung": null,
 "normen": 813,
 "slug": "hgb",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 4 G v. 4.2.2026 I Nr. 33",
+"text": "Zuletzt geändert durch Art. 3 G v. 3011.2026 I Nr. 361",
 "typ": "Stand"
 },
 {
@@ -45469,17 +45474,17 @@
 {
 "amtabk": "IntErbRVG",
 "ausfertigung": "2015-06-29",
-"builddate": "20260507",
+"builddate": "20261203",
 "doknr": "BJNR104210015",
 "fundstelle": "BGBl I 2015, 1042",
 "jurabk": "IntErbRVG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2025-12-10",
 "normen": 61,
 "slug": "interbrvg",
 "stand": [
 {
 "text": "Geändert durch Art. 9 G v. 10.12.2025 I Nr. 320",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Internationales Erbrechtsverfahrensgesetz"
@@ -50197,17 +50202,17 @@
 {
 "amtabk": "",
 "ausfertigung": "1988-01-06",
-"builddate": "20260506",
+"builddate": "20261202",
 "doknr": "BJNR000650988",
 "fundstelle": "BGBl I 1988, 65",
 "jurabk": "KrArchG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2020-06-19",
 "normen": 4,
 "slug": "krarchg",
 "stand": [
 {
 "text": "Geändert durch Art. 155 V v. 19.6.2020 I 1328",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz über die zentrale Archivierung von Unterlagen aus dem Bereich des Kriegsfolgenrechts"
@@ -52612,11 +52617,11 @@
 {
 "amtabk": "",
 "ausfertigung": "2006-09-19",
-"builddate": "20230428",
+"builddate": "20261202",
 "doknr": "BJNR213600006",
 "fundstelle": "BGBl I 2006, 2136",
 "jurabk": "LMRStV 2006",
-"letzte_aenderung": null,
+"letzte_aenderung": "2023-04-19",
 "normen": 21,
 "slug": "lmrstv_2006",
 "stand": [
@@ -52626,7 +52631,7 @@
 },
 {
 "text": "Zuletzt geändert durch Art. 1 V v. 19.4.2023 I Nr. 114",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Durchsetzung lebensmittelrechtlicher Rechtsakte der Europäischen Gemeinschaft"
@@ -55242,7 +55247,7 @@
 {
 "amtabk": "LuftVZO",
 "ausfertigung": "1964-06-19",
-"builddate": "20261201",
+"builddate": "20261203",
 "doknr": "BJNR003700964",
 "fundstelle": "BGBl I 1964, 370",
 "jurabk": "LuftVZO",
@@ -61189,17 +61194,17 @@
 {
 "amtabk": "MediationsG",
 "ausfertigung": "2012-07-21",
-"builddate": "20260506",
+"builddate": "20261203",
 "doknr": "BJNR157710012",
 "fundstelle": "BGBl I 2012, 1577",
 "jurabk": "MediationsG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2015-08-31",
 "normen": 9,
 "slug": "mediationsg",
 "stand": [
 {
 "text": "Geändert durch Art. 135 V v. 31.8.2015 I 1474",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Mediationsgesetz"
@@ -65685,17 +65690,17 @@
 {
 "amtabk": "OpfBG",
 "ausfertigung": "2021-04-09",
-"builddate": "20241231",
+"builddate": "20261202",
 "doknr": "BJNR075700021",
 "fundstelle": "BGBl I 2021, 750, 757",
 "jurabk": "OpfBG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2023-12-22",
 "normen": 9,
 "slug": "opfbg",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 12 G v. 22.12.2023 I Nr. 414",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz über die Bundesbeauftragte oder den Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag"
@@ -66342,17 +66347,17 @@
 {
 "amtabk": "",
 "ausfertigung": "2021-09-22",
-"builddate": "20260506",
+"builddate": "20261203",
 "doknr": "BJNR437000021",
 "fundstelle": "BGBl I 2021, 4370",
 "jurabk": "OZG§3Abs2S2V",
-"letzte_aenderung": null,
+"letzte_aenderung": "2024-07-19",
 "normen": 4,
 "slug": "ozg_3abs2s2v",
 "stand": [
 {
 "text": "Geändert durch Art. 7 G v. 19.7.2024 I Nr. 245",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung nach § 3 Absatz 2 des Onlinezugangsgesetzes"
@@ -70618,14 +70623,19 @@
 {
 "amtabk": "PsychPbG",
 "ausfertigung": "2015-12-21",
-"builddate": "20260506",
+"builddate": "20261202",
 "doknr": "BJNR252900015",
 "fundstelle": "BGBl I 2015, 2525, 2529",
 "jurabk": "PsychPbG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-11-30",
 "normen": 11,
 "slug": "psychpbg",
-"stand": [],
+"stand": [
+{
+"text": "Geändert durch Art. 2 G v. 30.11.2026 I Nr. 360",
+"typ": "Stand"
+}
+],
 "titel": "Gesetz über die psychosoziale Prozessbegleitung im Strafverfahren"
 },
 {
@@ -76914,17 +76924,17 @@
 {
 "amtabk": "",
 "ausfertigung": "1998-06-05",
-"builddate": "20200709",
+"builddate": "20261202",
 "doknr": "BJNR122600998",
 "fundstelle": "BGBl I 1998, 1226",
 "jurabk": "SEDDiktStiftG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2020-06-19",
 "normen": 13,
 "slug": "seddiktstiftg",
 "stand": [
 {
 "text": "Geändert durch Art. 156 V v. 19.6.2020 I 1328",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz über die Errichtung einer Stiftung zur Aufarbeitung der SED-Diktatur"
@@ -81821,21 +81831,17 @@
 {
 "amtabk": "StiftRG",
 "ausfertigung": "2021-07-16",
-"builddate": "20260506",
+"builddate": "20261202",
 "doknr": "BJNR295300021",
 "fundstelle": "BGBl I 2021, 2947, 2953",
 "jurabk": "StiftRG",
-"letzte_aenderung": "2025-12-08",
+"letzte_aenderung": "2026-11-30",
 "normen": 13,
 "slug": "stiftrg",
 "stand": [
 {
-"text": "Geändert durch Art. 34 G v. 8.12.2025 I Nr. 319",
+"text": "Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 361",
 "typ": "Stand"
-},
-{
-"text": "Mittelbare Änderung durch Art. 33 G v. 8.12.2025 I Nr. 319 ist berücksichtigt",
-"typ": "Sonst"
 }
 ],
 "titel": "Stiftungsregistergesetz"
@@ -81977,11 +81983,11 @@
 {
 "amtabk": "StPO",
 "ausfertigung": "1950-09-12",
-"builddate": "20261130",
+"builddate": "20261202",
 "doknr": "BJNR006290950",
 "fundstelle": "BGBl 1950, 455, 629",
 "jurabk": "StPO",
-"letzte_aenderung": "2026-10-22",
+"letzte_aenderung": "2026-11-30",
 "normen": 738,
 "slug": "stpo",
 "stand": [
@@ -81990,7 +81996,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 320",
+"text": "zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360",
 "typ": "Stand"
 },
 {
@@ -83041,11 +83047,11 @@
 {
 "amtabk": "StVG",
 "ausfertigung": "1909-05-03",
-"builddate": "20261125",
+"builddate": "20261203",
 "doknr": "BJNR004370909",
 "fundstelle": "RGBl 1909, 437",
 "jurabk": "StVG",
-"letzte_aenderung": "2026-10-22",
+"letzte_aenderung": "2026-11-20",
 "normen": 135,
 "slug": "stvg",
 "stand": [
@@ -83054,12 +83060,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 320",
+"text": "zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 356",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 1 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 },
 {
 "text": "Entfristung durch Art. 1 G v. 3.12.2020 I 2667 ist berücksichtigt",
@@ -83367,21 +83369,17 @@
 {
 "amtabk": "StVUnfStatG",
 "ausfertigung": "1990-06-15",
-"builddate": "20261125",
+"builddate": "20261203",
 "doknr": "BJNR010780990",
 "fundstelle": "BGBl I 1990, 1078",
 "jurabk": "StVUnfStatG 1990",
-"letzte_aenderung": "2026-11-11",
+"letzte_aenderung": "2026-11-20",
 "normen": 9,
 "slug": "stvunfstatg_1990",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1 G v. 11.11.2026 I Nr. 338",
+"text": "Zuletzt geändert durch Art. 4 G v. 20.11.2026 I Nr. 356",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 4 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz über die Statistik der Straßenverkehrsunfälle"
@@ -84676,7 +84674,7 @@
 {
 "amtabk": "TAMG",
 "ausfertigung": "2021-09-27",
-"builddate": "20260826",
+"builddate": "20261202",
 "doknr": "BJNR453010021",
 "fundstelle": "BGBl I 2021, 4530",
 "jurabk": "TAMG",
@@ -84685,7 +84683,7 @@
 "slug": "tamg",
 "stand": [
 {
-"text": "Neufassung durch Bek. v. 21.5.2026 I Nr. 160",
+"text": "Neugefasst durch Bek. v. 21.5.2026 I Nr. 160",
 "typ": "Neuf"
 }
 ],
@@ -85985,7 +85983,7 @@
 {
 "amtabk": "TierSchVersV",
 "ausfertigung": "2013-08-01",
-"builddate": "20251231",
+"builddate": "20261203",
 "doknr": "BJNR312600013",
 "fundstelle": "BGBl I 2013, 3125, 3126",
 "jurabk": "TierSchVersV",
@@ -87010,16 +87008,16 @@
 {
 "amtabk": "TDDDG",
 "ausfertigung": "2021-06-23",
-"builddate": "20260817",
+"builddate": "20261202",
 "doknr": "BJNR198210021",
 "fundstelle": "BGBl I 2021, 1982 (2022 I 1045)",
 "jurabk": "TTDSG",
-"letzte_aenderung": "2026-03-10",
+"letzte_aenderung": "2026-11-30",
 "normen": 43,
 "slug": "ttdsg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 10.3.2026 I Nr. 64",
+"text": "Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 364",
 "typ": "Stand"
 }
 ],
@@ -91645,17 +91643,17 @@
 {
 "amtabk": "",
 "ausfertigung": "1994-09-30",
-"builddate": "20260827",
+"builddate": "20261203",
 "doknr": "BJNR265820994",
 "fundstelle": "BGBl II 1994, 2658 (3772)",
 "jurabk": "VollstrZustÜbk1988G",
-"letzte_aenderung": null,
+"letzte_aenderung": "2015-08-31",
 "normen": 4,
 "slug": "vollstrzust_bk1988g",
 "stand": [
 {
 "text": "Geändert durch Art. 164 V v. 31.8.2015 I 1474",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Gesetz zu dem Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen"
@@ -94601,17 +94599,17 @@
 {
 "amtabk": "WODrittelbG",
 "ausfertigung": "2004-06-23",
-"builddate": "20220311",
+"builddate": "20261203",
 "doknr": "BJNR139310004",
 "fundstelle": "BGBl I 2004, 1393",
 "jurabk": "WODrittelbG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2021-08-07",
 "normen": 69,
 "slug": "wodrittelbg",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 22 G v. 7.8.2021 I 3311",
-"typ": "Hinweis"
+"typ": "Stand"
 }
 ],
 "titel": "Verordnung zur Wahl der Aufsichtsratsmitglieder der Arbeitnehmer nach dem Drittelbeteiligungsgesetz"
@@ -95234,12 +95232,12 @@
 {
 "amtabk": "WpHG",
 "ausfertigung": "1994-07-26",
-"builddate": "20260709",
+"builddate": "20261203",
 "doknr": "BJNR174910994",
 "fundstelle": "BGBl I 1994, 1749",
 "jurabk": "WpHG",
 "letzte_aenderung": "2026-05-26",
-"normen": 190,
+"normen": 191,
 "slug": "wphg",
 "stand": [
 {

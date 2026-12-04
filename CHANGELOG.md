@@ -2,6 +2,54 @@
 
 Was sich wann im Spiegel geändert hat. Automatisch erzeugt.
 
+## 2026-12-04
+
+### Geändert (43)
+
+- [ÜSchuldStatG](gesetze/_schuldstatg/) – Gesetz über die Statistik der Überschuldung privater Personen — Geändert durch Art. 3 Abs. 3 G v. 22.11.2020 I 2466
+- [AEntG 2009](gesetze/aentg_2009/) – Gesetz über zwingende Arbeitsbedingungen für grenzüberschreitend entsandte und für regelmäßig im Inland beschäftigte Arbeitnehmer und Arbeitnehmerinnen — Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
+- [AktG](gesetze/aktg/) – Aktiengesetz — Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 361
+- [AktGEG](gesetze/aktgeg/) – Einführungsgesetz zum Aktiengesetz — Zuletzt geändert durch Art. 24 G v. 4.2.2026 I Nr. 33
+- [ArbGG](gesetze/arbgg/) – Arbeitsgerichtsgesetz — zuletzt geändert durch Art. 11 G v. 22.10.2026 I Nr. 321
+- [AZRG-DV](gesetze/azrg-dv/) – Verordnung zur Durchführung des Gesetzes über das Ausländerzentralregister — Zuletzt geändert durch Art. 12 Abs. 8 G v. 22.10.2026 I Nr. 318
+- [BörsG 2007](gesetze/b_rsg_2007/) – Börsengesetz — Zuletzt geändert durch Art. 21 G v. 4.2.2026 I Nr. 33
+- [BApO](gesetze/bapo/) – Bundes-Apothekerordnung — zuletzt geändert durch Art. 2 G v. 22.7.2026 I Nr. 225
+- [BArtSchV 2005](gesetze/bartschv_2005/) – Verordnung zum Schutz wild lebender Tier- und Pflanzenarten — Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- [BEDV](gesetze/bedv/) – Verordnung zur Kompensation doppelt bilanzierter Brennstoffemissionen nach Brennstoffemissionshandelsgesetz — Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 359
+- [BEHG](gesetze/behg/) – Gesetz über einen nationalen Zertifikatehandel für Brennstoffemissionen — Zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 359
+- [BEHV](gesetze/behv/) – Verordnung zur Durchführung des Brennstoffemissionshandelsgesetzes — Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 359
+- [BGB](gesetze/bgb/) – Bürgerliches Gesetzbuch — zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 361
+- [BKAG 2018](gesetze/bkag_2018/) – Gesetz über das Bundeskriminalamt und die Zusammenarbeit des Bundes und der Länder in kriminalpolizeilichen Angelegenheiten — Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 364
+- [BPolG](gesetze/bpolg/) – Gesetz über die Bundespolizei
+- [BSIG 2025](gesetze/bsig_2025/) – Gesetz über das Bundesamt für Sicherheit in der Informationstechnik und über die Sicherheit in der Informationstechnik von Einrichtungen — Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 364
+- [BSInsoFPrV](gesetze/bsinsofprv/) – Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss mit der Bezeichnung Geprüfter Berufsspezialist im Insolvenzrecht oder Geprüfte Berufsspezialistin im Insolvenzrecht
+- [EBeV 2022](gesetze/ebev_2022/) – Verordnung über die Emissionsberichterstattung nach dem Brennstoffemissionshandelsgesetz für die Jahre 2021 und 2022 — Geändert durch Art. 2 V v. 20.2.2023 I Nr. 47
+- [EGMRKHG](gesetze/egmrkhg/) – Gesetz zur Einführung von Kostenhilfe für Drittbetroffene in Verfahren vor dem Europäischen Gerichtshof für Menschenrechte — Geändert durch Art. 148 V v. 31.8.2015 I 1474
+- [EnWG 2005](gesetze/enwg_2005/) – Gesetz über die Elektrizitäts- und Gasversorgung — Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 364
+- [EWKFondsV](gesetze/ewkfondsv/) – Verordnung über die Abgabesätze und das Punktesystem des Einwegkunststofffonds — Geändert durch Art. 1 V v. 24.11.2026 I Nr. 363
+- [GmbHG](gesetze/gmbhg/) – Gesetz betreffend die Gesellschaften mit beschränkter Haftung — Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361
+- [GVG](gesetze/gvg/) – Gerichtsverfassungsgesetz — zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360
+- [HGB](gesetze/hgb/) – Handelsgesetzbuch — Zuletzt geändert durch Art. 3 G v. 3011.2026 I Nr. 361
+- [IntErbRVG](gesetze/interbrvg/) – Internationales Erbrechtsverfahrensgesetz — Geändert durch Art. 9 G v. 10.12.2025 I Nr. 320
+- [KrArchG](gesetze/krarchg/) – Gesetz über die zentrale Archivierung von Unterlagen aus dem Bereich des Kriegsfolgenrechts — Geändert durch Art. 155 V v. 19.6.2020 I 1328
+- [LMRStV 2006](gesetze/lmrstv_2006/) – Verordnung zur Durchsetzung lebensmittelrechtlicher Rechtsakte der Europäischen Gemeinschaft — Zuletzt geändert durch Art. 1 V v. 19.4.2023 I Nr. 114
+- [LuftVZO](gesetze/luftvzo/) – Luftverkehrs-Zulassungs-Ordnung — Neufassung durch Bek. v. 10.7.2008 I 1229;
+- [MediationsG](gesetze/mediationsg/) – Mediationsgesetz — Geändert durch Art. 135 V v. 31.8.2015 I 1474
+- [OpfBG](gesetze/opfbg/) – Gesetz über die Bundesbeauftragte oder den Bundesbeauftragten für die Opfer der SED-Diktatur beim Deutschen Bundestag — Zuletzt geändert durch Art. 12 G v. 22.12.2023 I Nr. 414
+- [OZG§3Abs2S2V](gesetze/ozg_3abs2s2v/) – Verordnung nach § 3 Absatz 2 des Onlinezugangsgesetzes — Geändert durch Art. 7 G v. 19.7.2024 I Nr. 245
+- [PsychPbG](gesetze/psychpbg/) – Gesetz über die psychosoziale Prozessbegleitung im Strafverfahren — Geändert durch Art. 2 G v. 30.11.2026 I Nr. 360
+- [SEDDiktStiftG](gesetze/seddiktstiftg/) – Gesetz über die Errichtung einer Stiftung zur Aufarbeitung der SED-Diktatur — Geändert durch Art. 156 V v. 19.6.2020 I 1328
+- [StiftRG](gesetze/stiftrg/) – Stiftungsregistergesetz — Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 361
+- [StPO](gesetze/stpo/) – Strafprozeßordnung — zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
+- [StVG](gesetze/stvg/) – Straßenverkehrsgesetz — zuletzt geändert durch Art. 1 G v. 20.11.2026 I Nr. 356
+- [StVUnfStatG 1990](gesetze/stvunfstatg_1990/) – Gesetz über die Statistik der Straßenverkehrsunfälle — Zuletzt geändert durch Art. 4 G v. 20.11.2026 I Nr. 356
+- [TAMG](gesetze/tamg/) – Gesetz über den Verkehr mit Tierarzneimitteln und zur Durchführung unionsrechtlicher Vorschriften betreffend Tierarzneimittel
+- [TierSchVersV](gesetze/tierschversv/) – Verordnung zum Schutz von zu Versuchszwecken oder zu anderen wissenschaftlichen Zwecken verwendeten Tieren — Zuletzt geändert durch Art. 1 V v. 10.10.2025 I Nr. 238
+- [TTDSG](gesetze/ttdsg/) – Gesetz über den Datenschutz und den Schutz der Privatsphäre in der Telekommunikation und bei digitalen Diensten — Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 364
+- [VollstrZustÜbk1988G](gesetze/vollstrzust_bk1988g/) – Gesetz zu dem Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen — Geändert durch Art. 164 V v. 31.8.2015 I 1474
+- [WODrittelbG](gesetze/wodrittelbg/) – Verordnung zur Wahl der Aufsichtsratsmitglieder der Arbeitnehmer nach dem Drittelbeteiligungsgesetz — Zuletzt geändert durch Art. 22 G v. 7.8.2021 I 3311
+- [WpHG](gesetze/wphg/) – Gesetz über den Wertpapierhandel — zuletzt geändert durch Art. 11 G v. 26.5.2026 I Nr. 156
+
 ## 2026-12-02
 
 ### Neu (2)

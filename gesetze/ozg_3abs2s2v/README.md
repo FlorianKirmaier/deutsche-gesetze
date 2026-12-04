@@ -3,7 +3,7 @@
 - **Abkürzung:** OZG§3Abs2S2V
 - **Ausfertigung:** 2021-09-22
 - **Fundstelle:** BGBl I 2021, 4370
-- **Hinweis:** Geändert durch Art. 7 G v. 19.7.2024 I Nr. 245
+- **Stand:** Geändert durch Art. 7 G v. 19.7.2024 I Nr. 245
 - **Quelle:** <https://www.gesetze-im-internet.de/ozg_3abs2s2v/> (BJNR437000021.xml)
 
 > (+++ Textnachweis ab: 29.9.2021 +++) Überschrift: IdF. d. Art. 7 Nr. 1 G v. 19.7.2024 I Nr. 245 mWv 24.7.2024
