@@ -11,7 +11,7 @@
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/vwvfg/> (BJNR012530976.xml)
 
-> (+++ Textnachweis Geltung ab: 1.1.1977 +++) (+++ Maßgaben aufgrund des EinigVtr vgl. VwVfG Anhang EV +++) (+++ Zur Anwendung vgl. § 22 Abs. 1 Satz 1 EuPAG +++)(+++ Zur Anwendung d. §§ 8a u. 8e vgl. § 23 Abs. 1 EuPAG +++)(+++ Zur Anwendung d. §§ 42a Abs. 2 Satz 2 bis 4 vgl. § 13 Abs. 3 Satz 3 MessEG +++)(+++ Zur Anwendung d. §§ 42a Abs. 2 Satz 2 bis 4 vgl. § 22 Abs. 2 Satz 2 EuPAG +++)(+++ Zur Anwendung d. § 42a Abs. 3 vgl. § 16b Abs. 8 u. 9 BImSchG +++)
+> (+++ Textnachweis Geltung ab: 1.1.1977 +++) (+++ Maßgaben aufgrund des EinigVtr vgl. VwVfG Anhang EV +++) (+++ Zur Anwendung vgl. § 22 Abs. 1 Satz 1 EuPAG +++)(+++ Zur Anwendung d. §§ 8a u. 8e vgl. § 23 Abs. 1 EuPAG +++)(+++ Zur Anwendung d. §§ 42a Abs. 2 Satz 2 bis 4 vgl. § 13 Abs. 3 Satz 3 MessEG +++)(+++ Zur Anwendung d. §§ 42a Abs. 2 Satz 2 bis 4 vgl. § 22 Abs. 2 Satz 2 EuPAG +++)(+++ Zur Anwendung d. § 42a Abs. 3 vgl. § 16b Abs. 8 u. 9 BImSchG +++)(+++ Zur Nichtanwendung d. § 73 Abs. 2 Satz 4 iVm § 73c Abs. 1 Satz 2 vgl. § 18 Abs. 1 Satz 3 UVPG +++)
 
 ### Inhaltsübersicht
 

@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2019-07-08
 - **Fundstelle:** BGBl I 2019, 933
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 21.11.2024 I Nr. 360
-- **Hinweis:** Änderung durch Art. 4 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 4 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/zappro/> (BJNR093310019.xml)
 
 > (+++ Textnachweis ab: 1.10.2020 +++)(+++ Zur Anwendung vgl. § 18 Abs. 2, § 82 Abs. 4 Satz 1, § 123 Abs. 4 u. 6, § 128 Abs. 4 u. 6 +++)

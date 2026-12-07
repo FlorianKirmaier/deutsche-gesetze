@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2002-06-27
 - **Fundstelle:** BGBl I 2002, 2405
 - **Stand:** Zuletzt geändert durch Art. 2 V v. 7.6.2023 I Nr. 148
-- **Hinweis:** Änderung durch Art. 1 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 1 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/_appro_2002/> (BJNR240500002.xml)
 
 > (+++ Textnachweis ab: 1.10.2003 +++)

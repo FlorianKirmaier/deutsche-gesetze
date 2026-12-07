@@ -2,6 +2,26 @@
 
 Was sich wann im Spiegel geändert hat. Automatisch erzeugt.
 
+## 2026-12-07
+
+### Geändert (15)
+
+- [ÄApprO 2002](gesetze/_appro_2002/) – Approbationsordnung für Ärzte — Zuletzt geändert durch Art. 2 V v. 7.6.2023 I Nr. 148
+- [AAppO](gesetze/aappo/) – Approbationsordnung für Apotheker — Zuletzt geändert durch Art. 1 V v. 7.6.2023 I Nr. 148
+- [ATA-OTA-APrV](gesetze/ata-ota-aprv/) – Ausbildungs- und Prüfungsverordnung über die Ausbildung zur Anästhesietechnischen Assistentin und zum Anästhesietechnischen Assistenten und über die Ausbildung zur Operationstechnischen Assistentin und zum Operationstechnischen Assistenten — Geändert durch Art. 8z6 G v. 12.12.2023 I Nr. 359
+- [BArtSchV 2005](gesetze/bartschv_2005/) – Verordnung zum Schutz wild lebender Tier- und Pflanzenarten — Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- [HebStPrV](gesetze/hebstprv/) – Studien- und Prüfungsverordnung für Hebammen — Zuletzt geändert durch Art. 5 V v. 21.11.2024 I Nr. 360
+- [HGB](gesetze/hgb/) – Handelsgesetzbuch — Zuletzt geändert durch Art. 3 G v. 3011.2026 I Nr. 361
+- [InsO](gesetze/inso/) – Insolvenzordnung — Zuletzt geändert durch Art. 6 G v. 15.7.2024 I Nr. 236
+- [KredWG](gesetze/kredwg/) – Gesetz über das Kreditwesen — Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
+- [LuftVZO](gesetze/luftvzo/) – Luftverkehrs-Zulassungs-Ordnung — Neufassung durch Bek. v. 10.7.2008 I 1229;
+- [MüG 2021](gesetze/m_g_2021/) – Gesetz zur Marktüberwachung und zur Sicherstellung der Konformität von Produkten — Geändert durch Art. 4 G v. 22.6.2026 I nr. 191
+- [StPO](gesetze/stpo/) – Strafprozeßordnung — zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
+- [TierGesG](gesetze/tiergesg/) – Gesetz zur Vorbeugung vor und Bekämpfung von Tierseuchen
+- [TierImpfStV 2006](gesetze/tierimpfstv_2006/) – Verordnung über In-vitro-Diagnostika nach dem Tiergesundheitsgesetz
+- [VwVfG](gesetze/vwvfg/) – Verwaltungsverfahrensgesetz — zuletzt geändert durch Art. 2 G v. 15.7.2024 I Nr. 236
+- [ZApprO](gesetze/zappro/) – Approbationsordnung für Zahnärzte und Zahnärztinnen — Zuletzt geändert durch Art. 1 V v. 21.11.2024 I Nr. 360
+
 ## 2026-12-04
 
 ### Geändert (43)

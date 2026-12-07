@@ -72,7 +72,7 @@
 {
 "amtabk": "",
 "ausfertigung": "2002-06-27",
-"builddate": "20261031",
+"builddate": "20261204",
 "doknr": "BJNR240500002",
 "fundstelle": "BGBl I 2002, 2405",
 "jurabk": "ÄApprO 2002",
@@ -85,7 +85,7 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 1 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"text": "Änderung durch Art. 1 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -763,7 +763,7 @@
 {
 "amtabk": "AAppO",
 "ausfertigung": "1989-07-19",
-"builddate": "20261031",
+"builddate": "20261204",
 "doknr": "BJNR014890989",
 "fundstelle": "BGBl I 1989, 1489",
 "jurabk": "AAppO",
@@ -776,7 +776,7 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 2 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"text": "Änderung durch Art. 2 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -4963,7 +4963,7 @@
 {
 "amtabk": "ATA-OTA-APrV",
 "ausfertigung": "2020-11-04",
-"builddate": "20261031",
+"builddate": "20261204",
 "doknr": "BJNR229510020",
 "fundstelle": "BGBl I 2020, 2295",
 "jurabk": "ATA-OTA-APrV",
@@ -4976,7 +4976,7 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 3 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"text": "Änderung durch Art. 3 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -8177,7 +8177,7 @@
 {
 "amtabk": "BArtSchV",
 "ausfertigung": "2005-02-16",
-"builddate": "20261203",
+"builddate": "20261206",
 "doknr": "BJNR025810005",
 "fundstelle": "BGBl I 2005, 258 (896)",
 "jurabk": "BArtSchV 2005",
@@ -42259,7 +42259,7 @@
 {
 "amtabk": "HebStPrV",
 "ausfertigung": "2020-01-08",
-"builddate": "20261031",
+"builddate": "20261204",
 "doknr": "BJNR003900020",
 "fundstelle": "BGBl I 2020, 39",
 "jurabk": "HebStPrV",
@@ -42272,7 +42272,7 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 5 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"text": "Änderung durch Art. 5 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 },
 {
@@ -42650,7 +42650,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1897-05-10",
-"builddate": "20261202",
+"builddate": "20261204",
 "doknr": "BJNR002190897",
 "fundstelle": "RGBl 1897, 219",
 "jurabk": "HGB",
@@ -45139,7 +45139,7 @@
 {
 "amtabk": "InsO",
 "ausfertigung": "1994-10-05",
-"builddate": "20260910",
+"builddate": "20261204",
 "doknr": "BJNR286600994",
 "fundstelle": "BGBl I 1994, 2866",
 "jurabk": "InsO",
@@ -50369,7 +50369,7 @@
 {
 "amtabk": "KWG",
 "ausfertigung": "1961-07-10",
-"builddate": "20261119",
+"builddate": "20261204",
 "doknr": "BJNR008810961",
 "fundstelle": "BGBl I 1961, 881",
 "jurabk": "KredWG",
@@ -55247,7 +55247,7 @@
 {
 "amtabk": "LuftVZO",
 "ausfertigung": "1964-06-19",
-"builddate": "20261203",
+"builddate": "20261206",
 "doknr": "BJNR003700964",
 "fundstelle": "BGBl I 1964, 370",
 "jurabk": "LuftVZO",
@@ -55574,7 +55574,7 @@
 {
 "amtabk": "MüG",
 "ausfertigung": "2021-06-09",
-"builddate": "20261031",
+"builddate": "20261204",
 "doknr": "BJNR172310021",
 "fundstelle": "BGBl I 2021, 1723",
 "jurabk": "MüG 2021",
@@ -81983,7 +81983,7 @@
 {
 "amtabk": "StPO",
 "ausfertigung": "1950-09-12",
-"builddate": "20261202",
+"builddate": "20261204",
 "doknr": "BJNR006290950",
 "fundstelle": "BGBl 1950, 455, 629",
 "jurabk": "StPO",
@@ -85716,7 +85716,7 @@
 {
 "amtabk": "TierGesG",
 "ausfertigung": "2013-05-22",
-"builddate": "20260911",
+"builddate": "20261204",
 "doknr": "BJNR132400013",
 "fundstelle": "BGBl I 2013, 1324",
 "jurabk": "TierGesG",
@@ -85752,7 +85752,7 @@
 {
 "amtabk": "TierGesIVDV",
 "ausfertigung": "2006-10-24",
-"builddate": "20261120",
+"builddate": "20261204",
 "doknr": "BJNR235500006",
 "fundstelle": "BGBl I 2006, 2355",
 "jurabk": "TierImpfStV 2006",
@@ -92316,7 +92316,7 @@
 {
 "amtabk": "VwVfG",
 "ausfertigung": "1976-05-25",
-"builddate": "20260728",
+"builddate": "20261204",
 "doknr": "BJNR012530976",
 "fundstelle": "BGBl I 1976, 1253",
 "jurabk": "VwVfG",
@@ -98306,7 +98306,7 @@
 {
 "amtabk": "ZApprO",
 "ausfertigung": "2019-07-08",
-"builddate": "20261102",
+"builddate": "20261204",
 "doknr": "BJNR093310019",
 "fundstelle": "BGBl I 2019, 933",
 "jurabk": "ZApprO",
@@ -98319,7 +98319,7 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 4 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"text": "Änderung durch Art. 4 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],

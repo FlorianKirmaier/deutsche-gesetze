@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2020-11-04
 - **Fundstelle:** BGBl I 2020, 2295
 - **Stand:** Geändert durch Art. 8z6 G v. 12.12.2023 I Nr. 359
-- **Hinweis:** Änderung durch Art. 3 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 3 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/ata-ota-aprv/> (BJNR229510020.xml)
 
 > (+++ Textnachweis ab: 1.1.2022 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 36/2005 (CELEX Nr: 32005L0036) +++)

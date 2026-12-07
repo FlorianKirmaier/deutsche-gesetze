@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1989-07-19
 - **Fundstelle:** BGBl I 1989, 1489
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 7.6.2023 I Nr. 148
-- **Hinweis:** Änderung durch Art. 2 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 2 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/aappo/> (BJNR014890989.xml)
 
 > (+++ Textnachweis ab: 1.10.1989 +++)(+++ Änderungen aufgrund EinigVtr vgl. § 23 +++)

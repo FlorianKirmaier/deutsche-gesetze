@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2020-01-08
 - **Fundstelle:** BGBl I 2020, 39
 - **Stand:** Zuletzt geändert durch Art. 5 V v. 21.11.2024 I Nr. 360
-- **Hinweis:** Änderung durch Art. 5 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 5 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** § 43 Abs. 4 tritt gem. § 60 Abs. 1 Satz 2 dieser V am 1.3.2020 in Kraft
 - **Sonst:** Ersetzt V 2124-1-10 v. 3.9.1981 I 923 (HebAPrO)
 - **Quelle:** <https://www.gesetze-im-internet.de/hebstprv/> (BJNR003900020.xml)
