@@ -3,7 +3,7 @@
 - **Abkürzung:** BPolG
 - **Ausfertigung:** 2026-10-22
 - **Fundstelle:** BGBl. I 2026, Nr. 318
-- **Hinweis:** Änderung durch Art. 1 G v. 30.11.2026 I Nr. 364 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Geändert durch Art. 1 G v. 30.11.2026 I Nr. 364
 - **Sonst:** Ersetzt G 13-7-2 v. 19.10.1994 I 2978, 2979 (BGSG 1994)
 - **Quelle:** <https://www.gesetze-im-internet.de/bpolg/> (BJNR13E0B0026.xml)
 

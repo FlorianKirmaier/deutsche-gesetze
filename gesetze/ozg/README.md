@@ -3,9 +3,7 @@
 - **Abkürzung:** OZG
 - **Ausfertigung:** 2017-08-14
 - **Fundstelle:** BGBl I 2017, 3122, 3138
-- **Stand:** Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 245
-- **Hinweis:** Änderung durch Art. 21 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- **Hinweis:** Änderung durch Art. 3 G v. 6.10.2026 I Nr. 289 ist berücksichtigt
+- **Stand:** Zuletzt geändert durch Art. 3 G v. 6.10.2026 I Nr. 289
 - **Quelle:** <https://www.gesetze-im-internet.de/ozg/> (BJNR313800017.xml)
 
 > (+++ Textnachweis ab: 18.8.2017 +++)(+++ Zur Anwendung vgl. §§ 5, 6 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 6.10.2026 I Nr. 289 +++)

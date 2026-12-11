@@ -3,11 +3,11 @@
 - **Abkürzung:** ElektroGGebV
 - **Ausfertigung:** 2015-10-20
 - **Fundstelle:** BGBl I 2015, 1776
-- **Stand:** Zuletzt geändert durch Art. 9 Abs. 5 G v. 30.9.2025 I Nr. 233
+- **Stand:** Zuletzt geändert durch Art. 1 V v. 2.12.2026 I Nr. 366
 - **Sonst:** Ersetzt V 2129-43-1 v. 6.7.2005 I 2020 (ElektroGKostV)
 - **Quelle:** <https://www.gesetze-im-internet.de/elektroggebv/> (BJNR177600015.xml)
 
-> (+++ Textnachweis ab: 24.10.2015 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 4.8.2025 I Nr. 187 +++)
+> (+++ Textnachweis ab: 24.10.2015 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 4.8.2025 I Nr. 187 +++)
 
 Überschrift: IdF d. Art. 1 Nr. 1 V v. 18.11.2020 I 2497 mWv 1.1.2021
 

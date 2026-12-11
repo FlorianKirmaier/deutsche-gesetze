@@ -3,10 +3,13 @@
 - **Abkürzung:** GAPInVeKoSG
 - **Ausfertigung:** 2021-08-10
 - **Fundstelle:** BGBl I 2021, 3523; 2022, 2262
+- **Stand:** Geändert durch Art. 1 G v. 3.12.2026 I Nr. 369
 - **Sonst:** Gem. § 18 Abs. 2 iVm Nr. 3 Bek. v. 5.12.2022 I 2262 ist dieses G mit Ausnahme der §§ 1 u. 17 am 22.11.2022 in Kraft getreten
 - **Quelle:** <https://www.gesetze-im-internet.de/gapinvekosg/> (BJNR352300021.xml)
 
-> (+++ Textnachweis ab: 18.8.2021 +++) Das G tritt gem. § 18 Abs. 2 mit Ausnahme der §§ 1 u. 17 an dem Tag in Kraft, der auf den Tag folgt, an dem die Europäische Kommission den Durchführungsbeschluss mit der Genehmigung des durch den Europäischen Garantiefonds für die Landwirtschaft und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums zu finanzierenden Strategieplanes für Deutschland gefasst hat. Die §§ 1 u. 17 treten gem. § 18 Abs. 1 am 18.8.2021 in Kraft.
+> (+++ Textnachweis ab: 18.8.2021 +++) Das G tritt gem. § 18 Abs. 2 mit Ausnahme der §§ 1 u. 17 an dem Tag in Kraft, der auf den Tag folgt, an dem die Europäische Kommission den Durchführungsbeschluss mit der Genehmigung des durch den Europäischen Garantiefonds für die Landwirtschaft und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums zu finanzierenden Strategieplanes für Deutschland gefasst hat. Die §§ 1 u. 17 treten gem. § 18 Abs. 1 am 18.8.2021 in Kraft. (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 3.12.2026 I Nr. 369 +++)
+
+Überschrift Kurzbezeichnung: IdF d. Art. 1 Nr. 1 G v. 3.12.2026 I Nr. 369 mWv 9.12.2026
 
 ## Kapitel 1 – Anwendungsbereich, Kommunikation
 
@@ -76,7 +79,7 @@ Das Integrierte Verwaltungs- und Kontrollsystem gemäß der in § 1 Absatz 1 Num
 
 (3) Der Sammelantrag muss alle zur Feststellung der Förderfähigkeit und zur Kontrolle der Konditionalität erforderlichen Angaben enthalten.
 
-(4) Der Betriebsinhaber kann den Sammelantrag jederzeit zurücknehmen. Hat die zuständige Behörde den Betriebsinhaber bereits auf einen Verstoß hingewiesen, ihn von ihrer Absicht unterrichtet, eine Kontrolle vor Ort durchzuführen, oder wird bei einer Kontrolle vor Ort ein Verstoß festgestellt, so können die von dem Verstoß betroffenen Teile des Sammelantrags nicht zurückgenommen werden.
+(4) Der Sammelantrag kann jederzeit insgesamt zurückgenommen werden. Der Sammelantrag kann nach Maßgabe des Artikels 7 der Durchführungsverordnung (EU) 2022/1173 bis zum Ablauf des 30. September des Antragsjahres geändert oder teilweise zurückgenommen werden.
 
 ### § 6 Fristen
 

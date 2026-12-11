@@ -3,8 +3,7 @@
 - **Abkürzung:** FamGKG
 - **Ausfertigung:** 2008-12-17
 - **Fundstelle:** BGBl I 2008, 2586, 2666
-- **Stand:** Zuletzt geändert durch Art. 12 G v. 8.12.2025 I Nr. 318
-- **Hinweis:** Änderung durch Art. 7 G v. 2.7.2026 I Nr. 198 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 7 G v. 2.7.2026 I Nr. 198
 - **Quelle:** <https://www.gesetze-im-internet.de/famgkg/> (BJNR266600008.xml)
 
 > (+++ Textnachweis ab: 1.9.2009 +++)

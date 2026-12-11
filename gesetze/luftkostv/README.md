@@ -3,10 +3,10 @@
 - **Abkürzung:** LuftKostV
 - **Ausfertigung:** 1984-02-14
 - **Fundstelle:** BGBl I 1984, 346
-- **Stand:** Zuletzt geändert durch Art. 29 V v. 11.12.2024 I Nr. 411
+- **Stand:** Zuletzt geändert durch Art. 3 G v. 3.12.2026 I Nr. 368
 - **Quelle:** <https://www.gesetze-im-internet.de/luftkostv/> (BJNR003460984.xml)
 
-> (+++ Textnachweis ab: 1.3.1984 +++)
+> (+++ Textnachweis ab: 1.3.1984 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 3.12.2026 I Nr. 368 +++)
 
 ### Eingangsformel
 
@@ -673,3 +673,7 @@ Die in diesem Gebührenverzeichnis enthaltenen Verweisungen auf JAR-Regelungen b
 | 34a. | Erfolglose Widerspruchverfahren | Für die vollständige oder teilweise Zurückweisung eines Widerspruchs wird eine Gebühr bis zur Höhe der für die angefochtene Amtshandlung festgesetzten Gebühr erhoben. Dies gilt nicht, wenn der Widerspruch nur deshalb keinen Erfolg hat, weil die Verletzung einer Verfahrens- oder Formvorschrift nach § 45 VwVfG unbeachtlich ist. War für die angefochtene Amtshandlung eine Gebühr nach diesem Verzeichnis nicht vorgesehen, war die Amtshandlung gebührenfrei oder ist der Widerspruch von einem Dritten eingelegt worden, wird eine Gebühr bis zu 2 500 EUR erhoben. Bei einem erfolglosen Widerspruch, der sich ausschließlich gegen eine Kostenentscheidung richtet, beträgt die Gebühr höchstens 1/10 der Gebühr des streitigen Betrags. Wird ein Widerspruch nach Beginn seiner sachlichen Bearbeitung jedoch vor deren Beendigung zurückgenommen, beträgt die Gebühr höchstens 3/4 der Gebühr nach den Sätzen 1 bis 3. In allen Fällen beträgt die Gebühr jedoch mindestens 40 EUR. |  |
 | 35. | (weggefallen) |  |  |
 | 36. | Bearbeitung von Anträgen auf Anerkennung alternativer Nachweisverfahren (Anhang Vc und Vd der Verordnung (EU) Nr. 1321/2014) | 100 bis 10 000 EUR |  |
+| 37. | Bearbeitung eines Antrags auf vorübergehende Ausnahme von der Betankungspflicht (Artikel 5 Absatz 3 bis 11 der Verordnung (EU) 2023/2405) | 1 250 EUR |  |
+| 38. | Prüfung und Nachverfolgung der Informationen und der Maßnahmen der Leitungsorgane der Flughäfen der Europäischen Union zur Bereitstellung von nachhaltigen Flugkraftstoffen nach Artikel 6 Absatz 2 und 3 der Verordnung (EU) 2023/2405 | 1 215 EUR |  |
+| 39. | Prüfung der nach Artikel 8 Absatz 1 und 2 der Verordnung (EU) 2023/2405 jährlich vorzulegenden Berichte der Luftfahrzeugbetreiber über die Vertankung von Flugkraftstoffen und über den Kauf nachhaltiger Flugkraftstoffe | 530 EUR |  |
+| 40. | Festsetzung der Abgabe nach § 29d Absatz 1 des Luftverkehrsgesetzes | 2 100 EUR |  |

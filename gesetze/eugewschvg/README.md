@@ -3,11 +3,10 @@
 - **Abkürzung:** EUGewSchVG
 - **Ausfertigung:** 2014-12-05
 - **Fundstelle:** BGBl I 2014, 1964
-- **Stand:** Geändert durch Art. 5 G v. 10.8.2021 I 3424
-- **Hinweis:** Änderung durch Art. 6 G v. 2.7.2026 I Nr. 198 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 6 G v. 2.7.2026 I Nr. 198
 - **Quelle:** <https://www.gesetze-im-internet.de/eugewschvg/> (BJNR196410014.xml)
 
-> (+++ Textnachweis ab: 11.1.2015 +++) (+++ Amtliche Hinweise des Normgebers auf EG-Recht: Umsetzung derEURL 99/2011 (CELEX Nr: 32011L0099) vgl. G v. 2.7.2026 I Nr. 198 +++)
+> (+++ Textnachweis ab: 11.1.2015 +++) (+++ Amtliche Hinweise des Normgebers auf EG-Recht: Umsetzung derEURL 99/2011 (CELEX Nr: 32011L0099) vgl. G v. 2.7.2026 I Nr. 198 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 2.7.2026 I Nr. 198 +++)
 
 Das G wurde als Artikel 1 des G v. 5.12.2014 I 1964 vom Bundestag beschlossen. Es ist gem. Art. 5 Abs. 1 dieses G am 11.1.2015 in Kraft getreten.
 

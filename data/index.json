@@ -3312,7 +3312,7 @@
 {
 "amtabk": "AMG",
 "ausfertigung": "1976-08-24",
-"builddate": "20261110",
+"builddate": "20261208",
 "doknr": "BJNR024480976",
 "fundstelle": "BGBl I 1976, 2445 (2448)",
 "jurabk": "AMG 1976",
@@ -7095,7 +7095,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1994-09-02",
-"builddate": "20261103",
+"builddate": "20261210",
 "doknr": "BJNR226500994",
 "fundstelle": "BGBl I 1994, 2265",
 "jurabk": "AZRG",
@@ -8177,7 +8177,7 @@
 {
 "amtabk": "BArtSchV",
 "ausfertigung": "2005-02-16",
-"builddate": "20261206",
+"builddate": "20261210",
 "doknr": "BJNR025810005",
 "fundstelle": "BGBl I 2005, 258 (896)",
 "jurabk": "BArtSchV 2005",
@@ -14409,21 +14409,17 @@
 {
 "amtabk": "37. BImSchV",
 "ausfertigung": "2024-04-17",
-"builddate": "20260608",
+"builddate": "20261208",
 "doknr": "BJNR0830A0024",
 "fundstelle": "BGBl I 2024, Nr. 131",
 "jurabk": "BImSchV 37 2024",
-"letzte_aenderung": "2025-12-22",
+"letzte_aenderung": "2026-06-01",
 "normen": 76,
 "slug": "bimschv_37_2024",
 "stand": [
 {
-"text": "Geändert durch Art. 3 G v. 22.12.2025 I Nr. 348",
+"text": "Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 2 G v. 1.6.2026 I Nr. 163 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 },
 {
 "text": "Ersetzt V 2129-8-37 v. 15.5.2017 I 1195 (BImSchV 37)",
@@ -15273,17 +15269,21 @@
 {
 "amtabk": "Biokraft-NachV",
 "ausfertigung": "2021-12-02",
-"builddate": "20260606",
+"builddate": "20261210",
 "doknr": "BJNR514300021",
 "fundstelle": "BGBl I 2021, 5126, 5143",
 "jurabk": "Biokraft-NachV 2021",
 "letzte_aenderung": "2026-06-01",
-"normen": 67,
+"normen": 73,
 "slug": "biokraft-nachv_2021",
 "stand": [
 {
 "text": "Geändert durch Art. 5 G v. 1.6.2026 I Nr. 163",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 2 V v. 8.12.2026 I Nr. 370 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
 },
 {
 "text": "Ersetzt V 754-22-4 v. 30.9.2009 I 3182 (Biokraft-NachV)",
@@ -15331,17 +15331,21 @@
 {
 "amtabk": "BioSt-NachV",
 "ausfertigung": "2021-12-02",
-"builddate": "20260506",
+"builddate": "20261210",
 "doknr": "BJNR512610021",
 "fundstelle": "BGBl I 2021, 5126",
 "jurabk": "BioSt-NachV 2021",
 "letzte_aenderung": "2022-12-13",
-"normen": 72,
+"normen": 75,
 "slug": "biost-nachv_2021",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 1 V v. 13.12.2022 I 2286",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 1 V v. 8.12.2026 I Nr. 370 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
 },
 {
 "text": "Ersetzt V 754-22-3 v. 23.7.2009 I 2174 (BioSt-NachV)",
@@ -15561,7 +15565,7 @@
 {
 "amtabk": "BKatV",
 "ausfertigung": "2013-03-14",
-"builddate": "20260825",
+"builddate": "20261209",
 "doknr": "BJNR049800013",
 "fundstelle": "BGBl I 2013, 498",
 "jurabk": "BKatV 2013",
@@ -18242,21 +18246,17 @@
 {
 "amtabk": "BNetzABGebV",
 "ausfertigung": "2021-08-19",
-"builddate": "20261028",
+"builddate": "20261208",
 "doknr": "BJNR371500021",
 "fundstelle": "BGBl I 2021, 3715",
 "jurabk": "BNetzABGebV",
-"letzte_aenderung": "2025-02-17",
+"letzte_aenderung": "2026-07-21",
 "normen": 9,
 "slug": "bnetzabgebv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 2 V v. 17.2.2025 I Nr. 42",
+"text": "Zuletzt geändert durch Art. 2 G v. 21.7.2026 I Nr. 210a",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 2 G v. 21.7.2026 I Nr. 210a textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Besondere Gebührenverordnung des Bundesministeriums für Wirtschaft und Energie für individuell zurechenbare öffentliche Leistungen der Bundesnetzagentur"
@@ -18677,17 +18677,17 @@
 {
 "amtabk": "BPolG",
 "ausfertigung": "2026-10-22",
-"builddate": "20261202",
+"builddate": "20261208",
 "doknr": "BJNR13E0B0026",
 "fundstelle": "BGBl. I 2026, Nr. 318",
 "jurabk": "BPolG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-11-30",
 "normen": 125,
 "slug": "bpolg",
 "stand": [
 {
-"text": "Änderung durch Art. 1 G v. 30.11.2026 I Nr. 364 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
+"text": "Geändert durch Art. 1 G v. 30.11.2026 I Nr. 364",
+"typ": "Stand"
 },
 {
 "text": "Ersetzt G 13-7-2 v. 19.10.1994 I 2978, 2979 (BGSG 1994)",
@@ -27984,16 +27984,16 @@
 {
 "amtabk": "ElektroGBattDGGebV",
 "ausfertigung": "2015-10-20",
-"builddate": "20260528",
+"builddate": "20261207",
 "doknr": "BJNR177600015",
 "fundstelle": "BGBl I 2015, 1776",
 "jurabk": "ElektroGGebV",
-"letzte_aenderung": "2025-09-30",
+"letzte_aenderung": "2026-12-02",
 "normen": 6,
 "slug": "elektroggebv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 9 Abs. 5 G v. 30.9.2025 I Nr. 233",
+"text": "Zuletzt geändert durch Art. 1 V v. 2.12.2026 I Nr. 366",
 "typ": "Stand"
 },
 {
@@ -29840,7 +29840,7 @@
 {
 "amtabk": "EStG",
 "ausfertigung": "1934-10-16",
-"builddate": "20261123",
+"builddate": "20261209",
 "doknr": "BJNR010050934",
 "fundstelle": "RGBl I 1934, 1005",
 "jurabk": "EStG",
@@ -30381,21 +30381,17 @@
 {
 "amtabk": "EUGewSchVG",
 "ausfertigung": "2014-12-05",
-"builddate": "20260717",
+"builddate": "20261207",
 "doknr": "BJNR196410014",
 "fundstelle": "BGBl I 2014, 1964",
 "jurabk": "EUGewSchVG",
-"letzte_aenderung": "2021-08-10",
+"letzte_aenderung": "2026-07-02",
 "normen": 34,
 "slug": "eugewschvg",
 "stand": [
 {
-"text": "Geändert durch Art. 5 G v. 10.8.2021 I 3424",
+"text": "Zuletzt geändert durch Art. 6 G v. 2.7.2026 I Nr. 198",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 6 G v. 2.7.2026 I Nr. 198 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz zum Europäischen Gewaltschutzverfahren"
@@ -31981,25 +31977,17 @@
 {
 "amtabk": "FamFG",
 "ausfertigung": "2008-12-17",
-"builddate": "20261109",
+"builddate": "20261207",
 "doknr": "BJNR258700008",
 "fundstelle": "BGBl I 2008, 2586, 2587",
 "jurabk": "FamFG",
-"letzte_aenderung": "2026-06-22",
+"letzte_aenderung": "2026-10-22",
 "normen": 598,
 "slug": "famfg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 4 G v. 22.6.2026 I Nr. 192",
+"text": "Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 4 G v. 2.7.2026 I Nr. 198 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
-},
-{
-"text": "Änderung durch Art. 10 G v. 22.10.2026 I Nr. 321 ist berücksichtigt",
-"typ": "Hinweis"
 },
 {
 "text": "Mittelbare Änderung durch Art. 15 Nr. 7 G v. 22.10.2026 I Nr. 321 ist berücksichtigt",
@@ -32015,21 +32003,17 @@
 {
 "amtabk": "FamGKG",
 "ausfertigung": "2008-12-17",
-"builddate": "20260709",
+"builddate": "20261207",
 "doknr": "BJNR266600008",
 "fundstelle": "BGBl I 2008, 2586, 2666",
 "jurabk": "FamGKG",
-"letzte_aenderung": "2025-12-08",
+"letzte_aenderung": "2026-07-02",
 "normen": 83,
 "slug": "famgkg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 12 G v. 8.12.2025 I Nr. 318",
+"text": "Zuletzt geändert durch Art. 7 G v. 2.7.2026 I Nr. 198",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 7 G v. 2.7.2026 I Nr. 198 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz über Gerichtskosten in Familiensachen"
@@ -36515,14 +36499,18 @@
 {
 "amtabk": "GAPInVeKoSG",
 "ausfertigung": "2021-08-10",
-"builddate": "20260506",
+"builddate": "20261209",
 "doknr": "BJNR352300021",
 "fundstelle": "BGBl I 2021, 3523; 2022, 2262",
 "jurabk": "GAPInVeKoSG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-12-03",
 "normen": 27,
 "slug": "gapinvekosg",
 "stand": [
+{
+"text": "Geändert durch Art. 1 G v. 3.12.2026 I Nr. 369",
+"typ": "Stand"
+},
 {
 "text": "Gem. § 18 Abs. 2 iVm Nr. 3 Bek. v. 5.12.2022 I 2262 ist dieses G mit Ausnahme der §§ 1 u. 17 am 22.11.2022 in Kraft getreten",
 "typ": "Sonst"
@@ -36551,16 +36539,16 @@
 {
 "amtabk": "GAPKondG",
 "ausfertigung": "2021-07-16",
-"builddate": "20260506",
+"builddate": "20261209",
 "doknr": "BJNR299600021",
 "fundstelle": "BGBl I 2021, 2996; 2022, 2262",
 "jurabk": "GAPKondG",
-"letzte_aenderung": "2024-11-18",
-"normen": 37,
+"letzte_aenderung": "2026-12-03",
+"normen": 38,
 "slug": "gapkondg",
 "stand": [
 {
-"text": "Geändert durch Art. 1 G v. 18.11.2024 I Nr. 356",
+"text": "Zuletzt geändert durch Art. 2 G v. 3.12.2026 I Nr. 369",
 "typ": "Stand"
 },
 {
@@ -37889,7 +37877,7 @@
 {
 "amtabk": "GenTG",
 "ausfertigung": "1990-06-20",
-"builddate": "20261110",
+"builddate": "20261208",
 "doknr": "BJNR110800990",
 "fundstelle": "BGBl I 1990, 1080",
 "jurabk": "GenTG",
@@ -42650,16 +42638,16 @@
 {
 "amtabk": "",
 "ausfertigung": "1897-05-10",
-"builddate": "20261204",
+"builddate": "20261209",
 "doknr": "BJNR002190897",
 "fundstelle": "RGBl 1897, 219",
 "jurabk": "HGB",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-11-30",
 "normen": 813,
 "slug": "hgb",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 3011.2026 I Nr. 361",
+"text": "Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 361",
 "typ": "Stand"
 },
 {
@@ -48555,7 +48543,7 @@
 {
 "amtabk": "KHEntgG",
 "ausfertigung": "2002-04-23",
-"builddate": "20260928",
+"builddate": "20261210",
 "doknr": "BJNR142200002",
 "fundstelle": "BGBl I 2002, 1412, 1422",
 "jurabk": "KHEntgG",
@@ -48948,7 +48936,7 @@
 {
 "amtabk": "KK-AltRückV",
 "ausfertigung": "2011-07-18",
-"builddate": "20260506",
+"builddate": "20261210",
 "doknr": "BJNR139600011",
 "fundstelle": "BGBl I 2011, 1396",
 "jurabk": "KK-AltRückV",
@@ -50369,7 +50357,7 @@
 {
 "amtabk": "KWG",
 "ausfertigung": "1961-07-10",
-"builddate": "20261204",
+"builddate": "20261208",
 "doknr": "BJNR008810961",
 "fundstelle": "BGBl I 1961, 881",
 "jurabk": "KredWG",
@@ -52261,16 +52249,16 @@
 {
 "amtabk": "",
 "ausfertigung": "1954-11-30",
-"builddate": "20230426",
+"builddate": "20261208",
 "doknr": "BJNR003540954",
 "fundstelle": "BGBl I 1954, 354",
 "jurabk": "LFBAG",
-"letzte_aenderung": "2021-06-14",
+"letzte_aenderung": "2026-12-03",
 "normen": 5,
 "slug": "lfbag",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 5 G v. 14.6.2021 I 1766",
+"text": "Zuletzt geändert durch Art. 2 G v. 3.12.2026 I Nr. 368",
 "typ": "Stand"
 }
 ],
@@ -52279,7 +52267,7 @@
 {
 "amtabk": "LFGB",
 "ausfertigung": "2005-09-01",
-"builddate": "20260528",
+"builddate": "20261207",
 "doknr": "BJNR261810005",
 "fundstelle": "BGBl I 2005, 2618 (3007)",
 "jurabk": "LFGB",
@@ -53202,16 +53190,16 @@
 {
 "amtabk": "LuftKostV",
 "ausfertigung": "1984-02-14",
-"builddate": "20260506",
+"builddate": "20261208",
 "doknr": "BJNR003460984",
 "fundstelle": "BGBl I 1984, 346",
 "jurabk": "LuftKostV",
-"letzte_aenderung": "2024-12-11",
+"letzte_aenderung": "2026-12-03",
 "normen": 13,
 "slug": "luftkostv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 29 V v. 11.12.2024 I Nr. 411",
+"text": "Zuletzt geändert durch Art. 3 G v. 3.12.2026 I Nr. 368",
 "typ": "Stand"
 }
 ],
@@ -53491,12 +53479,12 @@
 {
 "amtabk": "LuftVG",
 "ausfertigung": "1922-08-01",
-"builddate": "20261030",
+"builddate": "20261208",
 "doknr": "BJNR006810922",
 "fundstelle": "RGBl I 1922, 681",
 "jurabk": "LuftVG",
-"letzte_aenderung": "2026-10-06",
-"normen": 155,
+"letzte_aenderung": "2026-12-03",
+"normen": 156,
 "slug": "luftvg",
 "stand": [
 {
@@ -53504,7 +53492,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 7 G v. 6.10.2026 I Nr. 289",
+"text": "zuletzt geändert durch Art. 1 G v. 3.12.2026 I Nr. 368",
 "typ": "Stand"
 }
 ],
@@ -55247,7 +55235,7 @@
 {
 "amtabk": "LuftVZO",
 "ausfertigung": "1964-06-19",
-"builddate": "20261206",
+"builddate": "20261210",
 "doknr": "BJNR003700964",
 "fundstelle": "BGBl I 1964, 370",
 "jurabk": "LuftVZO",
@@ -58975,6 +58963,19 @@
 "slug": "m_nz2pfbek_1968",
 "stand": [],
 "titel": "Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Pfennig"
+},
+{
+"amtabk": "",
+"ausfertigung": "2026-11-26",
+"builddate": "20261207",
+"doknr": "BJNR16F0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 367",
+"jurabk": "Münz35EuroBek 2026-11-26",
+"letzte_aenderung": null,
+"normen": 3,
+"slug": "m_nz35eurobek_2026-11-26",
+"stand": [],
+"titel": "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 35 Euro (Gedenkmünze „150 Jahre Richard-Wagner-Festspiele Bayreuth“)"
 },
 {
 "amtabk": "",
@@ -66321,25 +66322,17 @@
 {
 "amtabk": "OZG",
 "ausfertigung": "2017-08-14",
-"builddate": "20261009",
+"builddate": "20261209",
 "doknr": "BJNR313800017",
 "fundstelle": "BGBl I 2017, 3122, 3138",
 "jurabk": "OZG",
-"letzte_aenderung": "2024-07-19",
+"letzte_aenderung": "2026-10-06",
 "normen": 17,
 "slug": "ozg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 245",
+"text": "Zuletzt geändert durch Art. 3 G v. 6.10.2026 I Nr. 289",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 21 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
-},
-{
-"text": "Änderung durch Art. 3 G v. 6.10.2026 I Nr. 289 ist berücksichtigt",
-"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz zur Verbesserung des Onlinezugangs zu Verwaltungsleistungen"
@@ -70187,22 +70180,18 @@
 },
 {
 "amtabk": "ProdHaftG",
-"ausfertigung": "1989-12-15",
-"builddate": "20261027",
-"doknr": "BJNR021980989",
-"fundstelle": "BGBl I 1989, 2198",
-"jurabk": "ProdHaftG",
-"letzte_aenderung": "2026-10-22",
-"normen": 19,
-"slug": "prodhaftg",
+"ausfertigung": "2026-10-22",
+"builddate": "20261208",
+"doknr": "BJNR1410B0026",
+"fundstelle": "BGBl. I 2026, Nr. 321",
+"jurabk": "ProdHaftG 2026",
+"letzte_aenderung": null,
+"normen": 29,
+"slug": "prodhaftg_2026",
 "stand": [
 {
-"text": "G aufgeh. durch § 19 dieses G idF d. Art. 2 G v. 22.10.2026 I Nr. 321 mWv 9.12.2026",
-"typ": "Aufh"
-},
-{
-"text": "Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 321",
-"typ": "Stand"
+"text": "Ersetzt G 400-8 v. 15.12.1989 I 2198 (ProdHaftG)",
+"typ": "Sonst"
 }
 ],
 "titel": "Gesetz über die Haftung für fehlerhafte Produkte"
@@ -76332,7 +76321,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1994-09-29",
-"builddate": "20260506",
+"builddate": "20261210",
 "doknr": "BJNR278400994",
 "fundstelle": "BGBl I 1994, 2784",
 "jurabk": "SchStV",
@@ -84196,7 +84185,7 @@
 {
 "amtabk": "SVLFG-AltRückV",
 "ausfertigung": "2017-11-06",
-"builddate": "20261201",
+"builddate": "20261210",
 "doknr": "BJNR376500017",
 "fundstelle": "BGBl I 2017, 3765",
 "jurabk": "SVLFG-AltRückV",
@@ -85716,7 +85705,7 @@
 {
 "amtabk": "TierGesG",
 "ausfertigung": "2013-05-22",
-"builddate": "20261204",
+"builddate": "20261208",
 "doknr": "BJNR132400013",
 "fundstelle": "BGBl I 2013, 1324",
 "jurabk": "TierGesG",
@@ -85752,7 +85741,7 @@
 {
 "amtabk": "TierGesIVDV",
 "ausfertigung": "2006-10-24",
-"builddate": "20261204",
+"builddate": "20261208",
 "doknr": "BJNR235500006",
 "fundstelle": "BGBl I 2006, 2355",
 "jurabk": "TierImpfStV 2006",
@@ -95254,7 +95243,7 @@
 {
 "amtabk": "WpI-AnzV",
 "ausfertigung": "2023-12-07",
-"builddate": "20260702",
+"builddate": "20261208",
 "doknr": "BJNR15D0A0023",
 "fundstelle": "BGBl I 2023, Nr. 349",
 "jurabk": "WpI-AnzV",

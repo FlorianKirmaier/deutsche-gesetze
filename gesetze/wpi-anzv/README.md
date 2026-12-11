@@ -8,6 +8,8 @@
 
 > (+++ Textnachweis ab: 12.12.2023 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2019/2034 (CELEX Nr: 32019L2034) +++)
 
+(+++ Zur Anwendung vgl. § 24 Abs. 1a Nr. 7 KredWG +++)
+
 ### Eingangsformel
 
 Auf Grund des § 14 Absatz 2 und 3 Satz 1, 3 und 4 in Verbindung mit § 40 Absatz 4, § 66 Absatz 1 Satz 3 und § 68 Absatz 2 des Wertpapierinstitutsgesetzes vom 12. Mai 2021 (BGBl. I S. 990) in Verbindung mit § 1d Nummer 2 und 3 der Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht vom 13. Dezember 2002 (BGBl. 2003 I S. 3), der durch Artikel 1 der Verordnung vom 26. Juni 2021 (BGBl. I S. 2027) eingefügt worden ist, verordnet die Bundesanstalt für Finanzdienstleistungsaufsicht für den Fall des § 14 Absatz 2 Satz 1 und 2 des Wertpapierinstitutsgesetzes im Benehmen, im Übrigen im Einvernehmen mit der Deutschen Bundesbank und nach Anhörung der Spitzenverbände der Wertpapierinstitute:

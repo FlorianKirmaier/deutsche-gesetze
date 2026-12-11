@@ -3,9 +3,7 @@
 - **Abkürzung:** FamFG
 - **Ausfertigung:** 2008-12-17
 - **Fundstelle:** BGBl I 2008, 2586, 2587
-- **Stand:** Zuletzt geändert durch Art. 4 G v. 22.6.2026 I Nr. 192
-- **Hinweis:** Änderung durch Art. 4 G v. 2.7.2026 I Nr. 198 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- **Hinweis:** Änderung durch Art. 10 G v. 22.10.2026 I Nr. 321 ist berücksichtigt
+- **Stand:** Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321
 - **Hinweis:** Mittelbare Änderung durch Art. 15 Nr. 7 G v. 22.10.2026 I Nr. 321 ist berücksichtigt
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/famfg/> (BJNR258700008.xml)

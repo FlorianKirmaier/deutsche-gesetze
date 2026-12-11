@@ -3,11 +3,11 @@
 - **Abkürzung:** GAPKondG
 - **Ausfertigung:** 2021-07-16
 - **Fundstelle:** BGBl I 2021, 2996; 2022, 2262
-- **Stand:** Geändert durch Art. 1 G v. 18.11.2024 I Nr. 356
+- **Stand:** Zuletzt geändert durch Art. 2 G v. 3.12.2026 I Nr. 369
 - **Sonst:** Gem. § 24 Abs. 2 dieses G iVm Nr. 1 Bek. v. 5.12.2022 I 2262 ist dieses G im Übrigen am 22.11.2022 in Kraft getreten
 - **Quelle:** <https://www.gesetze-im-internet.de/gapkondg/> (BJNR299600021.xml)
 
-> (+++ Textnachweis ab: 23.7.2021 +++) (+++ Zur Anwendung vgl. § 27 +++)
+> (+++ Textnachweis ab: 23.7.2021 +++) (+++ Zur Anwendung vgl. § 27 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 3.12.2026 I Nr. 369 +++)
 
 Gem. § 24 Abs. 1 treten die §§ 1, 9, 12 Absatz 5, 7 und 8 sowie § 23 am 23.7.2021 in Kraft. Gem. § 24 Abs. 2 tritt dieses G im Übrigen an dem Tag in Kraft, der auf den Tag folgt, an dem die Europäische Kommission den Durchführungsbeschluss mit der Genehmigung des durch den Europäischen Garantiefonds für die Landwirtschaft und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums zu finanzierenden Strategieplanes für Deutschland gefasst hat.
 
@@ -51,6 +51,8 @@ Dieses Gesetz ist ein Gesetz im Sinne des § 1 Absatz 2 Nummer 4 des Marktorgani
 
 - 3. ihren Betrieb nach den zur Umsetzung der in der Unionsregelung bezeichneten Anforderungen bezüglich geltender Arbeits- und Beschäftigungsbedingungen oder Arbeitgeberverpflichtungen erlassenen Regelungen (Vorschriften der sozialen Konditionalität), die in einer nach § 26 Absatz 6 Nummer 1 zu erlassenden Rechtsverordnung zu benennen sind, zu führen.
 
+(1a) Ist der Betrieb eines Begünstigten insgesamt gemäß der Verordnung (EU) 2018/848 zertifiziert, so wird davon ausgegangen, dass der Begünstigte die Verpflichtung zur Einhaltung der in der Unionsregelung bezeichneten GLÖZ-Standards Nummer 1 sowie 3 bis 7 erfüllt. Dasselbe gilt für den Betrieb eines Begünstigten, der sich nach der Verordnung (EU) 2018/848 insgesamt in der Umstellung auf die ökologische/biologische Produktionsweise befindet. In beiden Fällen muss die Zertifizierung des Betriebes während des gesamten Antragsjahres bestehen.
+
 (2) Die zuständige Behörde übermittelt dem Begünstigten die nach der Unionsregelung notwendigen Informationen zu den ihn betreffenden Verpflichtungen.
 
 (3) Die für die Überwachung der Einhaltung der in Absatz 1 Nummer 1 und 2 bezeichneten Verpflichtungen zuständigen Behörden (Fachüberwachungsbehörden) können Ausnahmen von den Verpflichtungen nach Absatz 1 Nummer 1 und 2 genehmigen:
@@ -73,7 +75,7 @@ Ausnahmen im Sinne des Satzes 1 Nummer 3 bis 7 dürfen nicht gewährt werden, so
 
 (4) Ein Begünstigter ist von der Einhaltung der Verpflichtungen nach Absatz 1 Nummer 1 und 2 insoweit hinsichtlich einzelner landwirtschaftlicher Flächen befreit, als ihm das Einhalten der Verpflichtungen auf Grund einer behördlichen Anordnung im Rahmen eines Verwaltungsverfahrens oder eines behördlichen Planungsverfahrens nicht möglich ist.
 
-(5) Sofern Begünstigte aufgrund von Witterungsbedingungen Verpflichtungen nach § 3 Absatz 1 Nummer 2 im Antragsjahr nicht erfüllen können, können die zuständigen Behörden Ausnahmen zulassen. Die Ausnahmen sind auf Begünstigte oder Gebiete zu beschränken, die von den Witterungsbedingungen betroffen sind, und nicht länger zuzulassen als unbedingt erforderlich. Durch eine Rechtsverordnung nach § 26 Absatz 1 Nummer 2 können Vorschriften über das zugehörige Verfahren erlassen werden.
+(5) Sofern Begünstigte aufgrund von Witterungsbedingungen, Pflanzenkrankheiten oder Schädlingsbefall Verpflichtungen nach § 3 Absatz 1 Nummer 2 im Antragsjahr nicht erfüllen können, können die zuständigen Behörden Ausnahmen zulassen. Die Ausnahmen sind auf Begünstigte oder Gebiete zu beschränken, die von den Witterungsbedingungen, Pflanzenkrankheiten oder Schädlingsbefall betroffen sind, und nicht länger zuzulassen als unbedingt erforderlich. Durch eine Rechtsverordnung nach § 26 Absatz 1 Nummer 2 können Vorschriften über das zugehörige Verfahren erlassen werden.
 
 (+++ § 3: Zur Anwendung vgl. § 27 +++)
 
@@ -95,7 +97,7 @@ Ausnahmen im Sinne des Satzes 1 Nummer 3 bis 7 dürfen nicht gewährt werden, so
 
 - 2. im Fall von anderem Dauergrünland als dem in Nummer 1 genannten, das ab dem 1. Januar 2015 neu entstanden ist,
 
-- 3. im Fall von anderem Dauergrünland als dem in den Nummern 1 und 2 genannten, wenn in derselben Region nach § 4 Absatz 2 eine Fläche mit der entsprechenden Hektarzahl als Dauergrünland neu angelegt wird.
+- 3. im Fall von anderem Dauergrünland als dem in den Nummern 1 und 2 genannten, wenn in derselben Region nach § 4 Absatz 2 eine Fläche mit der entsprechenden Hektarzahl als Dauergrünland neu angelegt wird (Dauergrünlandersatzfläche). Das Anlegen einer Dauergrünlandersatzfläche ist entbehrlich, sofern das Umwandeln dem Etablieren einer standortangepassten nassen Nutzung im Sinne einer Paludikultur dient.
 
 Das Überführen in eine nichtlandwirtschaftliche Fläche ist genehmigungsfrei.
 
@@ -319,7 +321,11 @@ Das Integrierte Verwaltungs- und Kontrollsystem nach der Unionsregelung wird zum
 
 (2) Verwaltungskontrollen sind in der Regel nicht durchzuführen. Abweichend hiervon können für einzelne GLÖZ-Standards Verwaltungskontrollen in der nach § 26 Absatz 1 Nummer 3 zu erlassenden Rechtsverordnung festgelegt werden.
 
-(3) Die Absätze 1 und 2 gelten nicht für Begünstigte mit einer Betriebsgröße von bis zu 10 Hektar landwirtschaftlicher Fläche.
+(3) Die Absätze 1 und 2 gelten nicht
+
+- 1. für Begünstigte mit einer Betriebsgröße von bis zu 10 Hektar landwirtschaftlicher Fläche und
+
+- 2. für Begünstigte mit einer Betriebsgröße von bis zu 30 Hektar landwirtschaftlicher Fläche hinsichtlich der Einhaltung des in der Unionsregelung bezeichneten GLÖZ-Standards Nummer 7.
 
 ### § 17 Antragsablehnung bei einer Verhinderung von Kontrollen
 
@@ -343,11 +349,19 @@ Die Kontrollen im Sinne des § 16 werden in dem Kalenderjahr durchgeführt, in d
 
 (2) Der Begünstigte wird nach Abschluss der Kontrolle, spätestens innerhalb von drei Monaten, über jeden festgestellten Verstoß informiert.
 
+### § 20a Übermittlung von Informationen
+
+Sofern der zuständigen Behörde im Rahmen ihrer Tätigkeit Tatsachen bekannt werden, die geeignet sind, den Verdacht zu begründen, dass ein Begünstigter gegen Vorschriften des Fachrechtes in den Bereichen Landwirtschaft oder Umweltschutz, insbesondere in den Bereichen Lebens- und Futtermittel, Tierschutz, Tierwohl, Naturschutz oder Klimaschutz, verstoßen hat, kann sie diese Tatsachen den für den Vollzug der betreffenden Vorschriften des Fachrechtes zuständigen Behörden übermitteln, soweit dies für die Erfüllung der Aufgaben dieser Behörden erforderlich ist.
+
 ## Abschnitt 2 – Verwaltungssanktionen
 
 ### § 21 Zurechnung von Verstößen
 
-(1) Verstöße gegen die Verpflichtungen nach § 3 Absatz 1 werden sanktioniert. Satz 1 gilt nicht für Begünstigte mit einer Betriebsgröße von bis zu 10 Hektar landwirtschaftlicher Betriebsfläche, sofern es sich nicht um Verstöße gegen die in § 3 Absatz 1 Nummer 3 bezeichneten Verpflichtungen handelt.
+(1) Verstöße gegen die Verpflichtungen nach § 3 Absatz 1 werden sanktioniert. Satz 1 gilt nicht
+
+- 1. für Begünstigte mit einer Betriebsgröße von bis zu 10 Hektar landwirtschaftlicher Betriebsfläche, sofern es sich nicht um Verstöße gegen die in § 3 Absatz 1 Nummer 3 bezeichneten Verpflichtungen handelt, und
+
+- 2. für Begünstigte mit einer Betriebsgröße von bis zu 30 Hektar landwirtschaftlicher Fläche in Bezug auf Verstöße gegen die Verpflichtung zur Einhaltung des in der Unionsregelung bezeichneten GLÖZ-Standards Nummer 7.
 
 (2) Der Begünstigte hat einen Verstoß gegen die Verpflichtungen nach § 3 Absatz 1 Nummer 1 und 2 durch seine Arbeitnehmer im Betrieb und der Personen, derer er sich zur Erfüllung dieser Verpflichtungen bedient, in gleichem Umfang zu vertreten wie einen eigenen Verstoß.
 

@@ -2,6 +2,52 @@
 
 Was sich wann im Spiegel geändert hat. Automatisch erzeugt.
 
+## 2026-12-11
+
+### Neu (2)
+
+- [Münz35EuroBek 2026-11-26](gesetze/m_nz35eurobek_2026-11-26/) – Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 35 Euro (Gedenkmünze „150 Jahre Richard-Wagner-Festspiele Bayreuth“)
+- [ProdHaftG 2026](gesetze/prodhaftg_2026/) – Gesetz über die Haftung für fehlerhafte Produkte
+
+### Geändert (32)
+
+- [AMG 1976](gesetze/amg_1976/) – Gesetz über den Verkehr mit Arzneimitteln — zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 321
+- [AZRG](gesetze/azrg/) – Gesetz über das Ausländerzentralregister — Zuletzt geändert durch Art. 12 Abs. 7 G v. 22.10.2026 I Nr. 318
+- [BArtSchV 2005](gesetze/bartschv_2005/) – Verordnung zum Schutz wild lebender Tier- und Pflanzenarten — Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- [BImSchV 37 2024](gesetze/bimschv_37_2024/) – Siebenunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Rohstoffen auf die Treibhausgasquote und zur Anrechnung auf die Verpflichtung nach Artikel 4 in Verbindung mit Anhang I der Verordnung (EU) 2023/2405) — Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163
+- [Biokraft-NachV 2021](gesetze/biokraft-nachv_2021/) – Verordnung über Anforderungen an eine nachhaltige Herstellung von Biokraftstoffen — Geändert durch Art. 5 G v. 1.6.2026 I Nr. 163
+- [BioSt-NachV 2021](gesetze/biost-nachv_2021/) – Verordnung über Anforderungen an eine nachhaltige Herstellung von Biomasse zur Stromerzeugung — Zuletzt geändert durch Art. 1 V v. 13.12.2022 I 2286
+- [BKatV 2013](gesetze/bkatv_2013/) – Verordnung über die Erteilung einer Verwarnung, Regelsätze für Geldbußen und die Anordnung eines Fahrverbotes wegen Ordnungswidrigkeiten im Straßenverkehr — Zuletzt geändert durch Art. 4 V v. 12.8.2026 I Nr. 236
+- [BNetzABGebV](gesetze/bnetzabgebv/) – Besondere Gebührenverordnung des Bundesministeriums für Wirtschaft und Energie für individuell zurechenbare öffentliche Leistungen der Bundesnetzagentur — Zuletzt geändert durch Art. 2 G v. 21.7.2026 I Nr. 210a
+- [BPolG](gesetze/bpolg/) – Gesetz über die Bundespolizei — Geändert durch Art. 1 G v. 30.11.2026 I Nr. 364
+- [ElektroGGebV](gesetze/elektroggebv/) – Gebührenverordnung zum Elektro- und Elektronikgerätegesetz und zum Batterierecht-Durchführungsgesetz — Zuletzt geändert durch Art. 1 V v. 2.12.2026 I Nr. 366
+- [EStG](gesetze/estg/) – Einkommensteuergesetz — zuletzt geändert durch Art. 1 G v. 15.10.2026 I Nr. 307
+- [EUGewSchVG](gesetze/eugewschvg/) – Gesetz zum Europäischen Gewaltschutzverfahren — Zuletzt geändert durch Art. 6 G v. 2.7.2026 I Nr. 198
+- [FamFG](gesetze/famfg/) – Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit — Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321
+- [FamGKG](gesetze/famgkg/) – Gesetz über Gerichtskosten in Familiensachen — Zuletzt geändert durch Art. 7 G v. 2.7.2026 I Nr. 198
+- [GAPInVeKoSG](gesetze/gapinvekosg/) – Gesetz zur Durchführung des im Rahmen der Gemeinsamen Agrarpolitik einzuführenden Integrierten Verwaltungs- und Kontrollsystems — Geändert durch Art. 1 G v. 3.12.2026 I Nr. 369
+- [GAPKondG](gesetze/gapkondg/) – Gesetz zur Durchführung der im Rahmen der Gemeinsamen Agrarpolitik geltenden Konditionalität — Zuletzt geändert durch Art. 2 G v. 3.12.2026 I Nr. 369
+- [GenTG](gesetze/gentg/) – Gesetz zur Regelung der Gentechnik — zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 321
+- [HGB](gesetze/hgb/) – Handelsgesetzbuch — Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 361
+- [KHEntgG](gesetze/khentgg/) – Gesetz über die Entgelte für voll- und teilstationäre Krankenhausleistungen — Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228
+- [KK-AltRückV](gesetze/kk-altr_ckv/) – Verordnung zur Bildung von Altersrückstellungen durch die gesetzlichen Krankenkassen und ihre Verbände — Zuletzt geändert durch Art. 8a G v. 22.3.2020 I 604
+- [KredWG](gesetze/kredwg/) – Gesetz über das Kreditwesen — Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
+- [LFBAG](gesetze/lfbag/) – Gesetz über das Luftfahrt-Bundesamt — Zuletzt geändert durch Art. 2 G v. 3.12.2026 I Nr. 368
+- [LFGB](gesetze/lfgb/) – Lebensmittel-, Bedarfsgegenstände- und Futtermittelgesetzbuch — zuletzt geändert durch Art. 3 G v. 3.2.2026 I Nr. 29
+- [LuftKostV](gesetze/luftkostv/) – Kostenverordnung der Luftfahrtverwaltung — Zuletzt geändert durch Art. 3 G v. 3.12.2026 I Nr. 368
+- [LuftVG](gesetze/luftvg/) – Luftverkehrsgesetz — zuletzt geändert durch Art. 1 G v. 3.12.2026 I Nr. 368
+- [LuftVZO](gesetze/luftvzo/) – Luftverkehrs-Zulassungs-Ordnung — Neufassung durch Bek. v. 10.7.2008 I 1229;
+- [OZG](gesetze/ozg/) – Gesetz zur Verbesserung des Onlinezugangs zu Verwaltungsleistungen — Zuletzt geändert durch Art. 3 G v. 6.10.2026 I Nr. 289
+- [SchStV](gesetze/schstv/) – Verordnung über die Schiedsstelle für Arzneimittelversorgung und die Arzneimittelabrechnung — Zuletzt geändert durch Art. 15c G v. 11.7.2021 I 2754
+- [SVLFG-AltRückV](gesetze/svlfg-altr_ckv/) – Verordnung zur Bildung von Altersrückstellungen durch die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau — Geändert durch Art. 57 Abs. 35 G v. 12.12.2019 I 2652
+- [TierGesG](gesetze/tiergesg/) – Gesetz zur Vorbeugung vor und Bekämpfung von Tierseuchen
+- [TierImpfStV 2006](gesetze/tierimpfstv_2006/) – Verordnung über In-vitro-Diagnostika nach dem Tiergesundheitsgesetz
+- [WpI-AnzV](gesetze/wpi-anzv/) – Verordnung über die Anzeigen und die Vorlage von Unterlagen nach dem Wertpapierinstitutsgesetz — Zuletzt geändert durch Art. 19 G v. 25.3.2026 I Nr. 81
+
+### Entfernt (1)
+
+- `prodhaftg` – Gesetz über die Haftung für fehlerhafte Produkte
+
 ## 2026-12-07
 
 ### Geändert (15)

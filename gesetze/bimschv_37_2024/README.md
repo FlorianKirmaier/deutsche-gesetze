@@ -3,12 +3,11 @@
 - **Abkürzung:** BImSchV 37 2024
 - **Ausfertigung:** 2024-04-17
 - **Fundstelle:** BGBl I 2024, Nr. 131
-- **Stand:** Geändert durch Art. 3 G v. 22.12.2025 I Nr. 348
-- **Hinweis:** Änderung durch Art. 2 G v. 1.6.2026 I Nr. 163 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163
 - **Sonst:** Ersetzt V 2129-8-37 v. 15.5.2017 I 1195 (BImSchV 37)
 - **Quelle:** <https://www.gesetze-im-internet.de/bimschv_37_2024/> (BJNR0830A0024.xml)
 
-> (+++ Textnachweis ab: 20.4.2024 +++) (+++ zur Anwendung vgl. §§ 19, 20, 23, 31, 38 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EUV 2023/1184 (CELEX Nr: 32023R1184) +++) EUV 2023/1185 (CELEX Nr: 32023R1185) +++) Notifizierung gem. der EURL 2015/1535 (CELEX Nr: 32015L1535) +++)
+> (+++ Textnachweis ab: 20.4.2024 +++) (+++ zur Anwendung vgl. §§ 19, 20, 23, 31, 38, 53 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EUV 2023/1184 (CELEX Nr: 32023R1184) +++) EUV 2023/1185 (CELEX Nr: 32023R1185) +++) Notifizierung gem. der EURL 2015/1535 (CELEX Nr: 32015L1535) +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 1.6.2026 I Nr. 163 +++)
 
 Überschrift: IdF d. Art. 2 Nr. 1 G v. 1.6.2026 I Nr. 163 mWv 7.6.2026
 
@@ -686,7 +685,7 @@ Bei der Dokumentation nach Satz 1 Nummer 2 sind die berechtigten Interessen der 
 
 ### § 19 Anforderungen an Massenbilanzsysteme und Dokumentationspflicht
 
-(1) Um die Herkunft erneuerbarer Kraftstoffe nicht biogenen Ursprungs und anderen Kraft- und Brennstoffen lückenlos über die gesamte Herstellungs- und Lieferkette nachzuweisen, sind Schnittstellen und Lieferanten verpflichtet, die zum Nachweis der Einhaltung der Mindestanforderungen an die Treibhausgaseinsparungen nach § 10 Absatz 1 erforderlichen Angaben in Massenbilanzsystemen wahrheitsgemäß zu machen. Die Angaben müssen sich auf die gesamte Herstellungs- und Lieferkette beziehen. Die Massenbilanzsysteme müssen die Anforderungen nach Absatz 2 erfüllen.
+(1) Um die Herkunft erneuerbarer Kraftstoffe nicht biogenen Ursprungs lückenlos über die gesamte Herstellungs- und Lieferkette nachzuweisen, sind Schnittstellen und Lieferanten verpflichtet, die zum Nachweis der Einhaltung der Mindestanforderungen an die Treibhausgaseinsparungen nach § 10 Absatz 1 erforderlichen Angaben in Massenbilanzsystemen wahrheitsgemäß zu machen. Die Angaben müssen sich auf die gesamte Herstellungs- und Lieferkette beziehen. Die Massenbilanzsysteme müssen die Anforderungen nach Absatz 2 erfüllen.
 
 (2) Schnittstellen und Lieferanten sind verpflichtet, ein Massenbilanzsystem zu verwenden, das
 
@@ -1024,6 +1023,8 @@ Die Anerkennung kann auch widerrufen werden, wenn die Zertifizierungsstelle ihre
 
 (8) Die Registrierung einer Zertifizierungsstelle kann von der zuständigen Behörde widerrufen werden, wenn die Gewähr für eine ordnungsgemäße Durchführung der Aufgaben nach dieser Verordnung nicht mehr gegeben ist. Die Vorschriften des Verwaltungsverfahrensgesetzes über die Rücknahme und den Widerruf von Verwaltungsakten bleiben im Übrigen unberührt.
 
+(+++ § 35a: Zur Anwendung vgl. § 53 Abs. 6 +++)
+
 ### § 36 (weggefallen)
 
 ## Unterabschnitt 2 – Aufgaben von Zertifizierungsstellen
@@ -1110,7 +1111,9 @@ Satz 2 gilt auch in den Fällen des § 25 Absatz 3 Satz 2.
 
 - 1. den Namen, die Rechtsform, die URL, eine allgemeine Telefonnummer und Funktionsmailadresse, die zustellfähige Anschrift und, soweit vorhanden, die Handelsregisternummer und die eindeutige Identifikationsnummer in der Unionsdatenbank (UID) der Anbieter der nach dieser Verordnung anerkannten Zertifizierungssysteme sowie die Namen, Mailadressen und Telefonnummern der verantwortlichen Personen dieser Anbieter,
 
-- 2. den Namen, die Rechtsform, die URL, eine allgemeine Telefonnummer und Funktionsmailadresse, die zustellfähige Anschrift und, soweit vorhanden, die Handelsregisternummer und die eindeutige Identifikationsnummer in der Unionsdatenbank (UID) der Zertifizierungsstellen, die einen Antrag auf Anerkennung nach § 31 Absatz 1 oder einen Antrag auf Registrierung nach § 35a Absatz 2 gestellt haben, das Datum der Anerkennung oder Registrierung sowie die Namen, Mailadressen und Telefonnummern der verantwortlichen Personen dieser Zertifizierungsstellen,
+- 2. den Namen, die Rechtsform, die URL, eine allgemeine Telefonnummer und Funktionsmailadresse, die zustellfähige Anschrift und, soweit vorhanden, die Handelsregisternummer und die eindeutige Identifikationsnummer in der Unionsdatenbank (UID) der Zertifizierungsstellen, die einen Antrag auf Anerkennung nach § 31 Absatz 1 oder einen Antrag auf Registrierung nach § 35a Absatz 2 gestellt haben, das Datum der Anerkennung oder Registrierung sowie die Namen, Mailadressen und Telefonnummern der verantwortlichen Personen dieser Zertifizierungsstellen
+
+  ,
 
 - 3. Daten nach § 26 zu den Zertifikaten der Schnittstellen,
 
@@ -1141,6 +1144,8 @@ Die zuständige Behörde löscht die zur Führung des Registers für erneuerbare
 (3) Die zuständige Behörde kann das zentrale Register nach Absatz 1 zusammen mit dem Herkunftsnachweisregister gemäß § 3 Absatz 1 Nummer 3 des Herkunftsnachweisregistergesetzes im Einvernehmen mit der nach § 4 Absatz 1 Nummer 6 des Herkunftsnachweisregistergesetzes benannten zuständigen Stelle als ein Register aufbauen und führen, wenn dabei gewährleistet werden kann, dass die Herkunftsnachweise sowie die anerkannten Nachweise nach § 14 als eigenständige Nachweisinstrumente zu erkennen sind.
 
 (4) Die zuständige Behörde hat der Biokraftstoffquotenstelle auf Verlangen die Auskünfte zu erteilen, die zur Überwachung der Verpflichtungen der Nachweispflichtigen nach § 37a Absatz 1 Satz 1 und 2 in Verbindung mit Absatz 4 des Bundes-Immissionsschutzgesetzes erforderlich sind.
+
+§ 44 Abs. 2 Satz 1 Nr. 1 u. 2: IdF d. Art. 2 Nr. 36 Buchst. b G v. 1.6.2026 I Nr. 163 mWv 7.6.2026 (Kursivdruck: aufgrund offensichtlicher Unrichtigkeit wurde am Ende von Abs. 2 Satz 1 Nummer 2 ein Komma ergänzt)
 
 ### § 45 Datenabgleich
 

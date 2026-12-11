@@ -6,7 +6,7 @@
 - **Neuf:** Neugefasst durch Bek. v. 27.3.2026 I Nr. 93
 - **Quelle:** <https://www.gesetze-im-internet.de/tiergesg/> (BJNR132400013.xml)
 
-> (+++ Textnachweis ab: 1.5.2014 +++) (+++ Zur Nichtanwendung des § 42 Abs. 1 u. 2 ab dem 1.5.2014 vgl. Bek. v. 4.11.2013 I 3942 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EUV 2016/429 (CELEX Nr: 32016R0429) EUV 2019/6 (CELEX Nr: 32019R0006) vgl. G v. 4.3.2026 I Nr. 60 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 4.3.2026 I Nr. 60 +++) (+++ EU-Vollzitate Stand Geltungsbeginn Neufassung v. 10.3.2026: vgl. Liste EU-Rechtsakte Bek. v. 27.3.2026 I Nr. 93 +++)
+> (+++ Textnachweis ab: 1.5.2014 +++) (+++ Zur Nichtanwendung des § 42 Abs. 1 u. 2 ab dem 1.5.2014 vgl. Bek. v. 4.11.2013 I 3942 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EUV 2016/429 (CELEX Nr: 32016R0429) EUV 2019/6 (CELEX Nr: 32019R0006) vgl. G v. 4.3.2026 I Nr. 60 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 4.3.2026 I Nr. 60 +++) (+++ EU-Vollzitate ab Geltungsbeginn Neufassung v. 27.3.2026: vgl. Liste EU-Rechtsakte Bek. v. 27.3.2026 I Nr. 93 +++)
 
 ### Inhaltsübersicht
 

@@ -3,8 +3,7 @@
 - **Abkürzung:** BNetzABGebV
 - **Ausfertigung:** 2021-08-19
 - **Fundstelle:** BGBl I 2021, 3715
-- **Stand:** Zuletzt geändert durch Art. 2 V v. 17.2.2025 I Nr. 42
-- **Hinweis:** Änderung durch Art. 2 G v. 21.7.2026 I Nr. 210a textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 2 G v. 21.7.2026 I Nr. 210a
 - **Quelle:** <https://www.gesetze-im-internet.de/bnetzabgebv/> (BJNR371500021.xml)
 
 > (+++ Textnachweis ab: 1.10.2021 +++)

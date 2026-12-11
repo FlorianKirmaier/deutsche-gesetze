@@ -679,7 +679,7 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung de
 
   - d) von Anforderungen an bestimmte Futtermittel hinsichtlich ihrer Auswirkungen auf andere Futtermittel und die tierische Erzeugung abhängig zu machen, insbesondere hinsichtlich ihrer Wirksamkeit, Reinheit, Haltbarkeit, Zusammensetzung und technologischen Beschaffenheit, ihres Gehaltes an bestimmten Inhaltsstoffen, ihres Energiewertes, ihrer Beschaffenheit oder ihrer Zusammensetzung,
 
-  - 8a. die Abgabe von Arzneifuttermitteln und Zwischenerzeugnissen an Tierhalter oder deren Verwendung von einer tierärztlichen Verschreibung abhängig zu machen sowie die Voraussetzungen und das Verfahren für die Verschreibung zu regeln,
+- 8a. die Abgabe von Arzneifuttermitteln und Zwischenerzeugnissen an Tierhalter oder deren Verwendung von einer tierärztlichen Verschreibung abhängig zu machen sowie die Voraussetzungen und das Verfahren für die Verschreibung zu regeln,
 
 - 9. für bestimmte Einzelfuttermittel oder Mischfuttermittel eine Wartezeit festzusetzen und vorzuschreiben, dass innerhalb dieser Wartezeit tierische Produkte als Lebensmittel nicht gewonnen werden dürfen,
 

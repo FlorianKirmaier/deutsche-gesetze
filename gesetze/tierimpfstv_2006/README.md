@@ -8,7 +8,7 @@
 
 Diese Verordnung dient der Umsetzung der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel (ABl. EG Nr. L 311 S. 1), geändert durch die Richtlinie 2004/28/EG des Europäischen Parlaments und des Rates vom 31. März 2004 (ABl. EU Nr. L 136 S. 58).
 
-> (+++ Textnachweis ab: 31.10.2006 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 82/2001 (CELEX Nr: 301L0082) +++) (+++ EU-Vollzitate Stand Geltungsbeginn Neufassung v. 10.3.2026: vgl. Liste EU-Rechtsakte Bek. v. 12.11.2026 I Nr. 344 +++)
+> (+++ Textnachweis ab: 31.10.2006 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 82/2001 (CELEX Nr: 301L0082) +++) (+++ EU-Vollzitate ab Geltungsbeginn Neufassung v. 12.11.2026: vgl. Liste EU-Rechtsakte Bek. v. 12.11.2026 I Nr. 344 +++)
 
 Überschrift: IdF d. Art. 3 Abs. 2 Nr. 1 G v. 4.3.2026 I Nr. 60 mWv 10.3.2026
 
