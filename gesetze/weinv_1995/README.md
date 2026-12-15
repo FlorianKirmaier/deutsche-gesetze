@@ -4,13 +4,12 @@
 - **Ausfertigung:** 1995-05-09
 - **Fundstelle:** BGBl I 1995, 630
 - **Neuf:** Neugefasst durch Bek. v. 21.4.2009 I 827;
-- **Stand:** zuletzt geändert durch Art. 6 V v. 24.6.2024 I Nr. 215
-- **Hinweis:** Änderung durch Art. 2 V v. 24.8.2026 I Nr. 243 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** zuletzt geändert durch Art. 2 V v. 24.8.2026 I Nr. 243
 - **Quelle:** <https://www.gesetze-im-internet.de/weinv_1995/> (BJNR063010995.xml)
 
 Diese Verordnung dient der Umsetzung folgender Richtlinien für Erzeugnisse des Weinsektors: - 2003/113/EG der Kommission vom 3. Dezember 2003 zur Änderung der Anhänge der Richtlinien 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Festsetzung von Höchstgehalten an Rückständen von bestimmten Schädlingsbekämpfungsmitteln in und auf Getreide, Lebensmitteln tierischen Ursprungs und bestimmten Erzeugnissen pflanzlichen Ursprungs, einschließlich Obst und Gemüse (ABl. EU Nr. L 324 S. 24; 2004 Nr. L 98 S. 61; 2004 Nr. L 104 S. 135) und - 2004/2/EG der Kommission vom 9. Januar 2004 zur Änderung der Richtlinien 86/362/EWG, 86/363/EWG und 90/642/EWG des Rates hinsichtlich der Höchstgehalte an Rückständen von Fenamiphos (ABl. EU Nr. L 14 S. 10; Nr. L 28 S. 30).
 
-> (+++ Textnachweis ab: 1.9.1995 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 113/2003 (CELEX Nr: 303L0113) EGRL 2/2004 (CELEX Nr: 304L0002) vgl. V v. 6.10.2004 I 2579 +++)
+> (+++ Textnachweis ab: 1.9.1995 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 113/2003 (CELEX Nr: 303L0113) EGRL 2/2004 (CELEX Nr: 304L0002) vgl. V v. 6.10.2004 I 2579 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 27.8.2026 I Nr. 243 +++)
 
 <br> Die V wurde als Art. 1 d. V v. 9.5.1995 I 630 (WeinG1994DV) von den Bundesministerien für Ernährung, Landwirtschaft und Forsten sowie Gesundheit im Einvernehmen mit den Bundesministerien für Wirtschaft, Ernährung, Landwirtschaft und Forsten, Gesundheit, Umwelt, Naturschutz und Reaktorsicherheit mit Zustimmung des Bundesrates erlassen. Sie ist gem. ihrem Art. 7 Abs. 1, 2 am 1.9.1995 in Kraft getreten. Vorschriften, die die Befugnis zum Erlaß von Rechtsverordnungen nach dem Weingesetz auf die Landesregierungen übertragen, sind am Tage nach der Verkündung in Kraft getreten. Die V wurde am 17. Mai 1995 verkündet.
 

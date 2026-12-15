@@ -3,8 +3,7 @@
 - **Abkürzung:** KfSachvG
 - **Ausfertigung:** 1971-12-22
 - **Fundstelle:** BGBl I 1971, 2086
-- **Stand:** Zuletzt geändert durch Art. 6 G v. 12.7.2021 I 3091
-- **Hinweis:** Änderung durch Art. 2 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 2 G v. 20.11.2026 I Nr. 356
 - **Quelle:** <https://www.gesetze-im-internet.de/kfsachvg/> (BJNR020860971.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1975 +++)(+++ Maßgaben aufgrund des EinigVtr vgl. KfSachvG Anhang EV +++)

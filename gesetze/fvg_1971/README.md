@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1971-08-30
 - **Fundstelle:** BGBl I 1971, 1426, 1427
 - **Neuf:** Neugefasst durch Bek. v. 4.4.2006 I 846, 1202;
-- **Stand:** zuletzt geändert durch Art. 4 G v. 26.5.2026 I Nr. 156
+- **Stand:** zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 371
 - **Quelle:** <https://www.gesetze-im-internet.de/fvg_1971/> (BJNR014270971.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1980 +++)

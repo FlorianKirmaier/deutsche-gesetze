@@ -3,10 +3,10 @@
 - **Abkürzung:** TTDSG
 - **Ausfertigung:** 2021-06-23
 - **Fundstelle:** BGBl I 2021, 1982 (2022 I 1045)
-- **Stand:** Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 364
+- **Stand:** Zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 372
 - **Quelle:** <https://www.gesetze-im-internet.de/ttdsg/> (BJNR198210021.xml)
 
-> (+++ Textnachweis ab: 1.12.2021 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 58/2002 (CELEX Nr: 32002L0058) +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 10.3.2026 I Nr. 64 +++)
+> (+++ Textnachweis ab: 1.12.2021 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 58/2002 (CELEX Nr: 32002L0058) +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 10.3.2026 I Nr. 64 u. G v. 8.12.2026 I Nr. 372 +++)
 
 Das G wurde als Artikel 1 des G v. 23.6.2021 I 1982 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 14 Abs. 1 dieses G am 1.12.2021 in Kraft getreten.
 
@@ -228,7 +228,17 @@ Das Fernmeldegeheimnis steht der Wahrnehmung von Rechten gegenüber dem Anbieter
 
 (1) Anbieter und mitwirkende Personen nach § 3 Absatz 2 Satz 1 Nummer 1 und 2 können im Zusammenhang mit dem Begründen und dem Ändern eines Vertragsverhältnisses mit einem Endnutzer über das Erbringen von Telekommunikationsdiensten die Vorlage eines amtlichen Ausweises verlangen, wenn dies zur Überprüfung der Angaben des Endnutzers erforderlich ist. Die Pflicht nach § 172 des Telekommunikationsgesetzes bleibt unberührt.
 
-(2) Um dem Verlangen nach Vorlage eines amtlichen Ausweises zu entsprechen, kann der Endnutzer den elektronischen Identitätsnachweis gemäß § 18 des Personalausweisgesetzes, gemäß § 12 des eID-Karte-Gesetzes oder gemäß § 78 Absatz 5 des Aufenthaltsgesetzes nutzen.
+(2) Um dem Verlangen nach Vorlage eines amtlichen Ausweises zu entsprechen, kann der Endnutzer verwenden:
+
+- 1. einen elektronischen Identitätsnachweis gemäß § 18 des Personalausweisgesetzes, gemäß § 12 des eID-Karte-Gesetzes oder gemäß § 78 Absatz 5 des Aufenthaltsgesetzes,
+
+- 2. eine Europäische Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014 oder
+
+- 3. ein anderes elektronisches Identifizierungsmittel, das nach Artikel 6 der Verordnung (EU) Nr. 910/2014
+
+  - a) auf dem Vertrauensniveau „substantiell“ im Sinne des Artikels 8 Absatz 2 Buchstabe b der Verordnung (EU) Nr. 910/2014 anerkannt worden ist oder
+
+  - b) auf dem Vertrauensniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 anerkannt worden ist.
 
 (3) Von dem Ausweis darf eine Kopie erstellt werden. Die Kopie ist unverzüglich nach Feststellung der für den Vertragsabschluss erforderlichen Angaben des Endnutzers zu vernichten. Andere als die für den Vertragsabschluss erforderlichen Daten dürfen dabei nicht verarbeitet werden.
 

@@ -4,10 +4,10 @@
 - **Ausfertigung:** 1986-04-19
 - **Fundstelle:** BGBl I 1986, 537
 - **Neuf:** Neugefasst durch Bek. v. 30.10.2023 I Nr. 291
-- **Stand:** zuletzt geändert durch Art. 12 Abs. 13 G v. 22.10.2026 I Nr. 318
+- **Stand:** zuletzt geändert durch Art. 9 G v. 8.12.2026 I Nr. 372
 - **Quelle:** <https://www.gesetze-im-internet.de/pa_g_1986/> (BJNR105370986.xml)
 
-> (+++ Textnachweis ab: 1.1.1988 +++)(+++ Maßgaben aufgrund EinigVtr vgl. PaßG 1986 Anhang EV +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 27.10.2025 I Nr. 256 +++)
+> (+++ Textnachweis ab: 1.1.1988 +++)(+++ Maßgaben aufgrund EinigVtr vgl. PaßG 1986 Anhang EV +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 27.10.2025 I Nr. 256 +++)
 
 Das G wurde als Artikel 1 des G v. 19.4.1986 I 537 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Gem. Art. 3 d. PaßG u. d. G zur Änderung der Strafprozeßordnung gilt dieses G nach Maßgabe d. § 13 Abs. 1 d. Dritten ÜberleitungsG auch im Land Berlin; d. G tritt gem. Art. 4 Abs. 1 d. PaßG u. d. G zur Änderung der Strafprozeßordnung am 1.1.1988 in Kraft.
 
@@ -305,7 +305,7 @@ Widerspruch und Anfechtungsklage gegen die Beschränkung des Geltungsbereiches o
 
 Der Inhaber eines Passes ist verpflichtet, der Passbehörde unverzüglich
 
-- 1. den Pass vorzulegen, wenn eine Eintragung unzutreffend ist;
+- 1. den Pass vorzulegen, wenn eine Eintragung mit Ausnahme des Wohnortes unzutreffend ist;
 
 - 2. auf Verlangen den alten Pass beim Empfang eines neuen Passes abzugeben;
 
@@ -483,7 +483,7 @@ im polizeilichen Fahndungstatbestand geführt werden. Über Abrufe, die zu keine
 
 (1) Die Passbehörden dürfen personenbezogene Daten nur nach Maßgabe dieses Gesetzes, anderer Gesetze oder Rechtsverordnungen erheben, verarbeiten oder nutzen.
 
-(1a) Passbehörden dürfen anderen Passbehörden im automatisierten Verfahren Daten des Passregisters übermitteln oder Daten aus Passregistern, die in Zuständigkeit anderer Passbehörden geführt werden, abrufen, sofern dies zur Wahrnehmung ihrer Pflichten erforderlich ist. Dies gilt nicht für biometrische Daten.
+(1a) Passbehörden dürfen anderen Passbehörden im automatisierten Verfahren Daten des Passregisters übermitteln oder Daten aus Passregistern, die in Zuständigkeit anderer Passbehörden geführt werden, abrufen, sofern dies zur Wahrnehmung ihrer Pflichten erforderlich ist.
 
 (2) Die Passbehörden dürfen anderen Behörden auf deren Ersuchen Daten aus dem Passregister übermitteln. Voraussetzung ist, dass
 

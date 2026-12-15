@@ -3,7 +3,7 @@
 - **Abkürzung:** PassV 2007
 - **Ausfertigung:** 2007-10-19
 - **Fundstelle:** BGBl I 2007, 2386
-- **Stand:** Zuletzt geändert Art. 3 G v. 11.11.2026 I Nr. 339
+- **Stand:** Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372
 - **Quelle:** <https://www.gesetze-im-internet.de/passv_2007/> (BJNR238610007.xml)
 
 > (+++ Textnachweis ab: 1.11.2007 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 30.1.2026 I Nr. 31 +++)
@@ -188,9 +188,7 @@ Der Passhersteller erstellt eine Qualitätsstatistik. Sie enthält anonymisierte
 
 (2) Zur Änderung des Wohnortes kann ein Änderungsaufkleber nach dem in der Anlage 2b abgedruckten Muster verwendet werden.
 
-(3) Hat der Passinhaber eine elektronische Anmeldung nach § 23a des Bundesmeldegesetzes durchgeführt, wird ein Aufkleber nach Anlage 2c mit dem neuen Wohnort durch die Passbehörde auf dem Postweg an die Zuzugsanschrift der antragstellenden Person versendet. Der Passinhaber hat den Aufkleber unverzüglich nach Erhalt auf dem Pass auf dem für den Wohnort vorgesehenen Feld anzubringen.
-
-(4) Zur Eintragung amtlicher Vermerke kann ein Änderungsaufkleber nach dem in der Anlage 2d abgedruckten Muster verwendet werden.
+(3) Zur Eintragung amtlicher Vermerke kann ein Änderungsaufkleber nach dem in der Anlage 2c abgedruckten Muster verwendet werden.
 
 ### § 14 Muster des vorläufigen Reisepasses; Änderung von Daten
 
@@ -645,14 +643,7 @@ Die Seiten 1 bis 48 sowie der hintere Einband<br> werden am unteren Rand mit der
 
 ![](bgbl1_2024_j01250_0460.jpg)
 
-### Anlage 2c Muster des Aufklebers zur Änderung des Wohnortes nach elektronischer Anmeldung nach § 23a des Bundesmeldegesetzes
-
-(Fundstelle: BGBl. I 2021, 3684;<br>bzgl. der einzelnen Änderungen vgl. Fußnote)
-
-| ![](bgbl1_2021_j3682-1_0020.jpg) |
-| --- |
-
-### Anlage 2d Muster des Aufklebers zur Eintragung amtlicher Vermerke
+### Anlage 2c Muster des Aufklebers zur Eintragung amtlicher Vermerke
 
 (Fundstelle: BGBl. I 2021, 3685;<br>bzgl. der einzelnen Änderungen vgl. Fußnote)
 

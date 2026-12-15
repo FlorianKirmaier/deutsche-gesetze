@@ -3,7 +3,7 @@
 - **Abkürzung:** UBRegG
 - **Ausfertigung:** 2021-07-09
 - **Fundstelle:** BGBl I 2021, 2506
-- **Stand:** Zuletzt geändert durch Art. 5 G v. 6.10.2026 I Nr. 289
+- **Stand:** Zuletzt geändert durch Art. 13 G v. 8.12.2026 I Nr. 372
 - **Quelle:** <https://www.gesetze-im-internet.de/ubregg/> (BJNR250610021.xml)
 
 > (+++ Textnachweis ab: 15.7.2021 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2021/2101 (CELEX Nr: 32021L2101) vgl. G v. 19.6.2023 I Nr. 154 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 354 +++)
@@ -16,9 +16,11 @@ Das G wurde als Artikel 1 des G v. 9.7.2021 I 2506 vom Bundestag beschlossen. Es
 
 (2) Das Basisregister stellt konsistente, vollständige und aktuelle Unternehmensbasisdaten aus bereits in den Registern oder sonstigen Datenbeständen vorhandenen Daten der öffentlichen Stellen nach § 4 Absatz 1 und der Global Legal Entity Identifier Foundation her und dient damit
 
-- 1. der Unterstützung öffentlicher Stellen nach § 5 Absatz 1, indem zur Erfüllung ihrer gesetzlichen Aufgaben die Qualität ihrer gespeicherten Daten verbessert wird und fehlende Daten oder Einheiten ergänzt werden und
+- 1. der Unterstützung öffentlicher Stellen nach § 5 Absatz 1, indem zur Erfüllung ihrer gesetzlichen Aufgaben die Qualität ihrer gespeicherten Daten verbessert wird und fehlende Daten oder Einheiten ergänzt werden,
 
-- 2. der Verringerung der erneuten oder mehrfachen Beibringung von bei öffentlichen Stellen nach § 5 Absatz 1 bereits vorhandenen Daten durch die betroffenen Unternehmen nach § 3 Absatz 1.
+- 2. der Verringerung der erneuten oder mehrfachen Beibringung von bei öffentlichen Stellen nach § 5 Absatz 1 bereits vorhandenen Daten durch die betroffenen Unternehmen nach § 3 Absatz 1 und
+
+- 3. als authentische Quelle nach Artikel 3 Nummer 47 der Verordnung (EU) Nr. 910/2014 für Unternehmensdaten nach § 9 Absatz 3 des Gesetzes über die Europäische Brieftasche für die Digitale Identität.
 
 (3) Unternehmensbasisdaten im Sinne dieses Gesetzes sind Stammdaten, Identifikationsnummern und Metadaten.
 

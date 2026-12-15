@@ -3,7 +3,7 @@
 - **Abkürzung:** AltZertG
 - **Ausfertigung:** 2001-06-26
 - **Fundstelle:** BGBl I 2001, 1310, 1322
-- **Stand:** Zuletzt geändert durch Art. 7 G v. 26.5.2026 I Nr. 156
+- **Stand:** Zuletzt geändert durch Art. 6 G v. 8.12.2026 I Nr. 371
 - **Quelle:** <https://www.gesetze-im-internet.de/altzertg/> (BJNR132200001.xml)
 
 > (+++ Textnachweis ab: 1.8.2001 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 26.5.2026 I Nr. 156 +++)

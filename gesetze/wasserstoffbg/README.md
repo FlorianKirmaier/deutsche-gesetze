@@ -2,7 +2,7 @@
 
 - **Abkürzung:** WasserstoffBG
 - **Ausfertigung:** 2026-03-29
-- **Fundstelle:** BGBl. I 2026, Nr. 84
+- **Fundstelle:** BGBl. I 2026, Nr. 84, S. 2
 - **Stand:** Geändert durch Art. 8 Abs. 6 G v. 12.5.2026 I Nr. 137
 - **Quelle:** <https://www.gesetze-im-internet.de/wasserstoffbg/> (BJNR0540B0026.xml)
 

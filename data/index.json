@@ -3148,11 +3148,11 @@
 {
 "amtabk": "AltvDV",
 "ausfertigung": "2002-12-17",
-"builddate": "20260922",
+"builddate": "20261211",
 "doknr": "BJNR454400002",
 "fundstelle": "BGBl I 2002, 4544",
 "jurabk": "AltvDV",
-"letzte_aenderung": "2026-05-26",
+"letzte_aenderung": "2026-12-08",
 "normen": 33,
 "slug": "altvdv",
 "stand": [
@@ -3161,7 +3161,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 10 G v. 26.5.2026 I Nr. 156",
+"text": "zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 371",
 "typ": "Stand"
 }
 ],
@@ -3188,16 +3188,16 @@
 {
 "amtabk": "AltZertG",
 "ausfertigung": "2001-06-26",
-"builddate": "20261126",
+"builddate": "20261211",
 "doknr": "BJNR132200001",
 "fundstelle": "BGBl I 2001, 1310, 1322",
 "jurabk": "AltZertG",
-"letzte_aenderung": "2026-05-26",
+"letzte_aenderung": "2026-12-08",
 "normen": 23,
 "slug": "altzertg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 7 G v. 26.5.2026 I Nr. 156",
+"text": "Zuletzt geändert durch Art. 6 G v. 8.12.2026 I Nr. 371",
 "typ": "Stand"
 }
 ],
@@ -7095,7 +7095,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1994-09-02",
-"builddate": "20261210",
+"builddate": "20261214",
 "doknr": "BJNR226500994",
 "fundstelle": "BGBl I 1994, 2265",
 "jurabk": "AZRG",
@@ -7738,21 +7738,21 @@
 },
 {
 "amtabk": "BAFG",
-"ausfertigung": "2009-07-29",
-"builddate": "20260506",
-"doknr": "BJNR242410009",
-"fundstelle": "BGBl I 2009, 2424",
-"jurabk": "BAFG",
-"letzte_aenderung": "2015-08-31",
-"normen": 2,
-"slug": "bafg",
+"ausfertigung": "2026-12-08",
+"builddate": "20261211",
+"doknr": "BJNR1750B0026",
+"fundstelle": "BGBl. I 2026, Nr. 373",
+"jurabk": "BAFG 2026",
+"letzte_aenderung": null,
+"normen": 4,
+"slug": "bafg_2026",
 "stand": [
 {
-"text": "Geändert durch Art. 584 V v. 31.8.2015 I 1474",
-"typ": "Stand"
+"text": "Ersetzt G 96-15 v. 29.7.2009 I 2424 (BAFG)",
+"typ": "Sonst"
 }
 ],
-"titel": "Gesetz über die Errichtung des Bundesaufsichtsamtes für Flugsicherung"
+"titel": "Gesetz über das Bundesaufsichtsamt für Flugsicherung"
 },
 {
 "amtabk": "",
@@ -8177,7 +8177,7 @@
 {
 "amtabk": "BArtSchV",
 "ausfertigung": "2005-02-16",
-"builddate": "20261210",
+"builddate": "20261214",
 "doknr": "BJNR025810005",
 "fundstelle": "BGBl I 2005, 258 (896)",
 "jurabk": "BArtSchV 2005",
@@ -14391,7 +14391,7 @@
 {
 "amtabk": "36. BImSchV",
 "ausfertigung": "2007-01-29",
-"builddate": "20261123",
+"builddate": "20261211",
 "doknr": "BJNR006010007",
 "fundstelle": "BGBl I 2007, 60",
 "jurabk": "BImSchV 36",
@@ -14404,7 +14404,7 @@
 "typ": "Stand"
 }
 ],
-"titel": "Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Durchführung der Regelungen der Biokraftstoffquote)"
+"titel": "Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes"
 },
 {
 "amtabk": "37. BImSchV",
@@ -15269,7 +15269,7 @@
 {
 "amtabk": "Biokraft-NachV",
 "ausfertigung": "2021-12-02",
-"builddate": "20261210",
+"builddate": "20261211",
 "doknr": "BJNR514300021",
 "fundstelle": "BGBl I 2021, 5126, 5143",
 "jurabk": "Biokraft-NachV 2021",
@@ -16670,16 +16670,16 @@
 {
 "amtabk": "BMDVTKBGebV",
 "ausfertigung": "2023-12-20",
-"builddate": "20250331",
+"builddate": "20261211",
 "doknr": "BJNR0010A0024",
 "fundstelle": "BGBl I 2024, Nr. 1",
 "jurabk": "BMDVTKBGebV",
-"letzte_aenderung": "2025-02-06",
+"letzte_aenderung": "2026-12-08",
 "normen": 9,
 "slug": "bmdvtkbgebv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 2 V v. 6.2.2025 I Nr. 32",
+"text": "Zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 },
 {
@@ -16687,7 +16687,7 @@
 "typ": "Sonst"
 }
 ],
-"titel": "Besondere Gebührenverordnung des Bundesministeriums für Digitales und Verkehr für telekommunikationsrechtliche Tätigkeiten"
+"titel": "Besondere Gebührenverordnung des Bundesministeriums für Digitales und Staatsmodernisierung für telekommunikationsrechtliche Tätigkeiten"
 },
 {
 "amtabk": "BMLEHBGebV",
@@ -26353,6 +26353,19 @@
 "titel": "Verordnung über die Übertragung von Zuständigkeiten im Bereich des technischen Arbeitsschutzes bei Eisenbahnen des Bundes"
 },
 {
+"amtabk": "EBDIG",
+"ausfertigung": "2026-12-08",
+"builddate": "20261211",
+"doknr": "BJNR1740B0026",
+"fundstelle": "BGBl. I 2026, Nr. 372",
+"jurabk": "EBDIG",
+"letzte_aenderung": null,
+"normen": 32,
+"slug": "ebdig",
+"stand": [],
+"titel": "Gesetz über die Europäische Brieftasche für die Digitale Identität"
+},
+{
 "amtabk": "",
 "ausfertigung": "1986-12-19",
 "builddate": "20130405",
@@ -29840,11 +29853,11 @@
 {
 "amtabk": "EStG",
 "ausfertigung": "1934-10-16",
-"builddate": "20261209",
+"builddate": "20261211",
 "doknr": "BJNR010050934",
 "fundstelle": "RGBl I 1934, 1005",
 "jurabk": "EStG",
-"letzte_aenderung": "2026-10-15",
+"letzte_aenderung": "2026-12-08",
 "normen": 292,
 "slug": "estg",
 "stand": [
@@ -29853,7 +29866,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 1 G v. 15.10.2026 I Nr. 307",
+"text": "zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371",
 "typ": "Stand"
 }
 ],
@@ -35857,11 +35870,11 @@
 {
 "amtabk": "FVG",
 "ausfertigung": "1971-08-30",
-"builddate": "20260612",
+"builddate": "20261211",
 "doknr": "BJNR014270971",
 "fundstelle": "BGBl I 1971, 1426, 1427",
 "jurabk": "FVG 1971",
-"letzte_aenderung": "2026-05-26",
+"letzte_aenderung": "2026-12-08",
 "normen": 48,
 "slug": "fvg_1971",
 "stand": [
@@ -35870,7 +35883,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 4 G v. 26.5.2026 I Nr. 156",
+"text": "zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 371",
 "typ": "Stand"
 }
 ],
@@ -41461,16 +41474,16 @@
 {
 "amtabk": "GwG",
 "ausfertigung": "2017-06-23",
-"builddate": "20260831",
+"builddate": "20261211",
 "doknr": "BJNR182210017",
 "fundstelle": "BGBl I 2017, 1822",
 "jurabk": "GwG 2017",
-"letzte_aenderung": "2026-06-29",
+"letzte_aenderung": "2026-12-08",
 "normen": 83,
 "slug": "gwg_2017",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 12 Abs. 4 G v. 29.6.2026 I Nr. 197",
+"text": "Zuletzt geändert durch Art. 6 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 },
 {
@@ -45995,16 +46008,16 @@
 {
 "amtabk": "InvStG",
 "ausfertigung": "2016-07-19",
-"builddate": "20260506",
+"builddate": "20261211",
 "doknr": "BJNR173010016",
 "fundstelle": "BGBl I 2016, 1730",
 "jurabk": "InvStG 2018",
-"letzte_aenderung": "2026-02-04",
+"letzte_aenderung": "2026-12-08",
 "normen": 72,
 "slug": "invstg_2018",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 28 G v. 4.2.2026 I Nr. 33",
+"text": "Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371",
 "typ": "Stand"
 },
 {
@@ -48206,21 +48219,17 @@
 {
 "amtabk": "KfSachvG",
 "ausfertigung": "1971-12-22",
-"builddate": "20261125",
+"builddate": "20261214",
 "doknr": "BJNR020860971",
 "fundstelle": "BGBl I 1971, 2086",
 "jurabk": "KfSachvG",
-"letzte_aenderung": "2021-07-12",
+"letzte_aenderung": "2026-11-20",
 "normen": 35,
 "slug": "kfsachvg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 6 G v. 12.7.2021 I 3091",
+"text": "Zuletzt geändert durch Art. 2 G v. 20.11.2026 I Nr. 356",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 2 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz über amtlich anerkannte Sachverständige und amtlich anerkannte Prüfer für den Kraftfahrzeugverkehr"
@@ -51991,6 +52000,19 @@
 "titel": "Verordnung über Sicherheit und Gesundheitsschutz bei der manuellen Handhabung von Lasten bei der Arbeit"
 },
 {
+"amtabk": "LBA-ErmÜbertrV",
+"ausfertigung": "2026-12-10",
+"builddate": "20261211",
+"doknr": "BJNR1760A0026",
+"fundstelle": "BGBl. I 2026, Nr. 374",
+"jurabk": "LBA-ErmÜbertrV",
+"letzte_aenderung": null,
+"normen": 3,
+"slug": "lba-erm_bertrv",
+"stand": [],
+"titel": "Verordnung zur Übertragung von Ermächtigungen zum Erlass von Rechtsverordnungen nach dem Luftverkehrsgesetz auf das Luftfahrt-Bundesamt"
+},
+{
 "amtabk": "LBAV",
 "ausfertigung": "2009-11-23",
 "builddate": "20260506",
@@ -55235,7 +55257,7 @@
 {
 "amtabk": "LuftVZO",
 "ausfertigung": "1964-06-19",
-"builddate": "20261210",
+"builddate": "20261214",
 "doknr": "BJNR003700964",
 "fundstelle": "BGBl I 1964, 370",
 "jurabk": "LuftVZO",
@@ -62269,16 +62291,16 @@
 {
 "amtabk": "",
 "ausfertigung": "2015-12-03",
-"builddate": "20241231",
+"builddate": "20261214",
 "doknr": "BJNR218800015",
 "fundstelle": "BGBl I 2015, 2188",
 "jurabk": "MinUhV",
-"letzte_aenderung": "2024-11-15",
+"letzte_aenderung": "2026-12-14",
 "normen": 3,
 "slug": "minuhv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1 V v. 15.11.2024 I Nr. 359",
+"text": "Zuletzt geändert durch Art. 1 V v. 14.12.2026 I Nr. 376",
 "typ": "Stand"
 }
 ],
@@ -66322,16 +66344,16 @@
 {
 "amtabk": "OZG",
 "ausfertigung": "2017-08-14",
-"builddate": "20261209",
+"builddate": "20261211",
 "doknr": "BJNR313800017",
 "fundstelle": "BGBl I 2017, 3122, 3138",
 "jurabk": "OZG",
-"letzte_aenderung": "2026-10-06",
+"letzte_aenderung": "2026-12-08",
 "normen": 17,
 "slug": "ozg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 6.10.2026 I Nr. 289",
+"text": "Zuletzt geändert durch Art. 2 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 }
 ],
@@ -66371,11 +66393,11 @@
 {
 "amtabk": "PassG",
 "ausfertigung": "1986-04-19",
-"builddate": "20261119",
+"builddate": "20261211",
 "doknr": "BJNR105370986",
 "fundstelle": "BGBl I 1986, 537",
 "jurabk": "PaßG 1986",
-"letzte_aenderung": "2026-10-22",
+"letzte_aenderung": "2026-12-08",
 "normen": 36,
 "slug": "pa_g_1986",
 "stand": [
@@ -66384,7 +66406,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 12 Abs. 13 G v. 22.10.2026 I Nr. 318",
+"text": "zuletzt geändert durch Art. 9 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 }
 ],
@@ -66669,16 +66691,16 @@
 {
 "amtabk": "PassV",
 "ausfertigung": "2007-10-19",
-"builddate": "20261116",
+"builddate": "20261211",
 "doknr": "BJNR238610007",
 "fundstelle": "BGBl I 2007, 2386",
 "jurabk": "PassV 2007",
-"letzte_aenderung": "2026-11-11",
-"normen": 54,
+"letzte_aenderung": "2026-12-08",
+"normen": 53,
 "slug": "passv_2007",
 "stand": [
 {
-"text": "Zuletzt geändert Art. 3 G v. 11.11.2026 I Nr. 339",
+"text": "Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 }
 ],
@@ -67100,16 +67122,16 @@
 {
 "amtabk": "PAuswG",
 "ausfertigung": "2009-06-18",
-"builddate": "20260722",
+"builddate": "20261211",
 "doknr": "BJNR134610009",
 "fundstelle": "BGBl I 2009, 1346",
 "jurabk": "PAuswG",
-"letzte_aenderung": "2026-07-16",
+"letzte_aenderung": "2026-12-08",
 "normen": 53,
 "slug": "pauswg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 16.7.2026 I Nr. 213",
+"text": "Zuletzt geändert durch Art. 11 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 }
 ],
@@ -67136,16 +67158,16 @@
 {
 "amtabk": "PAuswV",
 "ausfertigung": "2010-11-01",
-"builddate": "20260521",
+"builddate": "20261211",
 "doknr": "BJNR146000010",
 "fundstelle": "BGBl I 2010, 1460",
 "jurabk": "PAuswV",
-"letzte_aenderung": "2026-01-30",
+"letzte_aenderung": "2026-12-08",
 "normen": 81,
 "slug": "pauswv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 V v. 30.1.2026 I Nr. 31",
+"text": "Zuletzt geändert durch Art. 12 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 }
 ],
@@ -70541,16 +70563,16 @@
 {
 "amtabk": "PStG",
 "ausfertigung": "2007-02-19",
-"builddate": "20260806",
+"builddate": "20261211",
 "doknr": "BJNR012210007",
 "fundstelle": "BGBl I 2007, 122",
 "jurabk": "PStG",
-"letzte_aenderung": "2026-07-21",
+"letzte_aenderung": "2026-12-08",
 "normen": 112,
 "slug": "pstg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 4 G v. 21.7.2026 I Nr. 221",
+"text": "Zuletzt geändert durch Art. 8 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 }
 ],
@@ -74089,6 +74111,19 @@
 "slug": "rvbeitrsbek_2026",
 "stand": [],
 "titel": "Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2026"
+},
+{
+"amtabk": "",
+"ausfertigung": "2026-12-08",
+"builddate": "20261214",
+"doknr": "BJNR1770A0026",
+"fundstelle": "BGBl. I 2026, Nr. 375",
+"jurabk": "RVBeitrSBek 2027",
+"letzte_aenderung": null,
+"normen": 2,
+"slug": "rvbeitrsbek_2027",
+"stand": [],
+"titel": "Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2027"
 },
 {
 "amtabk": "",
@@ -78677,7 +78712,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1988-12-20",
-"builddate": "20261112",
+"builddate": "20261214",
 "doknr": "BJNR024820988",
 "fundstelle": "BGBl I 1988, 2477, 2482",
 "jurabk": "SGB 5",
@@ -84663,7 +84698,7 @@
 {
 "amtabk": "TAMG",
 "ausfertigung": "2021-09-27",
-"builddate": "20261202",
+"builddate": "20261214",
 "doknr": "BJNR453010021",
 "fundstelle": "BGBl I 2021, 4530",
 "jurabk": "TAMG",
@@ -86997,16 +87032,16 @@
 {
 "amtabk": "TDDDG",
 "ausfertigung": "2021-06-23",
-"builddate": "20261202",
+"builddate": "20261211",
 "doknr": "BJNR198210021",
 "fundstelle": "BGBl I 2021, 1982 (2022 I 1045)",
 "jurabk": "TTDSG",
-"letzte_aenderung": "2026-11-30",
+"letzte_aenderung": "2026-12-08",
 "normen": 43,
 "slug": "ttdsg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 364",
+"text": "Zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 }
 ],
@@ -87393,16 +87428,16 @@
 {
 "amtabk": "UBRegG",
 "ausfertigung": "2021-07-09",
-"builddate": "20261009",
+"builddate": "20261211",
 "doknr": "BJNR250610021",
 "fundstelle": "BGBl I 2021, 2506",
 "jurabk": "UBRegG",
-"letzte_aenderung": "2026-10-06",
+"letzte_aenderung": "2026-12-08",
 "normen": 12,
 "slug": "ubregg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 5 G v. 6.10.2026 I Nr. 289",
+"text": "Zuletzt geändert durch Art. 13 G v. 8.12.2026 I Nr. 372",
 "typ": "Stand"
 }
 ],
@@ -89415,17 +89450,21 @@
 {
 "amtabk": "VDG",
 "ausfertigung": "2017-07-18",
-"builddate": "20260709",
+"builddate": "20261211",
 "doknr": "BJNR274510017",
 "fundstelle": "BGBl I 2017, 2745",
 "jurabk": "VDG",
 "letzte_aenderung": "2026-07-03",
-"normen": 27,
+"normen": 24,
 "slug": "vdg",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 15 Abs. 14 G v. 3.7.2026 I Nr. 199",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 3 G v. 8.12.2026 I Nr. 372 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
 }
 ],
 "titel": "Vertrauensdienstegesetz"
@@ -89451,14 +89490,19 @@
 {
 "amtabk": "VDV",
 "ausfertigung": "2019-02-15",
-"builddate": "20210615",
+"builddate": "20261211",
 "doknr": "BJNR011400019",
 "fundstelle": "BGBl I 2019, 114",
 "jurabk": "VDV",
 "letzte_aenderung": null,
-"normen": 7,
+"normen": 4,
 "slug": "vdv",
-"stand": [],
+"stand": [
+{
+"text": "Änderung durch Art. 4 G v. 8.12.2026 I Nr. 372 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
+}
+],
 "titel": "Verordnung zu Vertrauensdiensten"
 },
 {
@@ -92786,9 +92830,9 @@
 {
 "amtabk": "WasserstoffBG",
 "ausfertigung": "2026-03-29",
-"builddate": "20261124",
+"builddate": "20261211",
 "doknr": "BJNR0540B0026",
-"fundstelle": "BGBl. I 2026, Nr. 84",
+"fundstelle": "BGBl. I 2026, Nr. 84, S. 2",
 "jurabk": "WasserstoffBG",
 "letzte_aenderung": "2026-05-12",
 "normen": 11,
@@ -93683,11 +93727,11 @@
 {
 "amtabk": "",
 "ausfertigung": "1995-05-09",
-"builddate": "20260901",
+"builddate": "20261211",
 "doknr": "BJNR063010995",
 "fundstelle": "BGBl I 1995, 630",
 "jurabk": "WeinV 1995",
-"letzte_aenderung": "2024-06-24",
+"letzte_aenderung": "2026-08-24",
 "normen": 88,
 "slug": "weinv_1995",
 "stand": [
@@ -93696,12 +93740,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 6 V v. 24.6.2024 I Nr. 215",
+"text": "zuletzt geändert durch Art. 2 V v. 24.8.2026 I Nr. 243",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 2 V v. 24.8.2026 I Nr. 243 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Weinverordnung"

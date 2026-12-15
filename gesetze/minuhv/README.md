@@ -3,7 +3,7 @@
 - **Abkürzung:** MinUhV
 - **Ausfertigung:** 2015-12-03
 - **Fundstelle:** BGBl I 2015, 2188
-- **Stand:** Zuletzt geändert durch Art. 1 V v. 15.11.2024 I Nr. 359
+- **Stand:** Zuletzt geändert durch Art. 1 V v. 14.12.2026 I Nr. 376
 - **Quelle:** <https://www.gesetze-im-internet.de/minuhv/> (BJNR218800015.xml)
 
 > (+++ Textnachweis ab: 1.1.2016 +++)

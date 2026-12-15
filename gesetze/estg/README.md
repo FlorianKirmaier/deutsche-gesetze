@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1934-10-16
 - **Fundstelle:** RGBl I 1934, 1005
 - **Neuf:** Neugefasst durch Bek. v. 8.10.2009 I 3366, 3862;
-- **Stand:** zuletzt geändert durch Art. 1 G v. 15.10.2026 I Nr. 307
+- **Stand:** zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371
 - **Quelle:** <https://www.gesetze-im-internet.de/estg/> (BJNR010050934.xml)
 
 > (+++ Textnachweis Geltung ab: 30.12.1981 +++)(+++ Zur Anwendung vgl. § 4, § 4j, § 9, § 10, § 10a, § 13a, 13b, 19a, § 20, § 22, § 32b, § 33, § 37, § 40a, § 45e, §§ 52 ff. u. § 92a +++)(+++ Zur Anwendung vgl. § 19 InvStG +++)(+++ Zur Anwendung d. § 34c vgl. § 26 KStG 1977 +++)(+++ Zur Anwendung vgl. §§ 6, 16, 19, 30, 31, 34, 38, 41, 42, 43, 45, 47, 49, 50 u. 53 InvStG 2018 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 363 +++)

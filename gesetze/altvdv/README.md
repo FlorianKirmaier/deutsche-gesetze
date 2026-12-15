@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2002-12-17
 - **Fundstelle:** BGBl I 2002, 4544
 - **Neuf:** Neugefasst durch Bek. v. 28.2.2005 I 487;
-- **Stand:** zuletzt geändert durch Art. 10 G v. 26.5.2026 I Nr. 156
+- **Stand:** zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 371
 - **Quelle:** <https://www.gesetze-im-internet.de/altvdv/> (BJNR454400002.xml)
 
 > (+++ Textnachweis ab: 20.12.2002 +++)

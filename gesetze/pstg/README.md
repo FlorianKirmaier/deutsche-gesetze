@@ -3,7 +3,7 @@
 - **Abkürzung:** PStG
 - **Ausfertigung:** 2007-02-19
 - **Fundstelle:** BGBl I 2007, 122
-- **Stand:** Zuletzt geändert durch Art. 4 G v. 21.7.2026 I Nr. 221
+- **Stand:** Zuletzt geändert durch Art. 8 G v. 8.12.2026 I Nr. 372
 - **Quelle:** <https://www.gesetze-im-internet.de/pstg/> (BJNR012210007.xml)
 
 > (+++ Textnachweis ab: 1.1.2009 +++) (+++ Zur Nichtanwendung vgl. § 12a +++)
@@ -279,7 +279,7 @@ Dokumente, die einzelne Beurkundungen in den Personenstandsregistern betreffen, 
 
 (2) Auskunftspflichtig unter den Voraussetzungen des Absatzes 1 sind weitere Personen, die Angaben zu Tatsachen machen können, die für Beurkundungen in den Personenstandsregistern benötigt werden.
 
-(3) Werden dem Standesamt mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel versehene elektronische Dokumente übermittelt, so ist die Gültigkeit der Signatur oder des Siegels unter Berücksichtigung des aktuellen Standes der Technik zu prüfen und zu dokumentieren sowie der Beweiswert im Bedarfsfall gemäß § 15 des Vertrauensdienstegesetzes vom 18. Juli 2017 (BGBl. I S. 2745) sicherzustellen.
+(3) Werden dem Standesamt mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel versehene elektronische Dokumente übermittelt, so ist die Gültigkeit der Signatur oder des Siegels unter Berücksichtigung des aktuellen Standes der Technik zu prüfen und zu dokumentieren sowie der Beweiswert im Bedarfsfall gemäß § 13 des Vertrauensdienstegesetzes sicherzustellen.
 
 (4) Eine Auskunfts- und Nachweispflicht besteht nicht bei einer vertraulichen Geburt nach § 25 Absatz 1 des Schwangerschaftskonfliktgesetzes.
 

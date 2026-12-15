@@ -2,6 +2,50 @@
 
 Was sich wann im Spiegel geändert hat. Automatisch erzeugt.
 
+## 2026-12-15
+
+### Neu (4)
+
+- [BAFG 2026](gesetze/bafg_2026/) – Gesetz über das Bundesaufsichtsamt für Flugsicherung
+- [EBDIG](gesetze/ebdig/) – Gesetz über die Europäische Brieftasche für die Digitale Identität
+- [LBA-ErmÜbertrV](gesetze/lba-erm_bertrv/) – Verordnung zur Übertragung von Ermächtigungen zum Erlass von Rechtsverordnungen nach dem Luftverkehrsgesetz auf das Luftfahrt-Bundesamt
+- [RVBeitrSBek 2027](gesetze/rvbeitrsbek_2027/) – Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2027
+
+### Geändert (28)
+
+- [AltvDV](gesetze/altvdv/) – Verordnung zur Durchführung der steuerlichen Vorschriften des Einkommensteuergesetzes zur Altersvorsorge und zum Rentenbezugsmitteilungsverfahren sowie zum weiteren Datenaustausch mit der zentralen Stelle — zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 371
+- [AltZertG](gesetze/altzertg/) – Gesetz über die Zertifizierung von Altersvorsorge- und Basisrentenverträgen — Zuletzt geändert durch Art. 6 G v. 8.12.2026 I Nr. 371
+- [AZRG](gesetze/azrg/) – Gesetz über das Ausländerzentralregister — Zuletzt geändert durch Art. 12 Abs. 7 G v. 22.10.2026 I Nr. 318
+- [BArtSchV 2005](gesetze/bartschv_2005/) – Verordnung zum Schutz wild lebender Tier- und Pflanzenarten — Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- [BImSchV 36](gesetze/bimschv_36/) – Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes — Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
+- [Biokraft-NachV 2021](gesetze/biokraft-nachv_2021/) – Verordnung über Anforderungen an eine nachhaltige Herstellung von Biokraftstoffen — Geändert durch Art. 5 G v. 1.6.2026 I Nr. 163
+- [BMDVTKBGebV](gesetze/bmdvtkbgebv/) – Besondere Gebührenverordnung des Bundesministeriums für Digitales und Staatsmodernisierung für telekommunikationsrechtliche Tätigkeiten — Zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 372
+- [EStG](gesetze/estg/) – Einkommensteuergesetz — zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371
+- [FVG 1971](gesetze/fvg_1971/) – Gesetz über die Finanzverwaltung — zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 371
+- [GwG 2017](gesetze/gwg_2017/) – Gesetz über das Aufspüren von Gewinnen aus schweren Straftaten — Zuletzt geändert durch Art. 6 G v. 8.12.2026 I Nr. 372
+- [InvStG 2018](gesetze/invstg_2018/) – Investmentsteuergesetz — Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
+- [KfSachvG](gesetze/kfsachvg/) – Gesetz über amtlich anerkannte Sachverständige und amtlich anerkannte Prüfer für den Kraftfahrzeugverkehr — Zuletzt geändert durch Art. 2 G v. 20.11.2026 I Nr. 356
+- [LuftVZO](gesetze/luftvzo/) – Luftverkehrs-Zulassungs-Ordnung — Neufassung durch Bek. v. 10.7.2008 I 1229;
+- [MinUhV](gesetze/minuhv/) – Verordnung zur Festlegung des Mindestunterhalts minderjähriger Kinder nach § 1612a Absatz 1 des Bürgerlichen Gesetzbuchs — Zuletzt geändert durch Art. 1 V v. 14.12.2026 I Nr. 376
+- [OZG](gesetze/ozg/) – Gesetz zur Verbesserung des Onlinezugangs zu Verwaltungsleistungen — Zuletzt geändert durch Art. 2 G v. 8.12.2026 I Nr. 372
+- [PaßG 1986](gesetze/pa_g_1986/) – Passgesetz — zuletzt geändert durch Art. 9 G v. 8.12.2026 I Nr. 372
+- [PassV 2007](gesetze/passv_2007/) – Verordnung zur Durchführung des Passgesetzes — Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372
+- [PAuswG](gesetze/pauswg/) – Gesetz über Personalausweise und den elektronischen Identitätsnachweis — Zuletzt geändert durch Art. 11 G v. 8.12.2026 I Nr. 372
+- [PAuswV](gesetze/pauswv/) – Verordnung über Personalausweise, eID-Karten für Unionsbürger und Angehörige des Europäischen Wirtschaftsraums und den elektronischen Identitätsnachweis — Zuletzt geändert durch Art. 12 G v. 8.12.2026 I Nr. 372
+- [PStG](gesetze/pstg/) – Personenstandsgesetz — Zuletzt geändert durch Art. 8 G v. 8.12.2026 I Nr. 372
+- [SGB 5](gesetze/sgb_5/) – Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477) — Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
+- [TAMG](gesetze/tamg/) – Gesetz über den Verkehr mit Tierarzneimitteln und zur Durchführung unionsrechtlicher Vorschriften betreffend Tierarzneimittel
+- [TTDSG](gesetze/ttdsg/) – Gesetz über den Datenschutz und den Schutz der Privatsphäre in der Telekommunikation und bei digitalen Diensten — Zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 372
+- [UBRegG](gesetze/ubregg/) – Gesetz zur Errichtung und Führung eines Registers über Unternehmensbasisdaten und zur Einführung einer bundeseinheitlichen Wirtschaftsnummer für Unternehmen — Zuletzt geändert durch Art. 13 G v. 8.12.2026 I Nr. 372
+- [VDG](gesetze/vdg/) – Vertrauensdienstegesetz — Zuletzt geändert durch Art. 15 Abs. 14 G v. 3.7.2026 I Nr. 199
+- [VDV](gesetze/vdv/) – Verordnung zu Vertrauensdiensten
+- [WasserstoffBG](gesetze/wasserstoffbg/) – Gesetz zur planungs- und genehmigungsrechtlichen Beschleunigung von Erzeugung, Speicherung, Import und Transport von Wasserstoff — Geändert durch Art. 8 Abs. 6 G v. 12.5.2026 I Nr. 137
+- [WeinV 1995](gesetze/weinv_1995/) – Weinverordnung — zuletzt geändert durch Art. 2 V v. 24.8.2026 I Nr. 243
+
+### Entfernt (1)
+
+- `bafg` – Gesetz über die Errichtung des Bundesaufsichtsamtes für Flugsicherung
+
 ## 2026-12-11
 
 ### Neu (2)

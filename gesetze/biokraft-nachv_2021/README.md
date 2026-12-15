@@ -544,7 +544,7 @@ Anerkannte Nachweise über die Erfüllung der Anforderungen nach den §§ 4 bis 
 
   - a) sollte die Verarbeitung der Rohstofflieferung nur einen Output hervorbringen, der zur Produktion von Biokraftstoffen, flüssigen Biobrennstoffen, Biomasse-Brennstoffen, flüssigen und gasförmigen erneuerbaren Kraftstoffen für den Verkehr nicht biogenen Ursprungs oder wiederverwerteten kohlenstoffhaltigen Kraftstoffen dienen soll, werden der Umfang der Lieferung und die entsprechenden Werte der Eigenschaften in Bezug auf die Nachhaltigkeit und Treibhausgaseinsparungen durch Anwendung eines Umrechnungsfaktors angepasst, der das Verhältnis zwischen der Masse des Outputs, die dieser Produktion dienen soll, und der Rohstoffmasse zu Beginn des Verfahrens ausdrückt,
 
-  - b) sollte die Verarbeitung der Rohstofflieferung mehrere Outputs hervorbringen, die zur Produktion von Biokraftstoffen, flüssigen Biobrennstoffen, Biomasse-Brennstoffen, flüssigen und gasförmigen erneuerbaren Kraftstoffen für den Verkehr nicht biogenen Ursprungs oder wiederverwerteten kohlenstoffhaltigen Kraftstoffen dienen sollen, ist für jeden Output ein gesonderter Umrechnungsfaktor anzuwenden und eine gesonderte Massenbilanz zugrunde zu legen und
+  - b) sollte die Verarbeitung der Rohstofflieferung mehrere Outputs hervorbringen, die zur Produktion von Biokraftstoffen, flüssigen Biobrennstoffen, Biomasse-Brennstoffen, flüssigen und gasförmigen erneuerbaren Kraftstoffen für den Verkehr nicht biogenen Ursprungs oder wiederverwerteten kohlenstoffhaltigen Kraftstoffen dienen sollen, ist für jeden Output ein gesonderter Umrechnungsfaktor anzuwenden und eine gesonderte Massenbilanz zugrunde zu legen, und
 
 - 6. gemäß den Grundsätzen ordnungsmäßiger Buchführung
 
