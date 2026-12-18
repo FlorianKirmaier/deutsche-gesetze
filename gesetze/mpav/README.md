@@ -3,7 +3,7 @@
 - **Abkürzung:** MPAV
 - **Ausfertigung:** 2014-07-25
 - **Fundstelle:** BGBl I 2014, 1227
-- **Stand:** Zuletzt geändert durch Art. 2 V v. 14.2.2025 I Nr. 38
+- **Stand:** Zuletzt geändert durch Art. 6 G v. 14.12.2026 I Nr. 383
 - **Quelle:** <https://www.gesetze-im-internet.de/mpav/> (BJNR122710014.xml)
 
 > (+++ Textnachweis ab: 29.7.2014 +++)
@@ -58,15 +58,19 @@ dürfen nur bei Vorliegen einer ärztlichen oder zahnärztlichen Verschreibung a
 
 ### § 3 Apothekenpflicht
 
-Produkte
+(1) Folgende Produkte dürfen berufs- und gewerbsmäßig für den Endverbrauch nur durch Apotheken in den Verkehr gebracht werden (apothekenpflichtige Produkte):
 
-- 1. nach § 2 Absatz 1 Satz 1 Nummer 1,
+- 1. Produkte nach § 2 Absatz 1 Nummer 1,
 
-- 2. die zur Anwendung durch Laien bestimmt sind, soweit sie Stoffe oder Zubereitungen aus Stoffen enthalten, die nach der Verordnung über apothekenpflichtige und freiverkäufliche Arzneimittel apothekenpflichtig sind, oder
+- 2. Produkte, die zur Anwendung durch Laien bestimmt sind, soweit sie Stoffe oder Zubereitungen aus Stoffen enthalten, die nach der Verordnung über apothekenpflichtige und freiverkäufliche Arzneimittel apothekenpflichtig sind, oder
 
-- 3. die in Anlage 2 zu dieser Verordnung aufgeführt sind,
+- 3. Produkte, die in Anlage 2 zu dieser Verordnung aufgeführt sind.
 
-dürfen berufs- und gewerbsmäßig für den Endverbrauch nur durch Apotheken in den Verkehr gebracht werden (apothekenpflichtige Produkte).
+(2) Abweichend von Absatz 1 dürfen Ärzte in einem Integrierten Notfallzentrum nach § 123 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch und Ärzte in einem Integrierten Notfallzentrum für Kinder und Jugendliche nach § 123b Absatz 1 des Fünften Buches Sozialgesetzbuch sowie Ärzte im Falle einer aufsuchenden Versorgung im Notdienst nach § 75 Absatz 1b Satz 6 Nummer 3 des Fünften Buches Sozialgesetzbuch apothekenpflichtige Produkte an die von ihnen behandelten Patienten für den akuten Bedarf in einer zur Überbrückung für längstens drei Tage benötigten Menge abgeben, soweit
+
+- 1. die Abgabe außerhalb der ortsüblichen Geschäftszeiten von öffentlichen Apotheken erfolgt oder im unmittelbaren Anschluss an den Tag der Behandlung ein Wochenende oder ein Feiertag folgt und
+
+- 2. die Anwendung des apothekenpflichtigen Produkts keinen Aufschub erlaubt.
 
 ### § 4 Sonstige Abgabebeschränkungen
 

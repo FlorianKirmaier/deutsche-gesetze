@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2020-04-08
 - **Fundstelle:** BGBl I 2020, 768
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 27.1.2026 I Nr. 22
+- **Hinweis:** Änderung durch Art. 9b G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/digav/> (BJNR076800020.xml)
 
 > (+++ Textnachweis ab: 21.4.2020 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 2.12.2025 I Nr. 301 u. V v. 27.1.2026 I Nr. 22 +++)

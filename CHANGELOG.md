@@ -2,6 +2,67 @@
 
 Was sich wann im Spiegel geändert hat. Automatisch erzeugt.
 
+## 2026-12-18
+
+### Neu (6)
+
+- [BMFWidVertrAnO 2026](gesetze/bmfwidvertrano_2026/) – Anordnung zur Übertragung von Zuständigkeiten im Widerspruchsverfahren und die Vertretung der Bundesrepublik Deutschland bei Klagen aus dem Beamtenverhältnis von Beamten im Geschäftsbereich des Bundesministeriums der Finanzen
+- [BRHausO 2026](gesetze/brhauso_2026/) – Hausordnung des Bundesrates
+- [Münz100EuroBek 2026-12-08](gesetze/m_nz100eurobek_2026-12-08/) – Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze „Die Judenbuche (Annette von Droste-Hülshoff)“)
+- [Münz35EuroBek 2026-12-08/1](gesetze/m_nz35eurobek_2026-12-08_1/) – Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „125 Jahre Wuppertaler Schwebebahn“)
+- [Münz35EuroBek 2026-12-08/2](gesetze/m_nz35eurobek_2026-12-08_2/) – Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „100 Jahre Friedensnobelpreis Gustav Stresemann und Aristide Briand“)
+- [TeleFinV 2027](gesetze/telefinv_2027/) – Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2027
+
+### Geändert (42)
+
+- [ALG](gesetze/alg/) – Gesetz über die Alterssicherung der Landwirte — Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228
+- [AMG 1976](gesetze/amg_1976/) – Gesetz über den Verkehr mit Arzneimitteln — zuletzt geändert durch Art. 5 G v. 14.12.2026 I Nr. 383
+- [AMRabG](gesetze/amrabg/) – Gesetz über Rabatte für Arzneimittel — Zuletzt geändert durch Art. 10o G v. 14.12.2026 I Nr. 383
+- [ApoBetrO 1987](gesetze/apobetro_1987/) – Verordnung über den Betrieb von Apotheken — zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266
+- [AufAG](gesetze/aufag/) – Gesetz über den Ausgleich der Arbeitgeberaufwendungen für Entgeltfortzahlung — Zuletzt geändert durch Art. 10h G v. 14.12.2026 I Nr. 383
+- [BAFinBefugV](gesetze/bafinbefugv/) – Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht — Zuletzt geändert durch Art. 1 V v. 10.12.2026 I Nr. 384
+- [BArtSchV 2005](gesetze/bartschv_2005/) – Verordnung zum Schutz wild lebender Tier- und Pflanzenarten — Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- [BDSG 2018](gesetze/bdsg_2018/) – Bundesdatenschutzgesetz — Zuletzt geändert durch Art. 3 G v. 3.7.2026 I Nr. 199
+- [BinSchG](gesetze/binschg/) – Gesetz über die Aufgaben des Bundes auf dem Gebiet der Binnenschiffahrt — Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320
+- [BMIBGebV](gesetze/bmibgebv/) – Besondere Gebührenverordnung des Bundesministeriums des Innern, für Bau und Heimat für individuell zurechenbare öffentliche Leistungen in dessen Zuständigkeitsbereich — Zuletzt geändert durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199
+- [BPflV 1994](gesetze/bpflv_1994/) – Verordnung zur Regelung der Krankenhauspflegesätze — Zuletzt geändert durch Art. 3c G v. 14.12.2026 I Nr. 383
+- [BtMAHV](gesetze/btmahv/) – Betäubungsmittel-Außenhandelsverordnung — Zuletzt geändert durch Art. 9 G v. 14.12.2026 I Nr. 383
+- [BtMG 1981](gesetze/btmg_1981/) – Gesetz über den Verkehr mit Betäubungsmitteln — zuletzt geändert durch Art. 8 G v. 14.12.2026 I Nr. 383
+- [BZRG](gesetze/bzrg/) – Gesetz über das Zentralregister und das Erziehungsregister — zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199
+- [DiGAV](gesetze/digav/) – Verordnung über das Verfahren und die Anforderungen zur Prüfung der Erstattungsfähigkeit digitaler Gesundheitsanwendungen in der gesetzlichen Krankenversicherung — Zuletzt geändert durch Art. 1 V v. 27.1.2026 I Nr. 22
+- [KfWV](gesetze/kfwv/) – Verordnung zur Anwendung von bankaufsichtsrechtlichen Vorschriften auf die Kreditanstalt für Wiederaufbau sowie zur Zuweisung der Aufsicht über die Einhaltung dieser Vorschriften an die Bundesanstalt für Finanzdienstleistungsaufsicht — Zuletzt geändert durch Art. 2 V v. 10.12.2026 I Nr. 384
+- [KHEntgG](gesetze/khentgg/) – Gesetz über die Entgelte für voll- und teilstationäre Krankenhausleistungen — Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228
+- [KHG](gesetze/khg/) – Gesetz zur wirtschaftlichen Sicherung der Krankenhäuser und zur Regelung der Krankenhauspflegesätze — zuletzt geändert durch Art. 3a G v. 14.12.2026 I Nr. 383
+- [KHTFV](gesetze/khtfv/) – Verordnung zur Verwaltung des Transformationsfonds im Krankenhausbereich — Zuletzt geändert durch Art. 4 G v. 14.12.2026 I Nr. 383
+- [KSVG](gesetze/ksvg/) – Gesetz über die Sozialversicherung der selbständigen Künstler und Publizisten — Zuletzt geändert durch Art. 7c G v. 24.7.2026 I Nr. 228
+- [KVLG 1989](gesetze/kvlg_1989/) – Zweites Gesetz über die Krankenversicherung der Landwirte — Zuletzt geändert durch Art. 7 G v. 24.7.2026 I Nr. 228
+- [LMZDV](gesetze/lmzdv/) – Verordnung zur Durchführung unionsrechtlicher Vorschriften über Lebensmittelzusatzstoffe — Zuletzt geändert durch Art. 4 V v. 24.8.2026 I Nr. 243
+- [LuftVZO](gesetze/luftvzo/) – Luftverkehrs-Zulassungs-Ordnung — Neufassung durch Bek. v. 10.7.2008 I 1229;
+- [MPAV](gesetze/mpav/) – Verordnung zur Regelung der Abgabe von Medizinprodukten — Zuletzt geändert durch Art. 6 G v. 14.12.2026 I Nr. 383
+- [MPBetreibV 2025](gesetze/mpbetreibv_2025/) – Verordnung über das Betreiben und Benutzen von Medizinprodukten — Zuletzt geändert durch Art. 7 G v. 14.12.2026 I Nr. 383
+- [NpSG](gesetze/npsg/) – Neue-psychoaktive-Stoffe-Gesetz — Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383
+- [PassV 2007](gesetze/passv_2007/) – Verordnung zur Durchführung des Passgesetzes — Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372
+- [RSAV](gesetze/rsav/) – Verordnung über das Verfahren zum Risikostrukturausgleich in der gesetzlichen Krankenversicherung — Zuletzt geändert durch Art. 6 G v. 24.7.2026 I Nr. 228
+- [SeelotG](gesetze/seelotg/) – Gesetz über das Seelotswesen — zuletzt geändert durch Art. 72 Abs. 6 G v. 23.10.2024 I Nr. 323
+- [SGB 11](gesetze/sgb_11/) – Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) — Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383
+- [SGB 12](gesetze/sgb_12/) – Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022) — Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383
+- [SGB 3](gesetze/sgb_3/) – Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) — Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
+- [SGB 4](gesetze/sgb_4/) – Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845) — zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
+- [SGB 5](gesetze/sgb_5/) – Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477) — Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
+- [SGB 6](gesetze/sgb_6/) – Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337) — zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
+- [TVGDV](gesetze/tvgdv/) – Verordnung zur Durchführung des Tarifvertragsgesetzes — Zuletzt geändert durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199
+- [VwVfG](gesetze/vwvfg/) – Verwaltungsverfahrensgesetz — zuletzt geändert durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199
+- [VwZG 2005](gesetze/vwzg_2005/) – Verwaltungszustellungsgesetz — Zuletzt geändert durch Art. 15 Abs. 3 G v. 3.7.2026 I Nr. 199
+- [WaffGHZAOWiV](gesetze/waffghzaowiv/) – Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz — Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970; 2003 I 1957
+- [WeinFöGewV](gesetze/weinf_gewv/) – Verordnung über die Gewährung von Förderungen für Maßnahmen im Sektor Wein — Zuletzt geändert durch Art. 3 V v. 24.8.2026 I Nr. 243
+- [ZahlPrüfbV](gesetze/zahlpr_fbv/) – Verordnung über die Prüfung der Jahresabschlüsse der Zahlungsinstitute und E-Geld-Institute sowie die darüber zu erstellenden Berichte — Zuletzt geändert durch Art. 3 V v. 10.12.2026 I Nr. 384
+- [ZO-Ärzte](gesetze/zo-_rzte/) – Zulassungsverordnung für Vertragsärzte — Zuletzt geändert durch Art. 1 V v. 14.2.2025 I Nr. 40
+
+### Entfernt (2)
+
+- `bmfwidvertrano_2019` – Anordnung zur Übertragung von Zuständigkeiten im Widerspruchsverfahren und die Vertretung der Bundesrepublik Deutschland bei Klagen aus dem Beamtenverhältnis von Beamten im Geschäftsbereich des Bundesministeriums der Finanzen
+- `brsekrhauso` – Hausordnung für das Sekretariat des Bundesrates
+
 ## 2026-12-15
 
 ### Neu (4)

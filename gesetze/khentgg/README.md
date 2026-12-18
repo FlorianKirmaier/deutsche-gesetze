@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2002-04-23
 - **Fundstelle:** BGBl I 2002, 1412, 1422
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228
+- **Hinweis:** Änderung durch Art. 3b G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/khentgg/> (BJNR142200002.xml)
 
 > (+++ Textnachweis ab: 1.1.2003 +++)

@@ -3,8 +3,7 @@
 - **Abkürzung:** BMIBGebV
 - **Ausfertigung:** 2019-09-02
 - **Fundstelle:** BGBl I 2019, 1359
-- **Stand:** Zuletzt geändert durch Art. 1 V v. 10.9.2021 I 4229
-- **Hinweis:** Änderung durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199
 - **Quelle:** <https://www.gesetze-im-internet.de/bmibgebv/> (BJNR135900019.xml)
 
 > (+++ Textnachweis ab: 1.10.2019 +++)

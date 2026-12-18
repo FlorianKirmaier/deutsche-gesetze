@@ -4,6 +4,11 @@
 - **Ausfertigung:** 1988-12-20
 - **Fundstelle:** BGBl I 1988, 2477, 2557
 - **Stand:** Zuletzt geändert durch Art. 7 G v. 24.7.2026 I Nr. 228
+- **Hinweis:** Mittelbare Änderung durch Art. 10a Nr. 1 G v. 14.12.2026 I Nr. 383 ist berücksichtigt
+- **Hinweis:** Änderung durch Art. 10i G v. 14.12.2026 I Nr. 383 mWv 30.7.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 10j G v. 14.12.2026 I Nr. 383 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 10k G v. 14.12.2026 I Nr. 383 mWv 1.1.2028 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 10l G v. 14.12.2026 I Nr. 383 mWv 1.7.2028 noch nicht berücksichtigt
 - **Sonst:** Änderung der Inhaltsübersicht durch Art. 23 Nr. 1 G v. 12.12.2019 I 2652 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat
 - **Quelle:** <https://www.gesetze-im-internet.de/kvlg_1989/> (BJNR025570988.xml)
 

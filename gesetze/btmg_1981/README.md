@@ -4,10 +4,10 @@
 - **Ausfertigung:** 1981-07-28
 - **Fundstelle:** BGBl I 1981, 681, 1187
 - **Neuf:** Neugefasst durch Bek. v. 1.3.1994 I 358;
-- **Stand:** zuletzt geändert durch Art. 12 Abs. 1 G v. 22.10.2026 I Nr. 318
+- **Stand:** zuletzt geändert durch Art. 8 G v. 14.12.2026 I Nr. 383
 - **Quelle:** <https://www.gesetze-im-internet.de/btmg_1981/> (BJNR106810981.xml)
 
-> (+++ Textnachweis Geltung ab: 1.8.1981 +++)(+++ Maßgaben aufgrund EinigVtr nicht mehr anzuwenden gem. Art. 109 Nr. 4 Buchst. c DBuchst. aa G v. 8.12.2010 I 1864 mWv 15.12.2010 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Beachtung der EGRL 34/98 (CELEX Nr: 398L0034) Notifizierung der EGRL 34/98 (CELEX Nr: 31998L0034 vgl. V v. 18.5.2015 I 723) EURL 2015/1535 (CELEX Nr: 32015L1535 vgl. V v. 29.11.2024 I Nr. 379) EURL 2015/1535 (CELEX Nr: 32015L1535 vgl. V v. 4.8.2025 I Nr. 182) +++)
+> (+++ Textnachweis Geltung ab: 1.8.1981 +++) (+++ Maßgaben aufgrund EinigVtr nicht mehr anzuwenden gem. Art. 109 Nr. 4 Buchst. c DBuchst. aa G v. 8.12.2010 I 1864 mWv 15.12.2010 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Beachtung der EGRL 34/98 (CELEX Nr: 398L0034) Notifizierung der EGRL 34/98 (CELEX Nr: 31998L0034 vgl. V v. 18.5.2015 I 723) EURL 2015/1535 (CELEX Nr: 32015L1535 vgl. V v. 29.11.2024 I Nr. 379) EURL 2015/1535 (CELEX Nr: 32015L1535 vgl. V v. 4.8.2025 I Nr. 182) +++)
 
 Das Gesetz wurde als Artikel 1 des G v. 28.7.1981 I 681 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist am 1.1.1982 gem. Art. 7 Abs. 1 d. Gzur Neuordnung d. Betäubungsmittelrechts v. 28.7.1981 BGBl. I S. 681, 1187 in Kraft getreten.
 
@@ -44,14 +44,14 @@ Das Gesetz wurde als Artikel 1 des G v. 28.7.1981 I 681 vom Bundestag mit Zustim
 | § 18 | Meldungen |  |
 | § 18a | Verbote |  |
 | **Vierter Abschnitt** |  |  |
-|  | **Überwachung** |  |
+|  | **Überwachung und Frühwarnung** |  |
 | § 19 | Durchführende Behörde |  |
 | § 20 | Besondere Ermächtigung für den Spannungs- oder Verteidigungsfall |  |
 | § 21 | Mitwirkung anderer Behörden |  |
 | § 22 | Überwachungsmaßnahmen |  |
 | § 23 | Probenahme |  |
 | § 24 | Duldungs- und Mitwirkungspflicht |  |
-| § 25 |  | (weggefallen) |
+| § 25 |  | Übermittlung von Daten an ein Monitoring- und Frühwarnsystem für den missbräuchlichen Konsum von Betäubungsmitteln, neuen psychoaktiven Stoffen, sonstigen psychoaktiven Substanzen und psychoaktiven Arzneimitteln |
 | **Fünfter Abschnitt** |  |  |
 |  | **Vorschriften für Behörden** |  |
 | § 26 | Bundeswehr, Bundespolizei, Bereitschaftspolizei und Zivilschutz |  |
@@ -182,21 +182,21 @@ will.
 
   erwirbt,
 
-- 4. in Anlage III bezeichnete Betäubungsmittel
+- 4. in Anlage III bezeichnete Betäubungsmittel im Rahmen des grenzüberschreitenden Dienstleistungsverkehrs
 
-  - a) als Arzt, Zahnarzt oder Tierarzt im Rahmen des grenzüberschreitenden Dienstleistungsverkehrs oder
+  - a) als Arzt, Zahnarzt oder Tierarzt ausführt oder einführt oder
 
-  - b) auf Grund ärztlicher, zahnärztlicher oder tierärztlicher Verschreibung erworben hat und sie als Reisebedarf
+  - b) als Rettungsdienstbedarf in angemessener Menge auf einem Fahrzeug des Rettungsdienstes ausführt oder einführt,
 
-  ausführt oder einführt,
+- 5. in Anlage III bezeichnete Betäubungsmittel auf Grund ärztlicher, zahnärztlicher oder tierärztlicher Verschreibung erworben hat und sie als Reisebedarf ausführt oder einführt,
 
-- 5. gewerbsmäßig
+- 6. gewerbsmäßig
 
   - a) an der Beförderung von Betäubungsmitteln zwischen befugten Teilnehmern am Betäubungsmittelverkehr beteiligt ist oder die Lagerung und Aufbewahrung von Betäubungsmitteln im Zusammenhang mit einer solchen Beförderung oder für einen befugten Teilnehmer am Betäubungsmittelverkehr übernimmt oder
 
   - b) die Versendung von Betäubungsmitteln zwischen befugten Teilnehmern am Betäubungsmittelverkehr durch andere besorgt oder vermittelt oder
 
-- 6. in Anlage I, II oder III bezeichnete Betäubungsmittel als Proband oder Patient im Rahmen einer klinischen Prüfung oder in Härtefällen nach § 21 Absatz 2 Nummer 3 des Arzneimittelgesetzes in Verbindung mit Artikel 83 der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung der Verfahren der Union für die Genehmigung und Überwachung von Humanarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. L 136 vom 30.4.2004, S. 1), die zuletzt durch die Verordnung (EU) 2019/5 (ABl. L 4 vom 7.1.2019, S. 24) geändert worden ist, erwirbt.
+- 7. in Anlage I, II oder III bezeichnete Betäubungsmittel als Proband oder Patient im Rahmen einer klinischen Prüfung oder in Härtefällen nach § 21 Absatz 2 Nummer 3 des Arzneimittelgesetzes in Verbindung mit Artikel 83 der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung der Verfahren der Union für die Genehmigung und Überwachung von Humanarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. L 136 vom 30.4.2004, S. 1), die zuletzt durch die Verordnung (EU) 2019/5 (ABl. L 4 vom 7.1.2019, S. 24) geändert worden ist, erwirbt.
 
 (2) Einer Erlaubnis nach § 3 bedürfen nicht Bundes- und Landesbehörden für den Bereich ihrer dienstlichen Tätigkeit sowie die von ihnen mit der Untersuchung von Betäubungsmitteln beauftragten Behörden.
 
@@ -366,9 +366,11 @@ In der Rechtsverordnung nach Satz 1 sind das Verfahren der Erteilung der in Absa
 
 - 2. Ausnahmen von Absatz 1 für den Reiseverkehr und die Versendung von Proben im Rahmen der internationalen Zusammenarbeit zugelassen,
 
-- 3. Regelungen über das Mitführen von Betäubungsmitteln durch Ärzte, Zahnärzte und Tierärzte im Rahmen des grenzüberschreitenden Dienstleistungsverkehrs getroffen und
+- 3. Regelungen über das Mitführen von Betäubungsmitteln durch Ärzte, Zahnärzte und Tierärzte im Rahmen des grenzüberschreitenden Dienstleistungsverkehrs getroffen,
 
-- 4. Form, Inhalt, Anfertigung, Ausgabe und Aufbewahrung der zu verwendenden amtlichen Formblätter festgelegt
+- 4. Regelungen über das Mitführen von Betäubungsmitteln als Rettungsdienstbedarf auf Fahrzeugen des Rettungsdienstes im Rahmen des grenzüberschreitenden Rettungsdienstes getroffen und
+
+- 5. Form, Inhalt, Anfertigung, Ausgabe und Aufbewahrung der zu verwendenden amtlichen Formblätter festgelegt
 
 werden.
 
@@ -572,7 +574,7 @@ Anstelle der in Nummer 6 bezeichneten Aufzeichnungen können die Durchschriften 
 
 (4) Für die in Absatz 1 bezeichneten Meldungen sind die vom Bundesinstitut für Arzneimittel und Medizinprodukte herausgegebenen amtlichen Formblätter zu verwenden.
 
-## Vierter Abschnitt – Überwachung
+## Vierter Abschnitt – Überwachung und Frühwarnung
 
 ### § 19 Durchführende Behörde
 
@@ -638,7 +640,33 @@ angeordnet werden. In der Rechtsverordnung kann ferner der über die in Satz 2 N
 
 (2) Der zur Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen seiner in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
-### § 25 (weggefallen)
+### § 25 Übermittlung von Daten an ein Monitoring- und Frühwarnsystem für den missbräuchlichen Konsum von Betäubungsmitteln, neuen psychoaktiven Stoffen, sonstigen psychoaktiven Substanzen und psychoaktiven Arzneimitteln
+
+(1) Strafverfolgungsbehörden von Bund und Ländern können zu den folgenden Zwecken Daten zu festgestellten oder vermuteten Vergiftungen durch ein Betäubungsmittel sowie zu den in diesem Zusammenhang sichergestellten Betäubungsmitteln an durch die Länder benannte Stellen eines Monitoring- und Frühwarnsystems für den missbräuchlichen Konsum von Betäubungsmitteln, neuen psychoaktiven Stoffen, sonstigen psychoaktiven Substanzen und psychoaktiven Arzneimitteln übermitteln:
+
+- 1. zum Monitoring von Vergiftungen durch ein Betäubungsmittel und
+
+- 2. zur Frühwarnung vor dem missbräuchlichen Konsum der für eine solche Vergiftung ursächlichen oder vermutlich ursächlichen Betäubungsmittel.
+
+(2) Eine Datenübermittlung nach Absatz 1 ist nur in anonymisierter Form zulässig. Sie kann insbesondere folgende Angaben umfassen:
+
+- 1. Diagnosen und Verdachtsdiagnosen,
+
+- 2. beobachtete Symptome,
+
+- 3. die für die festgestellte oder vermutete Vergiftung ursächlichen Betäubungsmittel,
+
+- 4. Altersgruppe und Geschlecht,
+
+- 5. Menge der sichergestellten Betäubungsmittel,
+
+- 6. Befunde aus toxikologischen Untersuchungen der für die festgestellte oder vermutete Vergiftung ursächlichen Betäubungsmittel oder von Körperflüssigkeitsproben,
+
+- 7. Datum der Vergiftung,
+
+- 8. Postleitzahl des Ortes der Vergiftung und
+
+- 9. verwendete Notfallmedikation und geleistete medizinische Notfallmaßnahmen.
 
 ## Fünfter Abschnitt – Vorschriften für Behörden
 

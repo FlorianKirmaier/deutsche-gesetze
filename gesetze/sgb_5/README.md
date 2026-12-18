@@ -4,6 +4,14 @@
 - **Ausfertigung:** 1988-12-20
 - **Fundstelle:** BGBl I 1988, 2477, 2482
 - **Stand:** Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
+- **Hinweis:** Änderung durch Art. 1 G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 1a G v. 14.12.2026 I Nr. 383 mWv 30.7.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 1b G v. 14.12.2026 I Nr. 383 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 2 G v. 14.12.2026 I Nr. 383 mWv 1.7.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 2a G v. 14.12.2026 I Nr. 383 mWv 1.1.2028 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 2b G v. 14.12.2026 I Nr. 383 mWv 1.7.2028 noch nicht berücksichtigt
+- **Hinweis:** Mittelbare Änderung durch Art. 10a Nr. 1 G v. 14.12.2026 I Nr. 383 ist berücksichtigt
+- **Sonst:** Mittelbare Änderung durch Art. 10a Nr. 2 G v. 14.12.2026 I Nr. 383 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_5/> (BJNR024820988.xml)
 
 > (+++ Textnachweis ab: 1.1.1989 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 24/2011 (CELEX Nr: 32011L0024) EURL 52/2012 (CELEX Nr: 32012L0052) vgl. G v. 16.7.2015 I 1211 +++)
@@ -321,11 +329,7 @@ Als zu ihrer Berufsausbildung Beschäftigte im Sinne des Absatzes 1 Nr. 1 gelten
 
 (7) Abweichend von Absatz 6 Satz 1 beträgt die Jahresarbeitsentgeltgrenze für Arbeiter und Angestellte, die am 31. Dezember 2002 wegen Überschreitens der an diesem Tag geltenden Jahresarbeitsentgeltgrenze versicherungsfrei und bei einem privaten Krankenversicherungsunternehmen in einer substitutiven Krankenversicherung versichert waren, im Jahr 2003 41 400 Euro. Absatz 6 Satz 2 bis 4 gilt entsprechend.
 
-(8) (weggefallen)
-
-(9) (weggefallen)
-
-(+++ Hinweis: Jahresarbeitsentgeltgrenzen nach § 6 Abs. 6 Satz 4 u. § 6 Abs. 7 Satz 1 vgl. jeweilige Sozialversicherungs-Rechengrößenverordnung +++)
+> (+++ Hinweis: Jahresarbeitsentgeltgrenzen nach § 6 Abs. 6 Satz 4 u. § 6 Abs. 7 Satz 1 vgl. jeweilige Sozialversicherungs-Rechengrößenverordnung +++)
 
 ### § 7 Versicherungsfreiheit bei geringfügiger Beschäftigung
 
@@ -8739,8 +8743,6 @@ Erreicht das Arbeitsentgelt nicht die Beitragsbemessungsgrenze, werden nacheinan
 
 Bei Personen, die Teilarbeitslosengeld oder Teilunterhaltsgeld nach dem Dritten Buch beziehen, ist Satz 1 Nr. 1 zweiter Teilsatz nicht anzuwenden. Ab Beginn des zweiten Monats bis zur zwölften Woche einer Sperrzeit oder ab Beginn des zweiten Monats eines Ruhenszeitraumes wegen einer Urlaubsabgeltung gelten die Leistungen als bezogen.
 
-(1a) (weggefallen)
-
 (2) Soweit Kurzarbeitergeld oder Qualifizierungsgeld nach dem Dritten Buch gewährt wird, gelten als beitragspflichtige Einnahmen nach § 226 Abs. 1 Satz 1 Nr. 1 80 vom Hundert des Unterschiedsbetrages zwischen dem Sollentgelt und dem Istentgelt nach § 106 des Dritten Buches beim Kurzarbeitergeld oder nach § 82b des Dritten Buches beim Qualifizierungsgeld.
 
 (3) § 226 gilt entsprechend.
@@ -11271,7 +11273,7 @@ Für Informationen nach Satz 1, die die elektronische Patientenakte betreffen, h
 
 (+++ Hinweis: Zur Höhe des Betrages nach Abs. 1 Satz 1 für den Zeitraum
 
-> vom 1.1.2022 bis 31.12.2022 vgl.V v. 26.11.2021 BAnz AT 30.11.2021 V1 (TeleFinV 2022) vom 1.1.2023 bis 31.12.2023 vgl.V v. 2.12.2022 BAnz AT 09.12.2022 V1 (TeleFinV 2023) vom 1.1.2024 bis 31.12.2024 vgl.V v. 6.12.2023 I Nr. 347 (TeleFinV 2024) vom 1.1.2025 bis 31.12.2025 vgl.V v. 10.12.2024 I Nr. 410 (TeleFinV 2025) vom 1.1.2026 bis 31.12.2026 vgl.V v. 5.12.2025 I Nr. 309 (TeleFinV 2026) +++)
+> vom 1.1.2022 bis 31.12.2022 vgl.V v. 26.11.2021 BAnz AT 30.11.2021 V1 (TeleFinV 2022) vom 1.1.2023 bis 31.12.2023 vgl.V v. 2.12.2022 BAnz AT 09.12.2022 V1 (TeleFinV 2023) vom 1.1.2024 bis 31.12.2024 vgl.V v. 6.12.2023 I Nr. 347 (TeleFinV 2024) vom 1.1.2025 bis 31.12.2025 vgl.V v. 10.12.2024 I Nr. 410 (TeleFinV 2025) vom 1.1.2026 bis 31.12.2026 vgl.V v. 5.12.2025 I Nr. 309 (TeleFinV 2026) vom 1.1.2027 bis 31.12.2027 vgl.V v. 14.12.2026 I Nr. 382 (TeleFinV 2027) +++)
 
 ## Zweiter Titel – Beirat der Gesellschaft für Telematik
 

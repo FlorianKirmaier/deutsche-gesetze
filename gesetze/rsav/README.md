@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1994-01-03
 - **Fundstelle:** BGBl I 1994, 55
 - **Stand:** Zuletzt geändert durch Art. 6 G v. 24.7.2026 I Nr. 228
+- **Sonst:** Mittelbare Änderung durch Art. 10a Nr. 2 G v. 14.12.2026 I Nr. 383 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/rsav/> (BJNR005500994.xml)
 
 > (+++ Textnachweis ab: 1.1.1994 +++)

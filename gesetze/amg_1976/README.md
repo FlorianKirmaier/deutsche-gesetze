@@ -4,10 +4,10 @@
 - **Ausfertigung:** 1976-08-24
 - **Fundstelle:** BGBl I 1976, 2445 (2448)
 - **Neuf:** Neugefasst durch Bek. v. 12.12.2005 I 3394;
-- **Stand:** zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 321
+- **Stand:** zuletzt geändert durch Art. 5 G v. 14.12.2026 I Nr. 383
 - **Quelle:** <https://www.gesetze-im-internet.de/amg_1976/> (BJNR024480976.xml)
 
-> (+++ Textnachweis Geltung ab: 6.6.1986 +++)(+++ Zur Anwendung vgl. §§ 63j, 109, 141 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 84/2010 (CELEX Nr.: 32010L0084) EURL 62/2011 (CELEX Nr.: 32011L0062) EURL 24/2011 (CELEX Nr.: 32011L0024) vgl. G v. 19.10.2012 I 2192 +++)
+> (+++ Textnachweis Geltung ab: 6.6.1986 +++) (+++ Zur Anwendung vgl. §§ 63j, 109, 141 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 84/2010 (CELEX Nr.: 32010L0084) EURL 62/2011 (CELEX Nr.: 32011L0062) EURL 24/2011 (CELEX Nr.: 32011L0024) vgl. G v. 19.10.2012 I 2192 +++)
 
 Das G wurde als Artikel 1 G v. 24.8.1976 I 2445 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist mit Ausnahme d. § 78 gem. Art. 10 dieses G am 1.1.1978 in Kraft getreten.
 
@@ -2319,11 +2319,11 @@ Alle anderen Inspektionen nach Artikel 78 der Verordnung (EU) Nr. 536/2014 zur �
 
 (3a) Abweichend von den Absätzen 1 bis 3 dürfen ärztliche Einrichtungen, die auf die Behandlung von Gerinnungsstörungen bei Hämophilie spezialisiert sind, in ihren Räumlichkeiten einen Vorrat an Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie für den unvorhersehbaren und dringenden Bedarf (Notfallvorrat) bereithalten. Im Rahmen der Notfallversorgung darf ein hämostaseologisch qualifizierter Arzt Arzneimittel aus dem Notfallvorrat nach Satz 1 an Patienten oder Einrichtungen der Krankenversorgung abgeben.
 
-(4) (weggefallen)
+(4) Abweichend von den Absätzen 1 bis 3 dürfen Ärzte in einem Integrierten Notfallzentrum nach § 123 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch und Ärzte in einem Integrierten Notfallzentrum für Kinder und Jugendliche nach § 123b Absatz 1 des Fünften Buches Sozialgesetzbuch sowie Ärzte im Falle einer aufsuchenden Versorgung im Notdienst nach § 75 Absatz 1b Satz 6 Nummer 3 des Fünften Buches Sozialgesetzbuch Arzneimittel an die von ihnen behandelten Patienten für den akuten Bedarf in einer zur Überbrückung benötigten Menge, die die kleinste Packungsgröße nicht überschreiten darf, abgeben, soweit
 
-(5) (weggefallen)
+- 1. die Abgabe außerhalb der ortsüblichen Geschäftszeiten von öffentlichen Apotheken erfolgt oder im unmittelbaren Anschluss an den Tag der Behandlung ein Wochenende oder ein Feiertag folgt und
 
-(6) (weggefallen)
+- 2. die Anwendung des Arzneimittels keinen Aufschub erlaubt.
 
 ### § 44 Ausnahme von der Apothekenpflicht
 

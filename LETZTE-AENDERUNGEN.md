@@ -4,7 +4,24 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 
 | Datum | Gesetz | Titel | Stand |
 | --- | --- | --- | --- |
+| 2026-12-14 | [SGB 3](gesetze/sgb_3/) | Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) | Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [SGB 12](gesetze/sgb_12/) | Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022) | Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [SGB 11](gesetze/sgb_11/) | Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) | Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [NpSG](gesetze/npsg/) | Neue-psychoaktive-Stoffe-Gesetz | Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [MPBetreibV 2025](gesetze/mpbetreibv_2025/) | Verordnung über das Betreiben und Benutzen von Medizinprodukten | Zuletzt geändert durch Art. 7 G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [MPAV](gesetze/mpav/) | Verordnung zur Regelung der Abgabe von Medizinprodukten | Zuletzt geändert durch Art. 6 G v. 14.12.2026 I Nr. 383 |
 | 2026-12-14 | [MinUhV](gesetze/minuhv/) | Verordnung zur Festlegung des Mindestunterhalts minderjähriger Kinder nach § 1612a Absatz 1 des Bürgerlichen Gesetzbuchs | Zuletzt geändert durch Art. 1 V v. 14.12.2026 I Nr. 376 |
+| 2026-12-14 | [KHTFV](gesetze/khtfv/) | Verordnung zur Verwaltung des Transformationsfonds im Krankenhausbereich | Zuletzt geändert durch Art. 4 G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [KHG](gesetze/khg/) | Gesetz zur wirtschaftlichen Sicherung der Krankenhäuser und zur Regelung der Krankenhauspflegesätze | zuletzt geändert durch Art. 3a G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [BtMG 1981](gesetze/btmg_1981/) | Gesetz über den Verkehr mit Betäubungsmitteln | zuletzt geändert durch Art. 8 G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [BtMAHV](gesetze/btmahv/) | Betäubungsmittel-Außenhandelsverordnung | Zuletzt geändert durch Art. 9 G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [BPflV 1994](gesetze/bpflv_1994/) | Verordnung zur Regelung der Krankenhauspflegesätze | Zuletzt geändert durch Art. 3c G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [AufAG](gesetze/aufag/) | Gesetz über den Ausgleich der Arbeitgeberaufwendungen für Entgeltfortzahlung | Zuletzt geändert durch Art. 10h G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [AMRabG](gesetze/amrabg/) | Gesetz über Rabatte für Arzneimittel | Zuletzt geändert durch Art. 10o G v. 14.12.2026 I Nr. 383 |
+| 2026-12-14 | [AMG 1976](gesetze/amg_1976/) | Gesetz über den Verkehr mit Arzneimitteln | zuletzt geändert durch Art. 5 G v. 14.12.2026 I Nr. 383 |
+| 2026-12-10 | [ZahlPrüfbV](gesetze/zahlpr_fbv/) | Verordnung über die Prüfung der Jahresabschlüsse der Zahlungsinstitute und E-Geld-Institute sowie die darüber zu erstellenden Berichte | Zuletzt geändert durch Art. 3 V v. 10.12.2026 I Nr. 384 |
+| 2026-12-10 | [KfWV](gesetze/kfwv/) | Verordnung zur Anwendung von bankaufsichtsrechtlichen Vorschriften auf die Kreditanstalt für Wiederaufbau sowie zur Zuweisung der Aufsicht über die Einhaltung dieser Vorschriften an die Bundesanstalt für Finanzdienstleistungsaufsicht | Zuletzt geändert durch Art. 2 V v. 10.12.2026 I Nr. 384 |
+| 2026-12-10 | [BAFinBefugV](gesetze/bafinbefugv/) | Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht | Zuletzt geändert durch Art. 1 V v. 10.12.2026 I Nr. 384 |
 | 2026-12-08 | [UBRegG](gesetze/ubregg/) | Gesetz zur Errichtung und Führung eines Registers über Unternehmensbasisdaten und zur Einführung einer bundeseinheitlichen Wirtschaftsnummer für Unternehmen | Zuletzt geändert durch Art. 13 G v. 8.12.2026 I Nr. 372 |
 | 2026-12-08 | [TTDSG](gesetze/ttdsg/) | Gesetz über den Datenschutz und den Schutz der Privatsphäre in der Telekommunikation und bei digitalen Diensten | Zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 372 |
 | 2026-12-08 | [PStG](gesetze/pstg/) | Personenstandsgesetz | Zuletzt geändert durch Art. 8 G v. 8.12.2026 I Nr. 372 |
@@ -77,7 +94,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-10-22 | [RED-G](gesetze/red-g/) | Gesetz zur Errichtung einer standardisierten zentralen Datei von Polizeibehörden und Nachrichtendiensten von Bund und Ländern zur Bekämpfung des gewaltbezogenen Rechtsextremismus | Zuletzt geändert Art. 12 Abs. 5 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [PatKostG](gesetze/patkostg/) | Gesetz über die Kosten des Deutschen Patent- und Markenamts und des Bundespatentgerichts | Zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 322 |
 | 2026-10-22 | [OWiG 1968](gesetze/owig_1968/) | Gesetz über Ordnungswidrigkeiten | Zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 321 |
-| 2026-10-22 | [NpSG](gesetze/npsg/) | Neue-psychoaktive-Stoffe-Gesetz | Zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [MarkenG](gesetze/markeng/) | Gesetz über den Schutz von Marken und sonstigen Kennzeichen | Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 322 |
 | 2026-10-22 | [LuftSiG](gesetze/luftsig/) | Luftsicherheitsgesetz | Zuletzt geändert durch Art. 12 Abs. 16 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [KCanG](gesetze/kcang/) | Gesetz zum Umgang mit Konsumcannabis | Zuletzt geändert durch Art. 12 Abs. 2 G v. 22.10.2026 I Nr. 318 |
@@ -93,7 +109,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-10-22 | [FamFG](gesetze/famfg/) | Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit | Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321 |
 | 2026-10-22 | [ESBO](gesetze/esbo/) | Eisenbahn-Bau- und Betriebsordnung für Schmalspurbahnen | Zuletzt geändert durch Art. 12 Abs. 12 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [DesignV](gesetze/designv/) | Verordnung zur Ausführung des Designgesetzes | Zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 322 |
-| 2026-10-22 | [BtMG 1981](gesetze/btmg_1981/) | Gesetz über den Verkehr mit Betäubungsmitteln | zuletzt geändert durch Art. 12 Abs. 1 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [BPolZV 2008](gesetze/bpolzv_2008/) | Verordnung über die Zuständigkeit der Bundespolizeibehörden | Zuletzt geändert durch Art. 2 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [BinSchG](gesetze/binschg/) | Gesetz über die Aufgaben des Bundes auf dem Gebiet der Binnenschiffahrt | Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320 |
 | 2026-10-22 | [BGBEG](gesetze/bgbeg/) | Einführungsgesetz zum Bürgerlichen Gesetzbuche | zuletzt geändert durch Art. 16 G v. 22.10.2026 I Nr. 321 |
@@ -107,7 +122,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-10-22 | [ATDG](gesetze/atdg/) | Gesetz zur Errichtung einer standardisierten zentralen Antiterrordatei von Polizeibehörden und Nachrichtendiensten von Bund und Ländern | Zuletzt geändert durch Art. 12 Abs. 6 G v. 22.10.2026 I Nr. 318 |
 | 2026-10-22 | [ArbGG](gesetze/arbgg/) | Arbeitsgerichtsgesetz | zuletzt geändert durch Art. 11 G v. 22.10.2026 I Nr. 321 |
 | 2026-10-22 | [AO 1977](gesetze/ao_1977/) | Abgabenordnung | zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 320 |
-| 2026-10-22 | [AMG 1976](gesetze/amg_1976/) | Gesetz über den Verkehr mit Arzneimitteln | zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 321 |
 | 2026-10-19 | [WiStrG 1954](gesetze/wistrg_1954/) | Gesetz zur weiteren Vereinfachung des Wirtschaftsstrafrechts | zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 314 |
 | 2026-10-19 | [TabStV 2010](gesetze/tabstv_2010/) | Verordnung zur Durchführung des Tabaksteuergesetzes | Zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 309 |
 | 2026-10-19 | [PreisAngG](gesetze/preisangg/) | Gesetz über die Preisangaben | Zuletzt geändert durch Art. 1 G v. 19.10.2026 I Nr. 314 |
@@ -149,6 +163,7 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-09-25 | [BetrAVG](gesetze/betravg/) | Gesetz zur Verbesserung der betrieblichen Altersversorgung | Zuletzt geändert durch Art. 9 Abs. 2 G v. 25.9.2026 I Nr. 275 |
 | 2026-09-22 | [XBasisdatenV](gesetze/xbasisdatenv/) | Verordnung zur Einführung eines Datenübermittlungsstandards XBasisdaten | Geändert durch Art. 1 V v. 22.9.2026 I Nr. 283 |
 | 2026-09-16 | [PTA-APrV](gesetze/pta-aprv/) | Ausbildungs- und Prüfungsverordnung für pharmazeutisch-technische Assistentinnen und pharmazeutisch-technische Assistenten | Zuletzt geändert durch Art. 3 V v. 16.9.2026 I Nr. 266 |
+| 2026-09-16 | [ApoBetrO 1987](gesetze/apobetro_1987/) | Verordnung über den Betrieb von Apotheken | zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266 |
 | 2026-09-16 | [AMPreisV](gesetze/ampreisv/) | Arzneimittelpreisverordnung | Zuletzt geändert durch Art. 2 V v. 16.9.2026 I Nr. 266 |
 | 2026-09-10 | [WinterbeschV](gesetze/winterbeschv/) | Verordnung über ergänzende Leistungen zum Saison-Kurzarbeitergeld und die Aufbringung der erforderlichen Mittel zur Aufrechterhaltung der Beschäftigung in den Wintermonaten | Zuletzt geändert durch Art. 2 V v. 10.9.2026 I Nr. 263 |
 | 2026-09-10 | [KSAbg2025V](gesetze/ksabg2025v/) | Künstlersozialabgabe-Verordnung 2025 | Geändert durch Art. 2 V v. 10.9.2026 I Nr. 262 mWv 16.9.2026 |
@@ -168,6 +183,8 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-08-26 | [WpIPrüfbV](gesetze/wpipr_fbv/) | Verordnung über die Prüfung der Jahresabschlüsse der Wertpapierinstitute sowie über die zu erstellenden Berichte | Geändert durch Art. 1 V v. 26.8.2026 I Nr. 256 |
 | 2026-08-26 | [SchwarmfdPV](gesetze/schwarmfdpv/) | Verordnung zur Ausgestaltung der Prüfungen nach § 32f des Wertpapierhandelsgesetzes bei Schwarmfinanzierungsdienstleistern nach der Verordnung (EU) 2020/1503 | Geändert durch Art. 2 V v. 26.8.2026 I Nr. 256 |
 | 2026-08-24 | [WeinV 1995](gesetze/weinv_1995/) | Weinverordnung | zuletzt geändert durch Art. 2 V v. 24.8.2026 I Nr. 243 |
+| 2026-08-24 | [WeinFöGewV](gesetze/weinf_gewv/) | Verordnung über die Gewährung von Förderungen für Maßnahmen im Sektor Wein | Zuletzt geändert durch Art. 3 V v. 24.8.2026 I Nr. 243 |
+| 2026-08-24 | [LMZDV](gesetze/lmzdv/) | Verordnung zur Durchführung unionsrechtlicher Vorschriften über Lebensmittelzusatzstoffe | Zuletzt geändert durch Art. 4 V v. 24.8.2026 I Nr. 243 |
 | 2026-08-18 | [GntDBwVVDV](gesetze/gntdbwvvdv/) | Verordnung über den Vorbereitungsdienst für den gehobenen nichttechnischen Verwaltungsdienst in der Bundeswehrverwaltung | Zuletzt geändert durch Art. 1 V v. 18.8.2026 I Nr. 251 |
 | 2026-08-17 | [VRegV](gesetze/vregv/) | Verordnung über das Zentrale Vorsorgeregister | Zuletzt geändert durch Art. 1 V v. 17.8.2026 I Nr. 238 |
 | 2026-08-17 | [UBRegV](gesetze/ubregv/) | Verordnung über das Register über Unternehmensbasisdaten | Zuletzt geändert durch Art. 2 V v. 17.8.2026 I Nr. 240 |
@@ -186,18 +203,12 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-28 | [GewO§34cDV](gesetze/gewo_34cdv/) | Verordnung über die Pflichten der Immobilienmakler, Darlehensvermittler, Bauträger, Baubetreuer und Wohnimmobilienverwalter | Zuletzt geändert durch Art. 2 V v. 28.7.2026 I Nr. 229 |
 | 2026-07-24 | [SGB 9 2018](gesetze/sgb_9_2018/) | Sozialgesetzbuch Neuntes Buch – Rehabilitation und Teilhabe von Menschen mit Behinderungen – (Artikel 1 des Gesetzes v. 23. Dezember 2016, BGBl. I S. 3234) | Zuletzt geändert durch Art. 2b G v. 24.7.2026 I Nr. 228 |
 | 2026-07-24 | [SGB 4](gesetze/sgb_4/) | Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845) | zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228 |
-| 2026-07-24 | [SGB 3](gesetze/sgb_3/) | Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) | Zuletzt geändert durch Art. 1a G v. 24.7.2026 I Nr. 228 |
-| 2026-07-24 | [SGB 12](gesetze/sgb_12/) | Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022) | Zuletzt geändert durch Art. 2d G v. 24.7.2026 I Nr. 228 |
-| 2026-07-24 | [SGB 11](gesetze/sgb_11/) | Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) | Zuletzt geändert durch Art. 2c G v. 24.7.2026 I Nr. 228 |
 | 2026-07-24 | [RSAV](gesetze/rsav/) | Verordnung über das Verfahren zum Risikostrukturausgleich in der gesetzlichen Krankenversicherung | Zuletzt geändert durch Art. 6 G v. 24.7.2026 I Nr. 228 |
 | 2026-07-24 | [MeMBV](gesetze/membv/) | Verordnung über die Voraussetzungen für die Bewertung neuer Untersuchungs- und Behandlungsmethoden nach § 137h des Fünften Buches Sozialgesetzbuch | Zuletzt geändert durch Art. 6a G v. 24.7.2026 I Nr. 228 |
 | 2026-07-24 | [KVLG 1989](gesetze/kvlg_1989/) | Zweites Gesetz über die Krankenversicherung der Landwirte | Zuletzt geändert durch Art. 7 G v. 24.7.2026 I Nr. 228 |
 | 2026-07-24 | [KSVG](gesetze/ksvg/) | Gesetz über die Sozialversicherung der selbständigen Künstler und Publizisten | Zuletzt geändert durch Art. 7c G v. 24.7.2026 I Nr. 228 |
-| 2026-07-24 | [KHG](gesetze/khg/) | Gesetz zur wirtschaftlichen Sicherung der Krankenhäuser und zur Regelung der Krankenhauspflegesätze | zuletzt geändert durch Art. 4 G v. 24.7.2026 I Nr. 228 |
 | 2026-07-24 | [KHEntgG](gesetze/khentgg/) | Gesetz über die Entgelte für voll- und teilstationäre Krankenhausleistungen | Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228 |
-| 2026-07-24 | [BPflV 1994](gesetze/bpflv_1994/) | Verordnung zur Regelung der Krankenhauspflegesätze | Zuletzt geändert durch Art. 5 G v. 24.7.2026 I Nr. 228 |
 | 2026-07-24 | [BMGBGebV](gesetze/bmgbgebv/) | Besondere Gebührenverordnung des Bundesministeriums für Gesundheit für die individuell zurechenbaren Leistungen in seinem Zuständigkeitsbereich | Zuletzt geändert durch Art. 6b G v. 24.7.2026 I Nr. 228 |
-| 2026-07-24 | [AufAG](gesetze/aufag/) | Gesetz über den Ausgleich der Arbeitgeberaufwendungen für Entgeltfortzahlung | Zuletzt geändert durch Art. 7a G v. 24.7.2026 I Nr. 228 |
 | 2026-07-24 | [ALG](gesetze/alg/) | Gesetz über die Alterssicherung der Landwirte | Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228 |
 | 2026-07-24 | [AAÜG](gesetze/aa_g/) | Gesetz zur Überführung der Ansprüche und Anwartschaften aus Zusatz- und Sonderversorgungssystemen des Beitrittsgebiets | Zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 227 |
 | 2026-07-23 | [WPG](gesetze/wpg/) | Gesetz für die Wärmeplanung und zur Dekarbonisierung der Wärmenetze | Zuletzt geändert durch Art. 8 Abs. 10 G v. 23.7.2026 I Nr. 226 |
@@ -257,18 +268,24 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-13 | [AbfAEV](gesetze/abfaev/) | Verordnung über das Anzeige- und Erlaubnisverfahren für Sammler, Beförderer, Händler und Makler von Abfällen | Zuletzt geändert durch Art. 3 Abs. 1 G v. 13.7.2026 I Nr. 207 |
 | 2026-07-10 | [BFSGV](gesetze/bfsgv/) | Verordnung über die Barrierefreiheitsanforderungen für Produkte und Dienstleistungen nach dem Barrierefreiheitsstärkungsgesetz | Geändert durch Art. 1 V v. 10.7.2026 I Nr. 205 |
 | 2026-07-03 | [WRegV](gesetze/wregv/) | Verordnung über den Betrieb des Registers zum Schutz des Wettbewerbs um öffentliche Aufträge und Konzessionen | Zuletzt geändert durch Art. 15 Abs. 8 G v. 3.7.2026 I Nr. 199 |
+| 2026-07-03 | [VwZG 2005](gesetze/vwzg_2005/) | Verwaltungszustellungsgesetz | Zuletzt geändert durch Art. 15 Abs. 3 G v. 3.7.2026 I Nr. 199 |
+| 2026-07-03 | [VwVfG](gesetze/vwvfg/) | Verwaltungsverfahrensgesetz | zuletzt geändert durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [VIBBestV](gesetze/vibbestv/) | Verordnung zur Durchführung des § 15 Absatz 4 des Vermögensanlagengesetzes | Zuletzt geändert durch Art. 15 Abs. 5 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [VDG](gesetze/vdg/) | Vertrauensdienstegesetz | Zuletzt geändert durch Art. 15 Abs. 14 G v. 3.7.2026 I Nr. 199 |
+| 2026-07-03 | [TVGDV](gesetze/tvgdv/) | Verordnung zur Durchführung des Tarifvertragsgesetzes | Zuletzt geändert durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [InVeKoSV 2015](gesetze/invekosv_2015/) | Verordnung über die Durchführung von Stützungsregelungen und des Integrierten Verwaltungs- und Kontrollsystems | Zuletzt geändert durch Art. 15 Abs. 10 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [EuWO 1988](gesetze/euwo_1988/) | Europawahlordnung | zuletzt geändert durch Art. 10 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [De-Mail-G](gesetze/de-mail-g/) | De-Mail-Gesetz | Zuletzt geändert durch Art. 4 G v. 3.7.2026 I Nr. 199 |
+| 2026-07-03 | [BZRG](gesetze/bzrg/) | Gesetz über das Zentralregister und das Erziehungsregister | zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BWO 1985](gesetze/bwo_1985/) | Bundeswahlordnung | zuletzt geändert durch Art. 9 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BWahlG](gesetze/bwahlg/) | Bundeswahlgesetz | zuletzt geändert durch Art. 8 G v. 3.7.2026 I Nr. 199 |
+| 2026-07-03 | [BMIBGebV](gesetze/bmibgebv/) | Besondere Gebührenverordnung des Bundesministeriums des Innern, für Bau und Heimat für individuell zurechenbare öffentliche Leistungen in dessen Zuständigkeitsbereich | Zuletzt geändert durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BMeldDigiV](gesetze/bmelddigiv/) | Verordnung zur Bestimmung von Inhalt, Form und Verfahren von Datenübermittlungen zwischen Meldebehörden und einem Verwaltungsportal zur Erbringung von digitalen Verwaltungsleistungen | Zuletzt geändert durch Art. 14 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BMeldDAV 2022](gesetze/bmelddav_2022/) | Verordnung zu Voraussetzungen von automatisierten Meldedatenabrufen durch Behörden oder sonstige öffentliche Stellen des Bundes und der Länder | Zuletzt geändert durch Art. 13 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BMeldDÜV 1 2015](gesetze/bmeldd_v_1_2015/) | Verordnung zur Durchführung von regelmäßigen Datenübermittlungen zwischen Meldebehörden | Zuletzt geändert durch Art. 12 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BGebG](gesetze/bgebg/) | Gesetz über Gebühren und Auslagen des Bundes | Zuletzt geändert durch Art. 11 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BfJG](gesetze/bfjg/) | Gesetz über die Errichtung des Bundesamts für Justiz | Zuletzt geändert durch Art. 15 Abs. 1 G v. 3.7.2026 I Nr. 199 |
+| 2026-07-03 | [BDSG 2018](gesetze/bdsg_2018/) | Bundesdatenschutzgesetz | Zuletzt geändert durch Art. 3 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BBG 2009](gesetze/bbg_2009/) | Bundesbeamtengesetz | Zuletzt geändert durch Art. 2 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-02 | [WaffRG](gesetze/waffrg/) | Gesetz über das Nationale Waffenregister | Geändert durch Art. 8 G v. 2.7.2026 I Nr. 198 |
 | 2026-07-02 | [GewSchG](gesetze/gewschg/) | Gesetz zum zivilrechtlichen Schutz vor Gewalttaten und Nachstellungen | Zuletzt geändert durch Art. 1 G v. 2.7.2026 I Nr. 198 |
@@ -287,20 +304,3 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-06-29 | [AOEG 1977](gesetze/aoeg_1977/) | Einführungsgesetz zur Abgabenordnung | Zuletzt geändert durch Art. 4 G v. 29.6.2026 I Nr. 197 |
 | 2026-06-26 | [PTAG](gesetze/ptag/) | Gesetz über den Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten | Zuletzt geändert durch Art. 4 G v. 26.6.2026 I Nr. 195 |
 | 2026-06-26 | [IfSG](gesetze/ifsg/) | Gesetz zur Verhütung und Bekämpfung von Infektionskrankheiten beim Menschen | Zuletzt geändert durch Art. 7 G v. 26.6.2026 I Nr. 195 |
-| 2026-06-26 | [HeilMWerbG](gesetze/heilmwerbg/) | Gesetz über die Werbung auf dem Gebiete des Heilwesens | zuletzt geändert durch Art. 5 G v. 26.6.2026 I Nr. 195 |
-| 2026-06-26 | [ApoG](gesetze/apog/) | Gesetz über das Apothekenwesen | zuletzt geändert durch Art. 2a G v. 26.6.2026 I Nr. 195 |
-| 2026-06-26 | [ApoBetrO 1987](gesetze/apobetro_1987/) | Verordnung über den Betrieb von Apotheken | zuletzt geändert durch Art. 3 G v. 26.6.2026 I Nr. 195 |
-| 2026-06-24 | [PatKostZV 2004](gesetze/patkostzv_2004/) | Verordnung über die Zahlung der Kosten des Deutschen Patent- und Markenamts und des Bundespatentgerichts | Zuletzt geändert durch Art. 2 V v. 24.6.2026 I Nr. 193 |
-| 2026-06-24 | [DPMAV 2004](gesetze/dpmav_2004/) | Verordnung über das Deutsche Patent- und Markenamt | Zuletzt geändert durch Art. 1 V v. 24.6.2026 I Nr. 193 |
-| 2026-06-22 | [UKlaG](gesetze/uklag/) | Gesetz über Unterlassungsklagen bei Verbraucherrechts- und anderen Verstößen | zuletzt geändert durch Art. 5 G v. 22.6.2026 I Nr. 191 |
-| 2026-06-22 | [SachenRBerG](gesetze/sachenrberg/) | Gesetz zur Sachenrechtsbereinigung im Beitrittsgebiet | Zuletzt geändert durch Art. 18 G v. 22.6.2026 I Nr. 192 |
-| 2026-06-22 | [MinÖlDatG](gesetze/min_ldatg/) | Gesetz über die Erhebung von Meldungen in der Mineralölwirtschaft | Zuletzt geändert durch Art. 6 G v. 22.6.2026 I Nr. 191 |
-| 2026-06-22 | [MüG 2021](gesetze/m_g_2021/) | Gesetz zur Marktüberwachung und zur Sicherstellung der Konformität von Produkten | Geändert durch Art. 4 G v. 22.6.2026 I nr. 191 |
-| 2026-06-22 | [GrdstVV](gesetze/grdstvv/) | Grundstücksverkehrsordnung | zuletzt geändert durch Art. 17 G v. 22.6.2026 I Nr. 192 |
-| 2026-06-22 | [GrdstVG](gesetze/grdstvg/) | Gesetz über Maßnahmen zur Verbesserung der Agrarstruktur und zur Sicherung land- und forstwirtschaftlicher Betriebe | Zuletzt geändert durch Art. 16 G v. 22.6.2026 I Nr. 192 |
-| 2026-06-22 | [GBO](gesetze/gbo/) | Grundbuchordnung | zuletzt geändert durch Art. 3 G v. 22.6.2026 I Nr. 192 |
-| 2026-06-22 | [ERVV](gesetze/ervv/) | Verordnung über die technischen Rahmenbedingungen des elektronischen Rechtsverkehrs und über das besondere elektronische Behördenpostfach | Zuletzt geändert durch Art. 2 G v. 22.6.2026 I Nr. 192 |
-| 2026-06-22 | [ErbStG 1974](gesetze/erbstg_1974/) | Erbschaftsteuer- und Schenkungsteuergesetz | zuletzt geändert durch Art. 10 G v. 22.6.2026 I Nr. 192 |
-| 2026-06-22 | [ErbStDV 1998](gesetze/erbstdv_1998/) | Erbschaftsteuer-Durchführungsverordnung | Zuletzt geändert durch Art. 11 G v. 22.6.2026 I Nr. 192 |
-| 2026-06-22 | [DiPAV](gesetze/dipav/) | Verordnung zur Prüfung der Erstattungsfähigkeit digitaler Pflegeanwendungen nach dem Elften Buch Sozialgesetzbuch | Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190 |
-| 2026-06-22 | [BewG](gesetze/bewg/) | Bewertungsgesetz | zuletzt geändert durch Art. 19 G v. 22.6.2026 I Nr. 192 |

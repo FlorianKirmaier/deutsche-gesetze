@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1994-07-29
 - **Fundstelle:** BGBl I 1994, 1890, 1891
 - **Stand:** Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228
+- **Hinweis:** Änderung durch Art. 10n G v. 14.12.2026 I Nr. 383 mWv 1.7.2028 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/alg/> (BJNR189100994.xml)
 
 > (+++ Textnachweis ab: 6.8.1994 +++)

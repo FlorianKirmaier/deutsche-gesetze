@@ -3,8 +3,7 @@
 - **Abkürzung:** BDSG 2018
 - **Ausfertigung:** 2017-06-30
 - **Fundstelle:** BGBl I 2017, 2097
-- **Stand:** Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 139
-- **Hinweis:** Änderung durch Art. 3 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 3 G v. 3.7.2026 I Nr. 199
 - **Sonst:** Ersetzt G 204-3 v. 20.12.1990 I 2954, 2955 (BDSG 1990)
 - **Quelle:** <https://www.gesetze-im-internet.de/bdsg_2018/> (BJNR209710017.xml)
 

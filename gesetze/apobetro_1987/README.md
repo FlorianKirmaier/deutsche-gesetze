@@ -4,8 +4,7 @@
 - **Ausfertigung:** 1987-02-09
 - **Fundstelle:** BGBl I 1987, 547
 - **Neuf:** Neugefasst durch Bek. v. 26.9.1995 I 1195
-- **Stand:** zuletzt geändert durch Art. 3 G v. 26.6.2026 I Nr. 195
-- **Hinweis:** Änderung durch Art. 1 V v. 16.9.2026 I Nr. 266 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266
 - **Quelle:** <https://www.gesetze-im-internet.de/apobetro_1987/> (BJNR005470987.xml)
 
 (+++ Textnachweis ab: 1.7.1987 +++)
@@ -514,10 +513,6 @@ Das Herstellungsprotokoll ist von einem Apotheker mit seiner Bestätigung zu erg
 
 - 4. die Freigabe durch die Unterschrift eines Apothekers der Apotheke.
 
-### § 10 (weggefallen)
-
--
-
 ### § 9 Herstellung medizinischer Gase mithilfe industrieller Verfahren in Krankenhäusern
 
 (1) Die Herstellung eines medizinischen Gases mithilfe industrieller Verfahren in Krankenhäusern hat nach einer vorher erstellten schriftlichen Herstellungsanweisung zu erfolgen, die von einem Apotheker der Apotheke zu unterschreiben ist. Die Herstellungsanweisung muss mindestens Festlegungen treffen
@@ -547,6 +542,10 @@ Das Herstellungsprotokoll ist von einem Apotheker mit seiner Bestätigung zu erg
 - 3. das Namenszeichen des Prüfenden sowie
 
 - 4. die Freigabe durch die Unterschrift eines Apothekers der Apotheke.
+
+### § 10 (weggefallen)
+
+-
 
 ### § 11 Ausgangsstoffe
 

@@ -5,6 +5,8 @@
 - **Fundstelle:** BGBl I 1976, 3845
 - **Neuf:** Neugefasst durch Bek. v. 12.11.2009 I 3710, 3973; 2011 I 363;
 - **Stand:** zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
+- **Hinweis:** Mittelbare Änderung durch Art. 10a Nr. 1 G v. 14.12.2026 I Nr. 383 ist berücksichtigt
+- **Hinweis:** Änderung durch Art. 10c G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 bzw. 1.7.2028 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_4/> (BJNR138450976.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++)(+++ Maßgaben aufgrund EinigVtr vgl. SGB 4 Anhang EV; teilweise nicht mehr anzuwenden +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 355 +++)

@@ -3,7 +3,7 @@
 - **Abkürzung:** ZahlPrüfbV
 - **Ausfertigung:** 2009-10-15
 - **Fundstelle:** BGBl I 2009, 3648
-- **Stand:** Zuletzt geändert durch Art. 10 G v. 28.2.2025 I Nr. 69
+- **Stand:** Zuletzt geändert durch Art. 3 V v. 10.12.2026 I Nr. 384
 - **Quelle:** <https://www.gesetze-im-internet.de/zahlpr_fbv/> (BJNR364800009.xml)
 
 > (+++ Textnachweis ab: 31.10.2009 +++)(+++ Zur Anwendung vgl. § 24 +++)

@@ -3,10 +3,10 @@
 - **Abkürzung:** NpSG
 - **Ausfertigung:** 2016-11-21
 - **Fundstelle:** BGBl I 2016, 2615
-- **Stand:** Zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 318
+- **Stand:** Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383
 - **Quelle:** <https://www.gesetze-im-internet.de/npsg/> (BJNR261510016.xml)
 
-> (+++ Textnachweis ab: 26.11.2016 +++)(+++ Zur Anwendung vgl. §§ 1, 5 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Notifizierung der EURL 2015/1535 (CELEX Nr: 32015L1535) vgl. V v. 27.9.2022 I 1552 vgl. V v. 21.6.2024 I Nr. 210 vgl. V v. 26.11.2025 I Nr. 292 vgl. G v. 7.1.2026 I Nr. 2 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 7.1.2026 I Nr. 2 +++)
+> (+++ Textnachweis ab: 26.11.2016 +++) (+++ Zur Anwendung vgl. §§ 1, 5 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Notifizierung der EURL 2015/1535 (CELEX Nr: 32015L1535) vgl. V v. 27.9.2022 I 1552 vgl. V v. 21.6.2024 I Nr. 210 vgl. V v. 26.11.2025 I Nr. 292 vgl. G v. 7.1.2026 I Nr. 2 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 7.1.2026 I Nr. 2 +++)
 
 Das G wurde als Artikel 1 des G v. 21.11.2016 I 2615 vom Bundestag beschlossen. Es ist gem. Art. 4 dieses G am 26.11.2016 in Kraft getreten.
 
@@ -108,7 +108,33 @@ Gegenstände, auf die sich eine Straftat nach § 4 bezieht, können eingezogen w
 
 ### § 6 Datenübermittlung
 
-Das Zollkriminalamt darf zu Straftaten nach § 4 Informationen, einschließlich personenbezogener Daten nach der aufgrund des § 20 Satz 1 des Bundeskriminalamtgesetzes erlassenen Rechtsverordnung, dem Bundeskriminalamt zur Erfüllung von dessen Aufgaben als Zentralstelle übermitteln, soweit Zwecke des Strafverfahrens dem nicht entgegenstehen. Übermittlungen nach Satz 1 sind auch zulässig, sofern sie Daten betreffen, die dem Steuergeheimnis nach § 30 der Abgabenordnung unterliegen. Übermittlungsbefugnisse nach anderen Rechtsvorschriften bleiben unberührt.
+(1) Das Zollkriminalamt darf zu Straftaten nach § 4 Informationen, einschließlich personenbezogener Daten nach der aufgrund des § 20 Satz 1 des Bundeskriminalamtgesetzes erlassenen Rechtsverordnung, dem Bundeskriminalamt zur Erfüllung von dessen Aufgaben als Zentralstelle übermitteln, soweit Zwecke des Strafverfahrens dem nicht entgegenstehen. Übermittlungen nach Satz 1 sind auch zulässig, sofern sie Daten betreffen, die dem Steuergeheimnis nach § 30 der Abgabenordnung unterliegen. Übermittlungsbefugnisse nach anderen Rechtsvorschriften bleiben unberührt.
+
+(2) Strafverfolgungsbehörden von Bund und Ländern können zu den folgenden Zwecken Daten zu festgestellten oder vermuteten Vergiftungen durch einen neuen psychoaktiven Stoff sowie zu in diesem Zusammenhang sichergestellten neuen psychoaktiven Stoffen an durch die Länder benannte Stellen eines Monitoring- und Frühwarnsystems für den missbräuchlichen Konsum von Betäubungsmitteln, neuen psychoaktiven Stoffen, sonstigen psychoaktiven Substanzen und psychoaktiven Arzneimitteln übermitteln:
+
+- 1. zum Monitoring von Vergiftungen durch einen neuen psychoaktiven Stoff und
+
+- 2. zur Frühwarnung vor dem missbräuchlichen Konsum der für eine solche Vergiftung ursächlichen oder vermutlich ursächlichen neuen psychoaktiven Stoffe.
+
+Eine Datenübermittlung nach Satz 1 ist nur in anonymisierter Form zulässig. Sie kann insbesondere folgende Angaben umfassen:
+
+- 1. Diagnosen und Verdachtsdiagnosen,
+
+- 2. beobachtete Symptome,
+
+- 3. die für die festgestellte oder vermutete Vergiftung ursächlichen neuen psychoaktiven Stoffe,
+
+- 4. Altersgruppe und Geschlecht,
+
+- 5. Menge der sichergestellten neuen psychoaktiven Stoffe,
+
+- 6. Befunde aus toxikologischen Untersuchungen der für die festgestellte oder vermutete Vergiftung ursächlichen neuen psychoaktiven Stoffe oder von Körperflüssigkeitsproben,
+
+- 7. Datum der Vergiftung,
+
+- 8. Postleitzahl des Ortes der Vergiftung und
+
+- 9. verwendete Notfallmedikation und geleistete medizinische Notfallmaßnahmen.
 
 ### § 7 Verordnungsermächtigung
 

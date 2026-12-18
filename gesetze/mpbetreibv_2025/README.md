@@ -3,7 +3,7 @@
 - **Abkürzung:** MPBetreibV 2025
 - **Ausfertigung:** 2025-02-14
 - **Fundstelle:** BGBl. I 2025, Nr. 38
-- **Stand:** Zuletzt geändert durch Art. 1 V v. 31.10.2025 I Nr. 263
+- **Stand:** Zuletzt geändert durch Art. 7 G v. 14.12.2026 I Nr. 383
 - **Sonst:** Ersetzt V 7102-47-11 v. 29.6.1998 I 1762 (MPBetreibV)
 - **Quelle:** <https://www.gesetze-im-internet.de/mpbetreibv_2025/> (BJNR0260B0025.xml)
 

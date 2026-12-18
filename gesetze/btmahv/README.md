@@ -3,7 +3,7 @@
 - **Abkürzung:** BtMAHV
 - **Ausfertigung:** 1981-12-16
 - **Fundstelle:** BGBl I 1981, 1420
-- **Stand:** Zuletzt geändert durch Art. 5 G v. 27.3.2024 I Nr. 109
+- **Stand:** Zuletzt geändert durch Art. 9 G v. 14.12.2026 I Nr. 383
 - **Quelle:** <https://www.gesetze-im-internet.de/btmahv/> (BJNR014200981.xml)
 
 (+++ Textnachweis ab: 1.1.1982 +++)
@@ -196,6 +196,8 @@ und die Handelsrechnung oder Packliste der Ausfuhrgenehmigung in Kopie beizufüg
 
 (5) Die Absätze 2 bis 4 finden keine Anwendung auf die Durchfuhr von Betäubungsmitteln bei Zwischenlandung im Luftverkehr oder bei Anlandung im Seeschiffsverkehr, wenn die Betäubungsmittel nicht aus dem Flugzeug oder dem Seeschiff entladen werden.
 
+(6) Die Absätze 1 bis 4 finden keine Anwendung auf die Durchfuhr einer angemessenen Menge an Betäubungsmitteln, wenn diese als Rettungsdienstbedarf auf einem Fahrzeug des Rettungsdienstes mitgeführt werden.
+
 ## IV. – Ausnahmeregelungen
 
 ### § 14 Einfuhr und Ausfuhr im Rahmen internationaler Zusammenarbeit
@@ -224,9 +226,11 @@ und die Handelsrechnung oder Packliste der Ausfuhrgenehmigung in Kopie beizufüg
 
 (1) Die Vorschriften der §§ 1 bis 12 finden keine Anwendung auf Zubereitungen der in den Anlagen II und III des Betäubungsmittelgesetzes aufgeführten Stoffe, die entweder
 
-- 1. durch Ärzte, Zahnärzte oder Tierärzte zur zulässigen ärztlichen, zahnärztlichen oder tierärztlichen Berufsausübung oder zur ersten Hilfeleistung in angemessenen Mengen oder
+- 1. durch Ärzte, Zahnärzte oder Tierärzte zur zulässigen ärztlichen, zahnärztlichen oder tierärztlichen Berufsausübung oder zur ersten Hilfeleistung in angemessenen Mengen,
 
-- 2. durch andere Personen in der Dauer der Reise angemessenen Mengen auf Grund ärztlicher Verschreibung oder Bescheinigung für den eigenen Bedarf
+- 2. als Rettungsdienstbedarf in angemessener Menge auf einem Fahrzeug des Rettungsdienstes oder
+
+- 3. durch andere Personen in der Dauer der Reise angemessenen Mengen auf Grund ärztlicher Verschreibung oder Bescheinigung für den eigenen Bedarf
 
 im grenzüberschreitenden Verkehr mitgeführt werden.
 

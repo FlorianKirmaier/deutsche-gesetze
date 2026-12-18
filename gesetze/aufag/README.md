@@ -3,7 +3,7 @@
 - **Abkürzung:** AufAG
 - **Ausfertigung:** 2005-12-22
 - **Fundstelle:** BGBl I 2005, 3686
-- **Stand:** Zuletzt geändert durch Art. 7a G v. 24.7.2026 I Nr. 228
+- **Stand:** Zuletzt geändert durch Art. 10h G v. 14.12.2026 I Nr. 383
 - **Quelle:** <https://www.gesetze-im-internet.de/aufag/> (BJNR368610005.xml)
 
 > (+++ Textnachweis ab: 1.1.2006 +++)
@@ -14,9 +14,9 @@ Das G wurde als Artikel 1 des G v. 22.12.2005 I 3686 vom Bundestag mit Zustimmun
 
 (1) Die Krankenkassen mit Ausnahme der landwirtschaftlichen Krankenkasse erstatten den Arbeitgebern, die in der Regel ausschließlich der zu ihrer Berufsausbildung Beschäftigten nicht mehr als 30 Arbeitnehmer und Arbeitnehmerinnen beschäftigen, 80 Prozent
 
-- 1. des für den in § 3 Abs. 1 und 2 und den in § 9 Abs. 1 des Entgeltfortzahlungsgesetzes bezeichneten Zeitraum an Arbeitnehmer und Arbeitnehmerinnen fortgezahlten Arbeitsentgelts,
+- 1. des für den in § 3 Absatz 1 und 2 und den in § 9 Absatz 1 des Entgeltfortzahlungsgesetzes bezeichneten Zeitraum an Arbeitnehmer und Arbeitnehmerinnen fortgezahlten Arbeitsentgelts,
 
-- 2. der auf die Arbeitsentgelte nach der Nummer 1 entfallenden von den Arbeitgebern zu tragenden Beiträge zur Bundesagentur für Arbeit und der Arbeitgeberanteile an Beiträgen zur gesetzlichen Kranken- und Rentenversicherung, zur sozialen Pflegeversicherung und die Arbeitgeberzuschüsse nach § 172a des Sechsten Buches Sozialgesetzbuch sowie der Beitragszuschüsse nach § 257 des Fünften und nach § 61 des Elften Buches Sozialgesetzbuch.
+- 2. der auf die Arbeitsentgelte nach Nummer 1 entfallenden von den Arbeitgebern zu tragenden Beiträge zur Bundesagentur für Arbeit und der Arbeitgeberanteile an Beiträgen zur gesetzlichen Kranken- und Rentenversicherung, zur sozialen Pflegeversicherung und die Arbeitgeberzuschüsse nach § 172a des Sechsten Buches Sozialgesetzbuch sowie der Beitragszuschüsse nach § 257 des Fünften Buches Sozialgesetzbuch und nach § 61 des Elften Buches Sozialgesetzbuch.
 
 Satz 1 gilt entsprechend für den Zeitraum, in dem ein Arbeitgeber anteiliges Arbeitsentgelt nach § 44c Absatz 4 des Fünften Buches Sozialgesetzbuch gewährt.
 

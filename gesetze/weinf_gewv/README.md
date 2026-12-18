@@ -3,11 +3,10 @@
 - **Abkürzung:** WeinFöGewV
 - **Ausfertigung:** 2023-11-04
 - **Fundstelle:** BGBl I 2023, Nr. 304
-- **Stand:** Geändert durch Art. 1 V v. 18.10.2024 I Nr. 317
-- **Hinweis:** Änderung durch Art. 3 V v. 24.8.2026 I Nr. 243 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 3 V v. 24.8.2026 I Nr. 243
 - **Quelle:** <https://www.gesetze-im-internet.de/weinf_gewv/> (BJNR1300B0023.xml)
 
-> (+++ Textnachweis ab: 10.11.2023 +++)
+> (+++ Textnachweis ab: 10.11.2023 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 27.8.2026 I Nr. 243 +++)
 
 Das V wurde als Artikel 1 der V v. 4.11.2023 I Nr. 304 vom Bundesministerium für Ernährung und Landwirtschaft im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Klimaschutz und mit Zustimmung des Bundesrates erlassen. Sie tritt gem. Art. 4 Satz 1 dieser V am 10.11.2023 in Kraft.
 

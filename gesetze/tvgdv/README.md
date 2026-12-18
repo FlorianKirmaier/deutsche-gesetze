@@ -4,8 +4,7 @@
 - **Ausfertigung:** 1970-02-20
 - **Fundstelle:** BGBl I 1970, 193
 - **Neuf:** Neufassung vom 16.1.1989 I 76;
-- **Stand:** Zuletzt geändert durch Art. 1 V v. 25.6.2021 I 2146
-- **Hinweis:** Änderung durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199
 - **Quelle:** <https://www.gesetze-im-internet.de/tvgdv/> (BJNR001930970.xml)
 
 > (+++ Textnachweis ab: 28.2.1970 +++)

@@ -3,7 +3,7 @@
 - **Abkürzung:** SGB 12
 - **Ausfertigung:** 2003-12-27
 - **Fundstelle:** BGBl I 2003, 3022, 3023
-- **Stand:** Zuletzt geändert durch Art. 2d G v. 24.7.2026 I Nr. 228
+- **Stand:** Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_12/> (BJNR302300003.xml)
 
 > (+++ Textnachweis ab: 1.1.2005 +++) (+++ Zur Nichtanwendung d. § 30 Abs. 1 Nr. 2 vgl. § 42b Abs. 3 Satz 3 +++)(+++ Zur Nichtanwendung d. § 31 Abs. 2 Satz 2 vgl. § 27b Abs. 2 +++)(+++ Zur Nichtanwendung d. § 42a Abs. 3 u. 4 vgl. § 133b ab F. 2016-12-22 +++)(+++ Zur Anwendung d. § 42b Abs. 2 vgl. § 30 Abs. 8 ab F. 2016-12-23 +++)(+++ Zur Anwendung d. § 42b Abs. 3 vgl. § 30 Abs. 4 ab F. 2016-12-23 +++)(+++ Zur Anwendung d. § 64b Abs. 2 vgl. § 65 Satz 2 ab F. 2016-12-23 +++)(+++ Zur Anwendung d. § 82 Abs. 4 u. 5 vgl. § 90 Abs. 2 Nr. 2 +++)(+++ Zur Nichtanwendung d. § 82 vgl. § 88 Abs. 2 Satz 2 +++)
@@ -811,8 +811,6 @@ werden gesondert erbracht.
 gilt der monatliche Beitrag als angemessen.
 
 (3) Bei Personen, denen Beiträge nach Absatz 2 als Bedarf anerkannt werden, gilt auch der Zusatzbeitragssatz nach § 242 Absatz 1 des Fünften Buches als angemessen.
-
-(3a) Bei Personen, denen Beiträge nach Absatz 2 als Bedarf anerkannt werden, gilt auch der Beitragszuschlag nach § 242b des Fünften Buches als angemessen.
 
 (4) Bei Personen, die gegen das Risiko Krankheit bei einem privaten Krankenversicherungsunternehmen versichert sind, sind angemessene Beiträge nach den Sätzen 2 und 3 anzuerkennen. Angemessen sind Beiträge
 
@@ -2727,13 +2725,11 @@ Erhebungsmerkmale nach § 128a Absatz 2 Nummer 2 sind
 
   - c) Beiträgen, die auf Grund des Zusatzbeitragssatzes nach dem Fünften Buch gezahlt werden,
 
-  - d) Beiträge, die auf Grund des Beitragszuschlags nach dem Fünften Buch gezahlt werden,
+  - d) Beiträgen für eine private Krankenversicherung,
 
-  - e) Beiträgen für eine private Krankenversicherung,
+  - e) Beiträgen für eine soziale Pflegeversicherung,
 
-  - f) Beiträgen für eine soziale Pflegeversicherung,
-
-  - g) Beiträgen für eine private Pflegeversicherung,
+  - f) Beiträgen für eine private Pflegeversicherung,
 
 - 5. Beiträge für die Vorsorge, getrennt nach
 

@@ -3,11 +3,10 @@
 - **Abkürzung:** LMZDV
 - **Ausfertigung:** 2021-06-02
 - **Fundstelle:** BGBl I 2021, 1362
-- **Stand:** Zuletzt geändert durch Art. 4 V v. 11.12.2024 I Nr. 411
-- **Hinweis:** Änderung durch Art. 4 V v. 24.8.2026 I Nr. 243 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 4 V v. 24.8.2026 I Nr. 243
 - **Quelle:** <https://www.gesetze-im-internet.de/lmzdv/> (BJNR136210021.xml)
 
-> (+++ Textnachweis ab: 9.6.2021 +++)
+> (+++ Textnachweis ab: 9.6.2021 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 27.8.2026 I Nr. 243 +++)
 
 Die V wurde als Artikel 1 der V v. 2.6.2021 I 1362 vom Bundesministerium für Ernährung und Landwirtschaft im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie und mit Zustimmung des Bundesrates erlassen. Sie tritt gem. Art. 8 Satz 1 dieser V am 9.6.2021 in Kraft.
 

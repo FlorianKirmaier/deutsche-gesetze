@@ -234,7 +234,7 @@ Von der Passpflicht sind befreit:
 
 - 1. Deutsche als Besatzungsmitglieder und Reisende auf Schiffen der See- und Küstenschifffahrt, auf Fischerei-, Sport- und anderen Wasserfahrzeugen, wenn weder ein ausländischer Hafen angelaufen noch auf andere Weise Landverbindung mit dem Ausland aufgenommen wird;
 
-- 2. deutsche Seelotsen im Sinne des § 1 des Seelotsengesetzes in Ausübung ihres Berufes, die sich durch amtliche Papiere über ihre Person und ihre Eigenschaft als Seelotse ausweisen;
+- 2. deutsche Seelotsen im Sinne des § 2 Nummer 1 des Seelotsengesetzes in Ausübung ihres Berufes, die sich durch amtliche Papiere über ihre Person und ihre Eigenschaft als Seelotse ausweisen;
 
 - 3. Deutsche, die auf Grund zwischenstaatlicher Vereinbarungen von der Passpflicht befreit sind;
 

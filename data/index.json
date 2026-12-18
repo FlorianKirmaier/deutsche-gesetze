@@ -2797,7 +2797,7 @@
 {
 "amtabk": "ALG",
 "ausfertigung": "1994-07-29",
-"builddate": "20260813",
+"builddate": "20261217",
 "doknr": "BJNR189100994",
 "fundstelle": "BGBl I 1994, 1890, 1891",
 "jurabk": "ALG",
@@ -2808,6 +2808,10 @@
 {
 "text": "Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 10n G v. 14.12.2026 I Nr. 383 mWv 1.7.2028 noch nicht berücksichtigt",
+"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz über die Alterssicherung der Landwirte"
@@ -3312,11 +3316,11 @@
 {
 "amtabk": "AMG",
 "ausfertigung": "1976-08-24",
-"builddate": "20261208",
+"builddate": "20261217",
 "doknr": "BJNR024480976",
 "fundstelle": "BGBl I 1976, 2445 (2448)",
 "jurabk": "AMG 1976",
-"letzte_aenderung": "2026-10-22",
+"letzte_aenderung": "2026-12-14",
 "normen": 257,
 "slug": "amg_1976",
 "stand": [
@@ -3325,7 +3329,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 3 G v. 22.10.2026 I Nr. 321",
+"text": "zuletzt geändert durch Art. 5 G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -3436,16 +3440,16 @@
 {
 "amtabk": "",
 "ausfertigung": "2010-12-22",
-"builddate": "20250131",
+"builddate": "20261217",
 "doknr": "BJNR227500010",
 "fundstelle": "BGBl I 2010, 2262, 2275",
 "jurabk": "AMRabG",
-"letzte_aenderung": "2024-10-23",
+"letzte_aenderung": "2026-12-14",
 "normen": 6,
 "slug": "amrabg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 5 G v. 23.10.2024 I Nr. 324",
+"text": "Zuletzt geändert durch Art. 10o G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -4138,11 +4142,11 @@
 {
 "amtabk": "ApBetrO",
 "ausfertigung": "1987-02-09",
-"builddate": "20261110",
+"builddate": "20261216",
 "doknr": "BJNR005470987",
 "fundstelle": "BGBl I 1987, 547",
 "jurabk": "ApoBetrO 1987",
-"letzte_aenderung": "2026-06-26",
+"letzte_aenderung": "2026-09-16",
 "normen": 52,
 "slug": "apobetro_1987",
 "stand": [
@@ -4151,12 +4155,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 3 G v. 26.6.2026 I Nr. 195",
+"text": "zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 1 V v. 16.9.2026 I Nr. 266 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Verordnung über den Betrieb von Apotheken"
@@ -5279,16 +5279,16 @@
 {
 "amtabk": "AAG",
 "ausfertigung": "2005-12-22",
-"builddate": "20260729",
+"builddate": "20261217",
 "doknr": "BJNR368610005",
 "fundstelle": "BGBl I 2005, 3686",
 "jurabk": "AufAG",
-"letzte_aenderung": "2026-07-24",
+"letzte_aenderung": "2026-12-14",
 "normen": 12,
 "slug": "aufag",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 7a G v. 24.7.2026 I Nr. 228",
+"text": "Zuletzt geändert durch Art. 10h G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -7757,16 +7757,16 @@
 {
 "amtabk": "",
 "ausfertigung": "2002-12-13",
-"builddate": "20260702",
+"builddate": "20261217",
 "doknr": "BJNR000300003",
 "fundstelle": "BGBl I 2003, 3",
 "jurabk": "BAFinBefugV",
-"letzte_aenderung": "2026-03-25",
+"letzte_aenderung": "2026-12-10",
 "normen": 11,
 "slug": "bafinbefugv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 27 Abs. 3 G v. 25.3.2026 I Nr. 81",
+"text": "Zuletzt geändert durch Art. 1 V v. 10.12.2026 I Nr. 384",
 "typ": "Stand"
 }
 ],
@@ -8177,7 +8177,7 @@
 {
 "amtabk": "BArtSchV",
 "ausfertigung": "2005-02-16",
-"builddate": "20261214",
+"builddate": "20261217",
 "doknr": "BJNR025810005",
 "fundstelle": "BGBl I 2005, 258 (896)",
 "jurabk": "BArtSchV 2005",
@@ -10182,21 +10182,17 @@
 {
 "amtabk": "BDSG",
 "ausfertigung": "2017-06-30",
-"builddate": "20261119",
+"builddate": "20261216",
 "doknr": "BJNR209710017",
 "fundstelle": "BGBl I 2017, 2097",
 "jurabk": "BDSG 2018",
-"letzte_aenderung": "2026-05-12",
+"letzte_aenderung": "2026-07-03",
 "normen": 113,
 "slug": "bdsg_2018",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 139",
+"text": "Zuletzt geändert durch Art. 3 G v. 3.7.2026 I Nr. 199",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 3 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 },
 {
 "text": "Ersetzt G 204-3 v. 20.12.1990 I 2954, 2955 (BDSG 1990)",
@@ -14764,7 +14760,7 @@
 {
 "amtabk": "BinSchAufgG",
 "ausfertigung": "1956-02-15",
-"builddate": "20261028",
+"builddate": "20261216",
 "doknr": "BJNR203170956",
 "fundstelle": "BGBl II 1956, 317",
 "jurabk": "BinSchG",
@@ -16926,17 +16922,17 @@
 },
 {
 "amtabk": "BMFWidVertrAnO",
-"ausfertigung": "2019-11-08",
-"builddate": "20200130",
-"doknr": "BJNR162400019",
-"fundstelle": "BGBl I 2019, 1624",
-"jurabk": "BMFWidVertrAnO 2019",
+"ausfertigung": "2026-11-24",
+"builddate": "20261217",
+"doknr": "BJNR17D0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 381",
+"jurabk": "BMFWidVertrAnO 2026",
 "letzte_aenderung": null,
 "normen": 4,
-"slug": "bmfwidvertrano_2019",
+"slug": "bmfwidvertrano_2026",
 "stand": [
 {
-"text": "Ersetzt V 2030-14-216 v. 12.6.2017 I 1879 (BMFWidVertrAnO 2017)",
+"text": "Ersetzt AnO 2030-14-227 v. 8.11.2019 I 1624 (BMFWidVertrAnO 2019)",
 "typ": "Sonst"
 }
 ],
@@ -17038,21 +17034,17 @@
 {
 "amtabk": "BMIBGebV",
 "ausfertigung": "2019-09-02",
-"builddate": "20260713",
+"builddate": "20261216",
 "doknr": "BJNR135900019",
 "fundstelle": "BGBl I 2019, 1359",
 "jurabk": "BMIBGebV",
-"letzte_aenderung": "2021-09-10",
+"letzte_aenderung": "2026-07-03",
 "normen": 7,
 "slug": "bmibgebv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1 V v. 10.9.2021 I 4229",
+"text": "Zuletzt geändert durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Besondere Gebührenverordnung des Bundesministeriums des Innern, für Bau und Heimat für individuell zurechenbare öffentliche Leistungen in dessen Zuständigkeitsbereich"
@@ -18592,16 +18584,16 @@
 {
 "amtabk": "BPflV",
 "ausfertigung": "1994-09-26",
-"builddate": "20260804",
+"builddate": "20261217",
 "doknr": "BJNR275010994",
 "fundstelle": "BGBl I 1994, 2750",
 "jurabk": "BPflV 1994",
-"letzte_aenderung": "2026-07-24",
+"letzte_aenderung": "2026-12-14",
 "normen": 23,
 "slug": "bpflv_1994",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 5 G v. 24.7.2026 I Nr. 228",
+"text": "Zuletzt geändert durch Art. 3c G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -20029,6 +20021,19 @@
 "titel": "Geschäftsordnung des Bundesrates"
 },
 {
+"amtabk": "",
+"ausfertigung": "2026-12-10",
+"builddate": "20261215",
+"doknr": "BJNR17C0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 380",
+"jurabk": "BRHausO 2026",
+"letzte_aenderung": null,
+"normen": 12,
+"slug": "brhauso_2026",
+"stand": [],
+"titel": "Hausordnung des Bundesrates"
+},
+{
 "amtabk": "BRHG",
 "ausfertigung": "1985-07-11",
 "builddate": "20260506",
@@ -20199,19 +20204,6 @@
 }
 ],
 "titel": "Rahmengesetz zur Vereinheitlichung des Beamtenrechts"
-},
-{
-"amtabk": "",
-"ausfertigung": "2002-10-02",
-"builddate": "20130405",
-"doknr": "BJNR396400002",
-"fundstelle": "BGBl I 2002, 3964",
-"jurabk": "BRSekrHausO",
-"letzte_aenderung": null,
-"normen": 11,
-"slug": "brsekrhauso",
-"stand": [],
-"titel": "Hausordnung für das Sekretariat des Bundesrates"
 },
 {
 "amtabk": "",
@@ -21343,16 +21335,16 @@
 {
 "amtabk": "BtMAHV",
 "ausfertigung": "1981-12-16",
-"builddate": "20240523",
+"builddate": "20261217",
 "doknr": "BJNR014200981",
 "fundstelle": "BGBl I 1981, 1420",
 "jurabk": "BtMAHV",
-"letzte_aenderung": "2024-03-27",
+"letzte_aenderung": "2026-12-14",
 "normen": 27,
 "slug": "btmahv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 5 G v. 27.3.2024 I Nr. 109",
+"text": "Zuletzt geändert durch Art. 9 G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -21379,11 +21371,11 @@
 {
 "amtabk": "BtMG",
 "ausfertigung": "1981-07-28",
-"builddate": "20261109",
+"builddate": "20261217",
 "doknr": "BJNR106810981",
 "fundstelle": "BGBl I 1981, 681, 1187",
 "jurabk": "BtMG 1981",
-"letzte_aenderung": "2026-10-22",
+"letzte_aenderung": "2026-12-14",
 "normen": 60,
 "slug": "btmg_1981",
 "stand": [
@@ -21392,7 +21384,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 12 Abs. 1 G v. 22.10.2026 I Nr. 318",
+"text": "zuletzt geändert durch Art. 8 G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -22837,11 +22829,11 @@
 {
 "amtabk": "BZRG",
 "ausfertigung": "1971-03-18",
-"builddate": "20260930",
+"builddate": "20261216",
 "doknr": "BJNR002430971",
 "fundstelle": "BGBl I 1971, 243",
 "jurabk": "BZRG",
-"letzte_aenderung": "2026-06-18",
+"letzte_aenderung": "2026-07-03",
 "normen": 108,
 "slug": "bzrg",
 "stand": [
@@ -22850,12 +22842,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 4 G v. 18.6.2026 I Nr. 183",
+"text": "zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 },
 {
 "text": "Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war",
@@ -25146,7 +25134,7 @@
 {
 "amtabk": "DiGAV",
 "ausfertigung": "2020-04-08",
-"builddate": "20260506",
+"builddate": "20261217",
 "doknr": "BJNR076800020",
 "fundstelle": "BGBl I 2020, 768",
 "jurabk": "DiGAV",
@@ -25157,6 +25145,10 @@
 {
 "text": "Zuletzt geändert durch Art. 1 V v. 27.1.2026 I Nr. 22",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 9b G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"typ": "Hinweis"
 }
 ],
 "titel": "Verordnung über das Verfahren und die Anforderungen zur Prüfung der Erstattungsfähigkeit digitaler Gesundheitsanwendungen in der gesetzlichen Krankenversicherung"
@@ -48273,16 +48265,16 @@
 {
 "amtabk": "KfWV",
 "ausfertigung": "2013-09-20",
-"builddate": "20250512",
+"builddate": "20261217",
 "doknr": "BJNR373500013",
 "fundstelle": "BGBl I 2013, 3735",
 "jurabk": "KfWV",
-"letzte_aenderung": "2024-12-27",
+"letzte_aenderung": "2026-12-10",
 "normen": 11,
 "slug": "kfwv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 21 G v. 27.12.2024 I Nr. 438",
+"text": "Zuletzt geändert durch Art. 2 V v. 10.12.2026 I Nr. 384",
 "typ": "Stand"
 }
 ],
@@ -48552,7 +48544,7 @@
 {
 "amtabk": "KHEntgG",
 "ausfertigung": "2002-04-23",
-"builddate": "20261210",
+"builddate": "20261217",
 "doknr": "BJNR142200002",
 "fundstelle": "BGBl I 2002, 1412, 1422",
 "jurabk": "KHEntgG",
@@ -48563,6 +48555,10 @@
 {
 "text": "Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 3b G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz über die Entgelte für voll- und teilstationäre Krankenhausleistungen"
@@ -48588,11 +48584,11 @@
 {
 "amtabk": "KHG",
 "ausfertigung": "1972-06-29",
-"builddate": "20260804",
+"builddate": "20261217",
 "doknr": "BJNR010090972",
 "fundstelle": "BGBl I 1972, 1009",
 "jurabk": "KHG",
-"letzte_aenderung": "2026-07-24",
+"letzte_aenderung": "2026-12-14",
 "normen": 69,
 "slug": "khg",
 "stand": [
@@ -48601,7 +48597,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 4 G v. 24.7.2026 I Nr. 228",
+"text": "zuletzt geändert durch Art. 3a G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -48672,16 +48668,16 @@
 {
 "amtabk": "KHTFV",
 "ausfertigung": "2025-04-15",
-"builddate": "20260513",
+"builddate": "20261217",
 "doknr": "BJNR0710A0025",
 "fundstelle": "BGBl. I 2025, Nr. 113",
 "jurabk": "KHTFV",
-"letzte_aenderung": "2026-04-09",
+"letzte_aenderung": "2026-12-14",
 "normen": 11,
 "slug": "khtfv",
 "stand": [
 {
-"text": "Geändert durch Art. 4 G v. 9.4.2026 I Nr. 98",
+"text": "Zuletzt geändert durch Art. 4 G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -51037,7 +51033,7 @@
 {
 "amtabk": "KSVG",
 "ausfertigung": "1981-07-27",
-"builddate": "20260813",
+"builddate": "20261217",
 "doknr": "BJNR007050981",
 "fundstelle": "BGBl I 1981, 705",
 "jurabk": "KSVG",
@@ -51048,6 +51044,10 @@
 {
 "text": "Zuletzt geändert durch Art. 7c G v. 24.7.2026 I Nr. 228",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 10g G v. 14.12.2026 I Nr. 383 mWv 1.1.2028 noch nicht berücksichtigt",
+"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz über die Sozialversicherung der selbständigen Künstler und Publizisten"
@@ -51376,7 +51376,7 @@
 {
 "amtabk": "KVLG 1989",
 "ausfertigung": "1988-12-20",
-"builddate": "20260813",
+"builddate": "20261217",
 "doknr": "BJNR025570988",
 "fundstelle": "BGBl I 1988, 2477, 2557",
 "jurabk": "KVLG 1989",
@@ -51387,6 +51387,26 @@
 {
 "text": "Zuletzt geändert durch Art. 7 G v. 24.7.2026 I Nr. 228",
 "typ": "Stand"
+},
+{
+"text": "Mittelbare Änderung durch Art. 10a Nr. 1 G v. 14.12.2026 I Nr. 383 ist berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 10i G v. 14.12.2026 I Nr. 383 mWv 30.7.2026 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 10j G v. 14.12.2026 I Nr. 383 mWv 1.1.2027 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 10k G v. 14.12.2026 I Nr. 383 mWv 1.1.2028 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 10l G v. 14.12.2026 I Nr. 383 mWv 1.7.2028 noch nicht berücksichtigt",
+"typ": "Hinweis"
 },
 {
 "text": "Änderung der Inhaltsübersicht durch Art. 23 Nr. 1 G v. 12.12.2019 I 2652 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat",
@@ -52667,21 +52687,17 @@
 {
 "amtabk": "LMZDV",
 "ausfertigung": "2021-06-02",
-"builddate": "20260901",
+"builddate": "20261215",
 "doknr": "BJNR136210021",
 "fundstelle": "BGBl I 2021, 1362",
 "jurabk": "LMZDV",
-"letzte_aenderung": "2024-12-11",
+"letzte_aenderung": "2026-08-24",
 "normen": 7,
 "slug": "lmzdv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 4 V v. 11.12.2024 I Nr. 411",
+"text": "Zuletzt geändert durch Art. 4 V v. 24.8.2026 I Nr. 243",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 4 V v. 24.8.2026 I Nr. 243 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Verordnung zur Durchführung unionsrechtlicher Vorschriften über Lebensmittelzusatzstoffe"
@@ -55257,7 +55273,7 @@
 {
 "amtabk": "LuftVZO",
 "ausfertigung": "1964-06-19",
-"builddate": "20261214",
+"builddate": "20261217",
 "doknr": "BJNR003700964",
 "fundstelle": "BGBl I 1964, 370",
 "jurabk": "LuftVZO",
@@ -55946,6 +55962,19 @@
 "slug": "m_nz100eurobek_2025-11-06",
 "stand": [],
 "titel": "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze „Aus dem Leben eines Taugenichts (Joseph von Eichendorff)“)"
+},
+{
+"amtabk": "",
+"ausfertigung": "2026-12-08",
+"builddate": "20261215",
+"doknr": "BJNR17B0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 379",
+"jurabk": "Münz100EuroBek 2026-12-08",
+"letzte_aenderung": null,
+"normen": 3,
+"slug": "m_nz100eurobek_2026-12-08",
+"stand": [],
+"titel": "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze „Die Judenbuche (Annette von Droste-Hülshoff)“)"
 },
 {
 "amtabk": "",
@@ -58998,6 +59027,32 @@
 "slug": "m_nz35eurobek_2026-11-26",
 "stand": [],
 "titel": "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 35 Euro (Gedenkmünze „150 Jahre Richard-Wagner-Festspiele Bayreuth“)"
+},
+{
+"amtabk": "",
+"ausfertigung": "2026-12-08",
+"builddate": "20261215",
+"doknr": "BJNR1790A0026",
+"fundstelle": "BGBl. I 2026, Nr. 377",
+"jurabk": "Münz35EuroBek 2026-12-08/1",
+"letzte_aenderung": null,
+"normen": 3,
+"slug": "m_nz35eurobek_2026-12-08_1",
+"stand": [],
+"titel": "Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „125 Jahre Wuppertaler Schwebebahn“)"
+},
+{
+"amtabk": "",
+"ausfertigung": "2026-12-08",
+"builddate": "20261215",
+"doknr": "BJNR17A0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 378",
+"jurabk": "Münz35EuroBek 2026-12-08/2",
+"letzte_aenderung": null,
+"normen": 3,
+"slug": "m_nz35eurobek_2026-12-08_2",
+"stand": [],
+"titel": "Bekanntmachung über die Ausprägung von deutschen Euro-Sammlermünzen im Nennwert von 35 Euro (Sammlermünze „100 Jahre Friedensnobelpreis Gustav Stresemann und Aristide Briand“)"
 },
 {
 "amtabk": "",
@@ -62965,16 +63020,16 @@
 {
 "amtabk": "MPAV",
 "ausfertigung": "2014-07-25",
-"builddate": "20250219",
+"builddate": "20261217",
 "doknr": "BJNR122710014",
 "fundstelle": "BGBl I 2014, 1227",
 "jurabk": "MPAV",
-"letzte_aenderung": "2025-02-14",
+"letzte_aenderung": "2026-12-14",
 "normen": 8,
 "slug": "mpav",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 2 V v. 14.2.2025 I Nr. 38",
+"text": "Zuletzt geändert durch Art. 6 G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -62983,16 +63038,16 @@
 {
 "amtabk": "MPBetreibV",
 "ausfertigung": "2025-02-14",
-"builddate": "20260506",
+"builddate": "20261217",
 "doknr": "BJNR0260B0025",
 "fundstelle": "BGBl. I 2025, Nr. 38",
 "jurabk": "MPBetreibV 2025",
-"letzte_aenderung": "2025-10-31",
+"letzte_aenderung": "2026-12-14",
 "normen": 24,
 "slug": "mpbetreibv_2025",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1 V v. 31.10.2025 I Nr. 263",
+"text": "Zuletzt geändert durch Art. 7 G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 },
 {
@@ -64828,16 +64883,16 @@
 {
 "amtabk": "NpSG",
 "ausfertigung": "2016-11-21",
-"builddate": "20261119",
+"builddate": "20261217",
 "doknr": "BJNR261510016",
 "fundstelle": "BGBl I 2016, 2615",
 "jurabk": "NpSG",
-"letzte_aenderung": "2026-10-22",
+"letzte_aenderung": "2026-12-14",
 "normen": 9,
 "slug": "npsg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 318",
+"text": "Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -66691,7 +66746,7 @@
 {
 "amtabk": "PassV",
 "ausfertigung": "2007-10-19",
-"builddate": "20261211",
+"builddate": "20261215",
 "doknr": "BJNR238610007",
 "fundstelle": "BGBl I 2007, 2386",
 "jurabk": "PassV 2007",
@@ -73634,7 +73689,7 @@
 {
 "amtabk": "RSAV",
 "ausfertigung": "1994-01-03",
-"builddate": "20260813",
+"builddate": "20261217",
 "doknr": "BJNR005500994",
 "fundstelle": "BGBl I 1994, 55",
 "jurabk": "RSAV",
@@ -73645,6 +73700,10 @@
 {
 "text": "Zuletzt geändert durch Art. 6 G v. 24.7.2026 I Nr. 228",
 "typ": "Stand"
+},
+{
+"text": "Mittelbare Änderung durch Art. 10a Nr. 2 G v. 14.12.2026 I Nr. 383 ist berücksichtigt",
+"typ": "Sonst"
 }
 ],
 "titel": "Verordnung über das Verfahren zum Risikostrukturausgleich in der gesetzlichen Krankenversicherung"
@@ -77322,12 +77381,12 @@
 {
 "amtabk": "SeeLG",
 "ausfertigung": "1954-10-13",
-"builddate": "20261116",
+"builddate": "20261215",
 "doknr": "BJNR210350954",
 "fundstelle": "BGBl II 1954, 1035",
 "jurabk": "SeelotG",
 "letzte_aenderung": "2024-10-23",
-"normen": 67,
+"normen": 70,
 "slug": "seelotg",
 "stand": [
 {
@@ -78588,21 +78647,17 @@
 {
 "amtabk": "",
 "ausfertigung": "1994-05-26",
-"builddate": "20261001",
+"builddate": "20261217",
 "doknr": "BJNR101500994",
 "fundstelle": "BGBl I 1994, 1014, 1015",
 "jurabk": "SGB 11",
-"letzte_aenderung": "2026-07-24",
+"letzte_aenderung": "2026-12-14",
 "normen": 301,
 "slug": "sgb_11",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 2c G v. 24.7.2026 I Nr. 228",
+"text": "Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
-},
-{
-"text": "Bek. v. 16.9.2026 I Nr. 282 ist berücksichtigt",
-"typ": "Sonst"
 }
 ],
 "titel": "Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014)"
@@ -78610,16 +78665,16 @@
 {
 "amtabk": "",
 "ausfertigung": "2003-12-27",
-"builddate": "20260731",
+"builddate": "20261217",
 "doknr": "BJNR302300003",
 "fundstelle": "BGBl I 2003, 3022, 3023",
 "jurabk": "SGB 12",
-"letzte_aenderung": "2026-07-24",
+"letzte_aenderung": "2026-12-14",
 "normen": 240,
 "slug": "sgb_12",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 2d G v. 24.7.2026 I Nr. 228",
+"text": "Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -78672,16 +78727,16 @@
 {
 "amtabk": "",
 "ausfertigung": "1997-03-24",
-"builddate": "20261001",
+"builddate": "20261217",
 "doknr": "BJNR059500997",
 "fundstelle": "BGBl I 1997, 594, 595",
 "jurabk": "SGB 3",
-"letzte_aenderung": "2026-07-24",
+"letzte_aenderung": "2026-12-14",
 "normen": 513,
 "slug": "sgb_3",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1a G v. 24.7.2026 I Nr. 228",
+"text": "Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
 }
 ],
@@ -78690,7 +78745,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1976-12-23",
-"builddate": "20260813",
+"builddate": "20261217",
 "doknr": "BJNR138450976",
 "fundstelle": "BGBl I 1976, 3845",
 "jurabk": "SGB 4",
@@ -78705,6 +78760,14 @@
 {
 "text": "zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228",
 "typ": "Stand"
+},
+{
+"text": "Mittelbare Änderung durch Art. 10a Nr. 1 G v. 14.12.2026 I Nr. 383 ist berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 10c G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 bzw. 1.7.2028 noch nicht berücksichtigt",
+"typ": "Hinweis"
 }
 ],
 "titel": "Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845)"
@@ -78712,7 +78775,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1988-12-20",
-"builddate": "20261214",
+"builddate": "20261217",
 "doknr": "BJNR024820988",
 "fundstelle": "BGBl I 1988, 2477, 2482",
 "jurabk": "SGB 5",
@@ -78723,6 +78786,38 @@
 {
 "text": "Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 1 G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 1a G v. 14.12.2026 I Nr. 383 mWv 30.7.2026 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 1b G v. 14.12.2026 I Nr. 383 mWv 1.1.2027 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 2 G v. 14.12.2026 I Nr. 383 mWv 1.7.2027 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 2a G v. 14.12.2026 I Nr. 383 mWv 1.1.2028 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 2b G v. 14.12.2026 I Nr. 383 mWv 1.7.2028 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Mittelbare Änderung durch Art. 10a Nr. 1 G v. 14.12.2026 I Nr. 383 ist berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Mittelbare Änderung durch Art. 10a Nr. 2 G v. 14.12.2026 I Nr. 383 ist berücksichtigt",
+"typ": "Sonst"
 }
 ],
 "titel": "Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477)"
@@ -78730,7 +78825,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1989-12-18",
-"builddate": "20261020",
+"builddate": "20261217",
 "doknr": "BJNR122610989",
 "fundstelle": "BGBl I 1989, 2261 (1990 I 1337)",
 "jurabk": "SGB 6",
@@ -78745,6 +78840,10 @@
 {
 "text": "zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 10d G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"typ": "Hinweis"
 },
 {
 "text": "Ergänzung aufgrund der Sozialversicherungsrechengrößen-Verordnung 2026 v. 24.11.2025 I Nr. 278 ist berücksichtigt",
@@ -84958,6 +85057,24 @@
 "titel": "Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2026"
 },
 {
+"amtabk": "TeleFinV 2027",
+"ausfertigung": "2026-12-14",
+"builddate": "20261216",
+"doknr": "BJNR17E0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 382",
+"jurabk": "TeleFinV 2027",
+"letzte_aenderung": null,
+"normen": 4,
+"slug": "telefinv_2027",
+"stand": [
+{
+"text": "V aufgeh. durch § 2 mWv 1.1.2028",
+"typ": "Aufh"
+}
+],
+"titel": "Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2027"
+},
+{
 "amtabk": "",
 "ausfertigung": "2017-09-04",
 "builddate": "20210702",
@@ -87072,11 +87189,11 @@
 {
 "amtabk": "",
 "ausfertigung": "1970-02-20",
-"builddate": "20260713",
+"builddate": "20261216",
 "doknr": "BJNR001930970",
 "fundstelle": "BGBl I 1970, 193",
 "jurabk": "TVGDV",
-"letzte_aenderung": "2021-06-25",
+"letzte_aenderung": "2026-07-03",
 "normen": 25,
 "slug": "tvgdv",
 "stand": [
@@ -87085,12 +87202,8 @@
 "typ": "Neuf"
 },
 {
-"text": "Zuletzt geändert durch Art. 1 V v. 25.6.2021 I 2146",
+"text": "Zuletzt geändert durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 15 Abs. 11 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Verordnung zur Durchführung des Tarifvertragsgesetzes"
@@ -92349,11 +92462,11 @@
 {
 "amtabk": "VwVfG",
 "ausfertigung": "1976-05-25",
-"builddate": "20261204",
+"builddate": "20261216",
 "doknr": "BJNR012530976",
 "fundstelle": "BGBl I 1976, 1253",
 "jurabk": "VwVfG",
-"letzte_aenderung": "2024-07-15",
+"letzte_aenderung": "2026-07-03",
 "normen": 153,
 "slug": "vwvfg",
 "stand": [
@@ -92362,16 +92475,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 2 G v. 15.7.2024 I Nr. 236",
+"text": "zuletzt geändert durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 1 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
-},
-{
-"text": "Änderung durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 },
 {
 "text": "Änderung durch Art. 11 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
@@ -92418,21 +92523,17 @@
 {
 "amtabk": "VwZG",
 "ausfertigung": "2005-08-12",
-"builddate": "20260713",
+"builddate": "20261216",
 "doknr": "BJNR235410005",
 "fundstelle": "BGBl I 2005, 2354",
 "jurabk": "VwZG 2005",
-"letzte_aenderung": "2024-07-15",
+"letzte_aenderung": "2026-07-03",
 "normen": 10,
 "slug": "vwzg_2005",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 15.7.2024 I Nr. 236",
+"text": "Zuletzt geändert durch Art. 15 Abs. 3 G v. 3.7.2026 I Nr. 199",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 15 Abs. 3 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Verwaltungszustellungsgesetz"
@@ -92589,7 +92690,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1976-06-01",
-"builddate": "20261126",
+"builddate": "20261217",
 "doknr": "BJNR016160976",
 "fundstelle": "BGBl I 1976, 1616",
 "jurabk": "WaffGHZAOWiV",
@@ -93611,21 +93712,17 @@
 {
 "amtabk": "WeinFöGewV",
 "ausfertigung": "2023-11-04",
-"builddate": "20260901",
+"builddate": "20261215",
 "doknr": "BJNR1300B0023",
 "fundstelle": "BGBl I 2023, Nr. 304",
 "jurabk": "WeinFöGewV",
-"letzte_aenderung": "2024-10-18",
+"letzte_aenderung": "2026-08-24",
 "normen": 39,
 "slug": "weinf_gewv",
 "stand": [
 {
-"text": "Geändert durch Art. 1 V v. 18.10.2024 I Nr. 317",
+"text": "Zuletzt geändert durch Art. 3 V v. 24.8.2026 I Nr. 243",
 "typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 3 V v. 24.8.2026 I Nr. 243 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
 }
 ],
 "titel": "Verordnung über die Gewährung von Förderungen für Maßnahmen im Sektor Wein"
@@ -98232,16 +98329,16 @@
 {
 "amtabk": "ZahlPrüfbV",
 "ausfertigung": "2009-10-15",
-"builddate": "20250408",
+"builddate": "20261217",
 "doknr": "BJNR364800009",
 "fundstelle": "BGBl I 2009, 3648",
 "jurabk": "ZahlPrüfbV",
-"letzte_aenderung": "2025-02-28",
+"letzte_aenderung": "2026-12-10",
 "normen": 51,
 "slug": "zahlpr_fbv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 10 G v. 28.2.2025 I Nr. 69",
+"text": "Zuletzt geändert durch Art. 3 V v. 10.12.2026 I Nr. 384",
 "typ": "Stand"
 }
 ],
@@ -99131,7 +99228,7 @@
 {
 "amtabk": "Ärzte-ZV",
 "ausfertigung": "1957-05-28",
-"builddate": "20250224",
+"builddate": "20261217",
 "doknr": "BJNR005720957",
 "fundstelle": "BGBl I 1957, 572, 608",
 "jurabk": "ZO-Ärzte",
@@ -99142,6 +99239,10 @@
 {
 "text": "Zuletzt geändert durch Art. 1 V v. 14.2.2025 I Nr. 40",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 10 G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"typ": "Hinweis"
 }
 ],
 "titel": "Zulassungsverordnung für Vertragsärzte"

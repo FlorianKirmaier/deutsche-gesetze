@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1957-05-28
 - **Fundstelle:** BGBl I 1957, 572, 608
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 14.2.2025 I Nr. 40
+- **Hinweis:** Änderung durch Art. 10 G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/zo-_rzte/> (BJNR005720957.xml)
 
 > (+++ Textnachweis Geltung ab: 21.12.1983 +++)(+++ Maßgaben aufgrund EinigVtr vgl. ZO-Ärzte Anhang EV; Maßgaben nicht mehr anzuwenden gem. Art. 1 Nr. 6 Buchst. d DBuchst. bb G v. 21.1.2013 I 91 mWv 29.1.2013 +++)

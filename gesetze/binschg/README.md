@@ -7,7 +7,7 @@
 - **Stand:** Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320
 - **Quelle:** <https://www.gesetze-im-internet.de/binschg/> (BJNR203170956.xml)
 
-> (+++ Textnachweis Geltung ab: 1.6.1986 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2016/1629 (CELEX Nr.: 32016L1629) vgl. G v. 3.6.2021 I 1467 EURL 2017/2397 (CELEX Nr.: 32017L2397) vgl. G v. 3.6.2021 I 1467 +++)
+> (+++ Textnachweis Geltung ab: 1.6.1986 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2016/1629 (CELEX Nr.: 32016L1629) vgl. G v. 3.6.2021 I 1467 EURL 2017/2397 (CELEX Nr.: 32017L2397) vgl. G v. 3.6.2021 I 1467 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.10.2026 I Nr. 320 +++)
 
 ### § 1 Aufgaben des Bundes, Zuständigkeiten
 

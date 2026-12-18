@@ -3,7 +3,7 @@
 - **Abkürzung:** KfWV
 - **Ausfertigung:** 2013-09-20
 - **Fundstelle:** BGBl I 2013, 3735
-- **Stand:** Zuletzt geändert durch Art. 21 G v. 27.12.2024 I Nr. 438
+- **Stand:** Zuletzt geändert durch Art. 2 V v. 10.12.2026 I Nr. 384
 - **Quelle:** <https://www.gesetze-im-internet.de/kfwv/> (BJNR373500013.xml)
 
 > (+++ Textnachweis ab: 1.1.2016 +++)(+++ Zur Anwendung vgl. §§ 3, 4, 5 u. 7 +++)

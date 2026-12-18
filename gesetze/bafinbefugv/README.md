@@ -3,7 +3,7 @@
 - **Abkürzung:** BAFinBefugV
 - **Ausfertigung:** 2002-12-13
 - **Fundstelle:** BGBl I 2003, 3
-- **Stand:** Zuletzt geändert durch Art. 27 Abs. 3 G v. 25.3.2026 I Nr. 81
+- **Stand:** Zuletzt geändert durch Art. 1 V v. 10.12.2026 I Nr. 384
 - **Quelle:** <https://www.gesetze-im-internet.de/bafinbefugv/> (BJNR000300003.xml)
 
 > (+++ Textnachweis ab: 15.1.2003 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht Umsetzung der EURL 36/2013 (CELEX Nr: 32013L0036) vgl. V v. 19.12.2014 I 2336 Anpassung der EUV 575/2013 (CELEX Nr: 32006L0048) vgl. V v. 19.12.2014 I 2336 +++)

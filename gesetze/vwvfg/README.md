@@ -4,9 +4,7 @@
 - **Ausfertigung:** 1976-05-25
 - **Fundstelle:** BGBl I 1976, 1253
 - **Neuf:** Neugefasst durch Bek. v. 23.1.2003 I 102;
-- **Stand:** zuletzt geändert durch Art. 2 G v. 15.7.2024 I Nr. 236
-- **Hinweis:** Änderung durch Art. 1 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- **Hinweis:** Änderung durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** zuletzt geändert durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199
 - **Hinweis:** Änderung durch Art. 11 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/vwvfg/> (BJNR012530976.xml)
@@ -354,8 +352,6 @@ soweit nicht Rechtsvorschriften des Bundes inhaltsgleiche oder entgegenstehende 
   - b) aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
 
   - c) aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
-
-  - d) (weggefallen)
 
 - 3. bei elektronischen Verwaltungsakten oder sonstigen elektronischen Dokumenten der Behörde, indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden.
 

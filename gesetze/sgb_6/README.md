@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1989, 2261 (1990 I 1337)
 - **Neuf:** Neugefasst durch Bek. v. 19.2.2002 I 754, 1404, 3384;
 - **Stand:** zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
+- **Hinweis:** Änderung durch Art. 10d G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt
 - **Sonst:** Ergänzung aufgrund der Sozialversicherungsrechengrößen-Verordnung 2026 v. 24.11.2025 I Nr. 278 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_6/> (BJNR122610989.xml)
 

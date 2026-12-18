@@ -3,7 +3,7 @@
 - **Abkürzung:** BPflV 1994
 - **Ausfertigung:** 1994-09-26
 - **Fundstelle:** BGBl I 1994, 2750
-- **Stand:** Zuletzt geändert durch Art. 5 G v. 24.7.2026 I Nr. 228
+- **Stand:** Zuletzt geändert durch Art. 3c G v. 14.12.2026 I Nr. 383
 - **Quelle:** <https://www.gesetze-im-internet.de/bpflv_1994/> (BJNR275010994.xml)
 
 > (+++ Textnachweis ab: 1.1.1995 +++)
@@ -231,6 +231,10 @@ Mit diesen Entgelten werden alle für die Versorgung der Patientinnen und Patien
 (6) Hat nach dem Ergebnis einer Prüfung nach § 275c Absatz 1 des Fünften Buches Sozialgesetzbuch eine vollstationäre Behandlungsbedürftigkeit nicht vorgelegen, sind die vom Krankenhaus erbrachten Leistungen nach den für vorstationäre Behandlungen nach § 115a des Fünften Buches Sozialgesetzbuch getroffenen Vereinbarungen zu vergüten, soweit keine andere Möglichkeit zur Abrechnung der erbrachten Leistung besteht.
 
 (7) Das Krankenhaus berechnet abweichend von Absatz 1 Satz 1 erster Halbsatz bei Patientinnen und Patienten, die in der gesetzlichen Krankenversicherung versichert sind und im Zeitraum vom 1. November 2025 bis zum 31. Oktober 2026 zur voll- oder teilstationären Behandlung in das Krankenhaus aufgenommen werden, einen Zuschlag in Höhe von 3,25 Prozent des Rechnungsbetrags und weist diesen gesondert in der Rechnung aus. Der Zuschlag wird bei der Ermittlung der Erlösausgleiche nicht berücksichtigt.
+
+(8) Das Krankenhaus berechnet bei Patientinnen und Patienten, die ab dem 1. Januar 2027 zur voll- oder teilstationären Behandlung in das Krankenhaus aufgenommen werden, einen Zuschlag in Höhe von 27,30 Euro und weist diesen gesondert in der Rechnung aus. Der Zuschlag wird bei der Ermittlung der Erlösausgleiche nicht berücksichtigt. Die Sätze 1 und 2 gelten nicht für die in § 108 Nummer 1 des Fünften Buches Sozialgesetzbuch genannten zugelassenen Krankenhäuser.
+
+(9) Ein in § 108 Nummer 1 des Fünften Buches Sozialgesetzbuch genanntes zugelassenes Krankenhaus berechnet bei Patientinnen und Patienten, die zwischen dem 1. Januar und dem 31. Dezember 2027 zur voll- oder teilstationären Behandlung in das Krankenhaus aufgenommen werden, einen Zuschlag in Höhe von 50,00 Euro und weist diesen gesondert in der Rechnung aus. Der Zuschlag wird bei der Ermittlung der Erlösausgleiche nicht berücksichtigt.
 
 ## Vierter Abschnitt – Vereinbarungsverfahren
 

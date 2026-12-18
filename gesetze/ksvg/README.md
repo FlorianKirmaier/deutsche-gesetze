@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1981-07-27
 - **Fundstelle:** BGBl I 1981, 705
 - **Stand:** Zuletzt geändert durch Art. 7c G v. 24.7.2026 I Nr. 228
+- **Hinweis:** Änderung durch Art. 10g G v. 14.12.2026 I Nr. 383 mWv 1.1.2028 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/ksvg/> (BJNR007050981.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++) (+++ Maßgaben aufgrund EinigVtr nicht mehr anzuwenden gem. Art. 109 Nr. 3 Buchst. f DBuchst. aa G v. 8.12.2010 I 1864 mWv 15.12.2010 +++)

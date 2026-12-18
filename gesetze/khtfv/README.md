@@ -3,7 +3,7 @@
 - **Abkürzung:** KHTFV
 - **Ausfertigung:** 2025-04-15
 - **Fundstelle:** BGBl. I 2025, Nr. 113
-- **Stand:** Geändert durch Art. 4 G v. 9.4.2026 I Nr. 98
+- **Stand:** Zuletzt geändert durch Art. 4 G v. 14.12.2026 I Nr. 383
 - **Quelle:** <https://www.gesetze-im-internet.de/khtfv/> (BJNR0710A0025.xml)
 
 > (+++ Textnachweis ab: 18.4.2025 +++)
@@ -66,7 +66,7 @@ Kosten für Baumaßnahmen sind nur förderfähig, soweit sie nach den Angaben de
 
 (5) Förderfähig sind wettbewerbsrechtlich zulässige Vorhaben zur Bildung und Fortentwicklung von regional begrenzten Krankenhausverbünden mit mindestens zwei Krankenhäusern zum Abbau von Doppelstrukturen bei der Erbringung von Leistungen einer oder mehrerer der nach § 135e Absatz 2 Satz 2 des Fünften Buches Sozialgesetzbuch maßgeblichen Leistungsgruppen, auch soweit Hochschulkliniken an diesen Vorhaben beteiligt sind. Förderfähige Kosten eines in Satz 1 genannten Vorhabens sind die Kosten für die erforderlichen Baumaßnahmen sowie Kosten für weitere Maßnahmen, soweit sie für die Umsetzung des Vorhabens zwingend erforderlich sind.
 
-(6) Förderfähig sind Vorhaben zur Bildung integrierter Notfallstrukturen, auch soweit Hochschulkliniken an diesen Vorhaben beteiligt sind. Förderfähige Kosten eines in Satz 1 genannten Vorhabens sind die Kosten für die erforderlichen Baumaßnahmen sowie Kosten für weitere Maßnahmen, soweit sie für die Umsetzung des Vorhabens zwingend erforderlich sind.
+(6) Förderfähig sind Vorhaben zur Bildung integrierter Notfallstrukturen, auch soweit Hochschulkliniken an diesen Vorhaben beteiligt sind. Integrierte Notfallstrukturen sind insbesondere Integrierte Notfallzentren nach § 123 des Fünften Buches Sozialgesetzbuch oder Integrierte Notfallzentren für Kinder und Jugendliche nach § 123b des Fünften Buches Sozialgesetzbuch. Förderfähige Kosten eines in Satz 1 genannten Vorhabens sind die Kosten für die erforderlichen Baumaßnahmen sowie Kosten für weitere Maßnahmen, soweit sie für die Umsetzung des Vorhabens zwingend erforderlich sind.
 
 (7) Förderfähig sind Vorhaben zur dauerhaften Schließung eines Krankenhauses oder von Teilen eines Krankenhauses, insbesondere in Gebieten mit einer hohen Dichte an Krankenhäusern und Krankenhausbetten. Förderfähige Kosten eines in Satz 1 genannten Vorhabens sind
 
