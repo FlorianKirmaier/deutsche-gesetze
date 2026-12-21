@@ -3,9 +3,10 @@
 - **Abkürzung:** WuSolvV
 - **Ausfertigung:** 2013-12-06
 - **Fundstelle:** BGBl I 2013, 4238
+- **Stand:** Geändert durch Art. 3 V v. 16.12.2026 I Nr. 388
 - **Quelle:** <https://www.gesetze-im-internet.de/wusolvv/> (BJNR423800013.xml)
 
-> (+++ Textnachweis ab: 1.1.2014 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 36/2013 (CELEX Nr: 32013L0036) Anpassung der EUV 575/2013 (CELEX Nr: 32013R0575)
+> (+++ Textnachweis ab: 1.1.2014 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 36/2013 (CELEX Nr: 32013L0036) Anpassung der EUV 575/2013 (CELEX Nr: 32013R0575) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.12.2026 I Nr. 388 +++)
 
 ### Eingangsformel
 

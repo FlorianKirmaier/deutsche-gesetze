@@ -2,6 +2,20 @@
 
 Was sich wann im Spiegel geändert hat. Automatisch erzeugt.
 
+## 2026-12-21
+
+### Geändert (9)
+
+- [BArtSchV 2005](gesetze/bartschv_2005/) – Verordnung zum Schutz wild lebender Tier- und Pflanzenarten — Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- [GroMiKV 2014](gesetze/gromikv_2014/) – Verordnung zur Ergänzung der Großkreditvorschriften nach der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Ergänzung der Millionenkreditvorschriften nach dem Kreditwesengesetz — Zuletzt geändert durch Art. 2 V v. 16.12.2026 I Nr. 388
+- [KRITISDachG](gesetze/kritisdachg/) – Dachgesetz zur Stärkung der physischen Resilienz kritischer Anlagen — Geändert durch Art. 8 G v. 21.7.2026 I Nr. 221
+- [LuftVODV 234](gesetze/luftvodv_234/) – Zweihundertvierunddreißigste Durchführungsverordnung zur Luftverkehrs-Ordnung (Festlegung von Flugverfahren für An- und Abflüge nach Instrumentenflugregeln zum und vom Verkehrslandeplatz Mengen-Hohentengen)
+- [LuftVZO](gesetze/luftvzo/) – Luftverkehrs-Zulassungs-Ordnung — Neufassung durch Bek. v. 10.7.2008 I 1229;
+- [PrüfbV 2015](gesetze/pr_fbv_2015/) – Verordnung über die Prüfung der Jahresabschlüsse der Kreditinstitute und Finanzdienstleistungsinstitute sowie über die darüber zu erstellenden Berichte — Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388
+- [SGB 6](gesetze/sgb_6/) – Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337) — zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
+- [WpI-AnzV](gesetze/wpi-anzv/) – Verordnung über die Anzeigen und die Vorlage von Unterlagen nach dem Wertpapierinstitutsgesetz — Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388
+- [WuSolvV](gesetze/wusolvv/) – Verordnung über die angemessene Eigenkapitalausstattung von Wohnungsunternehmen mit Spareinrichtung — Geändert durch Art. 3 V v. 16.12.2026 I Nr. 388
+
 ## 2026-12-18
 
 ### Neu (6)

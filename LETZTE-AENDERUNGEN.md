@@ -4,6 +4,10 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 
 | Datum | Gesetz | Titel | Stand |
 | --- | --- | --- | --- |
+| 2026-12-16 | [WuSolvV](gesetze/wusolvv/) | Verordnung über die angemessene Eigenkapitalausstattung von Wohnungsunternehmen mit Spareinrichtung | Geändert durch Art. 3 V v. 16.12.2026 I Nr. 388 |
+| 2026-12-16 | [WpI-AnzV](gesetze/wpi-anzv/) | Verordnung über die Anzeigen und die Vorlage von Unterlagen nach dem Wertpapierinstitutsgesetz | Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388 |
+| 2026-12-16 | [PrüfbV 2015](gesetze/pr_fbv_2015/) | Verordnung über die Prüfung der Jahresabschlüsse der Kreditinstitute und Finanzdienstleistungsinstitute sowie über die darüber zu erstellenden Berichte | Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388 |
+| 2026-12-16 | [GroMiKV 2014](gesetze/gromikv_2014/) | Verordnung zur Ergänzung der Großkreditvorschriften nach der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Ergänzung der Millionenkreditvorschriften nach dem Kreditwesengesetz | Zuletzt geändert durch Art. 2 V v. 16.12.2026 I Nr. 388 |
 | 2026-12-14 | [SGB 3](gesetze/sgb_3/) | Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) | Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383 |
 | 2026-12-14 | [SGB 12](gesetze/sgb_12/) | Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022) | Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383 |
 | 2026-12-14 | [SGB 11](gesetze/sgb_11/) | Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) | Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383 |
@@ -242,6 +246,7 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-21 | [RuStAG](gesetze/stag/) | Staatsangehörigkeitsgesetz | Zuletzt geändert durch Art. 3 G v. 21.7.2026 I Nr. 221 |
 | 2026-07-21 | [PStV](gesetze/pstv/) | Verordnung zur Ausführung des Personenstandsgesetzes | Zuletzt geändert durch Art. 5 G v. 21.7.2026 I Nr. 221 |
 | 2026-07-21 | [MVTAusbV](gesetze/mvtausbv/) | Verordnung über die Berufsausbildung zum Verfahrenstechnologen Metall und zur Verfahrenstechnologin Metall | Geändert durch Art. 1 V v. 21.7.2026 I Nr. 217 |
+| 2026-07-21 | [KRITISDachG](gesetze/kritisdachg/) | Dachgesetz zur Stärkung der physischen Resilienz kritischer Anlagen | Geändert durch Art. 8 G v. 21.7.2026 I Nr. 221 |
 | 2026-07-21 | [BNetzABGebV](gesetze/bnetzabgebv/) | Besondere Gebührenverordnung des Bundesministeriums für Wirtschaft und Energie für individuell zurechenbare öffentliche Leistungen der Bundesnetzagentur | Zuletzt geändert durch Art. 2 G v. 21.7.2026 I Nr. 210a |
 | 2026-07-21 | [AsylVfG 1992](gesetze/asylvfg_1992/) | Asylgesetz | zuletzt geändert durch Art. 10 G v. 21.7.2026 I Nr. 221 |
 | 2026-07-20 | [InvKG](gesetze/invkg/) | Investitionsgesetz Kohleregionen | Zuletzt geändert durch Art. 5 G v. 20.7.2026 I Nr. 215 |
@@ -299,8 +304,3 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-06-29 | [LAG](gesetze/lag/) | Gesetz über den Lastenausgleich | zuletzt geändert durch Art. 6 G v. 29.6.2026 I Nr. 197 |
 | 2026-06-29 | [GrEStG 1983](gesetze/grestg_1983/) | Grunderwerbsteuergesetz | zuletzt geändert durch Art. 9 G v. 29.6.2026 I Nr. 197 |
 | 2026-06-29 | [GewStG](gesetze/gewstg/) | Gewerbesteuergesetz | zuletzt geändert durch Art. 8 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-29 | [FATCA-USA-UmsV](gesetze/fatca-usa-umsv/) | Verordnung zur Umsetzung der Verpflichtungen aus dem Abkommen zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten und hinsichtlich der als Gesetz über die Steuerehrlichkeit bezüglich Auslandskonten bekannten US-amerikanischen Informations- und Meldebestimmungen | Zuletzt geändert durch Art. 11 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-29 | [BVFG](gesetze/bvfg/) | Gesetz über die Angelegenheiten der Vertriebenen und Flüchtlinge | zuletzt geändert durch Art. 12 Abs. 1 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-29 | [AOEG 1977](gesetze/aoeg_1977/) | Einführungsgesetz zur Abgabenordnung | Zuletzt geändert durch Art. 4 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-26 | [PTAG](gesetze/ptag/) | Gesetz über den Beruf der pharmazeutisch-technischen Assistentin und des pharmazeutisch-technischen Assistenten | Zuletzt geändert durch Art. 4 G v. 26.6.2026 I Nr. 195 |
-| 2026-06-26 | [IfSG](gesetze/ifsg/) | Gesetz zur Verhütung und Bekämpfung von Infektionskrankheiten beim Menschen | Zuletzt geändert durch Art. 7 G v. 26.6.2026 I Nr. 195 |

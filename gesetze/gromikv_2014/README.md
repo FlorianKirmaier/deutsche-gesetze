@@ -3,7 +3,9 @@
 - **Abkürzung:** GroMiKV 2014
 - **Ausfertigung:** 2013-12-06
 - **Fundstelle:** BGBl I 2013, 4183
-- **Stand:** Zuletzt geändert durch Art. 10 G v. 25.3.2026 I Nr. 81
+- **Aufh:** V aufgeh. durch § 20 dieser V, dieser idF d. Art. 2 V v. 16.12.2026 I Nr. 388 mWv 30.12.2026
+- **Stand:** Zuletzt geändert durch Art. 2 V v. 16.12.2026 I Nr. 388
+- **Sonst:** Ersetzt durch V 7610-2-50 v. 16.12.2026 I Nr. 388 (GroKV)
 - **Sonst:** Ersetzt V 7610-2-31 v. 14.12.2006 I 3065
 - **Quelle:** <https://www.gesetze-im-internet.de/gromikv_2014/> (BJNR418300013.xml)
 
@@ -341,11 +343,9 @@ Haben mindestens vier am Millionenkreditmeldeverfahren beteiligte Unternehmen ei
 
 ## Teil 4 – Übergangs- und Schlussvorschriften
 
-### § 20 (weggefallen)
+### § 20 Außerkrafttreten
 
-### § 21 Inkrafttreten, Außerkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2014 in Kraft. Gleichzeitig tritt die Großkredit- und Millionenkreditverordnung vom 14. Dezember 2006 (BGBl. I S. 3065), die zuletzt durch Artikel 2 der Verordnung vom 26. Oktober 2011 (BGBl. I S. 2103) geändert worden ist, außer Kraft.
+Diese Verordnung tritt mit Ablauf des 29. Dezember 2026 außer Kraft.
 
 ### Anlage 1 (weggefallen)
 

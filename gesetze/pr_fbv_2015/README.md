@@ -3,10 +3,10 @@
 - **Abkürzung:** PrüfbV 2015
 - **Ausfertigung:** 2015-06-11
 - **Fundstelle:** BGBl I 2015, 930
-- **Stand:** Zuletzt geändert durch Art. 13 G v. 25.3.2026 I Nr. 81
+- **Stand:** Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388
 - **Quelle:** <https://www.gesetze-im-internet.de/pr_fbv_2015/> (BJNR093000015.xml)
 
-> (+++ Textnachweis ab: 20.6.2015 +++)(+++ Zur erstmaligen Anwendung vgl. § 71 +++)(+++ Zur Anwendung vgl. §§ 30, 43, 46, 62, 63, 71 +++)
+> (+++ Textnachweis ab: 20.6.2015 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.12.2026 I Nr. 388 +++) (+++ Zur erstmaligen Anwendung vgl. § 71 +++)(+++ Zur Anwendung vgl. §§ 30, 43, 46, 62, 63, 71 +++)
 
 ### Eingangsformel
 

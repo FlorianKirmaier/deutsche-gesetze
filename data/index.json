@@ -8177,7 +8177,7 @@
 {
 "amtabk": "BArtSchV",
 "ausfertigung": "2005-02-16",
-"builddate": "20261217",
+"builddate": "20261220",
 "doknr": "BJNR025810005",
 "fundstelle": "BGBl I 2005, 258 (896)",
 "jurabk": "BArtSchV 2005",
@@ -40895,17 +40895,25 @@
 {
 "amtabk": "GroMiKV",
 "ausfertigung": "2013-12-06",
-"builddate": "20260513",
+"builddate": "20261218",
 "doknr": "BJNR418300013",
 "fundstelle": "BGBl I 2013, 4183",
 "jurabk": "GroMiKV 2014",
-"letzte_aenderung": "2026-03-25",
-"normen": 41,
+"letzte_aenderung": "2026-12-16",
+"normen": 40,
 "slug": "gromikv_2014",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 10 G v. 25.3.2026 I Nr. 81",
+"text": "V aufgeh. durch § 20 dieser V, dieser idF d. Art. 2 V v. 16.12.2026 I Nr. 388 mWv 30.12.2026",
+"typ": "Aufh"
+},
+{
+"text": "Zuletzt geändert durch Art. 2 V v. 16.12.2026 I Nr. 388",
 "typ": "Stand"
+},
+{
+"text": "Ersetzt durch V 7610-2-50 v. 16.12.2026 I Nr. 388 (GroKV)",
+"typ": "Sonst"
 },
 {
 "text": "Ersetzt V 7610-2-31 v. 14.12.2006 I 3065",
@@ -50567,17 +50575,17 @@
 {
 "amtabk": "KRITISDachG",
 "ausfertigung": "2026-03-11",
-"builddate": "20261124",
+"builddate": "20261218",
 "doknr": "BJNR0420B0026",
 "fundstelle": "BGBl. I 2026, Nr. 66",
 "jurabk": "KRITISDachG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-07-21",
 "normen": 26,
 "slug": "kritisdachg",
 "stand": [
 {
-"text": "Änderung durch Art. 8 G v. 21.7.2026 I Nr. 221 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
+"text": "Geändert durch Art. 8 G v. 21.7.2026 I Nr. 221",
+"typ": "Stand"
 }
 ],
 "titel": "Dachgesetz zur Stärkung der physischen Resilienz kritischer Anlagen"
@@ -54726,14 +54734,23 @@
 {
 "amtabk": "",
 "ausfertigung": "2008-02-20",
-"builddate": "20240424",
+"builddate": "20261218",
 "doknr": "BJNR503700008",
 "fundstelle": "BAnz 2008, Nr 37, 870",
 "jurabk": "LuftVODV 234",
 "letzte_aenderung": null,
 "normen": 0,
 "slug": "luftvodv_234",
-"stand": [],
+"stand": [
+{
+"text": "V aufgeh. durch Art. 2 V v. 11.12.2026 I Nr. 389 mWv 10.6.2027",
+"typ": "Aufh"
+},
+{
+"text": "Ersetzt durch V 96-1-2-234-1 v. 11.12.2026 I Nr. 389 (LuftVODV 234 2027)",
+"typ": "Sonst"
+}
+],
 "titel": "Zweihundertvierunddreißigste Durchführungsverordnung zur Luftverkehrs-Ordnung (Festlegung von Flugverfahren für An- und Abflüge nach Instrumentenflugregeln zum und vom Verkehrslandeplatz Mengen-Hohentengen)"
 },
 {
@@ -55273,7 +55290,7 @@
 {
 "amtabk": "LuftVZO",
 "ausfertigung": "1964-06-19",
-"builddate": "20261217",
+"builddate": "20261220",
 "doknr": "BJNR003700964",
 "fundstelle": "BGBl I 1964, 370",
 "jurabk": "LuftVZO",
@@ -69866,16 +69883,16 @@
 {
 "amtabk": "PrüfbV",
 "ausfertigung": "2015-06-11",
-"builddate": "20260513",
+"builddate": "20261218",
 "doknr": "BJNR093000015",
 "fundstelle": "BGBl I 2015, 930",
 "jurabk": "PrüfbV 2015",
-"letzte_aenderung": "2026-03-25",
+"letzte_aenderung": "2026-12-16",
 "normen": 109,
 "slug": "pr_fbv_2015",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 13 G v. 25.3.2026 I Nr. 81",
+"text": "Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388",
 "typ": "Stand"
 }
 ],
@@ -78825,7 +78842,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1989-12-18",
-"builddate": "20261217",
+"builddate": "20261218",
 "doknr": "BJNR122610989",
 "fundstelle": "BGBl I 1989, 2261 (1990 I 1337)",
 "jurabk": "SGB 6",
@@ -78846,7 +78863,7 @@
 "typ": "Hinweis"
 },
 {
-"text": "Ergänzung aufgrund der Sozialversicherungsrechengrößen-Verordnung 2026 v. 24.11.2025 I Nr. 278 ist berücksichtigt",
+"text": "Ergänzung aufgrund der Sozialversicherungsrechengrößen-Verordnung 2027 v. 18.12.2026 I Nr. 387 ist berücksichtigt",
 "typ": "Sonst"
 }
 ],
@@ -95380,16 +95397,16 @@
 {
 "amtabk": "WpI-AnzV",
 "ausfertigung": "2023-12-07",
-"builddate": "20261208",
+"builddate": "20261218",
 "doknr": "BJNR15D0A0023",
 "fundstelle": "BGBl I 2023, Nr. 349",
 "jurabk": "WpI-AnzV",
-"letzte_aenderung": "2026-03-25",
+"letzte_aenderung": "2026-12-16",
 "normen": 64,
 "slug": "wpi-anzv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 19 G v. 25.3.2026 I Nr. 81",
+"text": "Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388",
 "typ": "Stand"
 }
 ],
@@ -95929,14 +95946,19 @@
 {
 "amtabk": "WuSolvV",
 "ausfertigung": "2013-12-06",
-"builddate": "20250801",
+"builddate": "20261218",
 "doknr": "BJNR423800013",
 "fundstelle": "BGBl I 2013, 4238",
 "jurabk": "WuSolvV",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-12-16",
 "normen": 94,
 "slug": "wusolvv",
-"stand": [],
+"stand": [
+{
+"text": "Geändert durch Art. 3 V v. 16.12.2026 I Nr. 388",
+"typ": "Stand"
+}
+],
 "titel": "Verordnung über die angemessene Eigenkapitalausstattung von Wohnungsunternehmen mit Spareinrichtung"
 },
 {

@@ -3,7 +3,7 @@
 - **Abkürzung:** WpI-AnzV
 - **Ausfertigung:** 2023-12-07
 - **Fundstelle:** BGBl I 2023, Nr. 349
-- **Stand:** Zuletzt geändert durch Art. 19 G v. 25.3.2026 I Nr. 81
+- **Stand:** Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388
 - **Quelle:** <https://www.gesetze-im-internet.de/wpi-anzv/> (BJNR15D0A0023.xml)
 
 > (+++ Textnachweis ab: 12.12.2023 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2019/2034 (CELEX Nr: 32019L2034) +++)
