@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1984, 880
 - **Neuf:** Neugefasst durch Bek. v. 19.3.1993 I 406
 - **Stand:** zuletzt geändert durch Art. 3 Abs. 1 G v. 22.11.2020 I 2466
+- **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 397 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/mukstiftg/> (BJNR008800984.xml)
 
 (+++ Textnachweis Geltung ab: 1.1.1996 +++)

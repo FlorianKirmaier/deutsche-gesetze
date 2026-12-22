@@ -3,7 +3,7 @@
 - **Abkürzung:** BHO
 - **Ausfertigung:** 1969-08-19
 - **Fundstelle:** BGBl I 1969, 1284
-- **Stand:** Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 137
+- **Stand:** Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/bho/> (BJNR012840969.xml)
 
 > (+++ Textnachweis Geltung ab: 14.7.1980 +++)(+++ Zur Anwendung d. § 37 vgl. § 4 HG 2014, § 4 HG 2015, § 4 HG 2016, § 4 HG 2017, § 4 HG 2018 u. § 4 HG 2019 +++)(+++ Zur Anwendung d. § 59 Abs. 1 Satz 1 Nr. 1 vgl. Art. 3 HNtragsG 2020 +++)(+++ Zur Nichtanwendung d. §§ 65 bis 69 vgl. § 61 SAG +++)(+++ Zur Anwendung d. §§ 89, 90, 92 bis 100 vgl. § 55 EinSiG +++)(+++ Zur Anwendung d. § 113 vgl. § 5 KInvFErrG +++)(+++ Zur Nichtanwendung d. § 109 Abs. 2 u. 3 vgl. §§ 37 u. 8 FFG 2017 +++)(+++ Zur Anwendung u. Nichtanwendung d. § 59 vgl. § 36 FFG 2017 +++)

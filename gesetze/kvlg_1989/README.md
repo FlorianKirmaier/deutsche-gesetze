@@ -5,10 +5,10 @@
 - **Fundstelle:** BGBl I 1988, 2477, 2557
 - **Stand:** Zuletzt geändert durch Art. 7 G v. 24.7.2026 I Nr. 228
 - **Hinweis:** Mittelbare Änderung durch Art. 10a Nr. 1 G v. 14.12.2026 I Nr. 383 ist berücksichtigt
-- **Hinweis:** Änderung durch Art. 10i G v. 14.12.2026 I Nr. 383 mWv 30.7.2026 noch nicht berücksichtigt
-- **Hinweis:** Änderung durch Art. 10j G v. 14.12.2026 I Nr. 383 mWv 1.1.2027 noch nicht berücksichtigt
-- **Hinweis:** Änderung durch Art. 10k G v. 14.12.2026 I Nr. 383 mWv 1.1.2028 noch nicht berücksichtigt
-- **Hinweis:** Änderung durch Art. 10l G v. 14.12.2026 I Nr. 383 mWv 1.7.2028 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 10i G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 10j G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 10k G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 10l G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Änderung der Inhaltsübersicht durch Art. 23 Nr. 1 G v. 12.12.2019 I 2652 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat
 - **Quelle:** <https://www.gesetze-im-internet.de/kvlg_1989/> (BJNR025570988.xml)
 
@@ -262,11 +262,13 @@ Träger der Krankenversicherung der Landwirte ist die Sozialversicherung für La
 
 —
 
-### § 18a Reduzierung der Kosten für Verwaltung und Verfahren
+### § 18a Verwaltungsausgaben
 
-(1) Die landwirtschaftliche Krankenkasse ergreift Maßnahmen, damit die Verwaltungs- und Verfahrenskosten für die landwirtschaftliche Krankenversicherung spätestens im Jahr 2016 nicht mehr als 91 Millionen Euro betragen. Die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau legt dem Bundesministerium für Ernährung und Landwirtschaft bis zum 31. Dezember 2017 einen Bericht über die Entwicklung der Verwaltungs- und Verfahrenskosten in der landwirtschaftlichen Krankenversicherung vor. Das Bundesministerium für Ernährung und Landwirtschaft leitet den Bericht an den Deutschen Bundestag und an den Bundesrat weiter und fügt eine Stellungnahme bei.
+(1) Die landwirtschaftliche Krankenkasse hat bei der Durchführung ihrer Aufgaben und in ihren Verwaltungsangelegenheiten sparsam und wirtschaftlich zu verfahren und dabei ihre Ausgaben so auszurichten, dass Beitragserhöhungen ausgeschlossen werden, es sei denn, die notwendige medizinische Versorgung ist auch nach Ausschöpfung von Wirtschaftlichkeitsreserven nicht zu gewährleisten.
 
-(2) Bei der Ermittlung der Verwaltungs- und Verfahrenskosten nach Absatz 1 Satz 1 bleiben Versorgungsaufwendungen und Zuführungen zum Altersrückstellungsvermögen unberücksichtigt.
+(2) Im Haushaltsjahr 2027 dürfen sich die Verwaltungsausgaben der landwirtschaftlichen Krankenkasse im Verhältnis zu ihren Verwaltungsausgaben im Haushaltsjahr 2026 nur nach Maßgabe der Hälfte der Differenz zwischen der für das Jahr 2027 nach § 71 Absatz 3 Satz 5 des Fünften Buches Sozialgesetzbuch veröffentlichten durchschnittlichen Veränderungsrate und einem Prozentpunkt erhöhen. Ab dem Haushaltsjahr 2028 dürfen sich die Verwaltungsausgaben der landwirtschaftlichen Krankenkasse im Verhältnis zu ihren Verwaltungsausgaben im jeweils vorangegangenen Haushaltsjahr nur nach Maßgabe der Hälfte der für das jeweilige Kalenderjahr nach § 71 Absatz 3 Satz 5 des Fünften Buches Sozialgesetzbuch veröffentlichten durchschnittlichen Veränderungsrate erhöhen. Die Begrenzung nach den Sätzen 1 und 2 gilt nicht für Aufwendungen zum Schutz der kritischen Infrastruktur im Bereich Sicherheit der Informationstechnik, sowie für Aufwendungen, die für die Durchführung der Sozialversicherungswahlen als Online-Wahl entstehen.
+
+(3) Im Jahr 2026 dürfen sich die sächlichen Verwaltungsausgaben der landwirtschaftlichen Krankenkasse nicht um mehr als 8 Prozent gegenüber dem Jahr 2024 erhöhen. Die Begrenzung nach Satz 1 gilt nicht für Aufwendungen für Datentransparenz nach den §§ 303a bis 303e des Fünften Buches Sozialgesetzbuch.
 
 ### § 19 (weggefallen)
 
@@ -480,7 +482,7 @@ gedeckt sind.
 
 (4) Die in Absatz 1 Satz 1 genannten Versicherungspflichtigen und Versicherungsberechtigten beteiligen sich an den Leistungsaufwendungen für die in § 2 Abs. 1 Nr. 4 und 5 genannten Personen (Solidarzuschlag). Der Solidarzuschlag beträgt im Jahr 2019 76 Millionen Euro, im Jahr 2020 71 Millionen Euro, im Jahr 2021 65 Millionen Euro und im Jahr 2022 59 Millionen Euro. Der Betrag nach Satz 2 ändert sich ab dem Jahr 2023 in dem Verhältnis, in dem sich die Beitragseinnahmen ohne den Solidarzuschlag nach Satz 1 im vorvergangenen Kalenderjahr gegenüber dem davor liegenden Kalenderjahr verändert haben. Das Bundesministerium für Ernährung und Landwirtschaft macht ab dem Jahr 2022 die Veränderungsrate und den sich daraus ergebenden Betrag des Solidarzuschlages bis zum 31. August eines jeden Jahres für das darauffolgende Jahr bekannt.
 
-(5) Die landwirtschaftliche Krankenkasse erhebt von Mitgliedern, deren Beitragsberechnung nach den §§ 43 bis 46 erfolgt, für einen nach § 7 versicherten Ehegatten oder Lebenspartner einen Zuschlag auf den jeweiligen Beitragssatz in Höhe von 2,5 Prozentpunkten. § 242b Absatz 1 Satz 2 bis 7 und Absatz 2 bis 5 des Fünften Buches Sozialgesetzbuch gilt entsprechend.
+(5) (weggefallen)
 
 ### § 39 Beitragsberechnung für versicherungspflichtige landwirtschaftliche Unternehmer
 
@@ -502,7 +504,7 @@ gedeckt sind.
 
 ### § 40 Beitragsberechnung bei Einkommen aus Land- und Forstwirtschaft
 
-(1) Die Beiträge nach § 39 Absatz 1 Nr. 1 werden nach Beitragsklassen festgesetzt. Die Satzung bestimmt die Beitragsklassen für die versicherungspflichtigen landwirtschaftlichen Unternehmer nach dem Arbeitsbedarf oder einem anderen angemessenen Maßstab. Soweit Flächen nach Maßgabe von Vorschriften der Europäischen Gemeinschaft oder nach gesetzlichen Bestimmungen durch Brachlegen mit oder ohne Wechselwirtschaft stillgelegt werden, gilt der am Tag vor der Stillegung maßgebliche Wert des jeweiligen Maßstabs. Die Satzung muß 20 Beitragsklassen vorsehen. Der Beitrag einer höheren Beitragsklasse muss den Beitrag einer darunter liegenden Beitragsklasse übersteigen; ein einheitlicher Grundbeitrag oder ein für alle oder mehrere Beitragsklassen einheitlicher Beitragsteil ist nicht zulässig. Der Beitrag der höchsten Beitragsklasse muß mindestens das Sechsfache des niedrigsten Beitrags für einen Versicherten nach § 2 Abs. 1 Nr. 1 betragen und darf den sich aus Absatz 2 ergebenden Vergleichsbeitrag um nicht mehr als 10 vom Hundert unterschreiten. Eine Anpassung des Beitrags der höchsten Beitragsklasse unterbleibt, solange sich bei Anwendung eines neuen Vergleichsbeitrags eine Änderung um weniger als 10 Euro je Monat ergeben würde. Versicherte nach § 2 Abs. 1 Nr. 1 dürfen nicht in die niedrigste Beitragsklasse eingestuft werden. Bei der Festsetzung der Beiträge für das Jahr 2028 ist sicherzustellen, dass die Anhebung der Beitragsbemessungsgrenze nach § 223 Absatz 4 des Fünften Buches Sozialgesetzbuch nur für die höchste Beitragsklasse wirkt.
+(1) Die Beiträge nach § 39 Absatz 1 Nummer 1 werden nach Beitragsklassen festgesetzt. Die Satzung bestimmt die Beitragsklassen für die versicherungspflichtigen landwirtschaftlichen Unternehmer nach dem Arbeitsbedarf oder einem anderen angemessenen Maßstab. Soweit Flächen nach Maßgabe von Vorschriften der Europäischen Gemeinschaft oder nach gesetzlichen Bestimmungen durch Brachlegen mit oder ohne Wechselwirtschaft stillgelegt werden, gilt der am Tag vor der Stilllegung maßgebliche Wert des jeweiligen Maßstabs. Die Satzung muss 20 Beitragsklassen vorsehen. Der Beitrag einer höheren Beitragsklasse muss den Beitrag einer darunter liegenden Beitragsklasse übersteigen; ein einheitlicher Grundbeitrag oder ein für alle oder mehrere Beitragsklassen einheitlicher Beitragsteil ist nicht zulässig. Der Beitrag der höchsten Beitragsklasse muss mindestens das Sechsfache des niedrigsten Beitrags für einen Versicherten nach § 2 Absatz 1 Nummer 1 betragen und darf den sich aus Absatz 2 ergebenden Vergleichsbeitrag um nicht mehr als 10 Prozent unterschreiten. Eine Anpassung des Beitrags der höchsten Beitragsklasse unterbleibt, solange sich bei Anwendung eines neuen Vergleichsbeitrags eine Änderung um weniger als 10 Euro je Monat ergeben würde. Versicherte nach § 2 Absatz 1 Nummer 1 dürfen nicht in die niedrigste Beitragsklasse eingestuft werden.
 
 (2) Der Vergleichsbeitrag ist aus dem Dreißigfachen des in § 223 Absatz 3 des Fünften Buches Sozialgesetzbuch genannten Betrages und dem um den durchschnittlichen Zusatzbeitragssatz erhöhten allgemeinen Beitragssatz der gesetzlichen Krankenversicherung zu ermitteln. Maßgebend sind jeweils die Werte am 1. Juli eines Jahres; der Vergleichsbeitrag gilt für das folgende Kalenderjahr. Das Bundesministerium für Ernährung und Landwirtschaft macht den Vergleichsbeitrag bis zum 31. August eines jeden Jahres für das Folgejahr bekannt.
 

@@ -3,10 +3,10 @@
 - **Abkürzung:** AlkopopStG
 - **Ausfertigung:** 2004-07-23
 - **Fundstelle:** BGBl I 2004, 1857
-- **Stand:** Zuletzt geändert durch Art. 7 G v. 30.3.2021 I 607
+- **Stand:** Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/alkopopstg/> (BJNR185710004.xml)
 
-> (+++ Textnachweis ab: 1.7.2004 +++)
+> (+++ Textnachweis ab: 1.7.2004 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Notifizierung gem. der EURL 2015/1535 (CELEX Nr: 32015L1535) vgl. Art. 4 G v. 21.12.2026 I Nr. 393 +++)
 
 Das G wurde als Artikel 1 des G v. 23.7.2004 I 1857 vom Bundestag beschlossen. Es ist gem. Art. 5 Abs. 1 dieses G am 1.7.2004 in Kraft getreten.
 

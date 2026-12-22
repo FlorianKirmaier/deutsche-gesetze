@@ -3,7 +3,7 @@
 - **Abkürzung:** FlusAAGV
 - **Ausfertigung:** 1989-09-28
 - **Fundstelle:** BGBl I 1989, 1809
-- **Stand:** Zuletzt geändert durch Art. 3 V v. 19.12.2025 I Nr. 378
+- **Stand:** Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 392a
 - **Quelle:** <https://www.gesetze-im-internet.de/flusaagv/> (BJNR018090989.xml)
 
 > (+++ Textnachweis ab: 1.7.1990 +++) (+++ Maßgaben aufgrund des EinigVtr vgl. FlusAAGV Anhang EV; nicht mehranzuwenden gem. Art. 109 Nr. 5 Buchst. c DBuchst. dd G v. 8.12.2010 I 1864 +++)

@@ -2,6 +2,62 @@
 
 Was sich wann im Spiegel geändert hat. Automatisch erzeugt.
 
+## 2026-12-22
+
+### Neu (3)
+
+- [ALBeitrBek 2027](gesetze/albeitrbek_2027/) – Bekanntmachung des Beitrags in der Alterssicherung der Landwirte für das Jahr 2027
+- [SeeUmwV](gesetze/seeumwv/) – Verordnung zur Verhütung der Umweltverschmutzung durch die Seeschifffahrt
+- [ZGStG](gesetze/zgstg/) – Zuckergetränkesteuergesetz
+
+### Geändert (41)
+
+- [ALG](gesetze/alg/) – Gesetz über die Alterssicherung der Landwirte — Zuletzt geändert durch Art. 7b G v. 24.7.2026 I Nr. 228
+- [AlkopopStG](gesetze/alkopopstg/) – Gesetz über die Erhebung einer Sondersteuer auf alkoholhaltige Süßgetränke (Alkopops) zum Schutz junger Menschen — Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 393
+- [AlkopopStV](gesetze/alkopopstv/) – Verordnung über das Verfahren zur Berechnung des Netto-Mehraufkommens der nach dem Alkopopsteuergesetz erhobenen Alkopopsteuer — V aufgeh. durch § 3 idF d. Art. 12 G v. 21.12.2026 I Nr. 393 mWv 1.1.2027
+- [AlkStG](gesetze/alkstg/) – Alkoholsteuergesetz — Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393
+- [APAstErG](gesetze/apasterg/) – Gesetz zur Einrichtung einer Abschlussprüferaufsichtsstelle beim Bundesamt für Wirtschaft und Ausfuhrkontrolle — Zuletzt geändert durch Art. 22 G v. 3.6.2021 I 1534
+- [ASchulG](gesetze/aschulg/) – Gesetz über die Förderung Deutscher Auslandsschulen — Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393
+- [AsylbLG](gesetze/asylblg/) – Asylbewerberleistungsgesetz — zuletzt geändert durch Art. 11 G v. 21.12.2026 I Nr. 393
+- [BArtSchV 2005](gesetze/bartschv_2005/) – Verordnung zum Schutz wild lebender Tier- und Pflanzenarten — Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- [BBPlG](gesetze/bbplg/) – Gesetz über den Bundesbedarfsplan — Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 399
+- [BHO](gesetze/bho/) – Bundeshaushaltsordnung — Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393
+- [BMVI-WS-BGebV](gesetze/bmvi-ws-bgebv/) – Besondere Gebührenverordnung des Bundesministeriums für Verkehr für individuell zurechenbare öffentliche Leistungen im Zusammenhang mit der Verwaltung der Wasserstraßen und der Schifffahrtsverwaltung — Zuletzt geändert durch Art. 3 V v. 18.11.2026 I Nr. 343b
+- [BwFinSVermG](gesetze/bwfinsvermg/) – Gesetz zur Finanzierung der Bundeswehr und zur Errichtung eines „Sondervermögens Bundeswehr“ — Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393
+- [DiGAV](gesetze/digav/) – Verordnung über das Verfahren und die Anforderungen zur Prüfung der Erstattungsfähigkeit digitaler Gesundheitsanwendungen in der gesetzlichen Krankenversicherung — Zuletzt geändert durch Art. 1 V v. 27.1.2026 I Nr. 22
+- [EKFG](gesetze/ekfg/) – Gesetz zur Errichtung eines Sondervermögens „Klima- und Transformationsfonds“ — Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 393
+- [EnLAG](gesetze/enlag/) – Gesetz zum Ausbau von Energieleitungen — Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 399
+- [EnWG 2005](gesetze/enwg_2005/) – Gesetz über die Elektrizitäts- und Gasversorgung — Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 399
+- [FlusAAGV](gesetze/flusaagv/) – Verordnung über die Erhebung von Kosten für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung beim An- und Abflug — Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 392a
+- [HGB](gesetze/hgb/) – Handelsgesetzbuch — Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 398
+- [KHEntgG](gesetze/khentgg/) – Gesetz über die Entgelte für voll- und teilstationäre Krankenhausleistungen — Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228
+- [KSVG](gesetze/ksvg/) – Gesetz über die Sozialversicherung der selbständigen Künstler und Publizisten — Zuletzt geändert durch Art. 7c G v. 24.7.2026 I Nr. 228
+- [KVLG 1989](gesetze/kvlg_1989/) – Zweites Gesetz über die Krankenversicherung der Landwirte — Zuletzt geändert durch Art. 7 G v. 24.7.2026 I Nr. 228
+- [LuftVZO](gesetze/luftvzo/) – Luftverkehrs-Zulassungs-Ordnung — Neufassung durch Bek. v. 10.7.2008 I 1229;
+- [MuKStiftG](gesetze/mukstiftg/) – Gesetz zur Errichtung einer Stiftung "Mutter und Kind - Schutz des ungeborenen Lebens" — zuletzt geändert durch Art. 3 Abs. 1 G v. 22.11.2020 I 2466
+- [NABEG](gesetze/nabeg/) – Netzausbaubeschleunigungsgesetz Übertragungsnetz — Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 399
+- [Pkw-EnVKV](gesetze/pkw-envkv/) – Verordnung über Verbraucherinformationen zu Kraftstoffverbrauch, Stromverbrauch, CO2-Emissionen und Energiekosten neuer Personenkraftwagen — Zuletzt geändert durch Art. 1 V v. 15.12.2026 I Nr. 390a
+- [SchaumwZwStG 2009](gesetze/schaumwzwstg_2009/) – Schaumwein- und Zwischenerzeugnissteuergesetz — Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393
+- [SchSG](gesetze/schsg/) – Schiffssicherheitsgesetz — Zuletzt geändert durch Art. 2 V v. 10.9.2025 I Nr. 208
+- [SchSV 1998](gesetze/schsv_1998/) – Schiffssicherheitsverordnung — Zuletzt geändert durch Art. 1 V v. 25.6.2024 I Nr. 217
+- [SGB 12](gesetze/sgb_12/) – Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022) — Zuletzt geändert durch Art. 10 G v. 21.12.2026 I Nr. 393
+- [SGB 2](gesetze/sgb_2/) – Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende — zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393
+- [SGB 3](gesetze/sgb_3/) – Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) — Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
+- [SGB 4](gesetze/sgb_4/) – Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845) — zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
+- [SGB 5](gesetze/sgb_5/) – Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477) — Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
+- [SGB 6](gesetze/sgb_6/) – Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337) — zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
+- [StGB](gesetze/stgb/) – Strafgesetzbuch — zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396
+- [StromStG](gesetze/stromstg/) – Stromsteuergesetz — Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393
+- [StromStV](gesetze/stromstv/) – Verordnung zur Durchführung des Stromsteuergesetzes — Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393
+- [WaffGHZAOWiV](gesetze/waffghzaowiv/) – Verordnung über die Zuständigkeit der Hauptzollämter zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz — Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970, 2003 I 1957
+- [WiPrO](gesetze/wipro/) – Gesetz über eine Berufsordnung der Wirtschaftsprüfer — zuletzt geändert durch Art. 33 G v. 4.2.2026 I Nr. 33
+- [ZO-Ärzte](gesetze/zo-_rzte/) – Zulassungsverordnung für Vertragsärzte — Zuletzt geändert durch Art. 1 V v. 14.2.2025 I Nr. 40
+- [ZVALG](gesetze/zvalg/) – Gesetz über die Errichtung einer Zusatzversorgungskasse für Arbeitnehmer in der Land- und Forstwirtschaft — Zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 393
+
+### Entfernt (1)
+
+- `seeumwverhv` – Verordnung über das umweltgerechte Verhalten in der Seeschifffahrt
+
 ## 2026-12-21
 
 ### Geändert (9)

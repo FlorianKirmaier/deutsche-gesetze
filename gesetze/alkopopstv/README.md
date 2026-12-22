@@ -3,7 +3,8 @@
 - **Abkürzung:** AlkopopStV
 - **Ausfertigung:** 2004-11-01
 - **Fundstelle:** BGBl I 2004, 2711
-- **Stand:** Geändert durch Art. 16 Abs. 8 G v. 10.3.2017 I 420
+- **Stand:** V aufgeh. durch § 3 idF d. Art. 12 G v. 21.12.2026 I Nr. 393 mWv 1.1.2027
+- **Stand:** Zuletzt geändert durch Art. 12 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/alkopopstv/> (BJNR271100004.xml)
 
 > (+++ Textnachweis ab: 10.11.2004 +++)
@@ -26,6 +27,6 @@ Auf Grund des § 4 Satz 3 des Alkopopsteuergesetzes vom 23. Juli 2004 (BGBl. I S
 
 (2) Die Differenz zwischen dem Sollansatz eines Haushaltsjahres und dem für dieses Haushaltsjahr nach § 1 ermittelten Ist-Netto-Mehraufkommen sowie die Differenz zwischen dem Sollansatz eines Haushaltsjahres und den tatsächlichen Ausgaben der Bundeszentrale für gesundheitliche Aufklärung für Maßnahmen der Suchtprävention (§ 4 Satz 1 des Alkopopsteuergesetzes) werden jeweils mit dem Sollansatz für das übernächste Haushaltsjahr verrechnet.
 
-### § 3 Inkrafttreten
+### § 3 Außerkrafttreten
 
-Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
+Diese Verordnung tritt mit Ablauf des 31. Dezember 2026 außer Kraft.

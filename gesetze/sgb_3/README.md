@@ -4,6 +4,9 @@
 - **Ausfertigung:** 1997-03-24
 - **Fundstelle:** BGBl I 1997, 594, 595
 - **Stand:** Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
+- **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 397 mWv 22.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 397 mWv 1.1.2029 noch nicht berücksichtigt
+- **Hinweis:** mittelbare Änderung durch Art. 4 G v. 21.12.2026 I Nr. 397 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_3/> (BJNR059500997.xml)
 
 > (+++ Textnachweis ab: 1.1.1998 +++) (+++ Zur Anwendung vgl. § 131a, § 434, § 434a, § 434b, § 444a, § 445, § 445a, § 451, § 453, § 455 u. § 455a +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 36/2014 (CELEX Nr: 3014L0036) vgl. Art. 4 G v. 22.12.2025 I Nr. 355 +++)

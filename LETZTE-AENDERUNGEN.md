@@ -4,12 +4,33 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 
 | Datum | Gesetz | Titel | Stand |
 | --- | --- | --- | --- |
+| 2026-12-21 | [ZVALG](gesetze/zvalg/) | Gesetz über die Errichtung einer Zusatzversorgungskasse für Arbeitnehmer in der Land- und Forstwirtschaft | Zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [StromStV](gesetze/stromstv/) | Verordnung zur Durchführung des Stromsteuergesetzes | Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [StromStG](gesetze/stromstg/) | Stromsteuergesetz | Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [StGB](gesetze/stgb/) | Strafgesetzbuch | zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396 |
+| 2026-12-21 | [SGB 2](gesetze/sgb_2/) | Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende | zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [SGB 12](gesetze/sgb_12/) | Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022) | Zuletzt geändert durch Art. 10 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [SchaumwZwStG 2009](gesetze/schaumwzwstg_2009/) | Schaumwein- und Zwischenerzeugnissteuergesetz | Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [NABEG](gesetze/nabeg/) | Netzausbaubeschleunigungsgesetz Übertragungsnetz | Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 399 |
+| 2026-12-21 | [HGB](gesetze/hgb/) | Handelsgesetzbuch | Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 398 |
+| 2026-12-21 | [EnWG 2005](gesetze/enwg_2005/) | Gesetz über die Elektrizitäts- und Gasversorgung | Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 399 |
+| 2026-12-21 | [EnLAG](gesetze/enlag/) | Gesetz zum Ausbau von Energieleitungen | Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 399 |
+| 2026-12-21 | [EKFG](gesetze/ekfg/) | Gesetz zur Errichtung eines Sondervermögens „Klima- und Transformationsfonds“ | Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [BwFinSVermG](gesetze/bwfinsvermg/) | Gesetz zur Finanzierung der Bundeswehr und zur Errichtung eines „Sondervermögens Bundeswehr“ | Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [BHO](gesetze/bho/) | Bundeshaushaltsordnung | Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [BBPlG](gesetze/bbplg/) | Gesetz über den Bundesbedarfsplan | Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 399 |
+| 2026-12-21 | [AsylbLG](gesetze/asylblg/) | Asylbewerberleistungsgesetz | zuletzt geändert durch Art. 11 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [ASchulG](gesetze/aschulg/) | Gesetz über die Förderung Deutscher Auslandsschulen | Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [AlkStG](gesetze/alkstg/) | Alkoholsteuergesetz | Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-21 | [AlkopopStV](gesetze/alkopopstv/) | Verordnung über das Verfahren zur Berechnung des Netto-Mehraufkommens der nach dem Alkopopsteuergesetz erhobenen Alkopopsteuer | V aufgeh. durch § 3 idF d. Art. 12 G v. 21.12.2026 I Nr. 393 mWv 1.1.2027 |
+| 2026-12-21 | [AlkopopStG](gesetze/alkopopstg/) | Gesetz über die Erhebung einer Sondersteuer auf alkoholhaltige Süßgetränke (Alkopops) zum Schutz junger Menschen | Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 393 |
+| 2026-12-18 | [FlusAAGV](gesetze/flusaagv/) | Verordnung über die Erhebung von Kosten für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung beim An- und Abflug | Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 392a |
 | 2026-12-16 | [WuSolvV](gesetze/wusolvv/) | Verordnung über die angemessene Eigenkapitalausstattung von Wohnungsunternehmen mit Spareinrichtung | Geändert durch Art. 3 V v. 16.12.2026 I Nr. 388 |
 | 2026-12-16 | [WpI-AnzV](gesetze/wpi-anzv/) | Verordnung über die Anzeigen und die Vorlage von Unterlagen nach dem Wertpapierinstitutsgesetz | Zuletzt geändert durch Art. 5 V v. 16.12.2026 I Nr. 388 |
 | 2026-12-16 | [PrüfbV 2015](gesetze/pr_fbv_2015/) | Verordnung über die Prüfung der Jahresabschlüsse der Kreditinstitute und Finanzdienstleistungsinstitute sowie über die darüber zu erstellenden Berichte | Zuletzt geändert durch Art. 4 V v. 16.12.2026 I Nr. 388 |
 | 2026-12-16 | [GroMiKV 2014](gesetze/gromikv_2014/) | Verordnung zur Ergänzung der Großkreditvorschriften nach der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Ergänzung der Millionenkreditvorschriften nach dem Kreditwesengesetz | Zuletzt geändert durch Art. 2 V v. 16.12.2026 I Nr. 388 |
+| 2026-12-15 | [Pkw-EnVKV](gesetze/pkw-envkv/) | Verordnung über Verbraucherinformationen zu Kraftstoffverbrauch, Stromverbrauch, CO2-Emissionen und Energiekosten neuer Personenkraftwagen | Zuletzt geändert durch Art. 1 V v. 15.12.2026 I Nr. 390a |
 | 2026-12-14 | [SGB 3](gesetze/sgb_3/) | Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) | Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383 |
-| 2026-12-14 | [SGB 12](gesetze/sgb_12/) | Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022) | Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383 |
 | 2026-12-14 | [SGB 11](gesetze/sgb_11/) | Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) | Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383 |
 | 2026-12-14 | [NpSG](gesetze/npsg/) | Neue-psychoaktive-Stoffe-Gesetz | Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383 |
 | 2026-12-14 | [MPBetreibV 2025](gesetze/mpbetreibv_2025/) | Verordnung über das Betreiben und Benutzen von Medizinprodukten | Zuletzt geändert durch Art. 7 G v. 14.12.2026 I Nr. 383 |
@@ -50,10 +71,8 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-11-30 | [StPO](gesetze/stpo/) | Strafprozeßordnung | zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360 |
 | 2026-11-30 | [StiftRG](gesetze/stiftrg/) | Stiftungsregistergesetz | Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 361 |
 | 2026-11-30 | [PsychPbG](gesetze/psychpbg/) | Gesetz über die psychosoziale Prozessbegleitung im Strafverfahren | Geändert durch Art. 2 G v. 30.11.2026 I Nr. 360 |
-| 2026-11-30 | [HGB](gesetze/hgb/) | Handelsgesetzbuch | Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 361 |
 | 2026-11-30 | [GVG](gesetze/gvg/) | Gerichtsverfassungsgesetz | zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360 |
 | 2026-11-30 | [GmbHG](gesetze/gmbhg/) | Gesetz betreffend die Gesellschaften mit beschränkter Haftung | Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361 |
-| 2026-11-30 | [EnWG 2005](gesetze/enwg_2005/) | Gesetz über die Elektrizitäts- und Gasversorgung | Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 364 |
 | 2026-11-30 | [BSIG 2025](gesetze/bsig_2025/) | Gesetz über das Bundesamt für Sicherheit in der Informationstechnik und über die Sicherheit in der Informationstechnik von Einrichtungen | Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 364 |
 | 2026-11-30 | [BPolG](gesetze/bpolg/) | Gesetz über die Bundespolizei | Geändert durch Art. 1 G v. 30.11.2026 I Nr. 364 |
 | 2026-11-30 | [BKAG 2018](gesetze/bkag_2018/) | Gesetz über das Bundeskriminalamt und die Zusammenarbeit des Bundes und der Länder in kriminalpolizeilichen Angelegenheiten | Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 364 |
@@ -242,7 +261,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-22 | [BÄO](gesetze/b_o/) | Bundesärzteordnung | zuletzt geändert durch Art. 1 G v. 22.7.2026 I Nr. 225 |
 | 2026-07-22 | [AtG](gesetze/atg/) | Gesetz über die friedliche Verwendung der Kernenergie und den Schutz gegen ihre Gefahren | zuletzt geändert durch Art. 16 G v. 22.7.2026 I Nr. 224 |
 | 2026-07-22 | [ATA-OTA-G](gesetze/ata-ota-g/) | Gesetz über den Beruf der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten und über den Beruf der Operationstechnischen Assistentin und des Operationstechnischen Assistenten | Zuletzt geändert durch Art. 3 G v. 22.7.2026 I Nr. 225 |
-| 2026-07-22 | [AsylbLG](gesetze/asylblg/) | Asylbewerberleistungsgesetz | zuletzt geändert durch Art. 9 G v. 22.7.2026 I Nr. 222 |
 | 2026-07-21 | [RuStAG](gesetze/stag/) | Staatsangehörigkeitsgesetz | Zuletzt geändert durch Art. 3 G v. 21.7.2026 I Nr. 221 |
 | 2026-07-21 | [PStV](gesetze/pstv/) | Verordnung zur Ausführung des Personenstandsgesetzes | Zuletzt geändert durch Art. 5 G v. 21.7.2026 I Nr. 221 |
 | 2026-07-21 | [MVTAusbV](gesetze/mvtausbv/) | Verordnung über die Berufsausbildung zum Verfahrenstechnologen Metall und zur Verfahrenstechnologin Metall | Geändert durch Art. 1 V v. 21.7.2026 I Nr. 217 |
@@ -257,7 +275,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-20 | [GewAnzV 2014](gesetze/gewanzv_2014/) | Verordnung zur Ausgestaltung des Gewerbeanzeigeverfahrens | Zuletzt geändert durch Art. 7 G v. 20.7.2026 I Nr. 215 |
 | 2026-07-20 | [FuAG](gesetze/fuag/) | Gesetz über die Bereitstellung von Funkanlagen auf dem Markt | Zuletzt geändert durch Art. 2 G v. 20.7.2026 I Nr. 214 |
 | 2026-07-20 | [EMVG 2016](gesetze/emvg_2016/) | Gesetz über die elektromagnetische Verträglichkeit von Betriebsmitteln | Zuletzt geändert durch Art. 1 G v. 20.7.2026 I Nr. 214 |
-| 2026-07-20 | [BBPlG](gesetze/bbplg/) | Gesetz über den Bundesbedarfsplan | Zuletzt geändert durch Art. 4 G v. 20.7.2026 I Nr. 215 |
 | 2026-07-16 | [BNotO](gesetze/bnoto/) | Bundesnotarordnung | Zuletzt geändert durch Art. 3 G v. 16.7.2026 I Nr. 212 |
 | 2026-07-16 | [BKV](gesetze/bkv/) | Berufskrankheiten-Verordnung | Zuletzt geändert durch Art. 1 V v. 16.7.2026 I Nr. 210 |
 | 2026-07-16 | [AbgG](gesetze/abgg/) | Gesetz über die Rechtsverhältnisse der Mitglieder des Deutschen Bundestages | zuletzt geändert durch Art. 2 G v. 16.7.2026 I Nr. 211 |
@@ -287,20 +304,3 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-03 | [BMIBGebV](gesetze/bmibgebv/) | Besondere Gebührenverordnung des Bundesministeriums des Innern, für Bau und Heimat für individuell zurechenbare öffentliche Leistungen in dessen Zuständigkeitsbereich | Zuletzt geändert durch Art. 15 Abs. 4 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BMeldDigiV](gesetze/bmelddigiv/) | Verordnung zur Bestimmung von Inhalt, Form und Verfahren von Datenübermittlungen zwischen Meldebehörden und einem Verwaltungsportal zur Erbringung von digitalen Verwaltungsleistungen | Zuletzt geändert durch Art. 14 G v. 3.7.2026 I Nr. 199 |
 | 2026-07-03 | [BMeldDAV 2022](gesetze/bmelddav_2022/) | Verordnung zu Voraussetzungen von automatisierten Meldedatenabrufen durch Behörden oder sonstige öffentliche Stellen des Bundes und der Länder | Zuletzt geändert durch Art. 13 G v. 3.7.2026 I Nr. 199 |
-| 2026-07-03 | [BMeldDÜV 1 2015](gesetze/bmeldd_v_1_2015/) | Verordnung zur Durchführung von regelmäßigen Datenübermittlungen zwischen Meldebehörden | Zuletzt geändert durch Art. 12 G v. 3.7.2026 I Nr. 199 |
-| 2026-07-03 | [BGebG](gesetze/bgebg/) | Gesetz über Gebühren und Auslagen des Bundes | Zuletzt geändert durch Art. 11 G v. 3.7.2026 I Nr. 199 |
-| 2026-07-03 | [BfJG](gesetze/bfjg/) | Gesetz über die Errichtung des Bundesamts für Justiz | Zuletzt geändert durch Art. 15 Abs. 1 G v. 3.7.2026 I Nr. 199 |
-| 2026-07-03 | [BDSG 2018](gesetze/bdsg_2018/) | Bundesdatenschutzgesetz | Zuletzt geändert durch Art. 3 G v. 3.7.2026 I Nr. 199 |
-| 2026-07-03 | [BBG 2009](gesetze/bbg_2009/) | Bundesbeamtengesetz | Zuletzt geändert durch Art. 2 G v. 3.7.2026 I Nr. 199 |
-| 2026-07-02 | [WaffRG](gesetze/waffrg/) | Gesetz über das Nationale Waffenregister | Geändert durch Art. 8 G v. 2.7.2026 I Nr. 198 |
-| 2026-07-02 | [GewSchG](gesetze/gewschg/) | Gesetz zum zivilrechtlichen Schutz vor Gewalttaten und Nachstellungen | Zuletzt geändert durch Art. 1 G v. 2.7.2026 I Nr. 198 |
-| 2026-07-02 | [FamGKG](gesetze/famgkg/) | Gesetz über Gerichtskosten in Familiensachen | Zuletzt geändert durch Art. 7 G v. 2.7.2026 I Nr. 198 |
-| 2026-07-02 | [EUGewSchVG](gesetze/eugewschvg/) | Gesetz zum Europäischen Gewaltschutzverfahren | Zuletzt geändert durch Art. 6 G v. 2.7.2026 I Nr. 198 |
-| 2026-07-01 | [AbgG10u11AbschnABestBek](gesetze/abgg10u11abschnabestbek/) | Bekanntmachung der Ausführungsbestimmungen zu den Vorschriften des Zehnten und Elften Abschnitts des Abgeordnetengesetzes | Geändert durch Bek. v. 1.7.2026 I Nr. 203 |
-| 2026-06-29 | [UStG 1980](gesetze/ustg_1980/) | Umsatzsteuergesetz | zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-29 | [StBerG](gesetze/stberg/) | Steuerberatungsgesetz | zuletzt geändert durch Art. 1 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-29 | [PatAnwO](gesetze/patanwo/) | Patentanwaltsordnung | Zuletzt geändert durch Art. 12 Abs. 3 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-29 | [LStHVDV](gesetze/lsthvdv/) | Verordnung zur Durchführung der Vorschriften über die Lohnsteuerhilfevereine | Zuletzt geändert durch Art. 2 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-29 | [LAG](gesetze/lag/) | Gesetz über den Lastenausgleich | zuletzt geändert durch Art. 6 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-29 | [GrEStG 1983](gesetze/grestg_1983/) | Grunderwerbsteuergesetz | zuletzt geändert durch Art. 9 G v. 29.6.2026 I Nr. 197 |
-| 2026-06-29 | [GewStG](gesetze/gewstg/) | Gewerbesteuergesetz | zuletzt geändert durch Art. 8 G v. 29.6.2026 I Nr. 197 |

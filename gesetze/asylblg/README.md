@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1993-06-30
 - **Fundstelle:** BGBl I 1993, 1074
 - **Neuf:** Neugefasst durch Bek. v. 5.8.1997 I 2022;
-- **Stand:** zuletzt geändert durch Art. 9 G v. 22.7.2026 I Nr. 222
+- **Stand:** zuletzt geändert durch Art. 11 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/asylblg/> (BJNR107410993.xml)
 
 > (+++ Textnachweis ab: 1.11.1993 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 23.4.2026 I Nr. 111 +++)
@@ -193,7 +193,7 @@ Bei Leistungsberechtigten nach § 1 Absatz 1 Nummer 1 in einer nach dem Bundesau
 
 (3) Der individuelle Geldbetrag zur Deckung des notwendigen persönlichen Bedarfs für in Abschiebungs- oder Untersuchungshaft genommene Leistungsberechtigte wird durch die zuständige Behörde festgelegt, wenn der Bedarf ganz oder teilweise anderweitig gedeckt ist.
 
-(4) Die Geldbeträge nach den Absätzen 1 und 2 werden jeweils zum 1. Januar eines Jahres entsprechend der Veränderungsrate nach § 28a des Zwölften Buches Sozialgesetzbuch in Verbindung mit der Regelbedarfsstufen-Fortschreibungsverordnung nach § 40 Satz 1 Nummer 1 des Zwölften Buches Sozialgesetzbuch fortgeschrieben. Die sich dabei ergebenden Beträge sind jeweils bis unter 0,50 Euro abzurunden sowie von 0,50 Euro an aufzurunden. Das Bundesministerium für Arbeit und Soziales gibt jeweils spätestens bis zum 1. November eines Kalenderjahres die Höhe der Bedarfe, die für das folgende Kalenderjahr maßgebend sind, im Bundesgesetzblatt bekannt.
+(4) Die Geldbeträge nach den Absätzen 1 und 2 werden jeweils zum 1. Juli eines Jahres entsprechend der Veränderungsrate nach § 28a des Zwölften Buches Sozialgesetzbuch in Verbindung mit der Regelbedarfsstufen­ Fortschreibungsverordnung nach § 40 Satz 1 Nummer 1 des Zwölften Buches Sozialgesetzbuch fortgeschrieben. Die sich dabei ergebenden Beträge sind jeweils bis unter 0,50 Euro abzurunden sowie von 0,50 Euro an aufzurunden. Das Bundesministerium für Arbeit und Soziales gibt jeweils spätestens bis zum 1. Mai eines Kalenderjahres die Höhe der Bedarfe, die ab dem 1. Juli desselben Kalenderjahres maßgebend sind, im Bundes­ gesetzblatt bekannt. Für den Zeitraum vom 1. Januar 2027 bis zum Inkrafttreten der neu ermittelten Bedarfssätze gelten die für die Zeit ab dem 1. Januar 2026 bekannt gegebenen Geldbeträge nach den Absätzen 1 und 2 fort. Die nächste Fortschreibung nach Satz 1 findet zum 1. Juli 2028 statt.
 
 (5) Liegen die Ergebnisse einer bundesweiten neuen Einkommens- und Verbrauchsstichprobe vor, werden die Höhe des Geldbetrags für alle notwendigen persönlichen Bedarfe und die Höhe des notwendigen Bedarfs neu festgesetzt.
 

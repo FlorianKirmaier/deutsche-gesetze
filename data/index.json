@@ -2782,6 +2782,19 @@
 "titel": "Bekanntmachung des Beitrags in der Alterssicherung der Landwirte für das Jahr 2026"
 },
 {
+"amtabk": "",
+"ausfertigung": "2026-12-16",
+"builddate": "20261221",
+"doknr": "BJNR1880A0026",
+"fundstelle": "BGBl. I 2026, Nr. 392",
+"jurabk": "ALBeitrBek 2027",
+"letzte_aenderung": null,
+"normen": 2,
+"slug": "albeitrbek_2027",
+"stand": [],
+"titel": "Bekanntmachung des Beitrags in der Alterssicherung der Landwirte für das Jahr 2027"
+},
+{
 "amtabk": "ALehrV",
 "ausfertigung": "2026-04-29",
 "builddate": "20260507",
@@ -2797,7 +2810,7 @@
 {
 "amtabk": "ALG",
 "ausfertigung": "1994-07-29",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR189100994",
 "fundstelle": "BGBl I 1994, 1890, 1891",
 "jurabk": "ALG",
@@ -2810,7 +2823,11 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 10n G v. 14.12.2026 I Nr. 383 mWv 1.7.2028 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 10m G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 10n G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -2837,16 +2854,16 @@
 {
 "amtabk": "AlkopopStG",
 "ausfertigung": "2004-07-23",
-"builddate": "20260917",
+"builddate": "20261221",
 "doknr": "BJNR185710004",
 "fundstelle": "BGBl I 2004, 1857",
 "jurabk": "AlkopopStG",
-"letzte_aenderung": "2021-03-30",
+"letzte_aenderung": "2026-12-21",
 "normen": 5,
 "slug": "alkopopstg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 7 G v. 30.3.2021 I 607",
+"text": "Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],
@@ -2855,16 +2872,20 @@
 {
 "amtabk": "AlkopopStV",
 "ausfertigung": "2004-11-01",
-"builddate": "20171231",
+"builddate": "20261221",
 "doknr": "BJNR271100004",
 "fundstelle": "BGBl I 2004, 2711",
 "jurabk": "AlkopopStV",
-"letzte_aenderung": "2017-03-10",
+"letzte_aenderung": "2026-12-21",
 "normen": 4,
 "slug": "alkopopstv",
 "stand": [
 {
-"text": "Geändert durch Art. 16 Abs. 8 G v. 10.3.2017 I 420",
+"text": "V aufgeh. durch § 3 idF d. Art. 12 G v. 21.12.2026 I Nr. 393 mWv 1.1.2027",
+"typ": "Stand"
+},
+{
+"text": "Zuletzt geändert durch Art. 12 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],
@@ -2891,21 +2912,17 @@
 {
 "amtabk": "AlkStG",
 "ausfertigung": "2013-06-21",
-"builddate": "20230223",
+"builddate": "20261221",
 "doknr": "BJNR165100013",
 "fundstelle": "BGBl I 2013, 1650, 1651",
 "jurabk": "AlkStG",
-"letzte_aenderung": "2022-10-24",
+"letzte_aenderung": "2026-12-21",
 "normen": 50,
 "slug": "alkstg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 5 G v. 24.10.2022 I 1838",
+"text": "Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
-},
-{
-"text": "Mittelbare Änderung durch Art. 15 G v. 24.10.2022 I 1838 ist berücksichtigt",
-"typ": "Sonst"
 }
 ],
 "titel": "Alkoholsteuergesetz"
@@ -4084,17 +4101,21 @@
 {
 "amtabk": "",
 "ausfertigung": "2016-03-31",
-"builddate": "20210726",
+"builddate": "20261221",
 "doknr": "BJNR054900016",
 "fundstelle": "BGBl I 2016, 518, 549",
 "jurabk": "APAstErG",
 "letzte_aenderung": "2021-06-03",
-"normen": 7,
+"normen": 8,
 "slug": "apasterg",
 "stand": [
 {
 "text": "Zuletzt geändert durch Art. 22 G v. 3.6.2021 I 1534",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 2 G v. 21.12.2026 I Nr. 398 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz zur Einrichtung einer Abschlussprüferaufsichtsstelle beim Bundesamt für Wirtschaft und Ausfuhrkontrolle"
@@ -4637,14 +4658,19 @@
 {
 "amtabk": "ASchulG",
 "ausfertigung": "2013-08-26",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR330600013",
 "fundstelle": "BGBl I 2013, 3306",
 "jurabk": "ASchulG",
-"letzte_aenderung": null,
+"letzte_aenderung": "2026-12-21",
 "normen": 21,
 "slug": "aschulg",
-"stand": [],
+"stand": [
+{
+"text": "Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393",
+"typ": "Stand"
+}
+],
 "titel": "Gesetz über die Förderung Deutscher Auslandsschulen"
 },
 {
@@ -4789,11 +4815,11 @@
 {
 "amtabk": "AsylbLG",
 "ausfertigung": "1993-06-30",
-"builddate": "20261116",
+"builddate": "20261221",
 "doknr": "BJNR107410993",
 "fundstelle": "BGBl I 1993, 1074",
 "jurabk": "AsylbLG",
-"letzte_aenderung": "2026-07-22",
+"letzte_aenderung": "2026-12-21",
 "normen": 31,
 "slug": "asylblg",
 "stand": [
@@ -4802,7 +4828,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 9 G v. 22.7.2026 I Nr. 222",
+"text": "zuletzt geändert durch Art. 11 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],
@@ -8177,7 +8203,7 @@
 {
 "amtabk": "BArtSchV",
 "ausfertigung": "2005-02-16",
-"builddate": "20261220",
+"builddate": "20261221",
 "doknr": "BJNR025810005",
 "fundstelle": "BGBl I 2005, 258 (896)",
 "jurabk": "BArtSchV 2005",
@@ -9741,16 +9767,16 @@
 {
 "amtabk": "BBPlG",
 "ausfertigung": "2013-07-23",
-"builddate": "20260723",
+"builddate": "20261221",
 "doknr": "BJNR254310013",
 "fundstelle": "BGBl I 2013, 2543; 2014, 148, 271",
 "jurabk": "BBPlG",
-"letzte_aenderung": "2026-07-20",
+"letzte_aenderung": "2026-12-21",
 "normen": 7,
 "slug": "bbplg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 4 G v. 20.7.2026 I Nr. 215",
+"text": "Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 399",
 "typ": "Stand"
 },
 {
@@ -13658,16 +13684,16 @@
 {
 "amtabk": "BHO",
 "ausfertigung": "1969-08-19",
-"builddate": "20260630",
+"builddate": "20261221",
 "doknr": "BJNR012840969",
 "fundstelle": "BGBl I 1969, 1284",
 "jurabk": "BHO",
-"letzte_aenderung": "2026-05-12",
+"letzte_aenderung": "2026-12-21",
 "normen": 133,
 "slug": "bho",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 137",
+"text": "Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],
@@ -18001,7 +18027,7 @@
 {
 "amtabk": "WSBGebV",
 "ausfertigung": "2021-10-28",
-"builddate": "20261118",
+"builddate": "20261221",
 "doknr": "BJNR474400021",
 "fundstelle": "BGBl I 2021, 4744",
 "jurabk": "BMVI-WS-BGebV",
@@ -18012,6 +18038,10 @@
 {
 "text": "Zuletzt geändert durch Art. 3 V v. 18.11.2026 I Nr. 343b",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 2 V v. 9.12.2026 I Nr. 390 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
 }
 ],
 "titel": "Besondere Gebührenverordnung des Bundesministeriums für Verkehr für individuell zurechenbare öffentliche Leistungen im Zusammenhang mit der Verwaltung der Wasserstraßen und der Schifffahrtsverwaltung"
@@ -22554,16 +22584,16 @@
 {
 "amtabk": "BwFinSVermG",
 "ausfertigung": "2022-07-01",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR103010022",
 "fundstelle": "BGBl I 2022, 1030",
 "jurabk": "BwFinSVermG",
-"letzte_aenderung": "2025-09-30",
+"letzte_aenderung": "2026-12-21",
 "normen": 10,
 "slug": "bwfinsvermg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 6 G v. 30.9.2025 I Nr. 231",
+"text": "Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],
@@ -25134,7 +25164,7 @@
 {
 "amtabk": "DiGAV",
 "ausfertigung": "2020-04-08",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR076800020",
 "fundstelle": "BGBl I 2020, 768",
 "jurabk": "DiGAV",
@@ -25147,7 +25177,7 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 9b G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 9b G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -27799,16 +27829,16 @@
 {
 "amtabk": "KTFG",
 "ausfertigung": "2010-12-08",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR180700010",
 "fundstelle": "BGBl I 2010, 1807",
 "jurabk": "EKFG",
-"letzte_aenderung": "2025-09-30",
+"letzte_aenderung": "2026-12-21",
 "normen": 12,
 "slug": "ekfg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 30.9.2025 I Nr. 231",
+"text": "Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],
@@ -28486,16 +28516,16 @@
 {
 "amtabk": "EnLAG",
 "ausfertigung": "2009-08-21",
-"builddate": "20240605",
+"builddate": "20261221",
 "doknr": "BJNR287010009",
 "fundstelle": "BGBl I 2009, 2870",
 "jurabk": "EnLAG",
-"letzte_aenderung": "2024-05-08",
+"letzte_aenderung": "2026-12-21",
 "normen": 3,
 "slug": "enlag",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 4 G v. 8.5.2024 I Nr. 151",
+"text": "Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 399",
 "typ": "Stand"
 },
 {
@@ -28899,16 +28929,16 @@
 {
 "amtabk": "EnWG",
 "ausfertigung": "2005-07-07",
-"builddate": "20261203",
+"builddate": "20261221",
 "doknr": "BJNR197010005",
 "fundstelle": "BGBl I 2005, 1970 (3621)",
 "jurabk": "EnWG 2005",
-"letzte_aenderung": "2026-11-30",
+"letzte_aenderung": "2026-12-21",
 "normen": 363,
 "slug": "enwg_2005",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 364",
+"text": "Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 399",
 "typ": "Stand"
 },
 {
@@ -34513,16 +34543,16 @@
 {
 "amtabk": "FSAAKV",
 "ausfertigung": "1989-09-28",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR018090989",
 "fundstelle": "BGBl I 1989, 1809",
 "jurabk": "FlusAAGV",
-"letzte_aenderung": "2025-12-19",
+"letzte_aenderung": "2026-12-18",
 "normen": 10,
 "slug": "flusaagv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 V v. 19.12.2025 I Nr. 378",
+"text": "Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 392a",
 "typ": "Stand"
 }
 ],
@@ -42651,16 +42681,16 @@
 {
 "amtabk": "",
 "ausfertigung": "1897-05-10",
-"builddate": "20261209",
+"builddate": "20261221",
 "doknr": "BJNR002190897",
 "fundstelle": "RGBl 1897, 219",
 "jurabk": "HGB",
-"letzte_aenderung": "2026-11-30",
+"letzte_aenderung": "2026-12-21",
 "normen": 813,
 "slug": "hgb",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 361",
+"text": "Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 398",
 "typ": "Stand"
 },
 {
@@ -48552,7 +48582,7 @@
 {
 "amtabk": "KHEntgG",
 "ausfertigung": "2002-04-23",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR142200002",
 "fundstelle": "BGBl I 2002, 1412, 1422",
 "jurabk": "KHEntgG",
@@ -48565,7 +48595,7 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 3b G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 3b G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -51041,7 +51071,7 @@
 {
 "amtabk": "KSVG",
 "ausfertigung": "1981-07-27",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR007050981",
 "fundstelle": "BGBl I 1981, 705",
 "jurabk": "KSVG",
@@ -51054,7 +51084,7 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 10g G v. 14.12.2026 I Nr. 383 mWv 1.1.2028 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 10g G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -51384,7 +51414,7 @@
 {
 "amtabk": "KVLG 1989",
 "ausfertigung": "1988-12-20",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR025570988",
 "fundstelle": "BGBl I 1988, 2477, 2557",
 "jurabk": "KVLG 1989",
@@ -51401,19 +51431,19 @@
 "typ": "Hinweis"
 },
 {
-"text": "Änderung durch Art. 10i G v. 14.12.2026 I Nr. 383 mWv 30.7.2026 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 10i G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 },
 {
-"text": "Änderung durch Art. 10j G v. 14.12.2026 I Nr. 383 mWv 1.1.2027 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 10j G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 },
 {
-"text": "Änderung durch Art. 10k G v. 14.12.2026 I Nr. 383 mWv 1.1.2028 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 10k G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 },
 {
-"text": "Änderung durch Art. 10l G v. 14.12.2026 I Nr. 383 mWv 1.7.2028 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 10l G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 },
 {
@@ -55290,7 +55320,7 @@
 {
 "amtabk": "LuftVZO",
 "ausfertigung": "1964-06-19",
-"builddate": "20261220",
+"builddate": "20261221",
 "doknr": "BJNR003700964",
 "fundstelle": "BGBl I 1964, 370",
 "jurabk": "LuftVZO",
@@ -63411,7 +63441,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1984-07-13",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR008800984",
 "fundstelle": "BGBl I 1984, 880",
 "jurabk": "MuKStiftG",
@@ -63426,6 +63456,10 @@
 {
 "text": "zuletzt geändert durch Art. 3 Abs. 1 G v. 22.11.2020 I 2466",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 1 G v. 21.12.2026 I Nr. 397 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz zur Errichtung einer Stiftung \"Mutter und Kind - Schutz des ungeborenen Lebens\""
@@ -63691,16 +63725,16 @@
 {
 "amtabk": "NABEG",
 "ausfertigung": "2011-07-28",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR169010011",
 "fundstelle": "BGBl I 2011, 1690",
 "jurabk": "NABEG",
-"letzte_aenderung": "2025-12-22",
+"letzte_aenderung": "2026-12-21",
 "normen": 48,
 "slug": "nabeg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 351",
+"text": "Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 399",
 "typ": "Stand"
 },
 {
@@ -69098,16 +69132,16 @@
 {
 "amtabk": "Pkw-EnVKV",
 "ausfertigung": "2004-05-28",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR103700004",
 "fundstelle": "BGBl I 2004, 1037",
 "jurabk": "Pkw-EnVKV",
-"letzte_aenderung": "2026-03-02",
+"letzte_aenderung": "2026-12-15",
 "normen": 18,
 "slug": "pkw-envkv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1 V v. 2.3.2026 I Nr. 55",
+"text": "Zuletzt geändert durch Art. 1 V v. 15.12.2026 I Nr. 390a",
 "typ": "Stand"
 }
 ],
@@ -75582,21 +75616,17 @@
 {
 "amtabk": "SchaumwZwStG",
 "ausfertigung": "2009-07-15",
-"builddate": "20230223",
+"builddate": "20261221",
 "doknr": "BJNR189600009",
 "fundstelle": "BGBl I 2009, 1870, 1896",
 "jurabk": "SchaumwZwStG 2009",
-"letzte_aenderung": "2022-10-24",
+"letzte_aenderung": "2026-12-21",
 "normen": 54,
 "slug": "schaumwzwstg_2009",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 24.10.2022 I 1838",
+"text": "Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
-},
-{
-"text": "Mittelbare Änderung durch Art. 15 G v. 24.10.2022 I 1838 ist berücksichtigt",
-"typ": "Sonst"
 }
 ],
 "titel": "Schaumwein- und Zwischenerzeugnissteuergesetz"
@@ -76352,7 +76382,7 @@
 {
 "amtabk": "SchSG",
 "ausfertigung": "1998-09-09",
-"builddate": "20250916",
+"builddate": "20261221",
 "doknr": "BJNR286010998",
 "fundstelle": "BGBl I 1998, 2860",
 "jurabk": "SchSG",
@@ -76363,6 +76393,10 @@
 {
 "text": "Zuletzt geändert durch Art. 2 V v. 10.9.2025 I Nr. 208",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 3 V v. 9.12.2026 I Nr. 390 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
 }
 ],
 "titel": "Schiffssicherheitsgesetz"
@@ -76450,12 +76484,12 @@
 {
 "amtabk": "SchSV",
 "ausfertigung": "1998-09-18",
-"builddate": "20260630",
+"builddate": "20261221",
 "doknr": "BJNR302300998",
 "fundstelle": "BGBl I 1998, 3013, 3023",
 "jurabk": "SchSV 1998",
 "letzte_aenderung": "2024-06-25",
-"normen": 26,
+"normen": 25,
 "slug": "schsv_1998",
 "stand": [
 {
@@ -76476,6 +76510,10 @@
 },
 {
 "text": "Änderung durch Art. 3 G v. 18.6.2026 I Nr. 184 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 4 V v. 9.12.2026 I Nr. 390 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -77700,22 +77738,17 @@
 "titel": "Verordnung zu den Internationalen Regeln von 1972 zur Verhütung von Zusammenstößen auf See"
 },
 {
-"amtabk": "SeeUmwVerhV",
-"ausfertigung": "2014-08-13",
-"builddate": "20200305",
-"doknr": "BJNR137110014",
-"fundstelle": "BGBl I 2014, 1371",
-"jurabk": "SeeUmwVerhV",
-"letzte_aenderung": "2019-12-13",
-"normen": 42,
-"slug": "seeumwverhv",
-"stand": [
-{
-"text": "Zuletzt geändert durch Art. 3 V v. 13.12.2019 I 2739",
-"typ": "Stand"
-}
-],
-"titel": "Verordnung über das umweltgerechte Verhalten in der Seeschifffahrt"
+"amtabk": "SeeUmwV",
+"ausfertigung": "2026-12-09",
+"builddate": "20261221",
+"doknr": "BJNR1860B0026",
+"fundstelle": "BGBl. I 2026, Nr. 390, 2",
+"jurabk": "SeeUmwV",
+"letzte_aenderung": null,
+"normen": 82,
+"slug": "seeumwv",
+"stand": [],
+"titel": "Verordnung zur Verhütung der Umweltverschmutzung durch die Seeschifffahrt"
 },
 {
 "amtabk": "SeeUnterkunftsV",
@@ -78682,16 +78715,16 @@
 {
 "amtabk": "",
 "ausfertigung": "2003-12-27",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR302300003",
 "fundstelle": "BGBl I 2003, 3022, 3023",
 "jurabk": "SGB 12",
-"letzte_aenderung": "2026-12-14",
+"letzte_aenderung": "2026-12-21",
 "normen": 240,
 "slug": "sgb_12",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 10f G v. 14.12.2026 I Nr. 383",
+"text": "Zuletzt geändert durch Art. 10 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],
@@ -78718,11 +78751,11 @@
 {
 "amtabk": "",
 "ausfertigung": "2003-12-24",
-"builddate": "20261028",
+"builddate": "20261221",
 "doknr": "BJNR295500003",
 "fundstelle": "BGBl I 2003, 2954, 2955",
 "jurabk": "SGB 2",
-"letzte_aenderung": "2026-04-16",
+"letzte_aenderung": "2026-12-21",
 "normen": 178,
 "slug": "sgb_2",
 "stand": [
@@ -78731,12 +78764,8 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 1a G v. 16.4.2026 I Nr. 107",
+"text": "zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
-},
-{
-"text": "Mittelbare Änderung durch Art. 1b G v. 16.4.2026 I Nr. 107 ist berücksichtigt",
-"typ": "Hinweis"
 }
 ],
 "titel": "Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende"
@@ -78744,7 +78773,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1997-03-24",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR059500997",
 "fundstelle": "BGBl I 1997, 594, 595",
 "jurabk": "SGB 3",
@@ -78755,6 +78784,18 @@
 {
 "text": "Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 2 G v. 21.12.2026 I Nr. 397 mWv 22.12.2026 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 3 G v. 21.12.2026 I Nr. 397 mWv 1.1.2029 noch nicht berücksichtigt",
+"typ": "Hinweis"
+},
+{
+"text": "mittelbare Änderung durch Art. 4 G v. 21.12.2026 I Nr. 397 noch nicht berücksichtigt",
+"typ": "Hinweis"
 }
 ],
 "titel": "Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594)"
@@ -78762,7 +78803,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1976-12-23",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR138450976",
 "fundstelle": "BGBl I 1976, 3845",
 "jurabk": "SGB 4",
@@ -78783,7 +78824,7 @@
 "typ": "Hinweis"
 },
 {
-"text": "Änderung durch Art. 10c G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 bzw. 1.7.2028 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 10c G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -78792,12 +78833,12 @@
 {
 "amtabk": "",
 "ausfertigung": "1988-12-20",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR024820988",
 "fundstelle": "BGBl I 1988, 2477, 2482",
 "jurabk": "SGB 5",
 "letzte_aenderung": "2026-10-06",
-"normen": 808,
+"normen": 821,
 "slug": "sgb_5",
 "stand": [
 {
@@ -78805,11 +78846,11 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 1 G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 1 G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 },
 {
-"text": "Änderung durch Art. 1a G v. 14.12.2026 I Nr. 383 mWv 30.7.2026 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 1a G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 },
 {
@@ -78842,7 +78883,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1989-12-18",
-"builddate": "20261218",
+"builddate": "20261221",
 "doknr": "BJNR122610989",
 "fundstelle": "BGBl I 1989, 2261 (1990 I 1337)",
 "jurabk": "SGB 6",
@@ -78859,7 +78900,11 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 10d G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 10d G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 9 G v. 21.12.2026 I Nr. 393 ist berücksichtigt",
 "typ": "Hinweis"
 },
 {
@@ -81737,11 +81782,11 @@
 {
 "amtabk": "StGB",
 "ausfertigung": "1871-05-15",
-"builddate": "20260928",
+"builddate": "20261221",
 "doknr": "BJNR001270871",
 "fundstelle": "RGBl 1871, 127",
 "jurabk": "StGB",
-"letzte_aenderung": "2026-03-20",
+"letzte_aenderung": "2026-12-21",
 "normen": 629,
 "slug": "stgb",
 "stand": [
@@ -81750,7 +81795,7 @@
 "typ": "Neuf"
 },
 {
-"text": "zuletzt geändert durch Art. 1 G v. 20.3.2026 I Nr. 95",
+"text": "zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396",
 "typ": "Stand"
 }
 ],
@@ -82646,16 +82691,16 @@
 {
 "amtabk": "StromStG",
 "ausfertigung": "1999-03-24",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR037810999",
 "fundstelle": "BGBl I 1999, 378 (2000 I 147)",
 "jurabk": "StromStG",
-"letzte_aenderung": "2025-12-22",
+"letzte_aenderung": "2026-12-21",
 "normen": 24,
 "slug": "stromstg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 340",
+"text": "Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],
@@ -82807,16 +82852,16 @@
 {
 "amtabk": "StromStV",
 "ausfertigung": "2000-05-31",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR079400000",
 "fundstelle": "BGBl I 2000, 794",
 "jurabk": "StromStV",
-"letzte_aenderung": "2025-12-22",
+"letzte_aenderung": "2026-12-21",
 "normen": 59,
 "slug": "stromstv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 340",
+"text": "Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],
@@ -92707,7 +92752,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1976-06-01",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR016160976",
 "fundstelle": "BGBl I 1976, 1616",
 "jurabk": "WaffGHZAOWiV",
@@ -92716,7 +92761,7 @@
 "slug": "waffghzaowiv",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970; 2003 I 1957",
+"text": "Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970, 2003 I 1957",
 "typ": "Stand"
 }
 ],
@@ -94431,12 +94476,12 @@
 {
 "amtabk": "WPO",
 "ausfertigung": "1961-07-24",
-"builddate": "20260506",
+"builddate": "20261221",
 "doknr": "BJNR010490961",
 "fundstelle": "BGBl I 1961, 1049",
 "jurabk": "WiPrO",
 "letzte_aenderung": "2026-02-04",
-"normen": 236,
+"normen": 238,
 "slug": "wipro",
 "stand": [
 {
@@ -94446,6 +94491,10 @@
 {
 "text": "zuletzt geändert durch Art. 33 G v. 4.2.2026 I Nr. 33",
 "typ": "Stand"
+},
+{
+"text": "Änderung durch Art. 1 G v. 21.12.2026 I Nr. 398 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
 }
 ],
 "titel": "Gesetz über eine Berufsordnung der Wirtschaftsprüfer"
@@ -98767,6 +98816,19 @@
 "titel": "Viertes Gesetz zur Änderung des Zollgesetzes"
 },
 {
+"amtabk": "ZGStG",
+"ausfertigung": "2026-12-21",
+"builddate": "20261221",
+"doknr": "BJNR1890B0026",
+"fundstelle": "BGBl. I 2026, Nr. 393",
+"jurabk": "ZGStG",
+"letzte_aenderung": null,
+"normen": 33,
+"slug": "zgstg",
+"stand": [],
+"titel": "Zuckergetränkesteuergesetz"
+},
+{
 "amtabk": "",
 "ausfertigung": "1952-03-31",
 "builddate": "20261119",
@@ -99250,7 +99312,7 @@
 {
 "amtabk": "Ärzte-ZV",
 "ausfertigung": "1957-05-28",
-"builddate": "20261217",
+"builddate": "20261221",
 "doknr": "BJNR005720957",
 "fundstelle": "BGBl I 1957, 572, 608",
 "jurabk": "ZO-Ärzte",
@@ -99263,7 +99325,7 @@
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 10 G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 10 G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -100028,16 +100090,16 @@
 {
 "amtabk": "ZVALG",
 "ausfertigung": "1974-07-31",
-"builddate": "20200527",
+"builddate": "20261221",
 "doknr": "BJNR016600974",
 "fundstelle": "BGBl I 1974, 1660",
 "jurabk": "ZVALG",
-"letzte_aenderung": "2019-12-12",
+"letzte_aenderung": "2026-12-21",
 "normen": 25,
 "slug": "zvalg",
 "stand": [
 {
-"text": "Zuletzt geändert durch Art. 57 Abs. 19 G v. 12.12.2019 I 2652",
+"text": "Zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 393",
 "typ": "Stand"
 }
 ],

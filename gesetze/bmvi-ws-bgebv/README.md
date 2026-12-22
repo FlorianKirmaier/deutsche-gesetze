@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2021-10-28
 - **Fundstelle:** BGBl I 2021, 4744
 - **Stand:** Zuletzt geändert durch Art. 3 V v. 18.11.2026 I Nr. 343b
+- **Hinweis:** Änderung durch Art. 2 V v. 9.12.2026 I Nr. 390 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bmvi-ws-bgebv/> (BJNR474400021.xml)
 
 > (+++ Textnachweis ab: 1.10.2021 +++) (+++ Zur Anwendung vgl. Anlage +++)
@@ -110,7 +111,7 @@ Im Zuständigkeitsbereich des Bundesministeriums für Verkehr für die Wasserstr
 
 - 46. Befahrungsregelung Küstenbereich Mecklenburg-Vorpommern (NPBefVMK),
 
-- 47. See-Umweltverhaltensverordnung (SeeUmwVerhV),
+- 47. See-Umwelt-Verordnung (SeeUmwV),
 
 - 48. See-Datenübermittlung-Durchführungsverordnung (See-DatenÜbermittDV),
 
@@ -596,7 +597,7 @@ für gebührenpflichtige Leistungen auf dem Gebiet der Seeschifffahrt, ausgenomm
 | 41 | Befreiung von Befahrensverboten | § 2 Absatz 4 OstseeSHNSG-BefV | nach Zeitaufwand |
 | 42 | Befreiung von Befahrensverboten | § 5 Absatz 1, 2 und 3 NordSBefV | 74,40 – 297 |
 | 43 | Befreiung von Befahrensverboten | § 7 Absatz 1 Nummer 1 und 2 NPBefVMVK | 177 – 297 |
-| 44 | Erlaubnis eines Umpumpvorganges | § 5 Absatz 2 Satz 2 SeeUmwVerhV | 316 |
+| 44 | Erlaubnis eines Umpumpvorganges | § 9 Absatz 1 Satz 1 SeeUmwV | 316 |
 | 45 | Übermittlung schiffsbezogener Daten | § 2 Absatz 1 Satz 1 See-DatenÜbermittDV i. V. m. § 9e Absatz 2 Satz 5 SeeAufgG | 331 |
 | 46 | Übermittlung schiffsbezogener Daten in besonderen Fällen | § 2 Absatz 1 Satz 1 See-DatenÜbermittDV i. V. m. § 9e Absatz 2 Satz 5 SeeAufgG | 293 |
 | 47 | Laufende Systemüberwachung für die regelmäßige Übermittlung schiffsbezogener Daten und schiffsbezogener Daten in besonderen Fällen | § 2 Absatz 1 Satz 1 See-DatenÜbermittDV i. V. m. § 9e Absatz 2 Satz 5 SeeAufgG | 133 |
@@ -615,13 +616,13 @@ Vorbemerkungen
 
 - 1. Bei den Gebühren für die Genehmigung zur Führung einer anderen Nationalflagge wird die Gebühr einer zuvor erteilten Genehmigung, deren Bewilligungszeitraum noch nicht abgelaufen ist, anteilig berücksichtigt.
 
-- 2. Bei den Gebührennummern 20-22, 24 - 30, 32 - 33 und 145 werden die Reisekosten gesondert als Auslagen erhoben.
+- 2. Bei den Gebührennummern 20 bis 22, 24 bis 30, 32 bis 33 und 134 werden die Reisekosten gesondert als Auslagen erhoben.
 
-- 3. Bei den Gebührennummern 34-43 werden die Kosten für Auslandsdienstreisen gesondert als Auslagen erhoben.
+- 3. Bei den Gebührennummern 137 bis 140 werden Gebühren nur erhoben, wenn Nichtkonformitäten festgestellt wurden.
 
-- 4. Bei der Gebührennummer 150 werden die Kosten für externe Labore, Sachverständige oder Gutachter als Auslagen erhoben.
+- 4. Bei der Gebührennummer 139 werden die Kosten für externe Labore, Sachverständige oder Gutachter als Auslagen erhoben.
 
-- 5. Bei den Gebührennummern 148 - 151 werden Gebühren nur erhoben, wenn Nichtkonformitäten festgestellt wurden.
+- 5. Bei den Gebührennummern 145 bis 151 und 153 bis 155 werden die Kosten für Auslandsdienstreisen gesondert als Auslagen erhoben.
 
 | Nummer | Gegenstand | Abgekürzte Rechtsgrundlage | Gebühr in Euro |
 | --- | --- | --- | --- |
@@ -658,142 +659,141 @@ Vorbemerkungen
 | 31 | Planprüfung der Aufstellung/Anbringung der Navigations- und Funkausrüstung<br> Erteilung einer Ausnahmegenehmigung oder Befreiung | § 7 Absatz 1 SchSV | nach<br> Zeitaufwand |
 | 32 | Prüfung der Aufstellung/Anbringung und Funktion der Navigations- und Funkausrüstung<br> Erteilung einer Ausnahmegenehmigung oder Befreiung | § 7 Absatz 1 SchSV | nach<br> Zeitaufwand |
 | 33 | Anerkennung von Betrieben sowie Erneuerung der Anerkennung, Überprüfung und Überwachung vom BSH anerkannter Einrichtungen | § 1 Nummer 4<br> i. V. m. § 5 Absatz 1 und 2 SeeAufgG | nach<br> Zeitaufwand |
-| 34 | Zulassung eines Ballastwasser-<br> Behandlungssystems oder eines Prototyps mit aktiven Substanzen mit Beteiligung anderer Behörden | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | 130 047 |
-| 35 | Zulassung eines Ballastwasser-Behandlungssystems oder eines Prototyps mit aktiven Substanzen mit Beteiligung anerkannter Einrichtungen oder akkreditierter Labore | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | nach<br> Zeitaufwand |
-| 36 | Zulassung eines sonstigen Ballastwasser-Behandlungssystems oder eines Prototyps mit Beteiligung anderer Behörden | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | 85 690 |
-| 37 | Zulassung eines sonstigen Ballastwasser-Behandlungssystems mit Beteiligung anerkannter Einrichtungen oder akkreditierter Labore | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | nach<br> Zeitaufwand |
-| 38 | Zulassung eines Ballastwasser-<br> Behandlungssystems mit veränderter Durchflussrate aufgrund von Erprobungen an Bord und an Land | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | 68 552 |
-| 39 | Zulassung eines Ballastwasser-Behandlungssystems mit veränderter Durchflussrate aufgrund der Überprüfung von Dokumenten | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | nach<br> Zeitaufwand |
-| 40 | Zulassung technischer Änderungen an zugelassenen Ballastwasser-<br> Behandlungssystemen | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | nach<br> Zeitaufwand |
-| 41 | Anerkennung einer alternativen Ballastwasser-Behandlungsmethode | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | nach<br> Zeitaufwand |
-| 42 | Änderung oder Übertragung eines Zulassungszeugnisses für ein Ballastwasser-Behandlungssystem | § 19 Absatz 3 SeeUmwVerhV | 223 |
-| 43 | Baumusterzulassung auf Basis einer ausländischen Baumusterzulassung sowie mindestens der Überprüfung der Prüfberichte der Erprobungen an Land | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | 2 571 |
-| 44 | Baumusterzulassung auf Basis einer ausländischen Baumusterzulassung sowie der Überprüfung aller übriger zulassungsrelevanter Unterlagen | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | 3 856 |
-| 45 | Genehmigung einer Forschungshandlung mit erhöhtem Abstimmungsaufwand | § 132 Absatz 1 BBergG | 1 520 – 6 011 |
-| 46 | Genehmigung einer Forschungshandlung oder Genehmigung<br> mehrerer Forschungshandlungen<br> im räumlichen und zeitlichen Zusammenhang | § 132 Absatz 1 BBergG | 855 – 1 674 |
-| 47 | Änderung der Genehmigung nach Nummern 44 und 45 | § 132 Absatz 1 BBergG | 217 |
-| 48 | Genehmigung der Errichtung und des Betriebs einer Transit-Rohrleitung | § 133 Absatz 1 BBergG | 117 502 – 236 398 |
-| 49 | Freigabe der Verlegung einer Transit-Rohrleitung | § 133 BBergG | 12 214 – 25 287 |
-| 50 | Untersagung von Tätigkeiten | § 132 Absatz 4, § 133 Absatz 3,<br>§ 72 Absatz 1, § 133 Absatz 3,<br>§ 73, § 133 Absatz 3 und 4,<br>§ 72 Absatz 1, § 133 Absatz 3<br>und 4, § 73 BBergG | 660 – 1 476 |
-| 51 | Genehmigung der Verlegung und des Betriebs eines Unterwasserkabels | § 133 Absatz 1 und 4 BBergG | 105 288 – 210 961 |
-| 52 | Freigabe der Verlegung eines Unterwasserkabels | § 133 Absatz 1 und 4 BBergG | 12 808 – 26 175 |
-| 53 | Änderung einzelner oder mehrerer Nebenbestimmungen der Genehmigung einer Transit-Rohrleitung oder eines Unterwasserkabels | § 133 Absatz 1 und 4 BBergG | 1 620 – 2 785 |
-| 54 | Änderungsgenehmigung für eine Transit-Rohrleitung oder ein Unterwasserkabel | § 133 Absatz 1 und 4 BBergG | 105 288 – 210 961 |
-| 55 | Anordnungen nach erhöhtem Prüfungsaufwand im Vollzugsverfahren von Vorhaben von Transit-Rohrleitungen und Unterwasserkabeln | § 133 Absatz 3, §§ 69 – 74 BBergG | 2 416 – 5 139 |
-| 56 | Anordnung oder Genehmigung des Rückbaus einer Transit-Rohrleitung oder eines Unterwasserkabels | § 133 Absatz 3, § 72 Absatz 1 Satz 2 BBergG | 12 773 – 26 175 |
-| 57 | Planfeststellungsbeschluss oder Plangenehmigung für die Errichtung und den Betrieb von Anlagen | § 2 SeeAnlG | 260 387 – 573 592 |
-| 58 | Planfeststellungsbeschluss oder Plangenehmigung für eine wesentliche Änderung einer Anlage | § 2 SeeAnlG | 36 593 – 94 459 |
-| 59 | Feststellung über eine unwesentliche Änderung einer Anlage | § 2 Absatz 1 und 3 SeeAnlG<br> § 76 Absatz 2 VwVfG<br> § 14 Absatz 2 SeeAnlG | 7 201 – 39 197 |
-| 60 | Aufhebung eines Planfeststellungsbeschlusses oder einer Plangenehmigung | § 2 Absatz 1 und 3 SeeAnlG<br>§ 77 VwVfG<br>§ 14 Absatz 2 SeeAnlG | 11 713 – 16 844 |
-| 61 | Freigabe für die Errichtung von Anlagen nach § 1 Absatz 2 Satz 1 Nummer 1 SeeAnlG | § 5 Absatz 2 SeeAnlG | 487 569 +<br> (W x T x 0,035 x 0,002), höchstens 5 392 340 |
+| 34 | Genehmigung einer Forschungshandlung mit erhöhtem Abstimmungsaufwand | § 132 Absatz 1 BBergG | 1 520 – 6 011 |
+| 35 | Genehmigung einer Forschungshandlung oder Genehmigung<br> mehrerer Forschungshandlungen<br> im räumlichen und zeitlichen Zusammenhang | § 132 Absatz 1 BBergG | 855 – 1 674 |
+| 36 | Änderung der Genehmigung nach Nummern 44 und 45 | § 132 Absatz 1 BBergG | 217 |
+| 37 | Genehmigung der Errichtung und des Betriebs einer Transit-Rohrleitung | § 133 Absatz 1 BBergG | 117 502 – 236 398 |
+| 38 | Freigabe der Verlegung einer Transit-Rohrleitung | § 133 BBergG | 12 214 – 25 287 |
+| 39 | Untersagung von Tätigkeiten | § 132 Absatz 4, § 133 Absatz 3,<br>§ 72 Absatz 1, § 133 Absatz 3,<br>§ 73, § 133 Absatz 3 und 4,<br>§ 72 Absatz 1, § 133 Absatz 3<br>und 4, § 73 BBergG | 660 – 1 476 |
+| 40 | Genehmigung der Verlegung und des Betriebs eines Unterwasserkabels | § 133 Absatz 1 und 4 BBergG | 105 288 – 210 961 |
+| 41 | Freigabe der Verlegung eines Unterwasserkabels | § 133 Absatz 1 und 4 BBergG | 12 808 – 26 175 |
+| 42 | Änderung einzelner oder mehrerer Nebenbestimmungen der Genehmigung einer Transit-Rohrleitung oder eines Unterwasserkabels | § 133 Absatz 1 und 4 BBergG | 1 620 – 2 785 |
+| 43 | Änderungsgenehmigung für eine Transit-Rohrleitung oder ein Unterwasserkabel | § 133 Absatz 1 und 4 BBergG | 105 288 – 210 961 |
+| 44 | Anordnungen nach erhöhtem Prüfungsaufwand im Vollzugsverfahren von Vorhaben von Transit-Rohrleitungen und Unterwasserkabeln | § 133 Absatz 3, §§ 69 – 74 BBergG | 2 416 – 5 139 |
+| 45 | Anordnung oder Genehmigung des Rückbaus einer Transit-Rohrleitung oder eines Unterwasserkabels | § 133 Absatz 3, § 72 Absatz 1 Satz 2 BBergG | 12 773 – 26 175 |
+| 46 | Planfeststellungsbeschluss oder Plangenehmigung für die Errichtung und den Betrieb von Anlagen | § 2 SeeAnlG | 260 387 – 573 592 |
+| 47 | Planfeststellungsbeschluss oder Plangenehmigung für eine wesentliche Änderung einer Anlage | § 2 SeeAnlG | 36 593 – 94 459 |
+| 48 | Feststellung über eine unwesentliche Änderung einer Anlage | § 2 Absatz 1 und 3 SeeAnlG<br> § 76 Absatz 2 VwVfG<br> § 14 Absatz 2 SeeAnlG | 7 201 – 39 197 |
+| 49 | Aufhebung eines Planfeststellungsbeschlusses oder einer Plangenehmigung | § 2 Absatz 1 und 3 SeeAnlG<br>§ 77 VwVfG<br>§ 14 Absatz 2 SeeAnlG | 11 713 – 16 844 |
+| 50 | Freigabe für die Errichtung von Anlagen nach § 1 Absatz 2 Satz 1 Nummer 1 SeeAnlG | § 5 Absatz 2 SeeAnlG | 487 569 +<br> (W x T x 0,035 x 0,002), höchstens 5 392 340 |
 | W = Durchschnittlich pro Jahr voraussichtlich gewonnene Energie (brutto) in kWh  T = Lebensdauer in Jahren, mindestens die Gültigkeitsdauer des Planfeststellungsbeschlusses/der Plangenehmigung |  |  |  |
 | 0,035 = Euro/kWh Strompreis  0,002 = davon 0,2 Prozent Äquivalenzzuschlag |  |  |  |
-| 62 | Freigabe für die Errichtung von Anlagen nach § 1 Absatz 2 Satz 1 Nummer 2 SeeAnlG | § 5 Absatz 2 SeeAnlG | 255 984 +<br> (I x Z x 0,02),<br> höchstens 2 196 126 |
+| 51 | Freigabe für die Errichtung von Anlagen nach § 1 Absatz 2 Satz 1 Nummer 2 SeeAnlG | § 5 Absatz 2 SeeAnlG | 255 984 +<br> (I x Z x 0,02),<br> höchstens 2 196 126 |
 | I = Investitionssumme des Übertragungssystems  Z = geltender<br> Eigenkapitalzinssatz für<br> eine Neuanlage gemäß Festlegung BNetzA, mindestens<br>5 Prozent |  |  |  |
 | 0,02 = davon 2 Prozent<br> Äquivalenzzuschlag |  |  |  |
-| 63 | Freigabe für die Errichtung von Anlagen nach § 1 Absatz 2 Satz 1 Nummer 3 SeeAnlG | § 5 Absatz 2 SeeAnlG | 162 167 – 321 517 |
-| 64 | Freigabe für den Betrieb von Anlagen nach § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 5 Absatz 2 SeeAnlG | 32 001 – 77 706 |
-| 65 | Anordnungen anlässlich der Plausibilisierung der Ergebnisse der wiederkehrenden Prüfungen nach BSH Standard Konstruktion bzw. nach den jeweils geltenden luftverkehrsrechtlichen Regelungen bei Anlagen nach § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 14 SeeAnlG | 7 752 |
-| 66 | Anordnungen anlässlich der Plausibilisierung von Nachweisen zur Vereinbarkeit von Anlagen mit den jeweils geltenden luftverkehrsrechtlichen Regelungen bei<br> Anlagen nach § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 14 SeeAnlG | 2 306 |
-| 67 | Gestattung der Betriebsaufnahme eines Hubschrauberlandedecks als Nebeneinrichtung nach § 1 Absatz 2 SeeAnlG | § 5 Absatz 2, § 14 SeeAnlG | 6 424 |
-| 68 | Gestattung der Inbetriebnahme von Windenbetriebsflächen als Nebeneinrichtungen nach § 1 Absatz 2 SeeAnlG | § 5 Absatz 2, § 14 SeeAnlG | 995 |
-| 69 | Gestattung der Durchführung des Probebetriebs bedarfsgesteuerter Nachtkennzeichnung | § 14 Absatz 2 SeeAnlG<br> § 9 Absatz 8 des Erneuerbare-Energien-Gesetzes (EEG) | 808 |
-| 70 | Gestattung der Inbetriebnahme bedarfsgesteuerter Nachtkennzeichnung | § 14 Absatz 2 SeeAnlG<br> § 9 Absatz 8 EEG | 808 |
-| 71 | Anordnungen nach erhöhtem Prüfungsaufwand im Vollzugsverfahren | § 14 SeeAnlG | 22 789 – 69 041 |
-| 72 | Anordnungen, Gebote oder Verbote gegenüber verantwortlichen Personen zur Durchsetzung der in<br> § 12 SeeAnlG genannten Pflichten | § 14 Absatz 2 SeeAnlG | 1 974 – 15 073 |
-| 73 | Untersagung der Errichtung, des Betriebs oder der wesentlichen Änderung einer Anlage | § 14 Absatz 3, 4 und 5 SeeAnlG | 1 089 |
-| 74 | Anordnung der Beseitigung einer Anlage nach § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 14 Absatz 3 Satz 2, § 14 Absatz 4 Satz 2, § 3 SeeAnlG | 11 713 – 21 602 |
-| 75 | Erteilung der Erlaubnis, die Anlage durch eine Person betreiben zu lassen, die die Gewähr für den ordnungsgemäßen Betrieb der Anlage bietet | § 14 Absatz 5 Satz 2 SeeAnlG | 310 |
-| 76 | Aufnahme, Änderung oder Ergänzung von Nebenbestimmungen eines Planfeststellungsbeschlusses, einer Plangenehmigung, einer Anordnung oder eines sonstigen Bescheides für Anlagen nach<br> § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 2 Absatz 3 SeeAnlG<br> § 36 VwVfG | 6 488 – 14 752 |
-| 77 | Freigabe der Beseitigung von Anlagen | § 5 Absatz 2, § 15 SeeAnlG<br> § 5 Absatz 2, § 2 Absatz 3 SeeAnlG, § 77 VwVfG<br> § 5 Absatz 2 und 4, § 15 SeeAnlG | 11 713 – 21 602 |
-| 78 | Feststellung über das Vorliegen der Anforderungen an neue verantwortliche Personen im Rahmen von deren Bestellung | § 13 Absatz 4 SeeAnlG | 433 |
-| 79 | Vollziehung der Übertragung des Planfeststellungsbeschlusses oder der Plangenehmigung auf einen anderen Inhaber/Betreiber | § 13 Absatz 5 SeeAnlG | 123 |
-| 80 | Genehmigung zur Errichtung und zum Betrieb oder zur wesentlichen Änderung einer Anlage, die meereskundlichen Untersuchungen dient | § 6 SeeAnlG | 854 – 3 695 |
-| 81 | Feststellung über eine unwesentliche Änderung der Genehmigung einer Anlage, die meereskundlichen Untersuchungen dient | § 6 Absatz 4 Satz 2 SeeAnlG | 687 |
-| 82 | Aufnahme, Änderung oder Ergänzung von Nebenbestimmungen einer Genehmigung für eine Anlage, die meereskundlichen Untersuchungen dient | § 6 Absatz 4 Satz 2 SeeAnlG | 123 |
-| 83 | Anordnungen, Gebote oder Verbote gegenüber verantwortlichen Personen zur Durchsetzung der in § 12 SeeAnlG genannten Pflichten bei einer Anlage, die meereskundlichen Untersuchungen dient | § 14 Absatz 2 SeeAnlG | 123 |
-| 84 | Untersagung der Errichtung, des Betriebs oder der wesentlichen Änderung einer Anlage, die meereskundliche Untersuchungen dient | § 14 Absatz 3 Satz 1, Absatz 4 Satz 1, Absatz 5 Satz 1 SeeAnlG,<br> § 16 Absatz 3 Satz 1, Absatz 4 Satz 1, Absatz 5 Satz 1 SeeAnlV | 687 |
-| 85 | Anordnung der Beseitigung einer Anlage, die meereskundlichen Untersuchungen dient | § 14 Absatz 3 Satz 2, Absatz 4 Satz 2 und 3 SeeAnlG | 687 |
-| 86 | Erteilung der Erlaubnis, die Anlage durch eine Person betreiben zu lassen, die die Gewähr für den ordnungsgemäßen Betrieb der Anlage bietet | § 14 Absatz 5 Satz 2 SeeAnlG | 123 |
-| 87 | Vollziehung der Übertragung der erteilten Genehmigung für eine Anlage, die meereskundlichen Untersuchungen dient, auf einen anderen Inhaber/Betreiber | § 13 Absatz 5 SeeAnlG | 123 |
-| 88 | Feststellung über eine unwesentliche Änderung von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 2 Absatz 1 und 3, § 16 Absatz 2 SeeAnlV | 7 201 – 39 197 |
-| 89 | Aufhebung des Planfeststellungsbeschlusses, der Plangenehmigung oder der Genehmigung von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 2 Absatz 3 SeeAnlV<br> § 77 VwVfG<br> § 5 Absatz 4 SeeAnlV | 11 713 – 16 844 |
-| 90 | Nachträgliche Aufnahme, Änderung oder Ergänzung von Nebenbestimmungen eines Planfeststellungsbeschlusses, einer Plangenehmigung, einer Genehmigung, einer Anordnung oder eines sonstigen Bescheides von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 2 Absatz 3 SeeAnlV<br> § 36 VwVfG | 6 488 – 14 752 |
-| 91 | Feststellung über das Vorliegen der Anforderungen an (neue) verantwortlicher Personen im Rahmen von deren Bestellung | § 15 Absatz 4 SeeAnlV | 433 |
-| 92 | Freigabe des Betriebs von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 5 Absatz 2 SeeAnlV | 31 138 – 63 692 |
-| 93 | Anordnungen, Gebote oder Verbote gegenüber verantwortlichen<br> Personen zur Durchsetzung der in § 14 SeeAnlV genannten Pflichten | § 16 Absatz 2 SeeAnlV | 1 974 – 15 073 |
-| 94 | Anordnungen anlässlich der Prüfung der Ergebnisse aus den Untersuchungen zu den bau- und betriebsbedingten Auswirkungen der Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind auf die Meeresumwelt | § 16 SeeAnlV | 8 452 |
-| 95 | Anordnungen anlässlich der Plausibilisierung der Ergebnisse der wiederkehrenden Prüfungen nach BSH Standardkonstruktion bzw. nach den jeweils geltenden luftverkehrsrechtlichen Regelwerken | § 16 SeeAnlV | 7 752 |
-| 96 | Anordnungen anlässlich der Plausibilisierung von Nachweisen zur Vereinbarkeit von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind mit den jeweils geltenden luftverkehrsrechtlichen Regelungen | § 16 SeeAnlV | 2 306 |
-| 97 | Gestattung der Betriebsaufnahme eines Hubschrauberlandedecks als Nebeneinrichtung nach § 1 Absatz 2 SeeAnlV | § 5 Absatz 2, § 16 SeeAnlV | 6 424 |
-| 98 | Gestattung der Durchführung des Probebetriebs bedarfsgesteuerter Nachtkennzeichnung | § 16 Absatz 2 SeeAnlV<br> § 9 Absatz 8 EEG | 808 |
-| 99 | Gestattung der Inbetriebnahme bedarfsgesteuerter Nachtkennzeichnung | § 16 Absatz 2 SeeAnlV<br> § 9 Absatz 8 EEG | 808 |
-| 100 | Anordnungen nach erhöhtem Prüfungsaufwand im Vollzugsverfahren | § 16 SeeAnlV | 22 789 – 69 041 |
-| 101 | Freigabe der Beseitigung von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 5 Absatz 2, § 13 SeeAnlV<br> § 5 Absatz 2, § 2 Absatz 3 SeeAnlV, § 77 VwVfG | 11 713 – 21 602 |
-| 102 | Untersagung des Betriebs oder der wesentlichen Änderung einer Anlage zur Erzeugung bzw. Übertragung von Energie aus Wind | § 16 Absatz 3 Satz 1, Absatz 4 Satz 1, Absatz 5 Satz 1 SeeAnlV | 11 713 – 21 602 |
-| 103 | Anordnung der Beseitigung von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 16 Absatz 3 Satz 2, Absatz 4 Satz 2 und 3 SeeAnlV | 11 713 – 21 602 |
-| 104 | Erteilung der Erlaubnis, die Anlage zur Erzeugung bzw. Übertragung von Energie aus Wind durch eine Person betreiben zu lassen, die die Gewähr für den ordnungsgemäßen Betrieb der Anlage bietet | § 16 Absatz 5 Satz 2 SeeAnlV | 310 |
-| 105 | Vollziehung der Übertragung des Planfeststellungsbeschlusses, der Plangenehmigung oder der erteilten Genehmigung auf einen anderen Inhaber/Betreiber | § 15 Absatz 5 SeeAnlV | 123 |
-| 106 | Zielabweichung bei Raumordnungsplänen des Bundes | § 19 ROG | 15 404 – 34 951 |
-| 107 | Planfeststellungsbeschluss oder Plangenehmigung von Einrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 45 Absatz 1 WindSeeG | 164 060 – 345 817 |
-| 108 | Planfeststellung oder Plangenehmigung einer wesentlichen Änderung einer Einrichtung nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 45 Absatz 1 WindSeeG | 36 593 – 94 459 |
-| 109 | Feststellung über eine unwesentliche Änderung der Planfeststellung oder Plangenehmigung einer Einrichtung nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 45 Absatz 3 WindSeeG<br> i. V. m. § 76 Absatz 2 VwVfG, § 57 Absatz 2 WindSeeG | 7 201 – 39 197 |
-| 110 | Aufhebung eines Planfeststellungsbeschlusses oder einer Plangenehmigung nach dem WindSeeG in<br> der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 5 Nummer 1 und 2, Absatz 3 Wind SeeG<br> i. V. m. § 77 VwVfG<br> § 57 Absatz 3 WindSeeG | 11 713 – 16 844 |
-| 111 | Verlängerung oder Nichtverlängerung der Befristung eines Planfeststellungsbeschlusses oder einer Plangenehmigung für die Errichtung und den Betrieb von Windenergieanlagen auf See nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 7 WindSeeG | 36 593 – 79 166 |
-| 112 | Freigabe der Errichtung von Windenergieanlagen auf See nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 2 Satz 2 WindSeeG | 487 570 +<br> (L x 4 300 x 25 x<br> 0,035 x 0,002)<br> Insgesamt höchstens<br> 5 192 970 |
+| 52 | Freigabe für die Errichtung von Anlagen nach § 1 Absatz 2 Satz 1 Nummer 3 SeeAnlG | § 5 Absatz 2 SeeAnlG | 162 167 – 321 517 |
+| 53 | Freigabe für den Betrieb von Anlagen nach § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 5 Absatz 2 SeeAnlG | 32 001 – 77 706 |
+| 54 | Anordnungen anlässlich der Plausibilisierung der Ergebnisse der wiederkehrenden Prüfungen nach BSH Standard Konstruktion bzw. nach den jeweils geltenden luftverkehrsrechtlichen Regelungen bei Anlagen nach § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 14 SeeAnlG | 7 752 |
+| 55 | Anordnungen anlässlich der Plausibilisierung von Nachweisen zur Vereinbarkeit von Anlagen mit den jeweils geltenden luftverkehrsrechtlichen Regelungen bei<br> Anlagen nach § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 14 SeeAnlG | 2 306 |
+| 56 | Gestattung der Betriebsaufnahme eines Hubschrauberlandedecks als Nebeneinrichtung nach § 1 Absatz 2 SeeAnlG | § 5 Absatz 2, § 14 SeeAnlG | 6 424 |
+| 57 | Gestattung der Inbetriebnahme von Windenbetriebsflächen als Nebeneinrichtungen nach § 1 Absatz 2 SeeAnlG | § 5 Absatz 2, § 14 SeeAnlG | 995 |
+| 58 | Gestattung der Durchführung des Probebetriebs bedarfsgesteuerter Nachtkennzeichnung | § 14 Absatz 2 SeeAnlG<br> § 9 Absatz 8 des Erneuerbare-Energien-Gesetzes (EEG) | 808 |
+| 59 | Gestattung der Inbetriebnahme bedarfsgesteuerter Nachtkennzeichnung | § 14 Absatz 2 SeeAnlG<br> § 9 Absatz 8 EEG | 808 |
+| 60 | Anordnungen nach erhöhtem Prüfungsaufwand im Vollzugsverfahren | § 14 SeeAnlG | 22 789 – 69 041 |
+| 61 | Anordnungen, Gebote oder Verbote gegenüber verantwortlichen Personen zur Durchsetzung der in<br> § 12 SeeAnlG genannten Pflichten | § 14 Absatz 2 SeeAnlG | 1 974 – 15 073 |
+| 62 | Untersagung der Errichtung, des Betriebs oder der wesentlichen Änderung einer Anlage | § 14 Absatz 3, 4 und 5 SeeAnlG | 1 089 |
+| 63 | Anordnung der Beseitigung einer Anlage nach § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 14 Absatz 3 Satz 2, § 14 Absatz 4 Satz 2, § 3 SeeAnlG | 11 713 – 21 602 |
+| 64 | Erteilung der Erlaubnis, die Anlage durch eine Person betreiben zu lassen, die die Gewähr für den ordnungsgemäßen Betrieb der Anlage bietet | § 14 Absatz 5 Satz 2 SeeAnlG | 310 |
+| 65 | Aufnahme, Änderung oder Ergänzung von Nebenbestimmungen eines Planfeststellungsbeschlusses, einer Plangenehmigung, einer Anordnung oder eines sonstigen Bescheides für Anlagen nach<br> § 1 Absatz 2 Satz 1 Nummern 1, 2 oder 3 SeeAnlG | § 2 Absatz 3 SeeAnlG<br> § 36 VwVfG | 6 488 – 14 752 |
+| 66 | Freigabe der Beseitigung von Anlagen | § 5 Absatz 2, § 15 SeeAnlG<br> § 5 Absatz 2, § 2 Absatz 3 SeeAnlG, § 77 VwVfG<br> § 5 Absatz 2 und 4, § 15 SeeAnlG | 11 713 – 21 602 |
+| 67 | Feststellung über das Vorliegen der Anforderungen an neue verantwortliche Personen im Rahmen von deren Bestellung | § 13 Absatz 4 SeeAnlG | 433 |
+| 68 | Vollziehung der Übertragung des Planfeststellungsbeschlusses oder der Plangenehmigung auf einen anderen Inhaber/Betreiber | § 13 Absatz 5 SeeAnlG | 123 |
+| 69 | Genehmigung zur Errichtung und zum Betrieb oder zur wesentlichen Änderung einer Anlage, die meereskundlichen Untersuchungen dient | § 6 SeeAnlG | 854 – 3 695 |
+| 70 | Feststellung über eine unwesentliche Änderung der Genehmigung einer Anlage, die meereskundlichen Untersuchungen dient | § 6 Absatz 4 Satz 2 SeeAnlG | 687 |
+| 71 | Aufnahme, Änderung oder Ergänzung von Nebenbestimmungen einer Genehmigung für eine Anlage, die meereskundlichen Untersuchungen dient | § 6 Absatz 4 Satz 2 SeeAnlG | 123 |
+| 72 | Anordnungen, Gebote oder Verbote gegenüber verantwortlichen Personen zur Durchsetzung der in § 12 SeeAnlG genannten Pflichten bei einer Anlage, die meereskundlichen Untersuchungen dient | § 14 Absatz 2 SeeAnlG | 123 |
+| 73 | Untersagung der Errichtung, des Betriebs oder der wesentlichen Änderung einer Anlage, die meereskundliche Untersuchungen dient | § 14 Absatz 3 Satz 1, Absatz 4 Satz 1, Absatz 5 Satz 1 SeeAnlG,<br> § 16 Absatz 3 Satz 1, Absatz 4 Satz 1, Absatz 5 Satz 1 SeeAnlV | 687 |
+| 74 | Anordnung der Beseitigung einer Anlage, die meereskundlichen Untersuchungen dient | § 14 Absatz 3 Satz 2, Absatz 4 Satz 2 und 3 SeeAnlG | 687 |
+| 75 | Erteilung der Erlaubnis, die Anlage durch eine Person betreiben zu lassen, die die Gewähr für den ordnungsgemäßen Betrieb der Anlage bietet | § 14 Absatz 5 Satz 2 SeeAnlG | 123 |
+| 76 | Vollziehung der Übertragung der erteilten Genehmigung für eine Anlage, die meereskundlichen Untersuchungen dient, auf einen anderen Inhaber/Betreiber | § 13 Absatz 5 SeeAnlG | 123 |
+| 77 | Feststellung über eine unwesentliche Änderung von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 2 Absatz 1 und 3, § 16 Absatz 2 SeeAnlV | 7 201 – 39 197 |
+| 78 | Aufhebung des Planfeststellungsbeschlusses, der Plangenehmigung oder der Genehmigung von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 2 Absatz 3 SeeAnlV<br> § 77 VwVfG<br> § 5 Absatz 4 SeeAnlV | 11 713 – 16 844 |
+| 79 | Nachträgliche Aufnahme, Änderung oder Ergänzung von Nebenbestimmungen eines Planfeststellungsbeschlusses, einer Plangenehmigung, einer Genehmigung, einer Anordnung oder eines sonstigen Bescheides von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 2 Absatz 3 SeeAnlV<br> § 36 VwVfG | 6 488 – 14 752 |
+| 80 | Feststellung über das Vorliegen der Anforderungen an (neue) verantwortlicher Personen im Rahmen von deren Bestellung | § 15 Absatz 4 SeeAnlV | 433 |
+| 81 | Freigabe des Betriebs von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 5 Absatz 2 SeeAnlV | 31 138 – 63 692 |
+| 82 | Anordnungen, Gebote oder Verbote gegenüber verantwortlichen<br> Personen zur Durchsetzung der in § 14 SeeAnlV genannten Pflichten | § 16 Absatz 2 SeeAnlV | 1 974 – 15 073 |
+| 83 | Anordnungen anlässlich der Prüfung der Ergebnisse aus den Untersuchungen zu den bau- und betriebsbedingten Auswirkungen der Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind auf die Meeresumwelt | § 16 SeeAnlV | 8 452 |
+| 84 | Anordnungen anlässlich der Plausibilisierung der Ergebnisse der wiederkehrenden Prüfungen nach BSH Standardkonstruktion bzw. nach den jeweils geltenden luftverkehrsrechtlichen Regelwerken | § 16 SeeAnlV | 7 752 |
+| 85 | Anordnungen anlässlich der Plausibilisierung von Nachweisen zur Vereinbarkeit von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind mit den jeweils geltenden luftverkehrsrechtlichen Regelungen | § 16 SeeAnlV | 2 306 |
+| 86 | Gestattung der Betriebsaufnahme eines Hubschrauberlandedecks als Nebeneinrichtung nach § 1 Absatz 2 SeeAnlV | § 5 Absatz 2, § 16 SeeAnlV | 6 424 |
+| 87 | Gestattung der Durchführung des Probebetriebs bedarfsgesteuerter Nachtkennzeichnung | § 16 Absatz 2 SeeAnlV<br> § 9 Absatz 8 EEG | 808 |
+| 88 | Gestattung der Inbetriebnahme bedarfsgesteuerter Nachtkennzeichnung | § 16 Absatz 2 SeeAnlV<br> § 9 Absatz 8 EEG | 808 |
+| 89 | Anordnungen nach erhöhtem Prüfungsaufwand im Vollzugsverfahren | § 16 SeeAnlV | 22 789 – 69 041 |
+| 90 | Freigabe der Beseitigung von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 5 Absatz 2, § 13 SeeAnlV<br> § 5 Absatz 2, § 2 Absatz 3 SeeAnlV, § 77 VwVfG | 11 713 – 21 602 |
+| 91 | Untersagung des Betriebs oder der wesentlichen Änderung einer Anlage zur Erzeugung bzw. Übertragung von Energie aus Wind | § 16 Absatz 3 Satz 1, Absatz 4 Satz 1, Absatz 5 Satz 1 SeeAnlV | 11 713 – 21 602 |
+| 92 | Anordnung der Beseitigung von Anlagen zur Erzeugung bzw. Übertragung von Energie aus Wind | § 16 Absatz 3 Satz 2, Absatz 4 Satz 2 und 3 SeeAnlV | 11 713 – 21 602 |
+| 93 | Erteilung der Erlaubnis, die Anlage zur Erzeugung bzw. Übertragung von Energie aus Wind durch eine Person betreiben zu lassen, die die Gewähr für den ordnungsgemäßen Betrieb der Anlage bietet | § 16 Absatz 5 Satz 2 SeeAnlV | 310 |
+| 94 | Vollziehung der Übertragung des Planfeststellungsbeschlusses, der Plangenehmigung oder der erteilten Genehmigung auf einen anderen Inhaber/Betreiber | § 15 Absatz 5 SeeAnlV | 123 |
+| 95 | Zielabweichung bei Raumordnungsplänen des Bundes | § 19 ROG | 15 404 – 34 951 |
+| 96 | Planfeststellungsbeschluss oder Plangenehmigung von Einrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 45 Absatz 1 WindSeeG | 164 060 – 345 817 |
+| 97 | Planfeststellung oder Plangenehmigung einer wesentlichen Änderung einer Einrichtung nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 45 Absatz 1 WindSeeG | 36 593 – 94 459 |
+| 98 | Feststellung über eine unwesentliche Änderung der Planfeststellung oder Plangenehmigung einer Einrichtung nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 45 Absatz 3 WindSeeG<br> i. V. m. § 76 Absatz 2 VwVfG, § 57 Absatz 2 WindSeeG | 7 201 – 39 197 |
+| 99 | Aufhebung eines Planfeststellungsbeschlusses oder einer Plangenehmigung nach dem WindSeeG in<br> der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 5 Nummer 1 und 2, Absatz 3 Wind SeeG<br> i. V. m. § 77 VwVfG<br> § 57 Absatz 3 WindSeeG | 11 713 – 16 844 |
+| 100 | Verlängerung oder Nichtverlängerung der Befristung eines Planfeststellungsbeschlusses oder einer Plangenehmigung für die Errichtung und den Betrieb von Windenergieanlagen auf See nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 7 WindSeeG | 36 593 – 79 166 |
+| 101 | Freigabe der Errichtung von Windenergieanlagen auf See nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 2 Satz 2 WindSeeG | 487 570 +<br> (L x 4 300 x 25 x<br> 0,035 x 0,002)<br> Insgesamt höchstens<br> 5 192 970 |
 | L = Wert aus dem Kapazitätszuweisungsbeschluss der BNetzA in<br> Kilowatt<br> (Zahl ohne Einheit auf ganze Kilowatt<br> gerundet) |  |  |  |
 | 4 300 = Stunden<br> Jahreslaufleistung  25 = Jahre Gesamtlaufzeit  0,035 = Cent pro Kilowattstunde Strompreis  0,002 = davon<br> 0,2 Prozent Äquivalenzaufschlag |  |  |  |
-| 113 | Freigabe für die Errichtung von Anlagen zur Übertragung von Strom aus Windenergieanlagen auf See (Offshore-Anbindungsleitungen) nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 2 Satz 2 WindSeeG | 255 984 +<br>(I x Z x 0,002)<br> insgesamt höchstens <br> 1 697 970 |
+| 102 | Freigabe für die Errichtung von Anlagen zur Übertragung von Strom aus Windenergieanlagen auf See (Offshore-Anbindungsleitungen) nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 2 Satz 2 WindSeeG | 255 984 +<br>(I x Z x 0,002)<br> insgesamt höchstens <br> 1 697 970 |
 | I = Investitionssumme des Netzanbindungssystems, sollte kein ausreichender Nachweis der Investtitionssumme erfolgen, kann das BSH diese schätzen  Z = geltender<br>Eigenkapitalzinssatz für eine Neuanlage gemäß Festlegung BNetzA, |  |  |  |
 | mindestens aber<br> (etwa im Falle einer nicht erfolgten Festsetzung)<br> 5 Prozent |  |  |  |
 | 0,002 = davon<br> 0,2 Prozent Äquivalenzaufschlag |  |  |  |
-| 114 | Freigabe des Betriebs von Einrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 2 Satz 2 WindSeeG | 31 138 – 63 692 |
-| 115 | Anordnungen anlässlich der Plausibilisierung des Erfahrungsberichtes über die Erprobung der Innovation und die gewonnen Erkenntnisse bei der Errichtung von Pilotwindenergieanlagen auf See nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 70 Absatz 4 WindSeeG | 7 234 |
-| 116 | Anordnungen anlässlich der Plausibilisierung der Ergebnisse der wiederkehrenden Prüfungen nach BSH Standard Konstruktion bzw. nach den jeweils geltenden luftverkehrsrechtlichen Regelungen nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 7 752 |
-| 117 | Anordnungen anlässlich der Plausibilisierung von Nachweisen zur Vereinbarkeit von Einrichtungen mit den jeweils geltenden luftverkehrsrechtlichen Regelungen nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 2 306 |
-| 118 | Gestattung der Betriebsaufnahme eines Hubschrauberlandedecks als Nebeneinrichtung nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 6 424 |
-| 119 | Gestattung der Inbetriebnahme von Windenbetriebsflächen als Nebeneinrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 995 |
-| 120 | Gestattung der Durchführung des Probebetriebs bedarfsgesteuerter Nachtkennzeichnung nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 55 Nummer 2 Buchstabe a WindSeeG<br> i. V. m. § 9 Absatz 8 EEG | 808 |
-| 121 | Gestattung der Inbetriebnahme bedarfsgesteuerter Nachtkennzeichnung nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 55 Nummer 2 Buchstabe a WindSeeG<br> i. V. m. § 9 Absatz 8 EEG | 808 |
-| 122 | Festlegung des Untersuchungsrahmens für die Durchführung des Monitorings zu den bau- und betriebsbedingten Auswirkungen der Anlagen auf die Meeresumwelt nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 2 163 |
-| 123 | Anordnungen anlässlich der Prüfung der gewonnenen Daten aus der Durchführung des Monitorings zu den bau- und betriebsbedingten Auswirkungen der Anlagen auf die Meeresumwelt nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 8 452 |
-| 124 | Anordnungen nach erhöhtem Prüfungsaufwand im Vollzugsverfahren nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 22 789 – 69 041 |
-| 125 | Anordnungen, Gebote oder Verbote gegenüber verantwortlichen Personen zur Durchsetzung der in § 55 WindSeeG genannten Pflichten nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 1 974 – 15 073 |
-| 126 | Untersagung der Errichtung, des Betriebs, der wesentlichen Änderung oder der Beseitigung der Einrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 3 bis 5 WindSeeG | 11 713 – 21 602 |
-| 127 | Anordnung der Beseitigung von Einrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 3 und 4 WindSeeG | 11 713 – 21 602 |
-| 128 | Erteilung der Erlaubnis, die Anlage durch eine Person betreiben zu lassen, die die Gewähr für den ordnungsgemäßen Betrieb der Anlage bietet nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 5, § 56 WindSeeG | 310 |
-| 129 | Freigabe der Beseitigung einer Einrichtung nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 58 Absatz 1 WindSeeG | 11 713 – 21 602 |
-| 130 | Feststellung über das Vorliegen der Anforderungen an (neue) verantwortliche Personen im Rahmen von deren Bestellung nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 56 Absatz 4 WindSeeG | 433 |
-| 131 | Vollziehung der Übertragung des Planfeststellungsbeschlusses oder der Plangenehmigung auf einen anderen Inhaber/Betreiber nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 56 Absatz 5 WindSeeG | 123 |
-| 132 | Aufnahme, Änderung oder Ergänzung von Nebenbestimmungen eines Planfeststellungsbeschlusses, einer Plangenehmigung, einer Anordnung oder eines sonstigen Bescheides nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | §§ 35, 36 VwVfG<br> i. V. m. § 74 Absatz 2 VwVfG | 6 488 – 14 752 |
-| 133 | Ausstellung einer Haftungs- oder Pflichtversicherungsbescheinigung | § 2 Absatz 2 und § 4 Absatz 1 ÖlSG<br> § 5 Absatz 2 sowie § 8 Absatz 2 SeeVersNachwG<br> § 2 Absatz 2 und § 6 HNSG<br> § 4 Absatz 1 ÖlPflichtVersBeschV<br> § 4 Absatz 1 und 2 SeeVersNachwV<br> § 3 Absatz 1 HNSPflichtVersBeschV | 118 |
-| 134 | Genehmigung von Plänen zur Gefahrenabwehr auf dem Schiff | § 7 Absatz 2 SeeEigensichV | 218 – 1 042 |
-| 135 | Genehmigung von Änderungen von Plänen zur Gefahrenabwehr auf dem Schiff | § 7 Absatz 4 Satz 2 SeeEigensichV | 50 – 999 |
-| 136 | Genehmigung eines Zusatzes zum Plan zur Gefahrenabwehr auf dem Schiff im Hinblick auf den Einsatz von privatem Wachpersonal | § 7 Absatz 2a SeeEigensichV | 322 |
-| 137 | Ausstellung des internationalen oder vorläufigen internationalen Zeugnisses über die Gefahrenabwehr an Bord (ISSC) | § 8 Absatz 1 SeeEigensichV | 176 |
-| 138 | Durchführung von Zwischen- oder zusätzlichen Überprüfungen für das ISSC | § 8 Absatz 3 SeeEigensichV | 123 |
-| 139 | Ausstellung des Dokuments zur lückenlosen Stammdatendokumentation | § 13 Absatz 1 FlRG, § 30a FlRV | 120 |
-| 140 | Befreiung von der Meldepflicht | § 10 Absatz 6 SeeEigensichV<br> i. V. m. Artikel 7 Verordnung (EG) Nr. 725/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Erhöhung der Gefahrenabwehr auf Schiffen und Hafenanlagen, die zuletzt durch<br> die Verordnung (EG) Nr. 219/2009 (ABl. L 87 vom 31.3.2009, S. 109) geändert worden ist. | 395 |
-| 141 | Anerkennung eines Unternehmens als anerkannte Stelle zur Gefahrenabwehr | § 3 Absatz 2 SeeEigensichV | 5 103 |
-| 142 | Befreiungen nach Regel 4 Teil A, Kapitel I i. V. m. Kapitel XI SOLAS | § 4, Anlage A.I.11.1, 11.2 SchSG<br> i. V. m. Regel 4 Teil A, Kapitel I<br> i. V. m. Kapitel XI SOLAS | 132 |
-| 143 | Anlassbezogene Sonderbescheinigungen | § 4, Anlage A.I.11.1, 11.2 SchSG<br> i. V. m. SOLAS Kapitel XI-1, XI-2 | 149 – 329 |
-| 144 | Zustimmung zu einer Sicherheitserklärung, bei der Beteiligte über einen längeren Zeitraum unter unveränderten Bedingungen zusammenwirken | § 9 Absatz 3 Satz 2 SeeEigensichV | 250 |
-| 145 | Besichtigungen an Bord für das ISSC | § 8 SeeEigensichV | 750 – 2 198 |
-| 146 | Anerkennung einer juristischen Person als benannte Konformitätsbewertungsstelle | § 19 Absatz 1 SchAusrV | 4 195 – 14 985 |
-| 147 | Prüfung der Erfüllung der Anforderungen an eine Konformitätsbewertungsstelle | § 23 Absatz 3 SchAusrV | 1 998 – 6 993 |
-| 148 | Prüfung der in Verkehr zu bringenden oder in Verkehr gebrachten Ausrüstung | § 29 Absatz 5 SchAusrV | 85,35 – 449 |
-| 149 | Überprüfung der in Verkehr zu bringenden oder in Verkehr gebrachten Ausrüstung mit technischer Prüfung | § 29 Absatz 5 SchAusrV | 899 – 1 898 |
-| 150 | Überprüfung der in Verkehr zu bringenden oder in Verkehr gebrachten Ausrüstung mit technischer Prüfung und der Inanspruchnahme externer Prüflaboratorien, Sachverständiger oder Gutachter | § 29 Absatz 5 SchAusrV | 1 298 – 2 697 |
-| 151 | Überprüfung der in Verkehr zu bringenden oder in Verkehr gebrachten Ausrüstung mit technischer Prüfung mit Laborleistungen des BSH | § 29 Absatz 5 SchAusrV | 900 – 1 900 |
-| 152 | Anordnung von Maßnahmen bei Nichtkonformitäten | § 29 Absatz 2 und 3 SchAusrV | 85 – 600 |
-| 153 | Änderung des Eignungsumfanges der Konformitätsbewertungsstelle | § 19 Absatz 1, § 20 Absatz 1 SchAusrV | 200 – 3 000 |
-| 154 | Befreiung vom Befahrungsverbot | § 9 Absatz 2 Satz 3 SeeUmwVerhV | 578 |
-| 155 | Zulassung einer Ausnahme von der Verpflichtung des Ziehens einer Probe | § 15 Absatz 3 SeeUmwVerhV | 446 |
-| 156 | Gestattung eines nicht technischen emissionsmindernden Verfahrens | § 13 Absatz 5 SeeUmwVerhV | nach<br> Zeitaufwand |
-| 157 | Erlaubnis zur Einleitung von Ballastwasser | § 18 Absatz 1 Satz 1 Nummer 3 SeeUmwVerhV | 137 – 515 |
-| 158 | Erteilung einer Ausnahme vom Verbot der Einleitung von Ballastwasser | § 18 Absatz 2 SeeUmwVerhV | nach<br> Zeitaufwand |
-| 159 | Befreiung von der Ballastwasser-Behandlung | § 18 Absatz 3 SeeUmwVerhV | 6 450 – 13 410 |
-| 160 | Fertigung eines feststellenden Verwaltungsakts |  | nach<br> Zeitaufwand |
+| 103 | Freigabe des Betriebs von Einrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 2 Satz 2 WindSeeG | 31 138 – 63 692 |
+| 104 | Anordnungen anlässlich der Plausibilisierung des Erfahrungsberichtes über die Erprobung der Innovation und die gewonnen Erkenntnisse bei der Errichtung von Pilotwindenergieanlagen auf See nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 70 Absatz 4 WindSeeG | 7 234 |
+| 105 | Anordnungen anlässlich der Plausibilisierung der Ergebnisse der wiederkehrenden Prüfungen nach BSH Standard Konstruktion bzw. nach den jeweils geltenden luftverkehrsrechtlichen Regelungen nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 7 752 |
+| 106 | Anordnungen anlässlich der Plausibilisierung von Nachweisen zur Vereinbarkeit von Einrichtungen mit den jeweils geltenden luftverkehrsrechtlichen Regelungen nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 2 306 |
+| 107 | Gestattung der Betriebsaufnahme eines Hubschrauberlandedecks als Nebeneinrichtung nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 6 424 |
+| 108 | Gestattung der Inbetriebnahme von Windenbetriebsflächen als Nebeneinrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 995 |
+| 109 | Gestattung der Durchführung des Probebetriebs bedarfsgesteuerter Nachtkennzeichnung nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 55 Nummer 2 Buchstabe a WindSeeG<br> i. V. m. § 9 Absatz 8 EEG | 808 |
+| 110 | Gestattung der Inbetriebnahme bedarfsgesteuerter Nachtkennzeichnung nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 55 Nummer 2 Buchstabe a WindSeeG<br> i. V. m. § 9 Absatz 8 EEG | 808 |
+| 111 | Festlegung des Untersuchungsrahmens für die Durchführung des Monitorings zu den bau- und betriebsbedingten Auswirkungen der Anlagen auf die Meeresumwelt nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 2 163 |
+| 112 | Anordnungen anlässlich der Prüfung der gewonnenen Daten aus der Durchführung des Monitorings zu den bau- und betriebsbedingten Auswirkungen der Anlagen auf die Meeresumwelt nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 8 452 |
+| 113 | Anordnungen nach erhöhtem Prüfungsaufwand im Vollzugsverfahren nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 22 789 – 69 041 |
+| 114 | Anordnungen, Gebote oder Verbote gegenüber verantwortlichen Personen zur Durchsetzung der in § 55 WindSeeG genannten Pflichten nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 2 WindSeeG | 1 974 – 15 073 |
+| 115 | Untersagung der Errichtung, des Betriebs, der wesentlichen Änderung oder der Beseitigung der Einrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 3 bis 5 WindSeeG | 11 713 – 21 602 |
+| 116 | Anordnung der Beseitigung von Einrichtungen nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 3 und 4 WindSeeG | 11 713 – 21 602 |
+| 117 | Erteilung der Erlaubnis, die Anlage durch eine Person betreiben zu lassen, die die Gewähr für den ordnungsgemäßen Betrieb der Anlage bietet nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 57 Absatz 5, § 56 WindSeeG | 310 |
+| 118 | Freigabe der Beseitigung einer Einrichtung nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 58 Absatz 1 WindSeeG | 11 713 – 21 602 |
+| 119 | Feststellung über das Vorliegen der Anforderungen an (neue) verantwortliche Personen im Rahmen von deren Bestellung nach dem<br>WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 56 Absatz 4 WindSeeG | 433 |
+| 120 | Vollziehung der Übertragung des Planfeststellungsbeschlusses oder der Plangenehmigung auf einen anderen Inhaber/Betreiber nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 56 Absatz 5 WindSeeG | 123 |
+| 121 | Aufnahme, Änderung oder Ergänzung von Nebenbestimmungen eines Planfeststellungsbeschlusses, einer Plangenehmigung, einer Anordnung oder eines sonstigen Bescheides nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | §§ 35, 36 VwVfG<br> i. V. m. § 74 Absatz 2 VwVfG | 6 488 – 14 752 |
+| 122 | Ausstellung einer Haftungs- oder Pflichtversicherungsbescheinigung | § 2 Absatz 2 und § 4 Absatz 1 ÖlSG<br> § 5 Absatz 2 sowie § 8 Absatz 2 SeeVersNachwG<br> § 2 Absatz 2 und § 6 HNSG<br> § 4 Absatz 1 ÖlPflichtVersBeschV<br> § 4 Absatz 1 und 2 SeeVersNachwV<br> § 3 Absatz 1 HNSPflichtVersBeschV | 118 |
+| 123 | Genehmigung von Plänen zur Gefahrenabwehr auf dem Schiff | § 7 Absatz 2 SeeEigensichV | 218 – 1 042 |
+| 124 | Genehmigung von Änderungen von Plänen zur Gefahrenabwehr auf dem Schiff | § 7 Absatz 4 Satz 2 SeeEigensichV | 50 – 999 |
+| 125 | Genehmigung eines Zusatzes zum Plan zur Gefahrenabwehr auf dem Schiff im Hinblick auf den Einsatz von privatem Wachpersonal | § 7 Absatz 2a SeeEigensichV | 322 |
+| 126 | Ausstellung des internationalen oder vorläufigen internationalen Zeugnisses über die Gefahrenabwehr an Bord (ISSC) | § 8 Absatz 1 SeeEigensichV | 176 |
+| 127 | Durchführung von Zwischen- oder zusätzlichen Überprüfungen für das ISSC | § 8 Absatz 3 SeeEigensichV | 123 |
+| 128 | Ausstellung des Dokuments zur lückenlosen Stammdatendokumentation | § 13 Absatz 1 FlRG, § 30a FlRV | 120 |
+| 129 | Befreiung von der Meldepflicht | § 10 Absatz 6 SeeEigensichV<br> i. V. m. Artikel 7 Verordnung (EG) Nr. 725/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Erhöhung der Gefahrenabwehr auf Schiffen und Hafenanlagen, die zuletzt durch<br> die Verordnung (EG) Nr. 219/2009 (ABl. L 87 vom 31.3.2009, S. 109) geändert worden ist. | 395 |
+| 130 | Anerkennung eines Unternehmens als anerkannte Stelle zur Gefahrenabwehr | § 3 Absatz 2 SeeEigensichV | 5 103 |
+| 131 | Befreiungen nach Regel 4 Teil A, Kapitel I i. V. m. Kapitel XI SOLAS | § 4, Anlage A.I.11.1, 11.2 SchSG<br> i. V. m. Regel 4 Teil A, Kapitel I<br> i. V. m. Kapitel XI SOLAS | 132 |
+| 132 | Anlassbezogene Sonderbescheinigungen | § 4, Anlage A.I.11.1, 11.2 SchSG<br> i. V. m. SOLAS Kapitel XI-1, XI-2 | 149 – 329 |
+| 133 | Zustimmung zu einer Sicherheitserklärung, bei der Beteiligte über einen längeren Zeitraum unter unveränderten Bedingungen zusammenwirken | § 9 Absatz 3 Satz 2 SeeEigensichV | 250 |
+| 134 | Besichtigungen an Bord für das ISSC | § 8 SeeEigensichV | 750 – 2 198 |
+| 135 | Anerkennung einer juristischen Person als benannte Konformitätsbewertungsstelle | § 19 Absatz 1 SchAusrV | 4 195 – 14 985 |
+| 136 | Prüfung der Erfüllung der Anforderungen an eine Konformitätsbewertungsstelle | § 23 Absatz 3 SchAusrV | 1 998 – 6 993 |
+| 137 | Prüfung der in Verkehr zu bringenden oder in Verkehr gebrachten Ausrüstung | § 29 Absatz 5 SchAusrV | 85,35 – 449 |
+| 138 | Überprüfung der in Verkehr zu bringenden oder in Verkehr gebrachten Ausrüstung mit technischer Prüfung | § 29 Absatz 5 SchAusrV | 899 – 1 898 |
+| 139 | Überprüfung der in Verkehr zu bringenden oder in Verkehr gebrachten Ausrüstung mit technischer Prüfung und der Inanspruchnahme externer Prüflaboratorien, Sachverständiger oder Gutachter | § 29 Absatz 5 SchAusrV | 1 298 – 2 697 |
+| 140 | Überprüfung der in Verkehr zu bringenden oder in Verkehr gebrachten Ausrüstung mit technischer Prüfung mit Laborleistungen des BSH | § 29 Absatz 5 SchAusrV | 900 – 1 900 |
+| 141 | Anordnung von Maßnahmen bei Nichtkonformitäten | § 29 Absatz 2 und 3 SchAusrV | 85 – 600 |
+| 142 | Änderung des Eignungsumfanges der Konformitätsbewertungsstelle | § 19 Absatz 1, § 20 Absatz 1 SchAusrV | 200 – 3 000 |
+| 143 | Befreiung von der Pflicht zur Ausrüstung mit einer Abwasserrückhalteanlage | § 18 Absatz 4 Nummer 2 Buchstabe b i. V. m. Absatz 5 SeeUmwV | 120 |
+| 144 | Befreiung von der Ballastwasser-Behandlung | § 40 Satz 1 Nummer 2 SeeUmwV | 6 450 – 13 410 |
+| 145 | Zulassung eines Ballastwasser-Behandlungssystems mit aktiven Substanzen mit Beteiligung anderer Behörden | § 42 Absatz 1 i. V. m. Absatz 3 SeeUmwV | 130 047 |
+| 146 | Zulassung eines Ballastwasser-Behandlungssystems mit aktiven Substanzen mit Beteiligung anerkannter Einrichtungen oder akkreditierter Labore | § 42 Absatz 1 i. V. m. Absatz 3 SeeUmwV | nach<br>Zeitaufwand |
+| 147 | Zulassung eines Ballastwasser-Behandlungssystems ohne aktive Substanzen mit Beteiligung anderer Behörden | § 42 Absatz 1 i. V. m. Absatz 3 SeeUmwV | 85 690 |
+| 148 | Zulassung eines Ballastwasser-Behandlungssystems ohne aktive Substanzen mit Beteiligung anerkannter Einrichtungen oder akkreditierter Labore | § 42 Absatz 1 i. V. m. Absatz 3 SeeUmwV | nach<br>Zeitaufwand |
+| 149 | Zulassung eines Ballastwasser-Behandlungssystems mit veränderter Durchflussrate aufgrund von Erprobungen an Bord und an Land | § 42 Absatz 1 i. V. m. Absatz 3 SeeUmwV | 68 552 |
+| 150 | Zulassung eines Ballastwasser-Behandlungssystems mit veränderter Durchflussrate aufgrund der Überprüfung von Dokumenten | § 42 Absatz 1 i. V. m. Absatz 3 SeeUmwV | nach<br>Zeitaufwand |
+| 151 | Baumusterzulassung auf Basis einer ausländischen Baumusterzulassung sowie mindestens der Überprüfung der Prüfberichte der Erprobungen an Land | § 42 Absatz 1 i. V. m. Absatz 3 SeeUmwV | 2 571 |
+| 152 | Baumusterzulassung auf Basis einer ausländischen Baumusterzulassung sowie der Überprüfung aller übrigen zulassungsrelevanten Unterlagen | § 42 Absatz 1 i. V. m. Absatz 3 SeeUmwV | 3 856 |
+| 153 | Zulassung technischer Änderungen an zugelassenen Ballastwasser-Behandlungssystemen | § 42 Absatz 1 i. V. m. Absatz 3 und 4 SeeUmwV | nach<br>Zeitaufwand |
+| 154 | Anerkennung einer alternativen Ballastwasser-Behandlungsmethode | § 1 Nummer 16, § 5 Absatz 1 Nummer 4c SeeAufgG | nach<br>Zeitaufwand |
+| 155 | Änderung oder Übertragung eines Zulassungszeugnisses für ein Ballastwasser-Behandlungssystem | § 42 Absatz 4 SeeUmwV | 223 |
+| 156 | Prüfung der Qualifikation einer Person, die Probenahmen und Analysen im Rahmen von Inbetriebnahmeprüfungen vornimmt | § 45 Absatz 2 Satz 2 SeeUmwV | 3 865 |
+| 157 | Prüfung der Qualifikation einer Stelle, die Probenahmen und Analysen im Rahmen von Inbetriebnahmeprüfungen vornimmt | § 45 Absatz 2 Satz 2 SeeUmwV | 3 221<br>zuzüglich 644 pro<br>Mitarbeitenden |
+| 158 | Zulassung des Einsatzes eines indikativen Messgeräts im Rahmen von Inbetriebnahmeprüfungen | § 45 Absatz 3 Satz 2 SeeUmwV | 3 221 – 9 663 |
+| 159 | Fertigung eines feststellenden Verwaltungsakts |  | nach<br> Zeitaufwand |
 
 Abschnitt 5
 
@@ -905,25 +905,31 @@ Gebühren und Auslagen
 | **F. Sonstige individuell zurechenbare öffentliche Leistungen auf dem Gebiet der Verhütung der Meeresverschmutzung** |  |  |  |
 | 2501 | Verlängerung der Gültigkeit eines Internationalen Zeugnisses über  – die Verhütung der Ölverschmut-<br> zung (IOPP-Zeugnis), – die Verhütung der Luftverunreini-<br> gung durch Schiffe (IAPP-Zeugnis), – die Verhütung der Verschmutzung<br> bei der Beförderung schädlicher flüssiger Stoffe als Massengut, – die Verhütung der Verschmutzung<br> durch Abwasser (ISPP-Zeugnis), bis zu fünf Monaten |  | 65 |
 | 2502 | Zulassungen von Anlagen und Geräten zur Verhütung der Meeresverschmutzung | § 3 Absatz 3 Nummer 2 SchSV i. V. m.<br> § 1 Absatz 2 Abschnitt A. II. Anlage SchSG i. V. m. MARPOL Anlagen I, II, IV, V, VI | 778 |
-| 2503 | Erteilung des Zeugnisses<br> über die Eignung zur Beförderung<br> gefährlicher Chemikalien als<br> Massengut (BCH-Zeugnis)<br> nach MARPOL Anlage II Regel 11 i. V. m. Abschnitt 1.6.4 des Codes für den Bau und die Ausrüstung von Schiffen zur Beförderung gefährlicher Chemikalien als Massengut (BCH-Code) (BCH-Zeugnis) | § 9 Absatz 1, 3 Nummer 1 i. V. m. Anlage 2<br> Abschnitt A. 1. II. Nummer 16 SchSV<br> MARPOL Anlage II Regel 11<br> i. V. m. Abschnitt 1.6.4 des Codes<br> für den Bau und die Ausrüstung von Schiffen zur Beförderung gefährlicher Chemikalien als Massengut (BCH-Code) | nach<br> Zeitaufwand |
 | 2553 | Erteilung des Internationalen Zeugnisses über die Eignung zur Beförderung gefährlicher<br> Chemikalien als Massengut<br> nach MARPOL Anlage II Regel 11 i. V. m. Abschnitt 1.5.4<br> des Internationalen Codes<br> für den Bau und die Ausrüstung von Schiffen zur Beförderung gefährlicher Chemikalien als Massengut (IBC-Code) (IBC-Zeugnis) | § 9 Absatz 1 und § 3 Absatz 3 Nummer 2<br> Anlage 2 Abschnitt A. 1. I. Nummer 9 SchSV<br> i. V. m. SOLAS Regel VII/10<br> i. V. m. Regel I/12 | nach<br> Zeitaufwand |
 | 2554 | Erteilung des Internationalen Zeugnisses über die Eignung zur Beförderung verflüssigter Gase als Massengut (IGC-Zeugnis) | § 9 Absatz 1 und § 3 Absatz 3 Nummer 2<br> Anlage 2 Abschnitt A. 1. I. Nummer 10 SchSV i. V. m. SOLAS Regel VII/13<br> i. V. m. Regel I/12 | nach<br> Zeitaufwand |
-| 2557 | Zulassung des Handbuches für Verfahren und Vorkehrungen<br> nach Regel 14 i. V. m. Anhang 4 der Anlage II des MARPOL-Übereinkommens 1973/78 | § 1 Nummer 4, § 6 Absatz 1 SeeAufgG i. V. m. § 2 Absatz 1, § 10 Absatz 2 und<br> Anlage Abschnitt A. II. SchSG<br> i. V. m. § 5 Absatz 1 und 4 SchSV<br> i. V. m. dem MARPOL-Gesetz<br> (in der Fassung der Bekanntmachung vom 18. September 1998 (BGBl. 1998 II S. 2546), in der jeweils gültigen Fassung)<br> i. V. m. den Verordnungen über<br> Änderungen Internationaler Vorschriften über den Umweltschutz im Seeverkehr<br> i. V. m. Regel 14 und Anhang 4 der Anlage II des MARPOL-Übereinkommens | 119 |
-| 2558 | Genehmigung des bordeigenen Notfallplanes für Ölverschmutzungen (SOPEP) nach MARPOL Anlage I<br> Regel 37 oder des bordeigenen Notfallplanes für Meeresverschmutzungen durch schädliche flüssige Stoffe (SMPEP) nach MARPOL Anlage II<br> Regel 17 bzw. des bordeigenen Notfallplans für Meeresverschmutzungen nach MARPOL Anlage I Regel 37 Absatz 3 und Anlage II Regel 17 Absatz 3 | § 1 Nummer 4, § 6 Absatz 1 SeeAufgG i. V. m. § 1 Absatz 2, § 10 Absatz 2<br> und Anlage Abschnitt A. II. SchSG<br> i. V. m. § 5 Absatz 1 SchSV i. V. m. dem<br> MARPOL-Gesetz (in der Fassung der Bekanntmachung vom 18. September 1998 (BGBl. 1998 II S. 2546), in der jeweils gültigen Fassung)<br> i. V. m. den Verordnungen über<br> Änderungen Internationaler Vorschriften über Umweltschutz im Seeverkehr<br> i. V. m. Regel 37 der Anlage I des<br> MARPOL-Übereinkommens bzw.<br> Regel 17 der Anlage II des<br> MARPOL-Übereinkommens bzw.<br> Regel 37 Absatz 3 der Anlage I und<br> Regel 17 Absatz 3 der Anlage II<br> des MARPOL-Übereinkommens | 65 |
-| 2580 | Genehmigung der Einleitrate von unbehandeltem Abwasser<br> nach MARPOL Anlage IV Regel 11 Absatz 1.1 | § 1 Nummer 4, § 6 Absatz 1 SeeAufgG i. V. m. § 1 Absatz 2, § 10 Absatz 2<br> und Anlage Abschnitt A. II. SchSG<br> i. V. m. dem § 5 Absatz 1 SchSV<br> i. V. m. demIntMeerSchÜbk1973G<br> i. V. m. den Verordnungen über<br> Änderungen Internationaler Vorschriften über Umweltschutz im Seeverkehr<br> i. V. m. Regel 11 Absatz 1.1 der Anlage IV des MARPOL-Übereinkommens | 131 |
-| 2590 | Befreiung nach MARPOL Anlage VI Regel 3 Absatz 2 | § 1 Nummer 4, § 6 Absatz 1 SeeAufgG i. V. m. dem IntMeerSchÜbk1973G<br> i. V. m. den Verordnungen über<br> Änderungen Internationaler Vorschriften über Umweltschutz im Seeverkehr<br> i. V. m. Regel 3 Absatz 2 der Anlage VI<br> des MARPOL-Übereinkommens | nach<br> Zeitaufwand |
-| 2591 | Zulassung eines emissionsmindernden schiffsbezogenen technischen Verfahrens nach § 13 Absatz 5 der<br> See-Umweltverhaltensverordnung | § 13 Absatz 5 SeeUmwVerhV<br> i. V. m. dem IntMeerSchÜbk1973G<br> i. V. m. den Verordnungen über<br> Änderungen Internationaler Vorschriften über Umweltschutz im Seeverkehr<br> i. V. m. Regel 4 der Anlage VI<br> des MARPOL-Übereinkommens | nach<br> Zeitaufwand |
 | 2600 | Erteilung des Internationalen Zeugnisses über die Ballastwasser-Behandlung nach Regel E-2 der Anlage des Ballastwasser-Übereinkommens vor Indienststellung des Schiffes | § 9 Absatz 3 Nummer 1 i. V. m.<br> § 3 Absatz 3 Nummer 2 und Anlage 2 Abschnitt A. 1. VII. Nummer 27b SchSV i. V. m. Artikel 7 und Regel E-2 der Anlage des Ballastwasser-Übereinkommens | 718 |
 | 2601 | Erteilung des Internationalen<br> Zeugnisses über die Ballastwasser-Behandlung nach Regel E-2 der Anlage des Ballastwasser-Übereinkommens für vorhandene Schiffe | § 9 Absatz 3 Nummer 1 i. V. m. Anlage 2 Abschnitt A. 1. VII. Nummer 27b SchSV<br> i. V. m. Artikel 7 und Regel E-2 der Anlage<br> des Ballastwasser-Übereinkommens | 592 |
 | 2602 | Verlängerung des Internationalen Zeugnisses über die Ballastwasser-Behandlung | § 9 Absatz 3 Nummer 1 i. V. m.<br> § 3 Absatz 3 Nummer 2 und Anlage 2 Abschnitt A. 1. VII. Nummer 27b SchSV<br> i. V. m. Artikel 7 und Regel E-2 der Anlage<br> des Ballastwasser-Übereinkommens | 119 |
-| 2603 | Zulassung des Ballastwasser-Behandlungsplans nach § 19 Absatz 1 der See-Umweltverhaltensverordnung | § 19 Absatz 1 SeeUmwVerhV<br> i. V. m. BallastWG und der<br> Ballastwasser-Änderungsverordnungen<br> i. V. m. Regel B-1 der Anlage zum<br> Ballastwasser-Übereinkommen | 131 |
-| 2604 | Genehmigung von Änderungen im Sinne der Anlage<br> Regel E-1 Absatz 10 des<br> Ballastwasser-Übereinkommens | § 1 Nummer 4, § 6 Absatz 1 SeeAufgG i. V. m. § 2 Absatz 1 Nummer 1, § 10 Absatz 2 und Anlage Abschnitt A. IX. SchSG i. V. m. § 5 Absatz 1, 4 SchSV i. V. m. dem BallastWG und den<br> Ballastwasser-Änderungsverordnungen i. V. m. Regel E-1 Absatz 10 Anlage zum Ballastwasser-Übereinkommen | nach<br> Zeitaufwand |
-| 2605 | Erteilung der Inventarbescheinigung nach Erstbesichtigung<br> nach § 24 Absatz 1 Satz 1 der<br> See-Umweltverhaltensverordnung | Artikel 9 Absatz 1 Unterabsatz 1 der Verordnung (EU) Nr. 1257/2013 des Europäischen Parlaments und des Rates vom 20. November 2013 über das<br> Recycling von Schiffen und zur Änderung der Verordnung (EG) Nr. 1013/2006 und der Richtlinie 2009/16/EG<br> i. V. m. dem Anhang des Durchführungsbeschlusses (EU) 2016/2325 der Kommission vom 19. Dezember 2016<br> i. V. m. § 24 Absatz 1 Satz 1 SeeUmwVerhV | 855 |
-| 2606 | Erteilung der Inventarbescheinigung nach Erneuerungsbesichtigung<br> nach § 24 Absatz 1 Satz 1 der<br> See-Umweltverhaltensverordnung | Artikel 9 Absatz 1 Unterabsatz 1 Absatz 3 der Verordnung (EU) Nr. 1257/2013 des Europäischen Parlaments und des Rates vom 20. November 2013 über das<br> Recycling von Schiffen und zur Änderung<br> der Verordnung (EG) Nr. 1013/2006 und<br> der Richtlinie 2009/16/EG<br> i. V. m. dem Anhang des Durchführungsbeschlusses (EU) 2016/2325 der<br> Kommission vom 19. Dezember 2016<br> i. V. m. § 24 Absatz 1 Satz 1 SeeUmwVerhV | 418 |
-| 2607 | Verlängerung der Geltungsdauer der Inventarbescheinigung<br> nach § 24 Absatz 2 der<br> See-Umweltverhaltensverordnung | Artikel 9 Absatz 7 und 8<br> der Verordnung (EU) Nr. 1257/2013 des Europäischen Parlaments und des Rates vom 20. November 2013 über das<br> Recycling von Schiffen und zur Änderung<br> der Verordnung (EG) Nr. 1013/2006 und<br> der Richtlinie 2009/16/EG<br> i. V. m. § 24 Absatz 2 SeeUmwVerhV | 131 |
-| 2608 | Erteilung der Recyclingfähigkeitsbescheinigung<br> nach § 24 Absatz 1 Satz 1 der<br> See-Umweltverhaltensverordnung | Artikel 9 Absatz 9<br> der Verordnung (EU) Nr. 1257/2013 des Europäischen Parlaments und des Rates vom 20. November 2013 über das<br> Recycling von Schiffen und zur Änderung<br> der Verordnung (EG) Nr. 1013/2006 und<br> der Richtlinie 2009/16/EG<br> i. V. m. dem Anhang des Durchführungsbeschlusses (EU) 2016/2321 der<br> Kommission vom 19. Dezember 2016<br> i. V. m. § 24 Absatz 1 Satz 1 SeeUmwVerhV | 538 |
-| 2609 | Verlängerung der Geltungsdauer der Recyclingfähigkeitsbescheinigung nach § 24 Absatz 2 der<br> See-Umweltverhaltensverordnung | Artikel 10 Absatz 5<br> der Verordnung (EU) Nr. 1257/2013 des Europäischen Parlaments und des Rates vom 20. November 2013 über das<br> Recycling von Schiffen und zur Änderung<br> der Verordnung (EG) Nr. 1013/2006 und<br> der Richtlinie 2009/16/EG<br> i. V. m. § 24 Absatz 2 SeeUmwVerhV | 131 |
-| 2610 | Genehmigungen und Prüfungen nach der Verordnung (EU) Nr. 1257/2013 und/oder nach dem Übereinkommen von Hongkong | nach Abschnitt 4a,<br> § 23 Absatz 1 SeeUmwVerhV<br> i. V. m. der Verordnung (EU) Nr. 1257/2013 oder dem Übereinkommen von Hongkong von 2009 über das sichere und umweltgerechte Recycling von Schiffen | nach<br> Zeitaufwand |
+| 2603 | Genehmigung von Änderungen im Sinne der Anlage<br> Regel E-1 Absatz 10 des<br> Ballastwasser-Übereinkommens | § 1 Nummer 4, § 6 Absatz 1 SeeAufgG i. V. m. § 2 Absatz 1 Nummer 1, § 10 Absatz 2 und Anlage Abschnitt A. IX. SchSG i. V. m. § 5 Absatz 1, 4 SchSV i. V. m. dem BallastWG und den<br> Ballastwasser-Änderungsverordnungen i. V. m. Regel E-1 Absatz 10 Anlage zum Ballastwasser-Übereinkommen | nach<br> Zeitaufwand |
+| 2604 | Erteilung der Inventarbescheinigung nach Erstbesichtigung nach Artikel 9 Absatz 1 bis 8 der Verordnung (EU) Nr. 1257/2013 oder nach Anlage Regel 11 Absatz 1 bis 10 des Übereinkommens von Hongkong | § 9 Absatz 1 und 3 Satz 1 Nummer 1, Anlage 2<br>Abschnitt A. 1. VII.<br>Nummer (27.)c) SchSV | 855 |
+| 2605 | Erteilung der Inventarbescheinigung nach Erneuerungsbesichtigung nach Artikel 9 Absatz 1 bis 8 der Verordnung (EU) Nr. 1257/2013 oder nach Anlage Regel 11 Absatz 1 bis 10 des Übereinkommens von Hongkong | § 9 Absatz 1 und 3 Satz 1 Nummer 1, Anlage 2<br>Abschnitt A. 1. VII.<br>Nummer (27.)c) SchSV | 418 |
+| 2606 | Verlängerung der Geltungsdauer der Inventarbescheinigung nach Artikel 9 Absatz 1 bis 8 der Verordnung (EU) Nr. 1257/2013 oder nach Anlage Regel 11 Absatz 1 bis 10 des Übereinkommens von Hongkong | § 9 Absatz 1 und 3 Satz 1 Nummer 1, Anlage 2<br>Abschnitt A. 1. VII.<br>Nummer (27.)c) SchSV | 131 |
+| 2607 | Erteilung der Recyclingfähigkeitsbescheinigung nach Artikel 9 Absatz 9 der Verordnung (EU) Nr. 1257/2013 oder nach Anlage Regel 11 Absatz 11 des Übereinkommens von Hongkong | § 9 Absatz 1 und 3 Satz 1 Nummer 1, Anlage 2<br>Abschnitt A. 1. VII.<br>Nummer (27.)d) SchSV | 538 |
+| 2608 | Verlängerung der Geltungsdauer der Recyclingfähigkeitsbescheinigung nach Artikel 9 Absatz 9 der Verordnung (EU) Nr. 1257/2013 oder nach Anlage Regel 11 Absatz 11 des Übereinkommens von Hongkong | § 9 Absatz 1 und 3 Satz 1 Nummer 1, Anlage 2<br>Abschnitt A. 1. VII.<br>Nummer (27.)d) SchSV | 131 |
+| 2700 | Vorläufige Bewertung von flüssigen Stoffen | § 10 SeeUmwV | nach<br>Zeitaufwand |
+| 2701 | Zulassung des Handbuchs über Verfahren und Vorkehrungen | § 11 SeeUmwV | 119 |
+| 2702 | Zulassung der Einleitrate von unbehandeltem Schiffsabwasser nach MARPOL Anlage IV Regel 11 Absatz 1.1 | § 12 Absatz 2 SeeUmwV | 131 |
+| 2703 | Genehmigung für das Einleiten von Schiffsabwasser in Polargewässer mit einem Eisbedeckungsgrad von über 1/10 | § 13 Satz 1 Nummer 2 SeeUmwV | 132 |
+| 2704 | Befreiung nach MARPOL Anlage VI Regel 3 Absatz 2 | § 23 Absatz 2 SeeUmwV | nach<br>Zeitaufwand |
+| 2705 | Gestattung eines emissionsmindernden schiffsbezogenen technischen Verfahrens | § 25 Absatz 1 SeeUmwV | nach<br>Zeitaufwand |
+| 2706 | Zulassung des Ballastwasser-Behandlungsplans | § 41 Absatz 1 SeeUmwV | 131 |
+| 2707 | Inbetriebnahmeprüfung eines Ballastwasser-Behandlungssystems | § 45 Absatz 1 SeeUmwV | nach<br>Zeitaufwand |
+| 2708 | Inbetriebnahmeprüfung eines Ballastwasser-Behandlungssystems, wenn das Umgebungswasser für die Inbetriebnahmeprüfung nicht geeignet ist | § 45 Absatz 5 SeeUmwV | nach<br>Zeitaufwand |
+| 2709 | Befreiung von der Pflicht, ein Mülltagebuch zu führen | § 57 Absatz 3 SeeUmwV | nach<br>Zeitaufwand |
+| 2710 | Zulassung eines elektronischen Tagebuchs | § 60 Absatz 3 SeeUmwV | 165 |
+| 2711 | Zulassung eines elektronischen Aufzeichnungssystems | § 60 Absatz 4 SeeUmwV | 140 |
+| 2712 | Zulassung eines elektronischen Tagebuchs im Rahmen der Einflaggung eines Schiffes, das eine Zulassung von einem anderen Flaggenstaat besitzt | § 60 Absatz 5 SeeUmwV | 140 |
+| 2713 | Genehmigung des bordeigenen Notfallplans für Ölverschmutzungen (SOPEP) nach MARPOL Anlage I Regel 37 oder des bordeigenen Notfallplans für Meeresverschmutzungen durch schädliche<br>flüssige Stoffe (SMPEP) nach MARPOL Anlage II Regel 17 bzw. des bordeigenen Notfallplans für Meeresverschmutzungen nach MARPOL Anlage I Regel 37<br>Absatz 3 und Anlage II Regel 17 Absatz 3 | § 61 Absatz 3 SeeUmwV | 65 |
 | **III. Individuell zurechenbare öffentliche Leistungen auf dem Gebiet des Seearbeitsrechts** |  |  |  |
 | **A. Maritime Medizin** |  |  |  |
 | 3001 | Ausstellung des Seediensttauglichkeitszeugnisses, ggf. zuzüglich Gebühren nach Nummer 3002 oder Nummer 3003 | § 12 Absatz 3 SeeArbG<br> i. V. m. § 13 Absatz 2, § 14 Absatz 1 SeeArbG | 19,65 |

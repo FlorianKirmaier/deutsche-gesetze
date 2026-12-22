@@ -3,7 +3,7 @@
 - **Abkürzung:** BwFinSVermG
 - **Ausfertigung:** 2022-07-01
 - **Fundstelle:** BGBl I 2022, 1030
-- **Stand:** Zuletzt geändert durch Art. 6 G v. 30.9.2025 I Nr. 231
+- **Stand:** Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/bwfinsvermg/> (BJNR103010022.xml)
 
 > (+++ Textnachweis ab: 7.7.2022 +++)

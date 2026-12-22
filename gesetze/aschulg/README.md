@@ -3,6 +3,7 @@
 - **Abkürzung:** ASchulG
 - **Ausfertigung:** 2013-08-26
 - **Fundstelle:** BGBl I 2013, 3306
+- **Stand:** Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/aschulg/> (BJNR330600013.xml)
 
 > (+++ Textnachweis ab: 1.1.2014 +++)

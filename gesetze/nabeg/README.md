@@ -3,7 +3,7 @@
 - **Abkürzung:** NABEG
 - **Ausfertigung:** 2011-07-28
 - **Fundstelle:** BGBl I 2011, 1690
-- **Stand:** Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 351
+- **Stand:** Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 399
 - **Sonst:** Das G ist gem. Art. 7 Abs. 1 G v. 28.7.2011 I 1690 am 5.8.2011 in Kraft getreten
 - **Quelle:** <https://www.gesetze-im-internet.de/nabeg/> (BJNR169010011.xml)
 
@@ -23,7 +23,7 @@ Das G wurde als Artikel 1 des G v. 28.7.2011 I 1690 vom Bundestag beschlossen
 
 ### § 2 Anwendungsbereich, Verordnungsermächtigung
 
-(1) Dieses Gesetz gilt nur für die Errichtung oder Änderung von länderübergreifenden oder grenzüberschreitenden Höchstspannungsleitungen und Offshore-Anbindungsleitungen, die in einem Gesetz über den Bundesbedarfsplan nach § 12e Absatz 4 Satz 1 des Energiewirtschaftsgesetzes als solche gekennzeichnet sind. § 18 Absatz 2 bleibt unberührt.
+(1) Dieses Gesetz gilt nur für die Errichtung oder Änderung von länderübergreifenden oder grenzüberschreitenden Höchstspannungsleitungen, die in einem Gesetz über den Bundesbedarfsplan nach § 12e Absatz 4 Satz 1 des Energiewirtschaftsgesetzes als solche gekennzeichnet sind. § 18 Absatz 2 bleibt unberührt.
 
 (2) Die Bundesregierung wird ermächtigt, in einer Rechtsverordnung mit Zustimmung des Bundesrates für Leitungen nach Absatz 1 festzulegen, dass die Planfeststellungsverfahren nach Abschnitt 3 von der Bundesnetzagentur durchgeführt werden.
 
@@ -197,7 +197,7 @@ Der Vorhabenträger legt der Bundesnetzagentur auf Grundlage der Ergebnisse der 
 
 (2) Der Vorhabenträger, die Träger öffentlicher Belange und diejenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben, sind von dem Erörterungstermin zu benachrichtigen. Sind außer der Benachrichtigung der Träger öffentlicher Belange und des Vorhabenträgers mehr als 50 Benachrichtigungen vorzunehmen, können diese Benachrichtigungen durch öffentliche Bekanntmachung ersetzt werden. Die öffentliche Bekanntmachung wird dadurch bewirkt, dass der Erörterungstermin auf der Internetseite der Bundesnetzagentur und in örtlichen Tageszeitungen bekannt gemacht wird, die in dem Bereich verbreitet sind, in dem sich das Vorhaben voraussichtlich auswirken wird. Im Übrigen sind für die Erörterung die Vorschriften über die mündliche Verhandlung im förmlichen Verwaltungsverfahren nach § 67 Absatz 1 Satz 3, Absatz 2 Nummer 1 und 4 und Absatz 3 und § 68 des Verwaltungsverfahrensgesetzes und die Vorschriften für Massenverfahren nach den §§ 17 bis 19 des Verwaltungsverfahrensgesetzes entsprechend anzuwenden.
 
-(3) Die Bundesnetzagentur kann auf eine Erörterung im Sinne des § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 in Verbindung mit § 42 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung verzichten. Ein Erörterungstermin findet nicht statt, wenn
+(3) Die Bundesnetzagentur kann auf eine Erörterung im Sinne des § 73b des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 in Verbindung mit § 42 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung verzichten. Ein Erörterungstermin findet nicht statt, wenn
 
 - 1. Einwendungen und Stellungnahmen gegen das Vorhaben nicht oder nicht rechtzeitig erhoben worden sind,
 
@@ -259,7 +259,7 @@ Jedes Land, das von der Entscheidung nach § 12 Absatz 2 und 3 betroffen ist, is
 
 (2) Die Geltungsdauer der Entscheidung nach § 12 Absatz 2 ist auf zehn Jahre befristet. Die Frist kann durch die Bundesnetzagentur um weitere fünf Jahre verlängert werden. Die Fristverlängerung soll erfolgen, wenn sich die für die Beurteilung maßgeblichen rechtlichen und tatsächlichen Verhältnisse nicht verändert haben.
 
-(3) Die Entscheidung nach § 12 hat keine unmittelbare Außenwirkung und ersetzt nicht die Entscheidung über die Zulässigkeit der Ausbaumaßnahme. Sie kann nur im Rahmen des Rechtsbehelfsverfahrens gegen die Zulassungsentscheidung für die jeweilige Ausbaumaßnahme überprüft werden. § 75 Absatz 1a des Verwaltungsverfahrensgesetzes ist entsprechend anzuwenden.
+(3) Die Entscheidung nach § 12 hat keine unmittelbare Außenwirkung und ersetzt nicht die Entscheidung über die Zulässigkeit der Ausbaumaßnahme. Sie kann nur im Rahmen des Rechtsbehelfsverfahrens gegen die Zulassungsentscheidung für die jeweilige Ausbaumaßnahme überprüft werden. § 75 Absatz 2 des Verwaltungsverfahrensgesetzes ist entsprechend anzuwenden.
 
 ### § 16 Veränderungssperren
 
@@ -523,7 +523,7 @@ Wird ein Antrag auf eine der in Satz 1 genannten Amtshandlungen nach Beginn der 
 
 (2) Den nach Landesrecht zuständigen Behörden obliegt die Durchführung des Planfeststellungsverfahrens oder des Plangenehmigungsverfahrens nach den Regelungen des Abschnitts 3 für alle Vorhaben im Anwendungsbereich dieses Gesetzes, die nicht durch die Rechtsverordnung nach § 2 Absatz 2 auf die Bundesnetzagentur übertragen worden sind, und die Aufgaben nach § 27.
 
-(3) Die Bundesnetzagentur ist verpflichtet, dem Bundesministerium für Wirtschaft und Energie sowie dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit regelmäßig in nicht personenbezogener Form über den Verfahrensstand zur Bundesfachplanung und zur Planfeststellung zu berichten.
+(3) (weggefallen)
 
 (4) Soweit für die Bundesfachplanung und die Planfeststellung Geodaten, die bei einer Behörde oder einem Dritten zur Erfüllung öffentlicher Aufgaben vorhanden sind, benötigt werden, sind diese Daten auf Verlangen dem Vorhabenträger, den von ihm Beauftragten, der Bundesnetzagentur und den zuständigen Planfeststellungsbehörden der Länder für die Zwecke der Bundesfachplanung und der Planfeststellung zur Verfügung zu stellen. Der Betreiber von Einheiten Kritischer Infrastrukturen im Sinne von § 2 Absatz 6 der Verordnung zur Bestimmung Kritischer Infrastrukturen nach dem BSI-Gesetz kann die Herausgabe von Geodaten verweigern, wenn diese Daten besonders schutzbedürftig sind. Der Betreiber kann in diesem Fall die Geodaten über ein geeignetes Verfahren zur Verfügung stellen, wenn ihm die Datenhoheit über seine Geodaten garantiert wird. Die §§ 8 und 9 des Umweltinformationsgesetzes und entsprechende Regelungen des Landesrechts bleiben unberührt.
 

@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1871-05-15
 - **Fundstelle:** RGBl 1871, 127
 - **Neuf:** Neugefasst durch Bek. v. 13.11.1998 I 3322;
-- **Stand:** zuletzt geändert durch Art. 1 G v. 20.3.2026 I Nr. 95
+- **Stand:** zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396
 - **Quelle:** <https://www.gesetze-im-internet.de/stgb/> (BJNR001270871.xml)
 
 > (+++ Textnachweis Geltung ab: 1.4.1985 +++)(+++ Zur Anwendung d. §§ 73d u. 74a vgl. § 184b F ab 27.12.2003 +++)(+++ Zur Anwendung d. § 152a Abs. 4 vgl. § 152c Abs. 2 Satz 2 +++)(+++ Zur Anwendung d. § 73e Abs. 1 Satz 1 vgl. Art. 316j StGBEG +++) (+++ Zur Anwendung d. § 74a vgl. § 95 Satz 2 MPDG +++)(+++ Zur Anwendung d. § 74a vgl. §§ 184k, 201a u. § 176e +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EWGRL 439/91 (CELEX Nr: 31991L0439) vgl. G v. 24.4.1998 I 747 EURaBes 913/2008 (CELEX Nr: 32008F0913) vgl. G v. 16.3.2011 I 418 EURL 42/2014 (CELEX Nr: 32014L0042) vgl. G v. 13.4.2017 I 872 Umsetzung der EURL 2018/1673 (CELEX Nr: 32018L1673) vgl. Art. 1 G v. 9.3.2021 I 327 Umetzung der EURaBes 913/2008 (CELEX Nr: 32008F0913) vgl. Art. 4 G v. 4.12.2022 I 2146 Umsetzung der EURL 2016/800 (CELEX Nr: 32016L0800) vgl. Nr. 8 Bek. v. 27.2.2024 I Nr. 69 +++)(+++ Maßgaben aufgrund EinigVtr vgl. StGB Anhang EV; nicht mehr anzuwenden +++)

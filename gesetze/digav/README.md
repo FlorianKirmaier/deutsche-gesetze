@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2020-04-08
 - **Fundstelle:** BGBl I 2020, 768
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 27.1.2026 I Nr. 22
-- **Hinweis:** Änderung durch Art. 9b G v. 14.12.2026 I Nr. 383 mWv 18.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 9b G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/digav/> (BJNR076800020.xml)
 
 > (+++ Textnachweis ab: 21.4.2020 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 2.12.2025 I Nr. 301 u. V v. 27.1.2026 I Nr. 22 +++)
@@ -933,6 +933,7 @@ Der von den Herstellern nach § 23c Absatz 5, § 23d Absatz 4 und 5 sowie § 23e
 | 3. | Abbruch der Nutzung | Anzahl der Nutzer, die die Nutzung während der Anwendungsdauer vorzeitig beendet haben | Anzahl |
 | 4. | Abbruch der Nutzung | Anteil der Nutzer, die die Nutzung während der Anwendungsdauer vorzeitig beendet haben im Verhältnis zur Gesamtzahl der Nutzer | Prozent |
 | 5. | Abbruch der Nutzung | Anzahl der Nutzungstage bis zur vorzeitigen Beendigung der Nutzung | Mittelwert, Standardabweichung, Minimum, Maximum, Medianwert, unteres Quartil (25stes Perzentil), oberes Quartil (75stes Perzentil) |
+| 5a. | Abbruch der Nutzung | Anteil der Nutzer der digitalen Gesundheitsanwendung, die deren Nutzung innerhalb von 28 Tagen nach erstmaliger Anwendung vorzeitig beendet haben, an der Gesamtzahl der Nutzer der jeweiligen digitalen Gesundheitsanwendung im jeweiligen Berichtszeitraum nach § 23a Absatz 3. | Prozent |
 | 6. | Erfolg der Nutzung | Anzahl der Nutzer, die die digitale Gesundheitsanwendung für die gesamte Anwendungsdauer genutzt haben | Anzahl |
 | 7. | Erfolg der Nutzung | Anteil der Nutzer, die die digitale Gesundheitsanwendung für die gesamte Anwendungsdauer genutzt haben im Verhältnis zur Gesamtzahl der Nutzer | Prozent |
 | **Datensatz nach § 23d Absatz 4** |  |  |  |

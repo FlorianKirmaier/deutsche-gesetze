@@ -3,10 +3,10 @@
 - **Abkürzung:** EKFG
 - **Ausfertigung:** 2010-12-08
 - **Fundstelle:** BGBl I 2010, 1807
-- **Stand:** Zuletzt geändert durch Art. 3 G v. 30.9.2025 I Nr. 231
+- **Stand:** Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/ekfg/> (BJNR180700010.xml)
 
-> (+++ Textnachweis ab: 14.12.2010 +++)
+> (+++ Textnachweis ab: 14.12.2010 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 21.12.2026 I Nr. 393 +++)
 
 Überschrift: IdF d. Art. 1 Nr. 1 G v. 12.7.2022 I 1144 mWv 22.7.2022
 

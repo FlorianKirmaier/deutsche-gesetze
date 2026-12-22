@@ -3,7 +3,7 @@
 - **Abkürzung:** ZVALG
 - **Ausfertigung:** 1974-07-31
 - **Fundstelle:** BGBl I 1974, 1660
-- **Stand:** Zuletzt geändert durch Art. 57 Abs. 19 G v. 12.12.2019 I 2652
+- **Stand:** Zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/zvalg/> (BJNR016600974.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1981 +++)

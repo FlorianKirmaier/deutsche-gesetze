@@ -3,8 +3,7 @@
 - **Abkürzung:** AlkStG
 - **Ausfertigung:** 2013-06-21
 - **Fundstelle:** BGBl I 2013, 1650, 1651
-- **Stand:** Zuletzt geändert durch Art. 5 G v. 24.10.2022 I 1838
-- **Sonst:** Mittelbare Änderung durch Art. 15 G v. 24.10.2022 I 1838 ist berücksichtigt
+- **Stand:** Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/alkstg/> (BJNR165100013.xml)
 
 > (+++ Textnachweis ab: 1.1.2018 +++)(+++ Zur Anwendung d. § 9 Abs. 3 vgl. § 23 Abs. 4 AlkStV +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 118/92 (CELEX Nr: 32008L0118) EWGRL 83/92 (CELEX Nr: 31992L0083) EWGRL 84/92 (CELEX Nr: 31992L0084) +++)

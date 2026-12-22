@@ -3,7 +3,7 @@
 - **Abkürzung:** Pkw-EnVKV
 - **Ausfertigung:** 2004-05-28
 - **Fundstelle:** BGBl I 2004, 1037
-- **Stand:** Zuletzt geändert durch Art. 1 V v. 2.3.2026 I Nr. 55
+- **Stand:** Zuletzt geändert durch Art. 1 V v. 15.12.2026 I Nr. 390a
 - **Quelle:** <https://www.gesetze-im-internet.de/pkw-envkv/> (BJNR103700004.xml)
 
 Diese Verordnung dient der Umsetzung der Richtlinie 1999/94/EG des Europäischen Parlaments und des Rates vom 13. Dezember 1999 über die Bereitstellung von Verbraucherinformationen über den Kraftstoffverbrauch und CO<sub>2</sub>-Emissionen beim Marketing für neue Personenkraftwagen (ABl. EG 2000 Nr. L 12 S. 16), zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29. September 2003 (ABl. EU Nr. L 284 S. 1).
@@ -468,7 +468,7 @@ Es ist verboten, in Hinweisen und Aushängen, im Leitfaden, in Werbeschriften un
 
 ### § 7 Ordnungswidrigkeiten
 
-Ordnungswidrig im Sinne des § 15 Absatz 1 Nummer 1 des Energieverbrauchskennzeichnungsgesetzes handelt, wer vorsätzlich oder fahrlässig
+Ordnungswidrig im Sinne des § 15 Absatz 1 Nummer 2 des Energieverbrauchskennzeichnungsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
 - 1. entgegen § 3 Absatz 1 Satz 1 nicht sicherstellt, dass ein Hinweis oder ein Aushang an einer dort genannten Stelle angebracht ist,
 

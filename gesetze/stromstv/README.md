@@ -3,7 +3,7 @@
 - **Abkürzung:** StromStV
 - **Ausfertigung:** 2000-05-31
 - **Fundstelle:** BGBl I 2000, 794
-- **Stand:** Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 340
+- **Stand:** Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393
 - **Quelle:** <https://www.gesetze-im-internet.de/stromstv/> (BJNR079400000.xml)
 
 > (+++ Textnachweis ab: 16.6.2000 +++)(+++ Zur Anwendung vgl. § 21 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 340 +++)

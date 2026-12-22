@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1998-09-09
 - **Fundstelle:** BGBl I 1998, 2860
 - **Stand:** Zuletzt geändert durch Art. 2 V v. 10.9.2025 I Nr. 208
+- **Hinweis:** Änderung durch Art. 3 V v. 9.12.2026 I Nr. 390 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/schsg/> (BJNR286010998.xml)
 
 > (+++ Textnachweis ab: 1.10.1998 +++) (+++ Amtliche Hinweise des Normgebers auf EG-Recht: Umsetzung der EGRL 21/95 (CELEX Nr: 31995L0021) EGRL 58/94 (CELEX Nr: 31994L0058) EGRL 57/94 (CELEX Nr: 31994L0057) EGRL 98/96 (CELEX Nr: 31996L0098) Umsetzung der EGRL 12/2005 (CELEX Nr: 32005L0012) EGRL 33/2005 (CELEX Nr: 32005L0033) vgl. V v. 28.6.2006 I 1417 Umsetzung der EURL 15/2011 (CELEX Nr: 32011L0015) EURL 68/2010 (CELEX Nr: 32010L0068) EGRL 18/2009 (CELEX Nr: 32009L0018) EURL 65/2010 (CELEX Nr: 32010L0065) vgl. V v. 8.3.2012 I 483 Umsetzung der EURL 2016/844 (CELEX Nr: 32016L0844) vgl. V v. 2.7.2017 I 2268 Umsetzung der EURL 2017/2110 (CELEX Nr: 32017L2108) vgl. V v. 3.3.2020 I 412 Umsetzung der EURL 2025/811 (CELEX Nr: 32025L0811) EURL 2024/3099 (CELEX Nr: 32025L3099) vgl. V v. 2.7.2025 I Nr 156 +++)
@@ -3555,8 +3556,6 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, zur Abwehr vo
   - 17. Artikel 7 Nummer 1, Artikel 8 Nummer 1 bis 3, Artikel 9, 10 Absatz 2 bis 4 der Richtlinie 2001/96/EG des Europäischen Parlaments und des Rates vom 4. Dezember 2001 zur Festlegung von harmonisierten Vorschriften und Verfahrensregeln für das sichere Be- und Entladen von Massengutschiffen (ABl. L 13 vom 16.1.2002, S. 9), zuletzt geändert durch Artikel 1 und 2 in Verbindung mit Nummer 9.6 des Anhangs der Verordnung (EG) Nr. 1137/2008 (ABl. L 311 vom 21.11.2008, S. 1)
 
   - 18. (weggefallen)
-
-  - 19. Artikel 5, 6 Absatz 1 bis 6 sowie 8 und 9 Buchstabe b, Artikel 7 Absatz 1 und 2, Artikel 8 Absatz 2 und 4 der Richtlinie (EU) 2016/802 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über eine Verringerung des Schwefelgehalts bestimmter flüssiger Kraft- oder Brennstoffe (ABl. L 132 vom 21.5.2016, S. 58)
 
 - **E.** **Internationale Schiffssicherheitsnormen, die in Deutschland als anwendbare anerkannte Regeln der Technik oder der seemännischen Praxis bekanntgemacht worden sind (§ 6 Abs. 4):**
 

@@ -3,7 +3,7 @@
 - **Abkürzung:** WaffGHZAOWiV
 - **Ausfertigung:** 1976-06-01
 - **Fundstelle:** BGBl I 1976, 1616
-- **Stand:** Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970; 2003 I 1957
+- **Stand:** Zuletzt geändert durch Art. 8 G v. 11.10.2002 I 3970, 2003 I 1957
 - **Quelle:** <https://www.gesetze-im-internet.de/waffghzaowiv/> (BJNR016160976.xml)
 
 > (+++ Textnachweis Geltung ab: 1.7.1977 +++)
