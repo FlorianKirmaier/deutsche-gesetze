@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1965-07-01
 - **Fundstelle:** BGBl I 1965, 585
 - **Neuf:** Neugefasst durch Bek. v. 4.3.1994 I 406;
-- **Stand:** zuletzt geändert durch Art. 51 G v. 2.12.2024 I Nr. 387
+- **Stand:** zuletzt geändert durch Art. 12 Abs. 3 G v. 21.12.2026 I Nr. 412
 - **Quelle:** <https://www.gesetze-im-internet.de/vermbg_2/> (BJNR005850965.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++)(+++ Zur Anwendung vgl. § 17 +++)(+++ Das G ist in dem in Art. 3 des Einigungsvertrages genannten Gebiet gem. Anlage I Kap. VIII Sachg. L Abschn. III Nr. 1 EinigVtr iVm Art. 1 G v. 23.9.1990 II 885, 1070 ab 1. Januar 1991 anzuwenden. Maßgaben nicht mehr anzuwenden gem. Art. 1 Nr. 6 Buchst. h G v. 21.1.2013 I 91 mWv 29.1.2013. +++)

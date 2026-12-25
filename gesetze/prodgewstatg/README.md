@@ -4,12 +4,13 @@
 - **Ausfertigung:** 1975-11-06
 - **Fundstelle:** BGBl I 1975, 2779
 - **Neuf:** Neugefasst durch Bek. v. 21.3.2002 I 1181;
-- **Stand:** zuletzt geändert durch Art. 4 G v. 22.12.2025 I Nr. 354
+- **Stand:** Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 409
+- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 409 mWv 1.1.2031 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/prodgewstatg/> (BJNR027790975.xml)
 
 > (+++ Textnachweis Geltung ab: 21.3.1980 +++)
 
-(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 354 +++)
+(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 354 u. G v. 21.12.2026 I Nr. 409 +++)
 
 Überschrift: Buchstabenabkürzung eingef. durch Art. 1 Nr. 1 G v. 21.3.2002 I 1178 mWv 1.1.2002
 
@@ -113,7 +114,7 @@ Die Erhebungen erfassen
 
     bei Unternehmen mit weniger als 20 Beschäftigten, von denen höchstens 6 000 befragt werden, werden nur die Sachverhalte nach den Nummern 1, 2 und 6 sowie zusätzlich die Investitionen erfasst;
 
-- B. alle vier Jahre, beginnend 2003 für 2002,
+- B. für das Berichtsjahr 2026, sowie beginnend ab dem Berichtsjahr 2030 alle fünf Jahre,
 
   bei höchstens 12 000 Unternehmen des Bergbaus und der Gewinnung von Steinen und Erden sowie des Verarbeitenden Gewerbes
 
@@ -307,9 +308,7 @@ Die Erhebungen erfassen
 
       - a) die von anderen Unternehmen und den fachlichen Unternehmensteilen bezogenen Erzeugnisse und Dienstleistungen,
 
-      - b) die Lieferungen und Leistungen an die fachlichen Unternehmensteile;
-
-  - III. bei den nicht nach Ziffer I erfassten Unternehmen, die Erd- oder Erdölgas gewinnen oder Erd- oder Erdölgasleitungen erstellen oder betreiben, die Investitionen.
+      - b) die Lieferungen und Leistungen an die fachlichen Unternehmensteile.
 
 ### § 6a Erhebungen bei Betrieben und Unternehmen der Wasserversorgung, der Abwasser- und Abfallentsorgung und der Beseitigung von Umweltverschmutzungen
 

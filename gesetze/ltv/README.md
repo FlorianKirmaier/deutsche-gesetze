@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-01-26
 - **Fundstelle:** BGBl I 2009, 97
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 15.12.2025 I Nr. 328
+- **Hinweis:** Änderung durch Art. 1 V v. 17.12.2026 I Nr. 403 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/ltv/> (BJNR009710009.xml)
 
 > (+++ Textnachweis ab: 1.2.2009 +++) (+++ Zur Anwendung vgl. § 8 +++)

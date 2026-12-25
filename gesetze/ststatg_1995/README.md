@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1995-10-11
 - **Fundstelle:** BGBl I 1995, 1250, 1409
 - **Stand:** Zuletzt geändert durch Art. 46 G v. 2.12.2024 I Nr. 387
+- **Hinweis:** Änderung durch Art. 33 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/ststatg_1995/> (BJNR140900995.xml)
 
 > (+++ Textnachweis ab: 21.10.1995 +++)

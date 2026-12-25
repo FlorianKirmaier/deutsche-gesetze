@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1996-07-23
 - **Fundstelle:** BGBl I 1996, 1078
 - **Stand:** Zuletzt geändert durch Art. 11 Abs. 10 G v. 16.4.2026 I Nr. 107
+- **Hinweis:** Änderung durch Art. 9 G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/alttzg_1996/> (BJNR107810996.xml)
 
 > (+++ Textnachweis ab: 1.8.1996 +++)

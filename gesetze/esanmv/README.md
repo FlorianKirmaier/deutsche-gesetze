@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2020-01-02
 - **Fundstelle:** BGBl I 2020, 3
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 4.11.2024 I Nr. 341
+- **Hinweis:** Änderung durch Art. 31 G v. 21.12.2026 I Nr. 408 mWv 1.1.2027 noch nicht berücksichtigt
 - **Aufh:** Die V tritt gem. § 4 idF d. Art. 1 Nr. 4 V v 14.6.2021 I 1780 mWv 1.1.2030 außer Kraft
 - **Quelle:** <https://www.gesetze-im-internet.de/esanmv/> (BJNR000300020.xml)
 

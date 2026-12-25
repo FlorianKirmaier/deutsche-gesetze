@@ -3,7 +3,7 @@
 - **Abkürzung:** KraftNAV
 - **Ausfertigung:** 2007-06-26
 - **Fundstelle:** BGBl I 2007, 1187
-- **Stand:** Geändert durch Art. 1 V v. 23.12.2025 I Nr. 368
+- **Stand:** Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 425
 - **Quelle:** <https://www.gesetze-im-internet.de/kraftnav/> (BJNR118700007.xml)
 
 Diese Verordnung dient u. a. der Umsetzung der Richtlinie 2005/89/EG des Europäischen Parlaments und des Rates vom 18. Januar 2006 über Maßnahmen zur Gewährleistung der Sicherheit der Elektrizitätsversorgung und von Infrastrukturinvestitionen (ABl. EU Nr. L 33 S. 22).

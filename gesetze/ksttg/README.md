@@ -3,6 +3,7 @@
 - **Abkürzung:** KStTG
 - **Ausfertigung:** 2025-12-22
 - **Fundstelle:** BGBl. I 2025, Nr. 352
+- **Hinweis:** Änderung durch Art. 30 G v. 21.12.2026 I Nr. 408 mWv 1.1.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/ksttg/> (BJNR1600B0025.xml)
 
 > (+++ Textnachweis ab: 24.12.2025 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 352 +++)

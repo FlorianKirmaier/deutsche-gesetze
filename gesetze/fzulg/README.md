@@ -4,6 +4,9 @@
 - **Ausfertigung:** 2019-12-14
 - **Fundstelle:** BGBl I 2019, 2763
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 363
+- **Hinweis:** Änderung durch Art. 11 G v. 21.12.2026 I Nr. 408 mWv 1.1.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 12 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 12 Abs. 5 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/fzulg/> (BJNR276310019.xml)
 
 > (+++ Textnachweis ab: 1.1.2020 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 363 +++)

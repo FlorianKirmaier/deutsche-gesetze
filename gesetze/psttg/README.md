@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2022-12-20
 - **Fundstelle:** BGBl I 2022, 2730
 - **Stand:** Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 352
+- **Hinweis:** Änderung durch Art. 28 G v. 21.12.2026 I Nr. 408 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/psttg/> (BJNR273010022.xml)
 
 > (+++ Textnachweis ab: 1.1.2023 +++)

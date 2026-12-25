@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1952, 139
 - **Neuf:** Neugefasst durch Bek. v. 30.10.1997 I 2678;
 - **Stand:** zuletzt geändert durch Art. 27 G v. 12.12.2019 I 2451
+- **Hinweis:** Änderung durch Art. 12 Abs. 2 G v. 21.12.2026 I Nr. 412 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/wopg/> (BJNR001390952.xml)
 
 > (+++ Textnachweis Geltung ab: 29.6.1985 +++)(+++ Zur Anwendung vgl. § 10 +++)(+++ Änderungen aufgrund EinigVtr vgl. § 10 +++)

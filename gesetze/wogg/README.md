@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2008-09-24
 - **Fundstelle:** BGBl I 2008, 1856
 - **Stand:** Zuletzt geändert durch Art. 11 Abs. 8 G v. 16.4.2026 I Nr. 107
+- **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 423 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/wogg/> (BJNR185610008.xml)
 
 > (+++ Textnachweis ab: 1.1.2009 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 4.2.2026 I Nr. 33 +++)

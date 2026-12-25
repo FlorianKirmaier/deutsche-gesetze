@@ -3,7 +3,7 @@
 - **Abkürzung:** MaStRV
 - **Ausfertigung:** 2017-04-10
 - **Fundstelle:** BGBl I 2017, 842
-- **Stand:** Zuletzt geändert durch Art. 1 V v. 8.10.2026 I Nr. 291
+- **Stand:** Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 426
 - **Sonst:** Die V ist gem. Art. 2 Abs. 1 V v. 10.04.2017 I 842 am 1.7.2017 in Kraft getreten
 - **Quelle:** <https://www.gesetze-im-internet.de/mastrv/> (BJNR084210017.xml)
 

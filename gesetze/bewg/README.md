@@ -5,6 +5,7 @@
 - **Fundstelle:** RGBl I 1934, 1035
 - **Neuf:** Neugefasst durch Bek. v. 1.2.1991 I 230;
 - **Stand:** zuletzt geändert durch Art. 19 G v. 22.6.2026 I Nr. 192
+- **Hinweis:** Änderung durch Art. 19 G v. 21.12.2026 I Nr. 408 mWv 1.1.2029 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/bewg/> (BJNR010350934.xml)
 
 > (+++ Textnachweis Geltung ab: 1.7.1981 +++)(+++ Zur Anwendung vgl. § 265 +++)(+++ Zur Anwendung vgl. Art. 2 G v. 13. 8.1965 I 851 +++)(+++ Zur Anwendung vgl. Art. 3 G v. 24.12.2008 I 3018 +++)(+++ Zur Anwendung d. § 126 vgl. § 48 GNotKG +++)

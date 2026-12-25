@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1972, 1277
 - **Neuf:** Neugefasst durch Bek. v. 18.5.2006 I 1206, 1313;
 - **Stand:** zuletzt geändert durch Art. 2 Abs. 20 G v. 20.12.2022 I 2752
+- **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 422 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Mittelbare Änderung durch Art. 2a G v. 17.8.2023 I Nr. 219 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/tierschg/> (BJNR012770972.xml)
 

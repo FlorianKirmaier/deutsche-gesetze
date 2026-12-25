@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1974, 933
 - **Neuf:** Neugefasst durch Bek. v. 27.2.1997 I 378;
 - **Stand:** zuletzt geändert durch Art. 10 G v. 22.6.2026 I Nr. 192
+- **Hinweis:** Änderung durch Art. 18 G v. 21.12.2026 I Nr. 408 mit zukünftiger Wirkung noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/erbstg_1974/> (BJNR109330974.xml)
 
 > (+++ Textnachweis Geltung ab: 29.8.1980 +++)(+++ Zur Anwendung vgl. § 37 +++)(+++ Zur Anwendung vgl. Art. 3 G v. 24.12.2008 I 3018 iVm Art. 14 G v. 22.12.2009 I 3950 +++)

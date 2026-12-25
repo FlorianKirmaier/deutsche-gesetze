@@ -3,7 +3,7 @@
 - **Abkürzung:** VerdStatG
 - **Ausfertigung:** 2006-12-21
 - **Fundstelle:** BGBl I 2006, 3291
-- **Stand:** Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 354
+- **Stand:** Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 409
 - **Quelle:** <https://www.gesetze-im-internet.de/verdstatg/> (BJNR329100006.xml)
 
 > (+++ Textnachweis ab: 1.1.2007 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 354 +++)
@@ -100,13 +100,13 @@ Die Erhebungen werden als Stichprobenerhebungen durchgeführt. Die Auswahl der E
 
 (1) Das Statistische Bundesamt und die statistischen Ämter der Länder führen eine Verdienstverlaufsstatistik für alle Beschäftigten der Erhebungseinheiten, bei denen die Arbeitsverdienste nach § 4 erhoben werden.
 
-(2) Das jeweils zuständige statistische Landesamt erstellt für jede Beschäftigte und jeden Beschäftigten ein eindeutiges, verschlüsseltes und nicht rückverfolgbares Pseudonym nach dem Stand der Technik. Das Pseudonym wird aus den Hilfsmerkmalen nach § 7 Nummer 3 gebildet. Das Pseudonym wird spätestens nach Abschluss der statistischen Aufbereitung erstellt. Daran anschließend werden diese Hilfsmerkmale gelöscht.
+(2) Das jeweils zuständige statistische Landesamt erstellt für jede Beschäftigte und jeden Beschäftigten ein kryptografisch erzeugtes Pseudonym nach dem Stand der Technik. Das Pseudonym wird aus den Hilfsmerkmalen nach § 7 Nummer 3 gebildet. Das Pseudonym wird spätestens nach Abschluss der statistischen Aufbereitung erstellt. Daran anschließend werden diese Hilfsmerkmale unverzüglich gelöscht.
 
 (3) Die Einzelangaben werden mit den Pseudonymen auf einem nach dem Stand der Technik sicheren Kommunikationsweg an eine zentrale Datenbank des Statistischen Bundesamtes übermittelt und dort gespeichert. Eine Übermittlung der Pseudonyme an die Erhebungseinheiten ist nicht zulässig.
 
 (4) Mit Hilfe der Pseudonyme dürfen die Einzelangaben mit den entsprechenden Einzelangaben zurückliegender Monate von den statistischen Ämtern des Bundes und der Länder für den jeweiligen Zuständigkeitsbereich zusammengeführt werden, um Analysen über Verdienstverläufe durchzuführen.
 
-(5) Die Pseudonyme werden drei Jahre nach der letzten Erhebung zu der oder dem Beschäftigten gelöscht. Die in Absatz 4 dargestellten Zusammenführungen werden 15 Jahre nach der letzten Erhebung gelöscht.
+(5) Die Pseudonyme werden fünf Jahre nach der letzten Erhebung zu der oder dem Beschäftigten gelöscht. Die in Absatz 4 dargestellten Zusammenführungen werden 15 Jahre nach der letzten Erhebung gelöscht.
 
 ### § 7 Hilfsmerkmale
 

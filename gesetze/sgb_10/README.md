@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1980, 1469 (2218)
 - **Neuf:** Neugefasst durch Bek. v. 18.1.2001 I 130;
 - **Stand:** zuletzt geändert durch Art. 2 G v. 15.10.2026 I Nr. 307
+- **Hinweis:** Änderung durch Art. 8 G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_10/> (BJNR114690980.xml)
 
 > (+++ Textnachweis ab: 1.7.1983 +++) (+++ Maßgaben aufgrund EinigVtr nicht mehr anzuwenden gem. Art. 109 Nr. 3 Buchst. d DBuchst. bb G v. 8.12.2010 I 1864 mWv 15.12.2010 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 355 +++)

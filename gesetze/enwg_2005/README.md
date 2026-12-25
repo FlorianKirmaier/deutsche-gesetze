@@ -4,6 +4,8 @@
 - **Ausfertigung:** 2005-07-07
 - **Fundstelle:** BGBl I 2005, 1970 (3621)
 - **Stand:** Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 399
+- **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 425 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 426 noch nicht berücksichtigt
 - **Sonst:** Das G ist gem. Art. 5 Abs. 1 G v. 7.7.2005 I 1970 am 13.7.2005 in Kraft getreten
 - **Quelle:** <https://www.gesetze-im-internet.de/enwg_2005/> (BJNR197010005.xml)
 

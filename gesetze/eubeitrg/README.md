@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2011-12-07
 - **Fundstelle:** BGBl I 2011, 2592
 - **Stand:** Geändert durch Art. 21 G v. 26.6.2013 I 1809
+- **Hinweis:** Änderung durch Art. 26 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/eubeitrg/> (BJNR259210011.xml)
 
 > (+++ Textnachweis ab: 1.1.2012 +++)

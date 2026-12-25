@@ -4,9 +4,11 @@
 - **Ausfertigung:** 2011-07-11
 - **Fundstelle:** BGBl I 2011, 1345
 - **Stand:** Zuletzt geändert durch Art. 113 G v. 10.8.2021 I 3436
+- **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 421 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Sonst:** Zukünftige Überschrift: Gesetz zur Durchführung der Verordnung (EG) Nr. 2173/2005 zur Errichtung eines FLEGT-Genehmigungssystems für Holzeinfuhren in die Europäische Gemeinschaft (FLEGT-Durchführungsgesetz — FLEGTDG)(ab 30.12.2026; BGBl 2026 I Nr. 421)
 - **Quelle:** <https://www.gesetze-im-internet.de/holzsig/> (BJNR134500011.xml)
 
-> (+++ Textnachweis ab: 15.7.2011 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EGV 2173/2005 (CELEX Nr: 32005R2173) vgl. § 1 +++)
+> (+++ Textnachweis ab: 15.7.2011 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EGV 2173/2005 (CELEX Nr: 32005R2173) vgl. § 1 +++)
 
 ### Eingangsformel
 

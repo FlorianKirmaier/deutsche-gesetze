@@ -151,8 +151,6 @@ Angaben über die Vertretungsmacht dürfen nur dann in das qualifizierte Zertifi
 
 (2) Soweit eine Person, die einen qualifizierten Vertrauensdienst nutzen will, bereits zu einem früheren Zeitpunkt nach Artikel 24 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 910/2014 sowie nach Absatz 1 unterrichtet worden ist und sich keine Änderungen ergeben haben, kann eine erneute Unterrichtung unterbleiben.
 
-## Teil 3 – Qualifizierte elektronische Signaturen und Siegel
-
 ### § 12 Widerruf qualifizierter Zertifikate
 
 (1) Der qualifizierte Vertrauensdiensteanbieter hat ein noch gültiges qualifiziertes Zertifikat insbesondere dann unverzüglich zu widerrufen, wenn
@@ -179,13 +177,11 @@ Weitere Widerrufsgründe können vertraglich vereinbart werden. Wurde ein qualif
 
 (3) Liegen die in Absatz 1 Satz 1 Nummer 3 oder eine der in Absatz 1 Satz 1 Nummer 4 genannten Voraussetzungen vor, so kann die Aufsichtsstelle den Widerruf eines qualifizierten Zertifikats anordnen.
 
-## Teil 4 – Elektronische Attributsbescheinigungen
-
 ### § 13 Langfristige Beweiserhaltung
 
 Sofern hierfür Bedarf besteht, sind qualifiziert elektronisch signierte, gesiegelte oder zeitgestempelte Daten durch geeignete Maßnahmen neu zu schützen, bevor der Sicherheitswert der vorhandenen Signaturen, Siegel oder Zeitstempel durch Zeitablauf geringer wird. Die neue Sicherung muss nach dem Stand der Technik erfolgen.
 
-## Teil 5 – Schlussvorschriften
+## Teil 3 – Qualifizierte elektronische Signaturen und Siegel
 
 ### § 14 Benannte Stellen nach Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014
 
@@ -205,6 +201,8 @@ Die Erstellung der fachlichen Kriterien erfolgt unter maßgeblicher Berücksicht
 
 (3) Das Bundesamt für Sicherheit in der Informationstechnik ist die öffentliche Stelle gemäß Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014 sowie gemäß Artikel 39 Absatz 2 in Verbindung mit Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014.
 
+## Teil 4 – Elektronische Attributsbescheinigungen
+
 ### § 15 Zentrale Anlaufstelle für öffentliche Stellen
 
 (1) Die zentrale Anlaufstelle dient als Auskunfts- und Kontaktstelle für öffentliche Stellen, die elektronische Attributsbescheinigungen nach Artikel 3 Nummer 46 der Verordnung (EU) Nr. 910/2014 ausstellen oder auszustellen beabsichtigen. Sie nimmt folgende Aufgaben wahr:
@@ -214,6 +212,8 @@ Die Erstellung der fachlichen Kriterien erfolgt unter maßgeblicher Berücksicht
 - 2. Herstellung der erforderlichen Kontakte zu anderen zuständigen Behörden zur Unterstützung der Ausstellung elektronischer Attributsbescheinigungen nach Artikel 3 Nummer 46 der Verordnung (EU) Nr. 910/2014.
 
 (2) Die zentrale Anlaufstelle stellt wesentliche Informationen auf ihrer Internetseite bereit.
+
+## Teil 5 – Schlussvorschriften
 
 ### § 16 Bußgeldvorschriften
 

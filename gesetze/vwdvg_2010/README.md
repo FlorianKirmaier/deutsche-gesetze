@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2010-11-04
 - **Fundstelle:** BGBl I 2010, 1480
 - **Stand:** Zuletzt geändert durch Art. 8 G v. 22.12.2025 I Nr. 354
+- **Hinweis:** Änderung durch Art. 8 G v. 21.12.2026 I Nr. 409 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/vwdvg_2010/> (BJNR148010010.xml)
 
 > (+++ Textnachweis ab: 12.11.2010 +++)

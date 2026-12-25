@@ -7,6 +7,11 @@
 - **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 397 mWv 22.12.2026 noch nicht berücksichtigt
 - **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 397 mWv 1.1.2029 noch nicht berücksichtigt
 - **Hinweis:** mittelbare Änderung durch Art. 4 G v. 21.12.2026 I Nr. 397 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 10 G v. 21.12.2026 I Nr. 409 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 411 mWv 1.1.2027 u.a. noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 411 mWv 1.7.2027, 1.8.2027 und 1.1.2028 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 2a G v. 21.12.2026 I Nr. 411 mWv 1.1.2028 noch nicht berücksichtigt
+- **Hinweis:** mittelbare Änderung durch Art. 11a G v. 21.12.2026 I Nr. 411 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_3/> (BJNR059500997.xml)
 
 > (+++ Textnachweis ab: 1.1.1998 +++) (+++ Zur Anwendung vgl. § 131a, § 434, § 434a, § 434b, § 444a, § 445, § 445a, § 451, § 453, § 455 u. § 455a +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 36/2014 (CELEX Nr: 3014L0036) vgl. Art. 4 G v. 22.12.2025 I Nr. 355 +++)

@@ -5,6 +5,7 @@
 - **Fundstelle:** RGBl I 1936, 979
 - **Neuf:** Neugefasst durch Bek. v. 15.10.2002 I 4167;
 - **Stand:** zuletzt geändert durch Art. 8 G v. 29.6.2026 I Nr. 197
+- **Hinweis:** Änderung durch Art. 7 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/gewstg/> (BJNR009790936.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1981 +++)(+++ Zur Anwendung vgl. § 36 +++)

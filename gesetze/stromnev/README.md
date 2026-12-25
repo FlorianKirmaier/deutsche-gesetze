@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2005-07-25
 - **Fundstelle:** BGBl I 2005, 2225
 - **Aufh:** Die V tritt gem. Art. 15 Abs. 3 G v. 22.12.2023 I Nr. 405 mit Ablauf des 31.12.2028 außer Kraft
-- **Stand:** Zuletzt geändert durch Art. 3 G v. 22.12.2023 I Nr. 405
+- **Stand:** Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 425
 - **Quelle:** <https://www.gesetze-im-internet.de/stromnev/> (BJNR222500005.xml)
 
 > (+++ Textnachweis ab: 29.7.2005 +++)(+++ Zur Anwendung d. § 17 vgl. § 7 MessbG +++)

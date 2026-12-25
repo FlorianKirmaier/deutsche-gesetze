@@ -3,7 +3,7 @@
 - **Abkürzung:** UnbilligkeitsV
 - **Ausfertigung:** 2008-04-14
 - **Fundstelle:** BGBl I 2008, 734
-- **Stand:** Geändert durch V v. 4.10.2016 I 2210
+- **Stand:** Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 416
 - **Quelle:** <https://www.gesetze-im-internet.de/unbilligkeitsv/> (BJNR073400008.xml)
 
 > (+++ Textnachweis ab: 1.1.2008 +++)

@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl 1950, 41
 - **Neuf:** Neugefasst durch Bek. v. 2.2.1990 I 173,
 - **Stand:** zuletzt geändert durch Art. 23 G v. 20.8.2021 I 3932
+- **Hinweis:** Änderung durch Art. 12 Abs. 4 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/berlinfg/> (BJNR000410950.xml)
 
 > (+++ Textnachweis ab: 29.8.1980 +++)(+++ Zur Anwendung vgl. § 31 +++)

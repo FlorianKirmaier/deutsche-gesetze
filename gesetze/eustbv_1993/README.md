@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1992-08-11
 - **Fundstelle:** BGBl I 1992, 1526
 - **Stand:** Zuletzt geändert durch Art. 25 G v. 21.12.2020 I 3096
+- **Hinweis:** Änderung durch Art. 3 V v. 21.12.2026 I Nr. 419 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/eustbv_1993/> (BJNR015260992.xml)
 
 > (+++ Textnachweis ab: 1.1.1993 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2017/2455 (CELEX Nr: 32017L2455) vgl. G v. 21.12.2020 I 3096 +++)

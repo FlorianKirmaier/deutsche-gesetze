@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2016-07-19
 - **Fundstelle:** BGBl I 2016, 1730
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
+- **Hinweis:** Änderung durch Art. 8 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
 - **Sonst:** Ersetzt G 610-6-15 v. 15.12.2003 I 2676, 2724 (InvStG)
 - **Quelle:** <https://www.gesetze-im-internet.de/invstg_2018/> (BJNR173010016.xml)
 

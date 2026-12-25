@@ -3,7 +3,7 @@
 - **Abkürzung:** HGB
 - **Ausfertigung:** 1897-05-10
 - **Fundstelle:** RGBl 1897, 219
-- **Stand:** Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 398
+- **Stand:** Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 412
 - **Sonst:** Mittelbare Änderung durch Art. 59 Nr. 1 G v. 4.2.2026 I Nr. 33 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/hgb/> (BJNR002190897.xml)
 

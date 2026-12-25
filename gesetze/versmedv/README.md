@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2008-12-10
 - **Fundstelle:** BGBl I 2008, 2412
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 29.9.2025 I Nr. 228
+- **Hinweis:** Änderung durch Art. 1 V v. 18.12.2026 I Nr. 415 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/versmedv/> (BJNR241200008.xml)
 
 > (+++ Textnachweis ab: 1.1.2009 +++)

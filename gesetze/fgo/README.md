@@ -4,7 +4,8 @@
 - **Ausfertigung:** 1965-10-06
 - **Fundstelle:** BGBl I 1965, 1477
 - **Neuf:** Neugefasst durch Bek. v. 28.3.2001 I 442, 2262; 2002 I 679;
-- **Stand:** zuletzt geändert durch Art. 14 G v. 22.10.2026 I Nr. 321
+- **Stand:** zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408
+- **Hinweis:** Änderung durch Art. 24 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/fgo/> (BJNR014770965.xml)
 
@@ -376,21 +377,21 @@ Mehrere Klagebegehren können vom Kläger in einer Klage zusammen verfolgt werde
 
 ### § 48
 
-(1) Gegen Bescheide über die gesonderte und einheitliche Feststellung von Besteuerungsgrundlagen können Klage erheben:
+(1) Gegen alle Verwaltungsakte, die nach der Abgabenordnung und den Steuergesetzen mit der gesonderten und einheitlichen Feststellung zusammenhängen, können Klage erheben:
 
 - 1. bei rechtsfähigen Personenvereinigungen:
 
   - a) die Personenvereinigung,
 
-  - b) wenn die rechtsfähige Personenvereinigung nicht mehr besteht, jeder Gesellschafter oder Gemeinschafter, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+  - b) wenn die rechtsfähige Personenvereinigung nicht mehr besteht, jeder Gesellschafter oder Gemeinschafter, gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte;
 
 - 2. bei nicht rechtsfähigen Personenvereinigungen und in sonstigen Fällen:
 
-  - a) der Klagebefugte im Sinne des Absatzes 2,
+  - a) der Klagebefugte nach Absatz 2,
 
-  - b) wenn Personen nach Buchstabe a nicht vorhanden sind, jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+  - b) wenn Personen nach Buchstabe a nicht vorhanden sind, jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte;
 
-- 3. in den Fällen des § 183 Absatz 2 Satz 1 Nummer 2 oder des § 183a Absatz 2 Satz 1 Nummer 2 der Abgabenordnung jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+- 3. in den Fällen des § 183 Absatz 2 Satz 1 Nummer 2 oder des § 183a Absatz 2 Satz 1 Nummer 2 der Abgabenordnung jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte;
 
 - 4. soweit es sich darum handelt, wer an dem festgestellten Betrag beteiligt ist und wie dieser sich auf die einzelnen Beteiligten verteilt, jeder, der durch die Feststellungen hierzu berührt wird;
 

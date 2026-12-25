@@ -3,7 +3,7 @@
 - **Abkürzung:** BAB-KAbgV
 - **Ausfertigung:** 1997-06-24
 - **Fundstelle:** BGBl I 1997, 1513
-- **Stand:** Zuletzt geändert durch Art. 15 G v. 2.3.2023 I Nr. 56
+- **Stand:** Zuletzt geändert durch Art. 12 Abs. 1 G v. 21.12.2026 I Nr. 412
 - **Quelle:** <https://www.gesetze-im-internet.de/bab-kabgv/> (BJNR151300997.xml)
 
 > (+++ Textnachweis ab: 1.7.1997 +++)

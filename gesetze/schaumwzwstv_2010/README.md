@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 2009, 3262, 3302
 - **Stand:** Zuletzt geändert durch Art. 8 G v. 24.10.2022 I 1838
 - **Sonst:** Mittelbare Änderung durch Art. 16 G v. 24.10.2022 I 1838 ist berücksichtigt
+- **Hinweis:** Änderung durch Art. 10 V v. 21.12.2026 I Nr. 419 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/schaumwzwstv_2010/> (BJNR330200009.xml)
 
 > (+++ Textnachweis ab: 1.4.2010 +++)

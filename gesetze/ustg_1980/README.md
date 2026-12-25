@@ -5,6 +5,9 @@
 - **Fundstelle:** BGBl I 1979, 1953
 - **Neuf:** Neugefasst durch Bek. v. 21.2.2005 I 386;
 - **Stand:** zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197
+- **Hinweis:** Änderung durch Art. 13 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 14 G v. 21.12.2026 I Nr. 408 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 15 G v. 21.12.2026 I Nr. 408 mWv 1.7.2029 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/ustg_1980/> (BJNR119530979.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++)(+++ Zur Anwendung vgl. §§ 18, 18a, 18g, 18h, 18i, 18j, 18k, 25f, 27 u. 28 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 112/2006 (CELEX Nr: 32006L0112) EGRL 117/2008 (CELEX Nr: 32008L0117) EGV 37/2009 (CELEX Nr: 32009R0037) vgl. G v. 8.4.2010 I 386 Umsetzung der EURL 162/2009 (CELEX Nr: 32009L0162) EGRL 112/2006 (CELEX Nr: 32006L0112) EGRL 69/2009 (CELEX Nr: 32009L0069) vgl. G v. 8.12.2010 I 1768 Umsetzung des EUBes 710/2010 (CELEX Nr: 32010D0710) vgl. G v. 16.6.2011 I 1090 Umsetzung der EURL 2017/2455 (CELEX Nr: 32017L2455) EURL 2016/1065 (CELEX Nr: 32016L1065) vgl. G v. 11.12.2018 I 2338 Umsetzung der EURL 2018/1713 (CELEX Nr: 32018L1713) EGRL 112/2006 (CELEX Nr: 32006L0112) vgl. G v. 12.12.2019 I 2451 Umsetzung der EURL 2017/2455 (CELEX Nr: 32017L2455) EURL 2019/1995 (CELEX Nr: 32019L1995) EGRL 112/2006 (CELEX Nr: 32006L0112) vgl. G v. 21.12.2020 I 3096 Umsetzung der EURL 2021/1159 (CELEX Nr: 32021L1159) vgl. G v. 21.12.2021 I 5250 Umsetzung der EGRL 112/2006 (CELEX Nr: 32006L0112) EGRL 9/2008 (CELEX Nr: 32008L0009) EURL 2020/284 (CELEX Nr: 32020L0284) vgl. G v. 16.12.2022 I 2294 +++)

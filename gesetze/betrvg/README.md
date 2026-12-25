@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1972, 13
 - **Neuf:** Neugefasst durch Bek. v. 25.9.2001 I 2518
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 248
+- **Hinweis:** Änderung durch Art. 8b G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/betrvg/> (BJNR000130972.xml)
 
 § 21a idF d. Art. 1 Nr. 51 G v. 23.7.2001 I 1852 dient der Umsetzung des Artikels 6 der Richtlinie 2001/23/EG des Rates vom 12. März 2001 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Wahrung von Ansprüchen der Arbeitnehmer beim Übergang von Unternehmen, Betrieben oder Betriebsteilen (ABl. EG Nr. L 82 S. 16). § 75 idF d. Art. 1 Nr. 51 G v. 23.7.2001 I 1852 dient teilweise der Umsetzung der Richtlinie 2000/78/EG des Rates vom 27. November 2000 zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf (ABl. EG Nr. L 303 S. 16).

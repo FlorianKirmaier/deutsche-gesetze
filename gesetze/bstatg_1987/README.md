@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1987, 462 (565)
 - **Neuf:** Neugefasst durch Bek. v. 20.10.2016 I 2394
 - **Stand:** Zuletzt geändert durch Art. 14 G v. 8.5.2024 I Nr. 152
+- **Hinweis:** Änderung durch Art. 11 G v. 21.12.2026 I Nr. 409 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bstatg_1987/> (BJNR004620987.xml)
 
 > (+++ Textnachweis ab: 30.1.1987 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2020/2184 (CELEX Nr: 32020L2184) vgl. Bek. v. 24.1.2024 I Nr. 16 +++)

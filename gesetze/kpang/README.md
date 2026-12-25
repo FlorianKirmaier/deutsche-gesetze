@@ -3,6 +3,7 @@
 - **Abkürzung:** KPAnG
 - **Ausfertigung:** 2026-03-27
 - **Fundstelle:** BGBl I 2026, Nr. 82
+- **Aufh:** G aufgeh. durch Art. 11 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027
 - **Quelle:** <https://www.gesetze-im-internet.de/kpang/> (BJNR0520B0026.xml)
 
 > (+++ Textnachweis ab: 1.4.2026 +++)

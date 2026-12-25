@@ -3,15 +3,14 @@
 - **Abkürzung:** FStrBAG
 - **Ausfertigung:** 2017-08-14
 - **Fundstelle:** BGBl I 2017, 3122, 3143
-- **Stand:** Zuletzt geändert durch Art. 3 G v. 31.5.2021 I 1221
-- **Hinweis:** Änderung durch Art. 14 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 14 G v. 22.7.2026 I Nr. 224
 - **Quelle:** <https://www.gesetze-im-internet.de/fstrbag/> (BJNR314300017.xml)
 
-> (+++ Textnachweis ab: 18.8.2017 +++)(+++ Zur Nichtanwendung vgl. § 3 Abs. 2 +++)
+> (+++ Textnachweis ab: 18.8.2017 +++) (+++ Zur Nichtanwendung vgl. § 3 Abs. 2 +++)
 
 Das G wurde als Artikel 14 des G v. 14.8.2017 I 3122 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 25 Abs. 1 dieses G am 18.8.2017 in Kraft getreten. Die §§ 2 und 3 Absatz 1 und 2 treten gem. Art. 25 Abs. 4 Nr. 1 dieses G am 1.1.2021 in Kraft.
 
-<br> Vgl. Organisationserlass zur Errichtung des Fernstraßen-Bundesamtes v. 26.9.2018 BAnz AT 28.09.2018 B4 (FStrBAOrgErl 2018)
+Vgl. Organisationserlass zur Errichtung des Fernstraßen-Bundesamtes v. 26.9.2018 BAnz AT 28.09.2018 B4 (FStrBAOrgErl 2018)
 
 ### § 1 Errichtung
 

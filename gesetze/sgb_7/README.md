@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1996-08-07
 - **Fundstelle:** BGBl I 1996, 1254
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 140
+- **Hinweis:** Änderung durch Art. 6 G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_7/> (BJNR125410996.xml)
 
 > (+++ Textnachweis ab: 21.8.1996 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 4.2.2026 I Nr. 33 +++)

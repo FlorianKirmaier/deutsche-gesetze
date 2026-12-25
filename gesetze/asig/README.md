@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1973-12-12
 - **Fundstelle:** BGBl I 1973, 1885
 - **Stand:** Zuletzt geändert durch Art. 3 Abs. 5 G v. 20.4.2013 I 868
+- **Hinweis:** Änderung durch Art. 10 G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/asig/> (BJNR018850973.xml)
 
 > (+++ Textnachweis Geltung ab: 1.5.1976 +++)(+++ Maßgaben aufgrund EinigVtr vgl. ASiG Anhang EV +++)

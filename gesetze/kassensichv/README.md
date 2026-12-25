@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2017-09-26
 - **Fundstelle:** BGBl I 2017, 3515
 - **Stand:** Zuletzt geändert durch Art. 3 V v. 14.1.2026 I Nr. 10
+- **Hinweis:** Änderung durch Art. 12 Abs. 7 G v. 21.12.2026 I Nr. 412 mWv 1.1.2028 u. 1.1.2029 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/kassensichv/> (BJNR351500017.xml)
 
 > (+++ Textnachweis ab: 7.10.2017 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Notifizierung der EURL 2015/1535 (CELEX Nr: 32015L1535) +++)(+++ Zur Anwendung vgl. §§ 7 bis 10 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 14.1.2026 I Nr. 10 +++)

@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2013-06-26
 - **Fundstelle:** BGBl I 2013, 1809
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 353
+- **Hinweis:** Änderung durch Art. 27 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/euahig/> (BJNR180910013.xml)
 
 > (+++ Textnachweis ab: 1.1.2013 +++)(+++ Zur Anwendung d. § 7 vgl. § 21 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 16/2011 (CELEX Nr: 32011L0016) vgl. G v. 26.6.2013 I 1809 EURL 2021/514 (CELEX Nr: 32021L0514) vgl. G v. 27.3.2024 I Nr.108 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 352 +++)

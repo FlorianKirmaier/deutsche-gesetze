@@ -5,6 +5,8 @@
 - **Fundstelle:** BGBl I 1971, 1426, 1427
 - **Neuf:** Neugefasst durch Bek. v. 4.4.2006 I 846, 1202;
 - **Stand:** zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 371
+- **Hinweis:** Änderung durch Art. 23 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 12 Abs. 6 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/fvg_1971/> (BJNR014270971.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1980 +++)

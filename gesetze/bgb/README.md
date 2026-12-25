@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1896-08-18
 - **Fundstelle:** RGBl 1896, 195
 - **Neuf:** Neugefasst durch Bek. v. 2.1.2002 I 42, 2909; 2003, 738;
-- **Stand:** zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 361
+- **Stand:** zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 410
 - **Quelle:** <https://www.gesetze-im-internet.de/bgb/> (BJNR001950896.xml)
 
 Dieses Gesetz dient der Umsetzung folgender Richtlinien:  1. Richtlinie 76/207/EWG des Rates vom 9. Februar 1976 zur Verwirklichung des Grundsatzes der Gleichbehandlung von Männern und Frauen hinsichtlich des Zugangs zur Beschäftigung, zur Berufsbildung und zum beruflichen Aufstieg sowie in Bezug auf die Arbeitsbedingungen (ABl. EG Nr. L 39 S. 40), 2. Richtlinie 77/187/EWG des Rates vom 14. Februar 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Wahrung von Ansprüchen der Arbeitnehmer beim Übergang von Unternehmen, Betrieben oder Betriebsteilen (ABl. EG Nr. L 61 S. 26), 3. Richtlinie 85/577/EWG des Rates vom 20. Dezember 1985 betreffend den Verbraucherschutz im Falle von außerhalb von Geschäftsräumen geschlossenen Verträgen (ABl. EG Nr. L 372 S. 31), 4. Richtlinie 87/102/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über den Verbraucherkredit (ABl. EG Nr. L 42 S. 48), zuletzt geändert durch die Richtlinie 98/7/EG des Europäischen Parlaments und des Rates vom 16. Februar 1998 zur Änderung der Richtlinie 87/102/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über den Verbraucherkredit (ABl. EG Nr. L 101 S. 17), 5. Richtlinie 90/314/EWG des Europäischen Parlaments und des Rates vom 13. Juni 1990 über Pauschalreisen (ABl. EG Nr. L 158 S. 59), 6. Richtlinie 93/13/EWG des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen (ABl. EG Nr. L 95 S. 29), 7. Richtlinie 94/47/EG des Europäischen Parlaments und des Rates vom 26. Oktober 1994 zum Schutz der Erwerber im Hinblick auf bestimmte Aspekte von Verträgen über den Erwerb von Teilzeitnutzungsrechten an Immobilien (ABl. EG Nr. L 280 S. 82), 8. der Richtlinie 97/5/EG des Europäischen Parlaments und des Rates vom 27. Januar 1997 über grenzüberschreitende Überweisungen (ABl. EG Nr. L 43 S. 25), 9. Richtlinie 97/7/EG des Europäischen Parlaments und des Rates vom 20. Mai 1997 über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz (ABl. EG Nr. L 144 S. 19), 10. Artikel 3 bis 5 der Richtlinie 98/26/EG des Europäischen Parlaments und des Rates über die Wirksamkeit von Abrechnungen in Zahlungs- und Wertpapierliefer- und -abrechnungssystemen vom 19. Mai 1998 (ABl. EG Nr. L 166 S. 45), 11. Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 1999 zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter (ABl. EG Nr. L 171 S. 12), 12. Artikel 10, 11 und 18 der Richtlinie 2000/31/EG des Europäischen Parlaments und des Rates vom 8. Juni 2000 über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt ("Richtlinie über den elektronischen Geschäftsverkehr", ABl. EG Nr. L 178 S. 1), 13. Richtlinie 2000/35/EG des Europäischen Parlaments und des Rates vom 29. Juni 2000 zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr (ABl. EG Nr. L 200 S. 35).
@@ -15567,7 +15567,7 @@ In den Fällen des Satzes 1 Nummer 1 gilt § 1783 entsprechend. In den Fällen d
 
 - 2. die Unterbringung nach § 1831 und die Einwilligung in Maßnahmen nach § 1831 Absatz 4,
 
-- 3. die Einwilligung in eine ärztliche Zwangsmaßnahme nach § 1832 und die Verbringung nach § 1832 Absatz 4.
+- 3. die Einwilligung in eine ärztliche Zwangsmaßnahme nach § 1832 und die Verbringung nach § 1832 Absatz 5.
 
 (3) Das Betreuungsgericht bestellt einen Kontrollbetreuer, wenn die Bestellung erforderlich ist, weil
 
@@ -15665,7 +15665,7 @@ In seinem Aufgabenkreis kann der Betreuer den Betreuten gerichtlich und außerge
 
 (3) Die Absätze 1 und 2 gelten unabhängig von Art und Stadium einer Erkrankung des Betreuten.
 
-(4) Der Betreuer soll den Betreuten in geeigneten Fällen auf die Möglichkeit einer Patientenverfügung hinweisen und ihn auf dessen Wunsch bei der Errichtung einer Patientenverfügung unterstützen.
+(4) Der Betreuer soll den Betreuten in geeigneten Fällen auf die Möglichkeit einer Patientenverfügung hinweisen und ihn auf dessen Wunsch bei der Errichtung einer Patientenverfügung unterstützen. Ein geeigneter Fall liegt insbesondere vor, wenn bei dem Betreuten eine ärztliche Zwangsmaßnahme nach § 1832 durchgeführt wurde und damit zu rechnen ist, dass auch nach Wiedererlangung der Einwilligungsfähigkeit erneut ein Zustand der Einwilligungsunfähigkeit eintreten wird und künftig weitere ärztliche Zwangsmaßnahmen durchgeführt werden müssen.
 
 (5) Niemand kann zur Errichtung einer Patientenverfügung verpflichtet werden. Die Errichtung oder Vorlage einer Patientenverfügung darf nicht zur Bedingung eines Vertragsschlusses gemacht werden.
 
@@ -15677,7 +15677,9 @@ In seinem Aufgabenkreis kann der Betreuer den Betreuten gerichtlich und außerge
 
 (2) Bei der Feststellung des Patientenwillens nach § 1827 Absatz 1 oder der Behandlungswünsche oder des mutmaßlichen Willens nach § 1827 Absatz 2 soll nahen Angehörigen und sonstigen Vertrauenspersonen des Betreuten Gelegenheit zur Äußerung gegeben werden, sofern dies ohne erhebliche Verzögerung möglich ist.
 
-(3) Die Absätze 1 und 2 gelten für Bevollmächtigte entsprechend.
+(3) Bei einer ärztlichen Zwangsmaßnahme nach § 1832 sind das Ergebnis der Prüfung des behandelnden Arztes nach Absatz 1 Satz 1 sowie der Ablauf und der wesentliche Inhalt des Gesprächs nach Absatz 1 Satz 2 zu dokumentieren. Sofern bei einer ärztlichen Zwangsmaßnahme nach § 1832 davon abgesehen wird, nahen Angehörigen oder sonstigen Vertrauenspersonen des Betreuten Gelegenheit zur Äußerung zu geben, ist dies zu begründen.
+
+(4) Die Absätze 1 bis 3 gelten für Bevollmächtigte entsprechend.
 
 ### § 1829 Genehmigung des Betreuungsgerichts bei ärztlichen Maßnahmen
 
@@ -15731,11 +15733,7 @@ In seinem Aufgabenkreis kann der Betreuer den Betreuten gerichtlich und außerge
 
 - 2. der Betreute aufgrund einer psychischen Krankheit oder einer geistigen oder seelischen Behinderung die Notwendigkeit der ärztlichen Maßnahme nicht erkennen oder nicht nach dieser Einsicht handeln kann,
 
-- 3. die ärztliche Zwangsmaßnahme dem nach
-
-  § 1827
-
-  zu beachtenden Willen des Betreuten entspricht,
+- 3. die ärztliche Zwangsmaßnahme dem nach § 1827 zu beachtenden und nach § 1828 festgestellten Willen des Betreuten entspricht,
 
 - 4. zuvor ernsthaft, mit dem nötigen Zeitaufwand und ohne Ausübung unzulässigen Drucks versucht wurde, den Betreuten von der Notwendigkeit der ärztlichen Maßnahme zu überzeugen,
 
@@ -15743,19 +15741,29 @@ In seinem Aufgabenkreis kann der Betreuer den Betreuten gerichtlich und außerge
 
 - 6. der zu erwartende Nutzen der ärztlichen Zwangsmaßnahme die zu erwartenden Beeinträchtigungen deutlich überwiegt und
 
-- 7. die ärztliche Zwangsmaßnahme im Rahmen eines stationären Aufenthalts in einem Krankenhaus, in dem die gebotene medizinische Versorgung des Betreuten einschließlich einer erforderlichen Nachbehandlung sichergestellt ist, durchgeführt wird.
+- 7. die ärztliche Zwangsmaßnahme im Rahmen eines Aufenthalts in einem Krankenhaus, in dem die gebotene medizinische Versorgung des Betreuten einschließlich einer erforderlichen Nachbehandlung und der Möglichkeit einer stationären Aufnahme sichergestellt ist, durchgeführt wird.
 
 § 1867 ist nur anwendbar, wenn der Betreuer an der Erfüllung seiner Pflichten verhindert ist.
 
-(2) Die Einwilligung in die ärztliche Zwangsmaßnahme bedarf der Genehmigung des Betreuungsgerichts.
+(2) Abweichend von Absatz 1 Satz 1 Nummer 7 ist die Durchführung einer ärztlichen Zwangsmaßnahme ausnahmsweise außerhalb eines Aufenthalts in einem Krankenhaus zulässig, wenn die Durchführung der ärztlichen Zwangsmaßnahme in einem Krankenhaus für den Betreuten unzumutbar ist. Dies ist nur dann der Fall, wenn
 
-(3) Der Betreuer hat die Einwilligung in die ärztliche Zwangsmaßnahme zu widerrufen, wenn ihre Voraussetzungen weggefallen sind. Er hat den Widerruf dem Betreuungsgericht unverzüglich anzuzeigen.
+- 1. aufgrund konkreter Anhaltspunkte zu erwarten ist, dass dem Betreuten durch die Verbringung in ein Krankenhaus oder durch den Aufenthalt in einem Krankenhaus erhebliche gesundheitliche Beeinträchtigungen drohen,
 
-(4) Kommt eine ärztliche Zwangsmaßnahme in Betracht, so gilt für die Verbringung des Betreuten gegen seinen natürlichen Willen zu einem stationären Aufenthalt in ein Krankenhaus § 1831 Absatz 1 Nummer 2, Absatz 2 und 3 Satz 1 entsprechend.
+- 2. aufgrund konkreter Anhaltspunkte zu erwarten ist, dass die drohenden gesundheitlichen Beeinträchtigungen bei Durchführung der ärztlichen Zwangsmaßnahme außerhalb des Krankenhauses vermieden oder signifikant reduziert werden,
 
-(5) Die Absätze 1 bis 4 gelten nach Maßgabe des § 1820 Absatz 2 Nummer 3 für einen Bevollmächtigten entsprechend.
+- 3. am Ort der Durchführung der ärztlichen Zwangsmaßnahme sichergestellt ist, dass die im konkreten Fall gebotene medizinische Versorgung des Betreuten einschließlich der Nachversorgung entsprechend dem Standard eines Krankenhauses nahezu erreicht wird, und die Behandlung im Krankenhaus unter Berücksichtigung des konkreten Krankheitsbildes und der anstehenden ärztlichen Zwangsmaßnahme nicht zu einer signifikanten Verbesserung des medizinischen Versorgungsniveaus führt,
 
-§ 1832 Abs. 1 Satz 1 Nr. 7 idF d. G v. 4.5.2021 I 882: Nach Maßgabe der Entscheidungsformel mit Art. 2 Abs. 2 Satz 1 Alternative 2 GG (100-1) unvereinbar gem. Nr. 1 BVerfGE v. 26.11.2024 I Nr. 416 - 1 BvL 1/24 -. Gem. Nr. 2 gilt das bisherige Recht bis zum Inkrafttreten einer Neuregelung fort. Gem. Nr. 3 ist der Gesetzgeber zur Neuregelung spätestens bis zum Ablauf des 31.12.2026 verpflichtet.
+- 4. bei der Durchführung der ärztlichen Zwangsmaßnahme außerhalb des Krankenhauses keine anderen Beeinträchtigungen der Gesundheit, der Unverletzlichkeit der Wohnung oder einer anderen grundrechtlich geschützten Position des Betreuten mit vergleichbarem Gewicht drohen und
+
+- 5. die Durchführung der ärztlichen Zwangsmaßnahme außerhalb des Krankenhauses dem nach § 1827 zu beachtenden und nach § 1828 festgestellten Willen des Betreuten entspricht.
+
+(3) Die Einwilligung in die ärztliche Zwangsmaßnahme bedarf der Genehmigung des Betreuungsgerichts. Der Betreuer soll dem Gericht die Dokumentation nach § 1828 Absatz 3 sowie konkrete Angaben dazu übermitteln, wie, von wem und in welchem zeitlichen Rahmen nach Absatz 1 Satz 1 Nummer 4 versucht wurde, den Betreuten von der Notwendigkeit der ärztlichen Maßnahme zu überzeugen, und welche anderen den Betreuten weniger belastenden Maßnahmen nach Absatz 1 Satz 1 Nummer 5 geprüft wurden und welche dieser Maßnahmen mit welchem Ergebnis angewendet wurden.
+
+(4) Der Betreuer hat die Einwilligung in die ärztliche Zwangsmaßnahme zu widerrufen, wenn ihre Voraussetzungen weggefallen sind. Er hat den Widerruf dem Betreuungsgericht unverzüglich anzuzeigen.
+
+(5) Kommt eine ärztliche Zwangsmaßnahme in Betracht, so gilt für die Verbringung des Betreuten gegen seinen natürlichen Willen zu einem Aufenthalt in ein Krankenhaus oder zu einem anderen Ort der Durchführung der ärztlichen Zwangsmaßnahme § 1831 Absatz 1 Nummer 2, Absatz 2 und 3 Satz 1 entsprechend.
+
+(6) Die Absätze 1 bis 5 gelten nach Maßgabe des § 1820 Absatz 2 Nummer 3 für einen Bevollmächtigten entsprechend.
 
 ### § 1833 Aufgabe von Wohnraum des Betreuten
 

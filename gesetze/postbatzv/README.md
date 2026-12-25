@@ -3,10 +3,10 @@
 - **Abkürzung:** PostBATZV
 - **Ausfertigung:** 2015-12-07
 - **Fundstelle:** BGBl I 2015, 2204
-- **Stand:** Zuletzt geändert durch Art. 3 V v. 1.12.2025 I Nr. 299
+- **Stand:** Zuletzt geändert durch Art. 1 V v. 16.12.2026 I Nr. 400
 - **Quelle:** <https://www.gesetze-im-internet.de/postbatzv/> (BJNR220410015.xml)
 
-> (+++ Textnachweis ab: 1.1.2016 +++)(+++ Zur Anwendung vgl. § 78 Abs. 1 BBesG +++)
+> (+++ Textnachweis ab: 1.1.2016 +++) (+++ Zur Anwendung vgl. § 78 Abs. 1 BBesG +++)
 
 Die V wurde als Artikel 1 der V v. 7.12.2015 I 2204 vom Bundesministerium der Finanzen nach Anhörung des Vorstands der Deutschen Post AG im Einvernehmen mit dem Bundesministerium des Innern verordnet. Die V ist gem. Art. 4 dieser V am 1.1.2016 in Kraft getreten.
 

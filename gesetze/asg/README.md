@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1968-07-09
 - **Fundstelle:** BGBl I 1968, 787
 - **Stand:** Zuletzt geändert durch Art. 13 G v. 22.12.2025 I Nr. 370
+- **Hinweis:** Änderung durch Art. 8a G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/asg/> (BJNR007870968.xml)
 
 (+++ Textnachweis Geltung ab: 1.1.1977 +++)

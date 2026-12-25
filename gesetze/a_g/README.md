@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1972, 1393
 - **Neuf:** Neugefasst durch Bek. v. 3.2.1995 I 158;
 - **Stand:** zuletzt geändert durch Art. 10 G v. 22.12.2025 I Nr. 369
+- **Hinweis:** Änderung durch Art. 8e G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/a_g/> (BJNR113930972.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++)(+++ Ergänzung aufgrund EinigVtr Artikel 1 § 20 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 67/2014 (CELEX Nr: 32014L0067) vgl. G v. 28.6.2023 I Nr. 172 +++)

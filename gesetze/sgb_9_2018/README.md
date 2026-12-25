@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2016-12-23
 - **Fundstelle:** BGBl I 2016, 3234
 - **Stand:** Zuletzt geändert durch Art. 2b G v. 24.7.2026 I Nr. 228
+- **Hinweis:** Änderung durch Art. 7 G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_9_2018/> (BJNR323410016.xml)
 
 > (+++ Textnachweis ab: 1.1.2018 +++)

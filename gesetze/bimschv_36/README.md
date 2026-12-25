@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2007-01-29
 - **Fundstelle:** BGBl I 2007, 60
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
+- **Hinweis:** Änderung durch Art. 2 V v. 22.12.2026 I Nr. 401 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bimschv_36/> (BJNR006010007.xml)
 
 > (+++ Textnachweis ab: 8.2.2007 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2018/2001 (CELEX Nr: 32018L2001) vgl. V v. 12.11.2021 I 4932)
@@ -52,7 +53,7 @@ Wird FAME Dieselkraftstoff beigemischt, gelten abweichend von § 37b Absatz 2 de
 
 ### § 6 Mitteilungspflichten des Dritten
 
-Der Dritte hat der nach § 8 zuständigen Stelle die nach § 37c Absatz 1 Satz 4 bis 6 des Bundes-Immissionsschutzgesetzes erforderlichen Angaben bis zum 15. April des Jahres, das auf die Entstehung der Quotenverpflichtung folgt, mitzuteilen. Auf Verlangen der nach § 8 zuständigen Stelle ist diese Mitteilung durch die Vorlage der in § 3 Absatz 2 genannten Aufzeichnungen zu belegen.
+Der Dritte hat der nach § 8 zuständigen Stelle die nach § 37c Absatz 1 Satz 4 bis 6 des Bundes-Immissionsschutzgesetzes erforderlichen Angaben bis zum 1. Juni des Jahres, das auf die Entstehung der Quotenverpflichtung folgt, mitzuteilen. Auf Verlangen der nach § 8 zuständigen Stelle ist diese Mitteilung durch die Vorlage der in § 3 Absatz 2 genannten Aufzeichnungen zu belegen.
 
 ### § 7 Bagatellgrenze
 

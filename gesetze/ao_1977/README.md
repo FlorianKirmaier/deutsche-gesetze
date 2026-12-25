@@ -5,6 +5,12 @@
 - **Fundstelle:** BGBl I 1976, 613 (1977 I 269)
 - **Neuf:** Neugefasst durch Bek. v. 23.1.2025 I Nr. 24;
 - **Stand:** zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 320
+- **Hinweis:** Änderung durch Art. 20 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 21 G v. 21.12.2026 I Nr. 408 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 412 mWv 1.1.2028 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 4 G v. 21.12.2026 I Nr. 412 mWv 1.1.2029 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/ao_1977/> (BJNR006130976.xml)
 
 > (+++ Textnachweis Geltung ab: 29.8.1980 +++)(+++ Zur Anwendung u. Geltung vgl. §§ 14b, 57, 80, 87c, 87e, 93a, 93c, 150, 155, 163, 181 u. 203a +++)(+++ Zur Anwendung u. Geltung vgl. Art. 97 EGAO +++)(+++ Zur Anwendung im beigetretenen Gebiet vgl. Art. 97a §§ 1 bis 3 EGAO +++)(+++ Zur Anwendung vgl. § 1 InvStG +++)(+++ Zur Anwendung d. §§ 30, 80 u. 87a, d. Dritten Teils Zweiter Abschn. u. d. Siebten Teils vgl. § 18h Abs. 6 UStG 1980 +++)(+++ Zur Anwendung d. § 240 vgl. § 18 Abs. 4e UStG 1980 +++)(+++ Zur Geltung d. § 150 vgl. § 13a Abs. 3 EStG +++)(+++ Zur Geltung d. § 150 Abs. 8 vgl. § 3 Abs. 5 Satz 2 VStDÜV +++)(+++ Zur Anwendung d. § 276 Abs. 4 vgl. § 9 Abs. 5 InfrAG +++)(+++ Zur Anwendung d. §§ 93, 97, 105 Abs. 1, 111 Abs. 5 u. 116 Abs. 1 vgl. § 4 Abs. 2 VermAnlG, § 9 Abs. 2 WpÜG, § 8 Abs. 2 WpHG u. § 27 Abs. 2 WpPG +++)(+++ Zur Anwendung d. §§ 194 bis 203 vgl. § 5 InvStG 2018 +++)(+++ Zur Anwendung d. § 200 vgl. § 74 Abs. 2 AlkStV +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 92/2014 (CELEX Nr: 32014L0092) vgl. G v 18.7.2016 I 1679 EURL 2018/822 (CELEX Nr: 32018L0822) vgl. G v 12.7.2022 I 1142 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 10.2.2026 I Nr. 39 u. G v. 22.10.2026 I Nr. 320 +++)

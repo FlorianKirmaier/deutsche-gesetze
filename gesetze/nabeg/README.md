@@ -377,11 +377,11 @@ Die Übermittlung der Unterlagen soll dadurch erfolgen, dass diese für die Empf
 
 (4) Jede Person, deren Belange durch das Vorhaben berührt werden, kann innerhalb von einem Monat nach Ablauf der Auslegungsfrist nach Absatz 3 Satz 1 schriftlich oder elektronisch bei der Planfeststellungsbehörde Einwendungen gegen den Plan erheben. Satz 1 gilt entsprechend für Vereinigungen.
 
-(5) Die Bestimmungen des § 10 sind auf eine Erörterung im Sinne des § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung durch die Planfeststellungsbehörde entsprechend anzuwenden.
+(5) Die Bestimmungen des § 10 sind auf eine Erörterung im Sinne des § 73b des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung durch die Planfeststellungsbehörde entsprechend anzuwenden.
 
 (6) Anhörungsverfahren und Erörterungstermin können unterbleiben, wenn die Voraussetzungen des § 25 oder des § 24 Absatz 3 vorliegen.
 
-(7) Werden bereits ausgelegte Unterlagen geändert und wird dadurch eine erneute Beteiligung der Öffentlichkeit nach § 22 des Gesetzes über die Umweltverträglichkeitsprüfung oder nach § 73 Absatz 8 des Verwaltungsverfahrensgesetzes notwendig, sind die Absätze 1 bis 6 nach Maßgabe der Sätze 2 und 3 anzuwenden. Die Behördenbeteiligung ist abweichend von Absatz 2 auf diejenigen Träger öffentlicher Belange zu beschränken, die durch die Änderung in ihrem Aufgabenbereich berührt sind. Die Bekanntmachung der Auslegung erfolgt abweichend von Absatz 3 Satz 3 in örtlichen Tageszeitungen, die in dem Gebiet verbreitet sind, auf das sich die Änderung bezieht, sowie auf der Internetseite der Planfeststellungsbehörde. Die Äußerungsfrist soll abweichend von Absatz 4 Satz 1 zwei Wochen betragen.
+(7) Werden bereits ausgelegte Unterlagen geändert und wird dadurch eine erneute Beteiligung der Öffentlichkeit nach § 22 des Gesetzes über die Umweltverträglichkeitsprüfung oder nach § 73c des Verwaltungsverfahrensgesetzes notwendig, sind die Absätze 1 bis 6 nach Maßgabe der Sätze 2 und 3 anzuwenden. Die Behördenbeteiligung ist abweichend von Absatz 2 auf diejenigen Träger öffentlicher Belange zu beschränken, die durch die Änderung in ihrem Aufgabenbereich berührt sind. Die Bekanntmachung der Auslegung erfolgt abweichend von Absatz 3 Satz 3 in örtlichen Tageszeitungen, die in dem Gebiet verbreitet sind, auf das sich die Änderung bezieht, sowie auf der Internetseite der Planfeststellungsbehörde. Die Äußerungsfrist soll abweichend von Absatz 4 Satz 1 zwei Wochen betragen.
 
 ### § 23 Umweltverträglichkeitsprüfung
 
@@ -393,7 +393,7 @@ Die Prüfung der Umweltverträglichkeit nach den Bestimmungen des Gesetzes über
 
 (2) Der Planfeststellungsbeschluss wird dem Vorhabenträger zugestellt. Im Übrigen wird der Planfeststellungsbeschluss öffentlich bekanntgegeben, indem er für die Dauer von zwei Wochen auf der Internetseite der Planfeststellungsbehörde zugänglich gemacht wird und zusätzlich mit seinem verfügenden Teil und der Rechtsbehelfsbelehrung sowie einem Hinweis auf die Zugänglichmachung im Internet in örtlichen Tageszeitungen, die in dem Gebiet, auf das sich das Vorhaben voraussichtlich auswirken wird, verbreitet sind, bekanntgemacht wird. Nach Ablauf von zwei Wochen seit der Zugänglichmachung auf der Internetseite der Planfeststellungsbehörde gilt der Planfeststellungsbeschluss als bekannt gegeben. Hierauf ist in der Bekanntmachung hinzuweisen. Einem Betroffenen oder demjenigen, der Einwendungen erhoben hat, wird eine leicht zu erreichende Zugangsmöglichkeit zur Verfügung gestellt, wenn er oder sie während der Dauer der Veröffentlichung nach Satz 2 ein entsprechendes Verlangen an die Planfeststellungsbehörde gerichtet hat. Dies ist in der Regel die Übersendung eines gängigen elektronischen Speichermediums, auf dem die auszulegenden Unterlagen gespeichert sind. Auf die andere Zugangsmöglichkeit ist in der Bekanntgabe nach Satz 2 hinzuweisen.
 
-(3) Die Möglichkeit einer Plangenehmigung nach Maßgabe des § 74 Absatz 6 des Verwaltungsverfahrensgesetzes bleibt unberührt. Absatz 2 ist anzuwenden.
+(3) Die Möglichkeit einer Plangenehmigung nach Maßgabe des § 74a des Verwaltungsverfahrensgesetzes bleibt unberührt. Absatz 2 ist anzuwenden.
 
 ### § 25 Änderungen im Anzeigeverfahren
 

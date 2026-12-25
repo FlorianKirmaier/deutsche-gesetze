@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1976, 2597, 2599
 - **Neuf:** Neugefasst durch Bek. v. 15.10.2002 I 4144;
 - **Stand:** zuletzt geändert durch Art. 30 G v. 4.2.2026 I Nr. 33
+- **Hinweis:** Änderung durch Art. 6 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/kstg_1977/> (BJNR025990976.xml)
 
 > (+++ Textnachweis Geltung ab: 1.7.1981 +++)(+++ Zur Anwendung vgl. §§ 15, 26 u. 34 +++)(+++ Zur Anwendung vgl. § 19 InvStG +++)(+++ Zur Anwendung vgl. §§ 6, 16, 30, 34 u. 45 InvStG 2018 +++)

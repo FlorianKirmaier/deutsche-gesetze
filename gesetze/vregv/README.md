@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2005-02-21
 - **Fundstelle:** BGBl I 2005, 318
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 17.8.2026 I Nr. 238
+- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 410 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/vregv/> (BJNR031800005.xml)
 
 > (+++ Textnachweis ab: 1.3.2005 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 17.8.2026 I Nr. 238 +++)

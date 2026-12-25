@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2023-12-21
 - **Fundstelle:** BGBl I 2023, Nr. 397
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 353
+- **Hinweis:** Änderung durch Art. 25 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/minstg/> (BJNR18D0B0023.xml)
 
 > (+++ Textnachweis ab: 28.12.2023 +++) (+++ Zur Anwendung: §§ 1, 5, 12, 18, 27, 49, 52, 53, 99, 101 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 535 +++)

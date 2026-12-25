@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 2003, 2954, 2955
 - **Neuf:** Neugefasst durch Bek. v. 13.5.2011 I 850, 2094;
 - **Stand:** zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393
+- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_2/> (BJNR295500003.xml)
 
 > (+++ Textnachweis ab: 1.1.2005 +++) Überschrift: IdF d. Art. 1 G v. 16.12.2022 I 2328 mWv 1.1.2023 u. d. Art. 1 Nr. 1 G v. 16.4.2026 I Nr. 195 mWv 1.7.2026

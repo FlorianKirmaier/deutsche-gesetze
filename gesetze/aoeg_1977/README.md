@@ -4,6 +4,8 @@
 - **Ausfertigung:** 1976-12-14
 - **Fundstelle:** BGBl I 1976, 3341 (1977 I 667)
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 29.6.2026 I Nr. 197
+- **Hinweis:** Änderung durch Art. 22 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 5 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/aoeg_1977/> (BJNR033419976.xml)
 
 > (+++ Textnachweis ab: 1.1.1977 +++)(+++ Zur Geltung d. Art. 97 § 8 vgl. Art. 97 §§ 10a, 17e u. 28 +++)

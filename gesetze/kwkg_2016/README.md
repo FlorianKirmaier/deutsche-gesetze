@@ -3,7 +3,7 @@
 - **Abkürzung:** KWKG 2016
 - **Ausfertigung:** 2015-12-21
 - **Fundstelle:** BGBl I 2015, 2498
-- **Stand:** Zuletzt geändert durch Art. 24 G v. 18.12.2025 I Nr. 347
+- **Stand:** Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 425
 - **Sonst:** Ersetzt V 754-18 v. 19.3.2002 I 1092 (KWKG 2002)
 - **Quelle:** <https://www.gesetze-im-internet.de/kwkg_2016/> (BJNR249810015.xml)
 

@@ -3,7 +3,7 @@
 - **Abkürzung:** TierHaltKennzG
 - **Ausfertigung:** 2023-08-17
 - **Fundstelle:** BGBl I 2023, Nr. 220
-- **Stand:** Zuletzt geändert durch Art. 1 G v. 4.2.2026 I Nr. 34
+- **Stand:** Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 422
 - **Quelle:** <https://www.gesetze-im-internet.de/tierhaltkennzg/> (BJNR0DC0A0023.xml)
 
 > (+++ Textnachweis ab: 24.8.2023 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Notifizierung gem. EURL 2015/1535 (CELEX Nr: 32015L1535) EUV 1169/2011 (CELEX Nr: 32011R1169) +++)

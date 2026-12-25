@@ -3,7 +3,7 @@
 - **Abkürzung:** HGBEG
 - **Ausfertigung:** 1897-05-10
 - **Fundstelle:** RGBl 1897, 437
-- **Stand:** Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 321
+- **Stand:** Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 412
 - **Quelle:** <https://www.gesetze-im-internet.de/hgbeg/> (BJNR004370897.xml)
 
 > (+++ Textnachweis Geltung ab: 6.4.1973 +++)(+++ Maßgaben aufgrund EinigVtr vgl. HGBEG Anhang EV, nicht mehr anzuwenden +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 58/2003 (CELEX Nr: 303L0058) vgl. V v. 10.11.2006 I 2553 +++)

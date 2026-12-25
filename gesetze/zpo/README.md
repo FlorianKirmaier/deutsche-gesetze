@@ -2289,7 +2289,7 @@ Maßgeblich sind die Beträge, die zum Zeitpunkt der Bewilligung der Prozesskost
 
 (4) Prozesskostenhilfe wird nicht bewilligt, wenn die Kosten der Prozessführung der Partei vier Monatsraten und die aus dem Vermögen aufzubringenden Teilbeträge voraussichtlich nicht übersteigen.
 
-(+++ Hinweis: Zur Höhe der nach § 115 Abs. 1 Satz 3 Nr. 1 Buchst. b und Nr. 2 sowie Satz 5 maßgebenden Beträge <br>ab dem 1.1.2021 vgl. Bek. v. 28.12.2020 I 3344 (PKHB 2021) <br>ab dem 1.1.2022 vgl. Bek. v. 17.12.2021 I 5239 (PKHB 2022) <br>ab dem 1.1.2023 vgl. Bek. v. 22.12.2022 I 2843 (PKHB 2023) <br>ab dem 1.1.2024 vgl. Bek. v. 22.12.2023 I Nr. 403 (PKHB 2024) <br>ab dem 1.1.2025 vgl. Bek. v. 18.12.2024 I Nr. 429 (PKHB 2025) <br>ab dem 1.1.2026 vgl. Bek. v. 19.12.2025 I Nr. 360 (PKHB 2026) +++)
+(+++ Hinweis: Zur Höhe der nach § 115 Abs. 1 Satz 3 Nr. 1 Buchst. b und Nr. 2 sowie Satz 5 maßgebenden Beträge <br>ab dem 1.1.2021 vgl. Bek. v. 28.12.2020 I 3344 (PKHB 2021) <br>ab dem 1.1.2022 vgl. Bek. v. 17.12.2021 I 5239 (PKHB 2022) <br>ab dem 1.1.2023 vgl. Bek. v. 22.12.2022 I 2843 (PKHB 2023) <br>ab dem 1.1.2024 vgl. Bek. v. 22.12.2023 I Nr. 403 (PKHB 2024) <br>ab dem 1.1.2025 vgl. Bek. v. 18.12.2024 I Nr. 429 (PKHB 2025) <br>ab dem 1.1.2026 vgl. Bek. v. 19.12.2025 I Nr. 360 (PKHB 2026) <br>ab dem 1.1.2027 vgl. Bek. v. 18.12.2026 I Nr. 420 (PKHB 2027) +++)
 
 ### § 116 Partei kraft Amtes; juristische Person; parteifähige Vereinigung
 

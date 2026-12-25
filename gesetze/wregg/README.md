@@ -4,6 +4,8 @@
 - **Ausfertigung:** 2017-07-18
 - **Fundstelle:** BGBl I 2017, 2739
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 12.5.2026 I Nr. 137
+- **Hinweis:** Änderung durch Art. 4 G v. 21.12.2026 I Nr. 421 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 424 mWv 24.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/wregg/> (BJNR273910017.xml)
 
 > (+++ Textnachweis ab: 29.7.2017 +++)(+++ Zur Anwendung vgl. § 5 Abs. 1 u. § 12 Abs. 2 +++)

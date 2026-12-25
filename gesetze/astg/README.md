@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1972-09-08
 - **Fundstelle:** BGBl I 1972, 1713
 - **Stand:** Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 353
+- **Hinweis:** Änderung durch Art. 9 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/astg/> (BJNR117130972.xml)
 
 > (+++ Textnachweis Geltung ab: 29.8.1980 +++)(+++ Zur Anwendung vgl. §§ 7, 10 u. 21 +++)(+++ Zur Anwendung d. § 8 Abs. 3 Satz 2, 3 vgl. § 4j EStG +++)

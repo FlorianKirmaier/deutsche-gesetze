@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1971, 2065
 - **Neuf:** Neugefasst durch Bek. v. 19.10.2001 I 2722;
 - **Stand:** zuletzt geändert durch Art. 2 V v. 21.10.2024 I Nr. 314
+- **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 423 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/wogv/> (BJNR020650971.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1981 +++)

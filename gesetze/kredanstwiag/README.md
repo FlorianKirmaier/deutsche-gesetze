@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1948-11-05
 - **Fundstelle:** WiGBl 1948, 123
 - **Neuf:** Neugefasst durch Bek. v. 23.6.1969 I 573;
-- **Stand:** Zuletzt geändert durch Art. 271 V v. 19.6.2020 I 1328
+- **Stand:** Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 412
 - **Quelle:** <https://www.gesetze-im-internet.de/kredanstwiag/> (BJNR701230948.xml)
 
 > (+++ Textnachweis Geltung ab: 1.5.1987 +++)
