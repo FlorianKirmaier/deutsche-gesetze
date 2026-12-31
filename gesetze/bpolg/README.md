@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2026-10-22
 - **Fundstelle:** BGBl. I 2026, Nr. 318
 - **Stand:** Geändert durch Art. 1 G v. 30.11.2026 I Nr. 364
+- **Hinweis:** Änderung durch Art. 22 Abs. 5 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Ersetzt G 13-7-2 v. 19.10.1994 I 2978, 2979 (BGSG 1994)
 - **Quelle:** <https://www.gesetze-im-internet.de/bpolg/> (BJNR13E0B0026.xml)
 
@@ -313,7 +314,7 @@ Die Unterstützung durch die Bundespolizei richtet sich nach dem für die unters
 
 ### § 11 Verwendung zur Unterstützung des Bundesamtes für Verfassungsschutz auf dem Gebiet der Funktechnik
 
-(1) Die Bundespolizei nimmt für das Bundesamt für Verfassungsschutz auf dessen Anforderung Aufgaben nach § 3 Absatz 1 des Bundesverfassungsschutzgesetzes auf dem Gebiet der Funktechnik und funkbetrieblichen Auswertung wahr, soweit der Funkverkehr nicht dem Fernmeldegeheimnis unterliegt, durch
+(1) Die Bundespolizei nimmt für das Bundesamt für Verfassungsschutz auf dessen Anforderung Aufgaben nach § 2 Absatz 1 des Bundesverfassungsschutzgesetzes auf dem Gebiet der Funktechnik und funkbetrieblichen Auswertung wahr, soweit der Funkverkehr nicht dem Fernmeldegeheimnis unterliegt, durch
 
 - 1. Erfassung des Betriebes von Funkanlagen durch fremde Nachrichtendienste oder die vom Bundesamt für Verfassungsschutz beobachteten Personenzusammenschlüsse und Einzelpersonen,
 
@@ -1157,7 +1158,7 @@ Privat ist ein informationstechnisches System, wenn es als eigenes privat genutz
 
 ### § 42 Weiterverarbeitung personenbezogener Daten
 
-Die Bundespolizei kann personenbezogene Daten nach Maßgabe des § 43 weiterverarbeiten, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist und soweit dieses Gesetz keine zusätzlichen besonderen Voraussetzungen vorsieht. Sie kann ferner personenbezogene Daten weiterverarbeiten, soweit dies zur Erledigung besonderer Ersuchen nach § 17 Absatz 2 des Bundesverfassungsschutzgesetzes erforderlich ist. Die Sätze 1 und 2 gelten auch für personenbezogene Daten, die die Bundespolizei ohne Anforderung von Dritten erhalten hat.
+Die Bundespolizei kann personenbezogene Daten nach Maßgabe des § 43 weiterverarbeiten, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist und soweit dieses Gesetz keine zusätzlichen besonderen Voraussetzungen vorsieht. Sie kann ferner personenbezogene Daten weiterverarbeiten, soweit dies zur Erledigung besonderer Ersuchen nach § 10 Absatz 3 des Bundesverfassungsschutzgesetzes oder nach § 11 Absatz 3 des BND-Gesetzes oder nach § 4 Absatz 6 des MAD-Gesetzes erforderlich ist. Die Sätze 1 und 2 gelten auch für personenbezogene Daten, die die Bundespolizei ohne Anforderung von Dritten erhalten hat.
 
 ### § 43 Zweckbindung, Grundsatz der hypothetischen Datenneuerhebung
 
@@ -1339,7 +1340,7 @@ und die grenzpolizeiliche Beobachtung zur Verhütung dieser Straftaten erforderl
 
 (6) § 49 Absatz 4 findet Anwendung.
 
-(7) Soweit in besonderen Ersuchen nach § 17 Absatz 2 des Bundesverfassungsschutzgesetzes Personen benannt sind, können deren Daten entsprechend Absatz 1 für Meldungen an die ersuchende Behörde durch die in der Rechtsverordnung nach § 93 Absatz 1 bestimmte Bundespolizeibehörde ausgeschrieben und hierfür in der für die Grenzfahndung geführten Datei gespeichert werden; § 49 Absatz 4 Satz 2 findet Anwendung. Die Ausschreibungen sind auf höchstens ein Jahr zu befristen. Die Verlängerung der Laufzeit bedarf eines erneuten Ersuchens.
+(7) Soweit in besonderen Ersuchen nach § 10 Absatz 3 des Bundesverfassungsschutzgesetzes oder nach § 11 Absatz 3 des BND-Gesetzes oder nach § 4 Absatz 6 des MAD-Gesetzes Personen benannt sind, können deren Daten entsprechend Absatz 1 für Meldungen an die ersuchende Behörde durch die in der Rechtsverordnung nach § 93 Absatz 1 bestimmte Bundespolizeibehörde ausgeschrieben und hierfür in der für die Grenzfahndung geführten Datei gespeichert werden; § 49 Absatz 4 Satz 2 findet Anwendung. Die Ausschreibungen sind auf höchstens ein Jahr zu befristen. Die Verlängerung der Laufzeit bedarf eines erneuten Ersuchens.
 
 ### § 51 Ausschreibungen zur verdeckten Kontrolle, Ermittlungsanfrage oder gezielten Kontrolle
 
@@ -1405,7 +1406,7 @@ und die grenzpolizeiliche Beobachtung zur Verhütung dieser Straftaten erforderl
 
   - d) Verfolgung von Straftaten oder Ordnungswidrigkeiten, zur Strafvollstreckung und zum Strafvollzug oder
 
-  - e) Erledigung besonderer Ersuchen nach § 17 Absatz 2 des Bundesverfassungsschutzgesetzes.
+  - e) Erledigung besonderer Ersuchen nach § 10 Absatz 3 des Bundesverfassungsschutzgesetzes oder nach § 11 Absatz 3 des BND-Gesetzes oder nach § 4 Absatz 6 des MAD-Gesetzes.
 
 (3) Die Bundespolizei kann personenbezogene Daten an inländische nicht öffentliche Stellen übermitteln, soweit dies unter Beachtung von § 43 Absatz 2 und 4 erforderlich ist zur
 
@@ -1791,7 +1792,7 @@ Die Wohnung umfasst die Wohn- und Nebenräume, Arbeits-, Betriebs- und Geschäft
 
   - a) kriminellen und terroristischen Vereinigungen sowie
 
-  - b) Personenzusammenschlüssen und Einzelpersonen, bei denen tatsächliche Anhaltspunkte für das Verfolgen von Bestrebungen im Sinne des § 3 Absatz 1 des Bundesverfassungsschutzgesetzes vorliegen,
+  - b) Personenzusammenschlüssen und Einzelpersonen, bei denen tatsächliche Anhaltspunkte für das Verfolgen von Bestrebungen im Sinne des § 2 Absatz 1 des Bundesverfassungsschutzgesetzes vorliegen,
 
 - 2. beantragt für die Bundespolizei ein Führungszeugnis zur Vorlage bei einer Behörde nach § 30 Absatz 5 Satz 1 des Bundeszentralregistergesetzes,
 
@@ -1899,7 +1900,13 @@ Die Benachrichtigung unterbleibt, wenn ihr überwiegende schutzwürdige Belange 
 
 (3) Erfolgt die nach Absatz 2 zurückgestellte Benachrichtigung nicht binnen zwölf Monaten nach Beendigung der Maßnahme, bedarf die weitere Zurückstellung der gerichtlichen Zustimmung. Fünf Jahre nach Beendigung der Maßnahme kann mit gerichtlicher Zustimmung endgültig von der Benachrichtigung abgesehen werden, wenn die Voraussetzungen für die Benachrichtigung mit an Sicherheit grenzender Wahrscheinlichkeit auch in Zukunft nicht eintreten werden, eine weitere Verwendung der Daten gegen den Betroffenen ausgeschlossen ist und die Daten gelöscht werden. Sind mehrere Maßnahmen in einem engen zeitlichen Zusammenhang durchgeführt worden, beginnt die in Satz 1 genannte Frist mit der Beendigung der letzten Maßnahme. Für die Entscheidung ist das für die Ausgangsmaßnahme zuständige Gericht zuständig.
 
-(4) Im Falle einer Ausschreibung nach § 50 Absatz 7 erfolgt die Benachrichtigung abweichend von den Absätzen 1 und 2 durch die Stelle, die die Ausschreibung veranlasst hat, nach Beendigung der Ausschreibung, sobald eine Gefährdung des Zwecks der Ausschreibung ausgeschlossen werden kann.
+(4) Die Absätze 1 bis 3 sind nicht anzuwenden auf Ausschreibungen, die veranlasst sind vom
+
+- 1. Bundesamt für Verfassungsschutz nach § 10 Absatz 3 Satz 1 des Bundesverfassungsschutzgesetzes,
+
+- 2. Militärischen Abschirmdienst nach § 4 Absatz 6 des MAD-Gesetzes und
+
+- 3. Bundesnachrichtendienst nach § 11 Absatz 3 des BND-Gesetzes.
 
 ### § 79 Benachrichtigung über die Speicherung personenbezogener Daten von Minderjährigen
 

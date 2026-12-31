@@ -6,6 +6,7 @@
 - **Neuf:** Neugefasst durch Bek. v. 17.5.2013 I 1274; 2021, 123;
 - **Stand:** zuletzt geändert durch Art. 3 G v. 18.6.2026 I Nr. 183
 - **Hinweis:** Änderung durch Art. 1 G v. 13.10.2026 I Nr. 304 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 23 Abs. 55 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bimschg/> (BJNR007210974.xml)
 
 > (+++ Textnachweis Geltung ab: 1.4.1982 +++) (+++ Änderungen aufgrund EinigVtr vgl. §§ 10, 10a, 67a u. 74 +++) (+++ Zur Anwendung vgl. § 10a +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EWGRL 50/2008 (CELEX Nr: 32008L0050) vgl. G v. 31.7.2010 I 1059 EURL 2018/2001 (CELEX Nr: 32018L2001) vgl. G v. 24.9.2021 I 4458 Notifizierung der EURL 2015/1535 (CELEX Nr: 32015L1535) vgl. G v. 24.9.2021 I 4458 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 12.8.2025 I Nr. 189, G v. 1.6.2026 I Nr. 163 u. G v. 18.6.2026 I Nr. 183 +++)

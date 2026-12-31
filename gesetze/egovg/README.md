@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2013-07-25
 - **Fundstelle:** BGBl I 2013, 2749; 2015, 678
 - **Stand:** Zuletzt geändert durch Art. 11 G v. 2.12.2025 I Nr. 301
+- **Hinweis:** Änderung durch Art. 23 Abs. 18 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** § 2 Abs. 2 ist gem. Bek. v. 21.4.2015 I 678 mWv 24.3.2016 in Kraft getreten.
 - **Quelle:** <https://www.gesetze-im-internet.de/egovg/> (BJNR274910013.xml)
 

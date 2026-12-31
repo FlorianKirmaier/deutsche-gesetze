@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 2013, 367
 - **Sonst:** Konstitutive Neufassung gem. V v. 6.3.2013 I 367, in Kraft getreten am 1.4.2013
 - **Stand:** Zuletzt geändert durch Art. 4 V v. 30.1.2026 I Nr. 32
+- **Hinweis:** Änderung durch Art. 5 G v. 21.12.2026 I Nr. 428 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/stvo_2013/> (BJNR036710013.xml)
 
 > (+++ Textnachweis ab: 1.4.2013 +++) (+++ Zur Anwendung vgl. § 52 +++) (+++ Zur Nichtanwendung d. Anlage 3 Nr. 22 Nr. 2 vgl. § 10 Abs. 1 eKFV +++)
@@ -904,7 +905,7 @@ Die Zeichen und Weisungen eines Transportbegleiters nach § 3 Absatz 1 Nummer 2 
 | ![](bgbl1_2013_j0367-1_0230.jpg) | ![](bgbl1_2013_j0367-1_0240.jpg) | ![](bgbl1_2013_j0367-1_0250.jpg) |
 | Amphibienwanderung | Unzureichendes Lichtraumprofil | Flugbetrieb |
 
-(9) Die in den Anlagen 1 bis 4 abgebildeten Verkehrszeichen und Verkehrseinrichtungen können auch mit den im Verkehrszeichenkatalog dargestellten Varianten angeordnet sein. Der Verkehrszeichenkatalog wird vom Bundesministerium für Verkehr und digitale Infrastruktur im Verkehrsblatt veröffentlicht.
+(9) Die in den Anlagen 1 bis 4 abgebildeten Verkehrszeichen und Verkehrseinrichtungen können auch mit den im Verkehrszeichenkatalog dargestellten Varianten angeordnet sein. Der Verkehrszeichenkatalog wird vom Bundesministerium für Verkehr im Verkehrsblatt veröffentlicht.
 
 (10) Zur Bevorrechtigung elektrisch betriebener Fahrzeuge kann das Sinnbild
 
@@ -1123,7 +1124,7 @@ Satz 3 gilt ferner nicht für Beschränkungen oder Verbote des fließenden Verke
 
 - 2. für Anordnungen nach Absatz 1 Satz 2 Nummer 7.
 
-(11) Absatz 1 Satz 1 und 2 Nummer 1 bis 3, 5 und 6, Absatz 1a, 1f, 2 Satz 1 und 4, Absatz 3, 4, 5 Satz 2 in Verbindung mit Satz 1, Absatz 7 sowie Absatz 9 Satz 1 bis 3, 4 Nummer 7 und Satz 6 gelten entsprechend für mit den Zeichen 330.1 und 330.2 gekennzeichnete Autobahnen in der Baulast des Bundes für das Fernstraßen-Bundesamt. Absatz 2 Satz 1 und 4 sowie Absatz 3, 4 und 7 gelten entsprechend für Bundesstraßen in Bundesverwaltung für das Fernstraßen-Bundesamt.
+(11) Absatz 1 Satz 1 und 2 Nummer 1 bis 3, 5 und 6, die Absätze 1a, 1f, 1g, 2 Satz 1 und 4, die Absätze 3, 4, 5 Satz 2 in Verbindung mit Satz 1, die Absätze 7, 9 Satz 1 bis 3, 4 Nummer 7 und Satz 6 sowie Absatz 10 Nummer 1 erste Alternative gelten entsprechend für mit den Zeichen 330.1 und 330.2 gekennzeichnete Autobahnen in der Baulast des Bundes für das Fernstraßen-Bundesamt. Absatz 2 Satz 1 und 4 sowie die Absätze 3, 4 und 7 gelten entsprechend für Bundesstraßen in Bundesverwaltung für das Fernstraßen-Bundesamt.
 
 (+++ § 45 Abs. 11: Zur Anwendung vgl. § 52 Abs. 5 +++)
 
@@ -1169,7 +1170,7 @@ Vom Verbot, Personen auf der Ladefläche oder in Laderäumen mitzunehmen (§ 21 
 
 (1a) Die Straßenverkehrsbehörden können zur Bevorrechtigung elektrisch betriebener Fahrzeuge allgemein durch Zusatzzeichen Ausnahmen von Verkehrsbeschränkungen, Verkehrsverboten oder Verkehrsumleitungen nach § 45 Absatz 1 Nummer 3, Absatz 1a und 1b Nummer 5 erste Alternative zulassen. Das gleiche Recht haben sie für die Benutzung von Busspuren durch elektrisch betriebene Fahrzeuge. Die Anforderungen des § 3 Absatz 1 des Elektromobilitätsgesetzes sind zu beachten.
 
-(2) Die zuständigen obersten Landesbehörden oder die nach Landesrecht bestimmten Stellen können von allen Vorschriften dieser Verordnung Ausnahmen für bestimmte Einzelfälle oder allgemein für bestimmte Antragsteller genehmigen. Vom Sonn- und Feiertagsfahrverbot (§ 30 Absatz 3) können sie darüber hinaus für bestimmte Straßen oder Straßenstrecken Ausnahmen zulassen, soweit diese im Rahmen unterschiedlicher Feiertagsregelung in den Ländern (§ 30 Absatz 4) notwendig werden. Erstrecken sich die Auswirkungen der Ausnahme über ein Land hinaus und ist eine einheitliche Entscheidung notwendig, ist das Bundesministerium für Verkehr und digitale Infrastruktur zuständig; die Ausnahme erlässt dieses Bundesministerium durch Verordnung.
+(2) Die zuständigen obersten Landesbehörden oder die nach Landesrecht bestimmten Stellen können von allen Vorschriften dieser Verordnung Ausnahmen für bestimmte Einzelfälle oder allgemein für bestimmte Antragsteller genehmigen. Vom Sonn- und Feiertagsfahrverbot (§ 30 Absatz 3) können sie darüber hinaus für bestimmte Straßen oder Straßenstrecken Ausnahmen zulassen, soweit diese im Rahmen unterschiedlicher Feiertagsregelung in den Ländern (§ 30 Absatz 4) notwendig werden. Erstrecken sich die Auswirkungen der Ausnahme über ein Land hinaus und ist eine einheitliche Entscheidung notwendig, ist das Bundesministerium für Verkehr zuständig; die Ausnahme erlässt dieses Bundesministerium durch Verordnung.
 
 (2a) Abweichend von Absatz 1 und 2 Satz 1 kann für mit Zeichen 330.1 und 330.2 gekennzeichnete Autobahnen in der Baulast des Bundes das Fernstraßen-Bundesamt in bestimmten Einzelfällen oder allgemein für bestimmte Antragsteller folgende Ausnahmen genehmigen:
 
@@ -1373,21 +1374,23 @@ Die Kosten der Zeichen 386.1, 386.2 und 386.3 trägt abweichend von § 5b Absatz
 
 ### § 51a Überleitung
 
-Der Bund, vertreten durch das Bundesministerium für Verkehr und digitale Infrastruktur und das Fernstraßen-Bundesamt, tritt im Rahmen seiner Zuständigkeit nach dieser Verordnung in vor dem 1. Januar 2021 eingeleitete Verwaltungsverfahren ein. Er tritt mit Wirkung zum 1. Januar 2021 im Rahmen seiner Zuständigkeit nach dieser Verordnung in die Rechte und Pflichten aus den zu diesem Zeitpunkt bestehenden verkehrsrechtlichen Anordnungen ein, die von den zuständigen Straßenverkehrsbehörden der Länder bis zum 31. Dezember 2020 im eigenen Namen im Rahmen der Wahrnehmung von straßenverkehrsrechtlichen Aufgaben erlassen wurden. Gleiches gilt für Vereinbarungen oder Stellungnahmen zum künftigen Handeln, wenn die straßenverkehrsrechtlichen Vorschriften beachtet wurden.
+Der Bund, vertreten durch das Bundesministerium für Verkehr und das Fernstraßen-Bundesamt, tritt im Rahmen seiner Zuständigkeit nach dieser Verordnung in vor dem 1. Januar 2021 eingeleitete Verwaltungsverfahren ein. Er tritt mit Wirkung zum 1. Januar 2021 im Rahmen seiner Zuständigkeit nach dieser Verordnung in die Rechte und Pflichten aus den zu diesem Zeitpunkt bestehenden verkehrsrechtlichen Anordnungen ein, die von den zuständigen Straßenverkehrsbehörden der Länder bis zum 31. Dezember 2020 im eigenen Namen im Rahmen der Wahrnehmung von straßenverkehrsrechtlichen Aufgaben erlassen wurden. Gleiches gilt für Vereinbarungen oder Stellungnahmen zum künftigen Handeln, wenn die straßenverkehrsrechtlichen Vorschriften beachtet wurden.
 
 ### § 52 Übergangs- und Anwendungsbestimmungen
 
-(1) Mit Ablauf des 31. Dezember 2026 sind nicht mehr anzuwenden:
+(1) Mit Ablauf des 31. Dezember 2035 sind nicht mehr anzuwenden:
 
-- 1. § 39 Absatz 10,
+- 1. § 13 Absatz 5, soweit sich die Vorschrift auf elektrisch betriebene Fahrzeuge im Sinne des Elektromobilitätsgesetzes bezieht,
 
-- 2. § 45 Absatz 1g,
+- 2. § 39 Absatz 10,
 
-- 3. § 46 Absatz 1a,
+- 3. § 45 Absatz 1g,
 
-- 4. Anlage 2 Nummer 25 Spalte 3 Nummer 4 sowie Nummer 25.1, 27.1, 63.5 und 64.1,
+- 4. § 46 Absatz 1a,
 
-- 5. Anlage 3 Nummer 7 Spalte 3 Nummer 3, Nummer 8 Spalte 3 Nummer 4, Nummer 10 Spalte 3 Nummer 3 und Nummer 11 Spalte 3.
+- 5. Anlage 2 Nummer 25 Spalte 3 Nummer 4 sowie Nummer 25.1, 27.1, 63.5 und 64.1 und
+
+- 6. Anlage 3 Nummer 7 Spalte 3 Nummer 3, Nummer 8 Spalte 3 Nummer 4, Nummer 10 Spalte 3 Nummer 3 und Nummer 11 Spalte 3.
 
 (2) Abweichend von § 2 Absatz 3a Satz 1 darf der Führer eines Kraftfahrzeuges dieses bis zum Ablauf des 30. September 2024 bei Glatteis, Schneeglätte, Schneematsch, Eisglätte oder Reifglätte auch fahren, wenn alle Räder mit Reifen ausgerüstet sind, die unbeschadet der allgemeinen Anforderungen an die Bereifung
 
@@ -1397,7 +1400,7 @@ Der Bund, vertreten durch das Bundesministerium für Verkehr und digitale Infras
 
 Im Falle des Satzes 1 Nummer 2 maßgeblich ist das am Reifen angegebene Herstellungsdatum.
 
-(3) § 2 Absatz 3a Satz 3 Nummer 2 ist erstmals am ersten Tag des sechsten Monats, der auf den Monat folgt, in dem das Bundesministerium für Verkehr und digitale Infrastruktur dem Bundesrat einen Bericht über eine Felduntersuchung der Bundesanstalt für Straßenwesen über die Eignung der Anforderung des § 2 Absatz 3a Satz 3 Nummer 2 vorlegt, spätestens jedoch ab dem 1. Juli 2020, anzuwenden.
+(3) § 2 Absatz 3a Satz 3 Nummer 2 ist erstmals am ersten Tag des sechsten Monats, der auf den Monat folgt, in dem das Bundesministerium für Verkehr dem Bundesrat einen Bericht über eine Felduntersuchung der Bundesanstalt für Straßenwesen über die Eignung der Anforderung des § 2 Absatz 3a Satz 3 Nummer 2 vorlegt, spätestens jedoch ab dem 1. Juli 2020, anzuwenden.
 
 (4) § 23 Absatz 1a ist im Falle der Verwendung eines Funkgerätes erst ab dem 1. Juli 2021 anzuwenden.
 

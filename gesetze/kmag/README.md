@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2024-12-27
 - **Fundstelle:** BGBl. I 2024, Nr. 438, 2
 - **Stand:** Zuletzt geändert durch Art. 21 G v. 25.3.2026 I Nr. 81
+- **Hinweis:** Änderung durch Art. 23 Abs. 61 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/kmag/> (BJNR1B60B0024.xml)
 
 > (+++ Textnachweis ab: 1.7.2024 +++)

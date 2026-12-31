@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1976-08-24
 - **Fundstelle:** BGBl I 1976, 2485 (3839)
 - **Neuf:** Neugefasst durch Bek. v. 24.2.2010 I 150;
-- **Stand:** zuletzt geändert durch Art. 11 G v. 27.2.2025 I Nr. 72
+- **Stand:** zuletzt geändert durch Art. 8 G v. 22.12.2026 I Nr. 429
 - **Quelle:** <https://www.gesetze-im-internet.de/beamtvg/> (BJNR024850976.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++)(+++ Änderungen aufgrund EinigVtr: Vgl. § 107a +++)(+++ Maßgaben aufgrund des EinigVtr vgl. BeamtVG Anhang EV +++)(+++ Weitere Maßgaben vgl. BeamtVÜV +++) Ermächtigung Neufassung BBG vollzogen durch Bek. v. 3.1.1977 I 1 (BBGBek77) Ermächtigung Neufassung BRRG vollzogen durch Bek. v. 3.1.1977 I 21 (BRRGBek77)
@@ -714,7 +714,7 @@ Ein Unfall, den der Verletzte bei Durchführung des Heilverfahrens (§ 33) oder 
 
 ### § 31a Einsatzversorgung
 
-(1) Unfallfürsorge wie bei einem Dienstunfall wird auch dann gewährt, wenn ein Beamter auf Grund eines in Ausübung des Dienstes eingetretenen Unfalls oder einer derart eingetretenen Erkrankung im Sinne des § 31 bei einer besonderen Verwendung im Ausland eine gesundheitliche Schädigung erleidet (Einsatzunfall). Eine besondere Verwendung im Ausland ist eine Verwendung auf Grund eines Übereinkommens oder einer Vereinbarung mit einer über- oder zwischenstaatlichen Einrichtung oder mit einem auswärtigen Staat im Ausland oder außerhalb des deutschen Hoheitsgebietes auf Schiffen oder in Luftfahrzeugen,
+(1) Unfallfürsorge wie bei einem Dienstunfall wird auch dann gewährt, wenn ein Beamter auf Grund eines in Ausübung des Dienstes eingetretenen Unfalls oder einer derart eingetretenen Erkrankung im Sinne des § 31 bei einer besonderen Verwendung im Ausland eine gesundheitliche Schädigung erleidet (Einsatzunfall). Eine besondere Verwendung im Ausland im Sinne des Satzes 1 ist eine Verwendung auf Grund eines Übereinkommens oder einer Vereinbarung mit einer über- oder zwischenstaatlichen Einrichtung oder mit einem auswärtigen Staat im Ausland oder außerhalb des deutschen Hoheitsgebietes auf Schiffen oder in Luftfahrzeugen,
 
 - 1. für die ein Beschluss der Bundesregierung vorliegt oder
 

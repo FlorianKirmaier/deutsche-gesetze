@@ -5,6 +5,8 @@
 - **Fundstelle:** BGBl 1950, 455, 629
 - **Neuf:** Neugefasst durch Bek. v. 7.4.1987 I 1074, 1319;
 - **Stand:** zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
+- **Hinweis:** Änderung durch Art. 22 Abs. 13 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 5 G v. 21.12.2026 I Nr. 432 noch nicht berücksichtigt
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/stpo/> (BJNR006290950.xml)
 
@@ -6384,7 +6386,7 @@ Hat das Gericht auf Antrag des Betroffenen in einer gesonderten Entscheidung üb
 
 - 3. die Auskünfte zur Vorbereitung von Maßnahmen erforderlich sind, nach deren Erlass auf Grund einer besonderen Vorschrift von Amts wegen personenbezogene Daten aus Strafverfahren an diese Stellen übermittelt werden dürfen.
 
-Die Erteilung von Auskünften an die Nachrichtendienste richtet sich nach § 18 des Bundesverfassungsschutzgesetzes, § 12 des Sicherheitsüberprüfungsgesetzes, § 10 des MAD-Gesetzes und § 10 des BND-Gesetzes sowie den entsprechenden landesrechtlichen Vorschriften.
+Die Erteilung von Auskünften an die Nachrichtendienste richtet sich nach den §§ 9 und 10 des Bundesverfassungsschutzgesetzes, § 12 des Sicherheitsüberprüfungsgesetzes, § 42 des MAD-Gesetzes und den §§ 10 und 11 des BND-Gesetzes sowie den entsprechenden landesrechtlichen Vorschriften.
 
 (3) Unter den Voraussetzungen des Absatzes 2 kann Akteneinsicht gewährt werden, wenn die Erteilung von Auskünften einen unverhältnismäßigen Aufwand erfordern würde oder die Akteneinsicht begehrende Stelle unter Angabe von Gründen erklärt, dass die Erteilung einer Auskunft zur Erfüllung ihrer Aufgabe nicht ausreichen würde.
 
@@ -6456,7 +6458,7 @@ Auskünfte nach den §§ 474 bis 476 und Datenübermittlungen von Amts wegen nac
 
 - 2. zur Abwehr einer Gefahr für Leib, Leben oder Freiheit einer Person oder für die Sicherheit oder den Bestand des Bundes oder eines Landes oder für bedeutende Vermögenswerte, wenn sich aus den Daten im Einzelfall jeweils konkrete Ansätze zur Abwehr einer solchen Gefahr erkennen lassen,
 
-- 3. für Zwecke, für die eine Übermittlung nach § 18 des Bundesverfassungsschutzgesetzes zulässig ist, sowie
+- 3. für Zwecke, für die eine Übermittlung nach § 9 des Bundesverfassungsschutzgesetzes oder nach den §§ 10 und 11 des BND-Gesetzes zulässig ist,
 
 - 4. nach Maßgabe des § 476.
 
@@ -6674,7 +6676,7 @@ einzutragen. Die Daten dürfen nur für Strafverfahren gespeichert und veränder
 
 (3) Die Staatsanwaltschaften teilen die einzutragenden Daten der Registerbehörde zu dem in Absatz 2 Satz 2 genannten Zweck mit. Auskünfte aus dem Verfahrensregister dürfen nur Strafverfolgungsbehörden für Zwecke eines Strafverfahrens erteilt werden. Dem Bundeskriminalamt dürfen Auskünfte auch erteilt werden, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 5 Absatz 1, § 6 Absatz 1 oder § 7 Absatz 1 und 2 des Bundeskriminalamtgesetzes erforderlich ist. § 5 Abs. 5 Satz 1 Nr. 2 des Waffengesetzes, § 8a Absatz 5 Satz 1 Nummer 2 des Sprengstoffgesetzes, § 7 Absatz 3 Satz 1 Nummer 3 des Luftsicherheitsgesetzes, § 12 Absatz 1 Nummer 2 des Sicherheitsüberprüfungsgesetzes oder eine entsprechende landesrechtliche Vorschrift und § 31 Absatz 4a Satz 1 des Geldwäschegesetzes bleiben unberührt; die Auskunft über die Eintragung wird insoweit im Einvernehmen mit der Staatsanwaltschaft, die die personenbezogenen Daten zur Eintragung in das Verfahrensregister mitgeteilt hat, erteilt, wenn hiervon eine Gefährdung des Untersuchungszwecks nicht zu besorgen ist.
 
-(4) Die in Absatz 2 Satz 1 Nummer 1 und 2 und, wenn dies erforderlich ist, Nummer 3 und 4 genannten Daten dürfen nach Maßgabe des § 18 Abs. 3 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 10 Abs. 2 des Gesetzes über den Militärischen Abschirmdienst und § 10 Absatz 3 des BND-Gesetzes, auf Ersuchen auch an die Verfassungsschutzbehörden des Bundes und der Länder, den Militärischen Abschirmdienst und den Bundesnachrichtendienst übermittelt werden. § 18 Abs. 5 Satz 2 des Bundesverfassungsschutzgesetzes gilt entsprechend.
+(4) Die in Absatz 2 Satz 1 Nummer 1 und 2 und, wenn dies erforderlich ist, Nummer 3 und 4 genannten Daten dürfen nach Maßgabe des § 9 Absatz 1 des Bundesverfassungsschutzgesetzes, § 42 des MAD-Gesetzes und § 11 des BND-Gesetzes, auf Ersuchen auch an die Verfassungsschutzbehörden des Bundes und der Länder, den Militärischen Abschirmdienst und den Bundesnachrichtendienst übermittelt werden.
 
 (4a) Kann die Registerbehörde eine Mitteilung oder ein Ersuchen einem Datensatz nicht eindeutig zuordnen, übermittelt sie an die ersuchende Stelle zur Identitätsfeststellung Datensätze zu Personen mit ähnlichen Personalien. Nach erfolgter Identifizierung hat die ersuchende Stelle alle Daten, die sich nicht auf die betroffene Person beziehen, unverzüglich zu löschen. Ist eine Identifizierung nicht möglich, sind alle übermittelten Daten zu löschen. In der Rechtsverordnung nach § 494 Abs. 4 ist die Anzahl der Datensätze, die auf Grund eines Abrufs übermittelt werden dürfen, auf das für eine Identifizierung notwendige Maß zu begrenzen.
 

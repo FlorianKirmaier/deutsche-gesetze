@@ -3,6 +3,7 @@
 - **Abkürzung:** HG 2026
 - **Ausfertigung:** 2025-12-22
 - **Fundstelle:** BGBl. I 2025, Nr. 343
+- **Hinweis:** Änderung durch Art. 22 Abs. 9 G v. 22.12.2026 I Nr. 429 mWv 31.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/hg_2026/> (BJNR1570A0025.xml)
 
 > (+++ Textnachweis ab: 1.1.2026 +++)

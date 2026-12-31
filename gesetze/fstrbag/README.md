@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2017-08-14
 - **Fundstelle:** BGBl I 2017, 3122, 3143
 - **Stand:** Zuletzt geändert durch Art. 14 G v. 22.7.2026 I Nr. 224
+- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 428 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/fstrbag/> (BJNR314300017.xml)
 
 > (+++ Textnachweis ab: 18.8.2017 +++) (+++ Zur Nichtanwendung vgl. § 3 Abs. 2 +++)
@@ -76,7 +77,7 @@ Bei Planergänzungen oder ergänzenden Verfahren kann an die Stelle des Antrags 
 
 ### § 4 Straßenverkehrsrechtliche Aufgaben des Fernstraßen-Bundesamtes
 
-(1) Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates dem Fernstraßen-Bundesamt Aufgaben zur Durchführung des Straßenverkehrsgesetzes und der auf Grund des Straßenverkehrsgesetzes erlassenen Rechtsverordnungen zu übertragen und dabei den Übergang laufender Verfahren auf das Fernstraßen-Bundesamt zu regeln. Übertragbar sind straßenverkehrsrechtliche Aufgaben auf Bundesautobahnen in der Baulast des Bundes und auf Bundesstraßen in Bundesverwaltung, die
+(1) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates dem Fernstraßen-Bundesamt Aufgaben zur Durchführung des Straßenverkehrsgesetzes, des Elektromobilitätsgesetzes und der auf Grund des Straßenverkehrsgesetzes oder des Elektromobilitätsgesetzes erlassenen Rechtsverordnungen zu übertragen und dabei den Übergang laufender Verfahren auf das Fernstraßen-Bundesamt zu regeln. Übertragbar sind straßenverkehrsrechtliche Aufgaben auf Bundesautobahnen in der Baulast des Bundes und auf Bundesstraßen in Bundesverwaltung, die
 
 - 1. im Zusammenhang mit dem Bau, Betrieb oder der Erhaltung der vorgenannten Straßen stehen,
 
@@ -92,9 +93,11 @@ Bei Planergänzungen oder ergänzenden Verfahren kann an die Stelle des Antrags 
 
   - e) zur Erhaltung der öffentlichen Sicherheit,
 
-- 3. Maßnahmen über das Verhalten im Straßenverkehr zum Schutz vor den von Fahrzeugen ausgehenden schädlichen Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes betreffen oder
+- 3. Maßnahmen über das Verhalten im Straßenverkehr zum Schutz vor den von Fahrzeugen ausgehenden schädlichen Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes betreffen,
 
-- 4. Maßnahmen betreffen zur Beschränkung des Straßenverkehrs zum Zweck der Erforschung des Unfallgeschehens, des Verkehrsverhaltens, der Verkehrsabläufe oder die der Erprobung geplanter verkehrssichernder oder verkehrsregelnder Regelungen dienen.
+- 4. Maßnahmen betreffen zur Beschränkung des Straßenverkehrs zum Zweck der Erforschung des Unfallgeschehens, des Verkehrsverhaltens, der Verkehrsabläufe oder die der Erprobung geplanter verkehrssichernder oder verkehrsregelnder Regelungen dienen oder
+
+- 5. Maßnahmen zur Bevorrechtigung elektrisch betriebener Fahrzeuge unter Beachtung der Anforderungen des Elektromobilitätsgesetzes betreffen.
 
 Auf Bundesstraßen in Bundesverwaltung zählen zu den übertragbaren Aufgaben außerdem solche, die
 

@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2002-10-11
 - **Fundstelle:** BGBl I 2002, 3970 (4592) (2003 I 1957)
 - **Stand:** Zuletzt geändert durch Art. 12 Abs. 20 G v. 22.10.2026 I Nr. 318
+- **Hinweis:** Änderung durch Art. 23 Abs. 56 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/waffg_2002/> (BJNR397010002.xml)
 
 > (+++ Textnachweis ab: 1.4.2003 +++)(+++ Zur Anwendung d. § 6 Abs. 2 vgl. § 41 Abs. 1 Satz 3 Halbsatz 2 +++)(+++ Zur Anwendung d. § 28 Abs. 1 u. 8 vgl. § 1 WaffV 5 +++)(+++ Zur Anwendung d. § 29 Abs. 1 vgl. § 1 WaffV 5 +++)(+++ Zur Anwendung d. § 33 Abs. 1 vgl. § 1 WaffV 5 +++)(+++ Zur Anwendung d. § 35 Abs. 1 u. 5 vgl. § 1 WaffV 5 +++)(+++ Zur Anwendung d. § 37 Abs. 1 vgl. § 1 WaffV 5 +++)(+++ Zur Anwendung d. § 39 Abs. 1 vgl. § 1 WaffV 5 +++)(+++ Zur Anwendung d. §§ 41 bis 46 vgl. § 1 WaffV 5 +++)(+++ Zur Anwendung d. § 58 vgl. § 1 WaffV 5 +++)(+++ Zur Anwendung d. § 59 vgl. § 1 WaffV 5 +++)

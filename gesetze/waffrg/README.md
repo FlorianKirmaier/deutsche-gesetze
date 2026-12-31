@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2020-02-17
 - **Fundstelle:** BGBl I 2020, 166, 184
 - **Stand:** Geändert durch Art. 8 G v. 2.7.2026 I Nr. 198
+- **Hinweis:** Änderung durch Art. 23 Abs. 57 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** Ersetzt G 7133-5 v. 25.6.2012 I 1366 (NWRG)
 - **Quelle:** <https://www.gesetze-im-internet.de/waffrg/> (BJNR018400020.xml)
 
@@ -475,21 +476,15 @@ In jedem Fall von Satz 1 teilt die Registerbehörde der ersuchenden Stelle die B
 
 - 2. der Verfassungsschutzbehörden des Bundes und der Länder, wenn dies im Einzelfall erforderlich ist zur Aufklärung
 
-  - a) von Tätigkeiten nach § 3 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes,
+  - a) von Tätigkeiten nach § 2 Absatz 1 Nummer 3 Buchstabe a und b des Bundesverfassungsschutzgesetzes,
 
-  - b) von Bestrebungen nach § 3 Absatz 1 Nummer 3 des Bundesverfassungsschutzgesetzes oder
+  - b) von Bestrebungen nach § 2 Absatz 1 Nummer 2 Buchstabe a des Bundesverfassungsschutzgesetzes oder
 
-  - c) von Bestrebungen nach § 3 Absatz 1 Nummer 1 oder Nummer 4 des Bundesverfassungsschutzgesetzes, sofern diese aufzuklärende Bestrebung darauf gerichtet ist, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
+  - c) von Bestrebungen nach § 2 Absatz 1 Nummer 1 oder Nummer 2 Buchstabe b des Bundesverfassungsschutzgesetzes, sofern diese aufzuklärende Bestrebung darauf gerichtet ist, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
 
-- 3. des Militärischen Abschirmdienstes, wenn dies im Einzelfall erforderlich ist zur Aufklärung
+- 3. des Militärischen Abschirmdienstes, wenn dies im Einzelfall erforderlich ist zur Aufklärung von Bestrebungen nach § 2 Absatz 1 Nummer 1 Satz 2, sofern diese wenigstens unter den Voraussetzungen des § 8 Absatz 2 des MAD-Gesetzes aufklärungsbedürftig sind, oder
 
-  - a) von Tätigkeiten nach § 1 Absatz 1 Satz 1 Nummer 2 des MAD-Gesetzes oder
-
-  - b) von Bestrebungen nach § 1 Absatz 1 Satz 1 Nummer 1 oder Satz 2 des MAD-Gesetzes, sofern diese aufzuklärende Bestrebung darauf gerichtet ist, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
-
-  oder
-
-- 4. des Bundesnachrichtendienstes, wenn dies im Einzelfall erforderlich ist zur Aufgabenerfüllung nach § 1 Absatz 2 Satz 1 des BND-Gesetzes, sofern das Aufklärungsobjekt darauf abzielt, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten.
+- 4. des Bundesnachrichtendienstes, wenn dies im Einzelfall erforderlich ist zu seiner Aufgabenerfüllung, sofern das Aufklärungsobjekt darauf abzielt, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten.
 
 (2) In diesem Fall übermittelt die Registerbehörde die Grunddaten der natürlichen Personen oder der Kaufleute, juristischen Personen und Personenvereinigungen.
 
@@ -519,7 +514,7 @@ In einem Übermittlungsersuchen kann um die Übermittlung mehrerer Daten ersucht
 
   - c) bei einem Ersuchen des Militärischen Abschirmdienstes zur Aufklärung von Tätigkeiten und Bestrebungen im Sinne von § 17 Absatz 1 Nummer 3 oder
 
-  - d) bei einem Ersuchen des Bundesnachrichtendienstes zur Aufgabenerfüllung nach § 1 Absatz 2 Satz 1 des BND-Gesetzes, sofern das Aufklärungsobjekt darauf abzielt, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
+  - d) bei einem Ersuchen des Bundesnachrichtendienstes zu seiner Aufgabenerfüllung, sofern das Aufklärungsobjekt darauf abzielt, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
 
 - 2. die Daten nicht auf andere Weise, nur mit unverhältnismäßigem Aufwand oder nicht rechtzeitig erlangt werden können,
 
@@ -599,7 +594,7 @@ Im Fall einer Gruppenauskunft sind zusätzlich die im Übermittlungsersuchen ang
 
 (2) § 12 Absatz 2 bis 4 gilt entsprechend.
 
-(3) Abweichend von Absatz 1 sind Abrufe der Verfassungsschutzbehörden des Bundes und der Länder, des Militärischen Abschirmdienstes und des Bundesnachrichtendienstes ausschließlich von diesen entsprechend § 6 Absatz 3 Satz 2 bis 5 des Bundesverfassungsschutzgesetzes zu protokollieren.
+(3) Abweichend von Absatz 1 sind Abrufe der Verfassungsschutzbehörden des Bundes und der Länder sowie des Militärischen Abschirmdienstes ausschließlich von diesen entsprechend § 6 Absatz 3 Satz 2 des Bundesverfassungsschutzgesetzes und Abrufe des Bundesnachrichtendienstes ausschließlich von diesem entsprechend § 62 Absatz 1 Satz 4 des BND-Gesetzes zu protokollieren. In Bezug auf die Verwendung, Aufbewahrung und Löschung dieser Protokolldaten gelten § 40 des Bundesverfassungsschutzgesetzes und § 57 des BND-Gesetzes entsprechend.
 
 (+++ § 25: Zur Anwendung vgl. § 26 Satz 2 +++)
 

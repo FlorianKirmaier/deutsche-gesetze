@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 2017, 2374
 - **Sonst:** Ersetzt V 611-17-2 v. 2.7.1979 I 901 (KraftStDV 1979)
 - **Stand:** Zuletzt geändert durch Art. 3 V v. 20.7.2023 I Nr. 199
+- **Hinweis:** Änderung durch Art. 24 Abs. 10 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/kraftstdv_2017/> (BJNR237400017.xml)
 
 > (+++ Textnachweis ab: 20.7.2017 +++)(+++ Zur Anwendung vgl. §§ 8, 9, 12 Abs. 2 +++)

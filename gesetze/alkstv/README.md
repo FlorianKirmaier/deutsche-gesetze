@@ -5,7 +5,8 @@
 - **Fundstelle:** BGBl I 2017, 431
 - **Stand:** Zuletzt geändert durch Art. 10 G v. 24.10.2022 I 1838
 - **Sonst:** Mittelbare Änderung durch Art. 16 G v. 24.10.2022 I 1838 (Nr. 39) ist berücksichtigt
-- **Hinweis:** Änderung durch Art. 9 V v. 21.12.2026 I Nr. 419 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 9 V v. 21.12.2026 I Nr. 419 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 24 Abs. 19 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/alkstv/> (BJNR043100017.xml)
 
 > (+++ Textnachweis ab: 1.1.2018 +++)(+++ Zur Anwendung vgl. §§ 14 Abs. 1, 16 Abs. 3 u. 6, 17 Abs. 6, 20 Abs. 4, 21 Abs. 2, 26 Abs. 3, 27 Abs. 2, 32 Abs. 4, 34 Abs. 2, 36, 37, 38 Abs. 3 u. 4, 39, 48, 49, 50 Abs. 3, 51 Abs. 1, 57, 59 Abs. 4, 60 Abs. 2, 61, 63 Abs. 2, 64 Abs. 4 +++)

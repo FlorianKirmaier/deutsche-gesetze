@@ -4,6 +4,8 @@
 - **Ausfertigung:** 2006-12-22
 - **Fundstelle:** BGBl I 2006, 3409
 - **Stand:** Zuletzt geändert durch Art. 12 Abs. 6 G v. 22.10.2026 I Nr. 318
+- **Hinweis:** Änderung durch Art. 22 Abs. 4 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 23 Abs. 5 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Das G tritt gem. Art. 5 Abs. 2 G v. 22.12.2006 I 3409 mit Ablauf des 30.12.2017 außer Kraft, Art. 5 Abs. 2 aufgeh. durch Art. 4 Satz 3 G v. 18.12.2014 I 2318 mWv 1.1.2015; dadurch ist die Geltung des G über den 30.12.2017 hinaus verlängert worden
 - **Quelle:** <https://www.gesetze-im-internet.de/atdg/> (BJNR340910006.xml)
 
@@ -119,13 +121,15 @@ und die Kenntnis der Daten für die Aufklärung oder Bekämpfung des internation
 
 - 5. Maßnahmen innerhalb von Wohnungen nach § 34 des Bundeskriminalamtgesetzes,
 
-- 6. Beschränkungen nach § 1 Absatz 1 des Artikel 10-Gesetzes,
+- 6. (weggefallen)
 
-- 7. Maßnahmen nach § 9 Absatz 2 des Bundesverfassungsschutzgesetzes,
+- 7. Maßnahmen nach den §§ 22 und 25 bis 27 des Bundesverfassungsschutzgesetzes,
 
 - 8. Maßnahmen innerhalb von Wohnungen nach § 62 Absatz 2 des Zollfahndungsdienstgesetzes,
 
-- 9. Maßnahmen nach § 72 des Zollfahndungsdienstgesetzes oder
+- 9. Maßnahmen nach § 72 des Zollfahndungsdienstgesetzes,
+
+- 10. Maßnahmen nach § 29 Absatz 2 des BND-Gesetzes, nach § 32 des BND-Gesetzes, wenn es sich um Kommunikationsdaten mit qualifiziertem Inlandsbezug handelt, und nach § 35 Absatz 2 des BND-Gesetzes oder
 
 durch Maßnahmen nach entsprechenden landesrechtlichen Regelungen erlangt wurden, sind verdeckt zu speichern. Sofern zu einer Person nach § 2 Satz 1 Nummer 1 und 2 oder einer Angabe nach § 2 Satz 1 Nummer 3 sowohl Daten nach Satz 1 als auch andere Daten zu speichern sind, müssen nur die Daten nach Satz 1 verdeckt gespeichert werden oder kann die einstellende Behörde von der Speicherung der Daten nach Satz 1 absehen (beschränkte Speicherung).
 
@@ -187,7 +191,7 @@ aus der Datei abfragen sowie räumliche und sonstige Beziehungen zwischen Person
 
 (7) Projektbezogene Datennutzungen dürfen nur auf Antrag angeordnet werden. Der Antrag ist durch den Behördenleiter oder seinen Stellvertreter schriftlich zu stellen und zu begründen. Er muss alle für die Anordnung erforderlichen Angaben enthalten. Zuständig für die Anordnung ist die die Fachaufsicht über die antragstellende Behörde führende oberste Bundesbehörde. Die Anordnung ergeht schriftlich. In ihr sind der Grund der Anordnung, die für die projektbezogene erweiterte Datennutzung erforderlichen Datenarten nach § 3, der Funktionsumfang und die Dauer der projektbezogenen erweiterten Datennutzung anzugeben. Der Funktionsumfang der projektbezogenen erweiterten Datennutzung ist auf das zur Erreichung des Projektziels erforderliche Maß zu beschränken. Die Anordnung ist zu begründen. Aus der Begründung müssen sich die in den Absätzen 1 bis 3 genannten Voraussetzungen ergeben, insbesondere, dass die projektbezogene erweiterte Nutzung erforderlich ist, um weitere Zusammenhänge aufzuklären. Die anordnende Behörde hält Antrag und Anordnung für datenschutzrechtliche Kontrollzwecke zwei Jahre, mindestens jedoch für die Dauer der projektbezogenen erweiterten Nutzung vor.
 
-(8) Eine nach Absatz 7 angeordnete erweiterte Nutzung darf nur mit Zustimmung der G 10-Kommission (§ 15 Absatz 1 bis 4 des Artikel 10-Gesetzes) vollzogen werden. Bei Gefahr im Verzug kann die nach Absatz 7 Satz 4 zuständige Behörde den Vollzug auch bereits vor der Zustimmung der Kommission anordnen. Anordnungen, die die Kommission für unzulässig oder nicht notwendig erklärt, hat die nach Absatz 7 Satz 4 zuständige Behörde unverzüglich aufzuheben. Die aus der erweiterten Datennutzung gewonnenen Daten und Erkenntnisse unterliegen in diesem Fall einem absoluten Verwendungsverbot und sind unverzüglich zu löschen.
+(8) Eine nach Absatz 7 angeordnete erweiterte Nutzung darf nur mit Zustimmung des Unabhängigen Kontrollrats vollzogen werden. Bei Gefahr im Verzug kann die nach Absatz 7 Satz 4 zuständige Behörde den Vollzug auch bereits vor der Zustimmung des Unabhängigen Kontrollrats anordnen. Anordnungen, die der Unabhängige Kontrollrat für unzulässig oder nicht notwendig erklärt, hat die nach Absatz 7 Satz 4 zuständige Behörde unverzüglich aufzuheben. Die aus der erweiterten Datennutzung gewonnenen Daten und Erkenntnisse unterliegen in diesem Fall einem absoluten Verwendungsverbot und sind unverzüglich zu löschen.
 
 (9) Für Verlängerungen nach Absatz 6 Satz 3 gelten die Absätze 7 und 8 entsprechend.
 
@@ -219,7 +223,7 @@ Die Übermittlung von Erkenntnissen aufgrund eines Ersuchens nach § 6 Abs. 1 Sa
 
 ### § 10 Datenschutzrechtliche Kontrolle, Auskunft an den Betroffenen
 
-(1) Die Kontrolle der Durchführung des Datenschutzes obliegt nach § 9 Absatz 1 des Bundesdatenschutzgesetzes der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit. Die von den Ländern in die Antiterrordatei eingegebenen Datensätze können auch von den jeweiligen Landesbeauftragten für den Datenschutz im Zusammenhang mit der Wahrnehmung ihrer Prüfungsaufgaben in den Ländern kontrolliert werden, soweit die Länder nach § 8 Absatz 1 verantwortlich sind. Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit arbeitet insoweit mit den Landesbeauftragten für den Datenschutz zusammen.
+(1) Die Kontrolle der Durchführung des Datenschutzes obliegt nach § 9 Absatz 1 des Bundesdatenschutzgesetzes der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit. Die in die Antiterrordatei eingegebenen Datensätze werden von der Datenschutzaufsichtsbehörde kontrolliert, die für die Kontrolle der Datenverarbeitung der eingebenden Stelle zuständig ist. Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit arbeitet insoweit mit den nach Satz 2 zuständigen Stellen zusammen.
 
 (2) Die in Absatz 1 genannten Stellen sind im Rahmen ihrer jeweiligen Zuständigkeiten verpflichtet, mindestens alle zwei Jahre die Durchführung des Datenschutzes zu kontrollieren.
 

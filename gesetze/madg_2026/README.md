@@ -3,6 +3,8 @@
 - **Abkürzung:** MADG 2026
 - **Ausfertigung:** 2026-01-09
 - **Fundstelle:** BGBl. I 2026, Nr. 7, 2
+- **Hinweis:** Änderung durch Art. 5 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 23 Abs. 3 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Ersetzt G 12-5 v. 20.12.1990 I 2954, 2977 (MADG)
 - **Quelle:** <https://www.gesetze-im-internet.de/madg_2026/> (BJNR0070B0026.xml)
 
@@ -48,7 +50,7 @@ sofern die Bestrebungen oder Tätigkeiten von Personen ausgehen oder ausgehen so
 
 - 2. schützt die Geschäftsbereichsangehörigen des Bundesministeriums der Verteidigung und deren Angehörigen, die Dienststellen und die Einrichtungen der Bundeswehr außerhalb des deutschen Hoheitsgebietes.
 
-Soweit auch die Zuständigkeit des Bundesnachrichtendienstes betroffen ist, nimmt der Militärische Abschirmdienst seine Befugnisse im Einvernehmen mit dem Bundesnachrichtendienst wahr. Das Einvernehmen kann für eine Reihe gleichgelagerter Fälle hergestellt werden. Der Militärische Abschirmdienst nimmt die Aufgabe nach Satz 1 während Einsätzen der Bundeswehr sowie während deren Vor- und Nachbereitung wahr. Die Aufgabenwahrnehmung ist dabei auf die Orte des Einsatzes, an denen Geschäftsbereichsangehörige des Bundesministeriums der Verteidigung ihren Dienst leisten (Einsatzgebiet), begrenzt. § 1 Absatz 2 des BND-Gesetzes bleibt unberührt. Die Aufgabenwahrnehmung nach Satz 1 erfolgt nur auf Weisung des Bundesministeriums der Verteidigung.
+Soweit auch die Zuständigkeit des Bundesnachrichtendienstes betroffen ist, nimmt der Militärische Abschirmdienst seine Befugnisse im Einvernehmen mit dem Bundesnachrichtendienst wahr. Das Einvernehmen kann für eine Reihe gleichgelagerter Fälle hergestellt werden. Der Militärische Abschirmdienst nimmt die Aufgabe nach Satz 1 während Einsätzen der Bundeswehr sowie während deren Vor- und Nachbereitung wahr. Die Aufgabenwahrnehmung ist dabei auf die Orte des Einsatzes, an denen Geschäftsbereichsangehörige des Bundesministeriums der Verteidigung ihren Dienst leisten (Einsatzgebiet), begrenzt. § 2 Absatz 1 des BND-Gesetzes bleibt unberührt. Die Aufgabenwahrnehmung nach Satz 1 erfolgt nur auf Weisung des Bundesministeriums der Verteidigung.
 
 ### § 3 Zusammenarbeit
 
@@ -134,7 +136,7 @@ Dies gilt nur, soweit eine Maßnahme gegen die Zielperson allein nicht zur Aufkl
 
 - 4. Einsatz von Gewährspersonen,
 
-- 5. Beobachtung des Funkverkehrs im Sinne des § 10 Absatz 1 des Bundespolizeigesetzes,
+- 5. Beobachtung des Funkverkehrs im Sinne des § 11 Absatz 1 des Bundespolizeigesetzes,
 
 - 6. Verwendung fingierter biografischer, beruflicher oder gewerblicher Angaben (Legenden) und Beschaffung, Erstellung und Verwendung von Tarnpapieren und Tarnkennzeichen,
 
@@ -154,9 +156,11 @@ Dies gilt nur, soweit eine Maßnahme gegen die Zielperson allein nicht zur Aufkl
 
 - 14. Einsichtnahme in Systeme der Informations- und Kommunikationstechnik und Asservatenauswertung (§ 16),
 
-- 15. Auslesen technischer Spuren informationstechnischer Angriffe fremder Mächte (§ 17).
+- 15. Auslesen technischer Spuren informationstechnischer Angriffe fremder Mächte (§ 17),
 
-Weitere als die in Satz 1 Nummer 1 bis 15 genannten nachrichtendienstlichen Mittel hat der Militärische Abschirmdienst vor dem Einsatz in einer Dienstvorschrift zu benennen. Dabei dürfen in der Dienstvorschrift nur solche nachrichtendienstlichen Mittel benannt werden, die in ihrer belastenden Wirkung für die betroffenen Personen mit in Satz 1 Nummer 1 bis 15 genannten nachrichtendienstlichen Mitteln vergleichbar sind, für die nicht zusätzlich die §§ 9 bis 17 in Verbindung mit den Absätzen 2 bis 4 gelten.
+- 16. Überwachung von Brief-, Post- und Telekommunikationsverkehren (§ 18).
+
+Weitere als die in Satz 1 Nummer 1 bis 16 genannten nachrichtendienstlichen Mittel hat der Militärische Abschirmdienst vor dem Einsatz in einer Dienstvorschrift zu benennen. Dabei dürfen in der Dienstvorschrift nur solche nachrichtendienstlichen Mittel benannt werden, die in ihrer belastenden Wirkung für die betroffenen Personen mit in Satz 1 Nummer 1 bis 16 genannten nachrichtendienstlichen Mitteln vergleichbar sind, für die nicht zusätzlich die §§ 9 bis 18 in Verbindung mit den Absätzen 2 bis 4 gelten.
 
 (2) Wird aufgrund der erheblichen Eingriffsintensität auf diesen Absatz verwiesen, muss auf Grundlage tatsächlicher Anhaltspunkte der Einsatz des nachrichtendienstlichen Mittels erforderlich sein zur Aufklärung von Personen,
 
@@ -188,7 +192,7 @@ Geeignete polizeiliche Hilfe darf zudem für das bedrohte Rechtsgut nicht rechtz
 
 (6) Nachrichtendienstliche Mittel dürfen auch eingesetzt werden, wenn andere Personen unvermeidbar mit betroffen sind.
 
-(7) Die Dienstvorschrift nach Absatz 1 Satz 2 darf erst erlassen werden, wenn zuvor der Unabhängige Kontrollrat nach § 41 Absatz 1 des BND-Gesetzes bestätigt hat, dass die Dienstvorschrift den Vorgaben des Absatzes 1 Satz 3 entspricht. Satz 1 gilt für die Änderung der Dienstvorschrift entsprechend.
+(7) Die Dienstvorschrift nach Absatz 1 Satz 2 darf erst erlassen werden, wenn zuvor der Unabhängige Kontrollrat nach § 29 Absatz 3 Nummer 3 des UKRat-Gesetzes bestätigt hat, dass die Dienstvorschrift den Vorgaben des Absatzes 1 Satz 3 entspricht. Satz 1 gilt für die Änderung der Dienstvorschrift entsprechend.
 
 ### § 9 Observation
 
@@ -298,9 +302,91 @@ Der Militärische Abschirmdienst darf Bedienstete, die verdeckt in sozialen Netz
 
 (3) Der Militärische Abschirmdienst prüft die erhobenen Daten unverzüglich darauf, ob sie für die Aufklärung der Tätigkeiten erforderlich sind, und löscht die nicht erforderlichen Daten. Bei Kopien nach Absatz 1 Satz 1 prüft der Militärische Abschirmdienst, ob neben den in § 21 Absatz 1 Satz 2 Nummer 2 bezeichneten Informationen noch weitere Daten erhoben worden sind und löscht diese weiteren Daten. Die Löschung kann unterbleiben, wenn die Trennung von den Informationen, die zur Erfüllung der Aufgaben erforderlich sind, nicht oder nur mit unvertretbarem Aufwand möglich ist. Die weiteren Daten nach Satz 2 dürfen nicht genutzt werden.
 
-### § 18 Überwachung der Telekommunikation sowie des Brief- und Postverkehrs
+### § 18 Überwachung von Brief-, Post- und Telekommunikationsverkehren
 
-Für die Überwachung der Telekommunikation sowie des Brief- und Postverkehrs einschließlich der Verarbeitung der durch die Überwachung erlangten personenbezogenen Daten gelten unbeschadet des § 22 die Vorschriften des Artikel 10-Gesetzes.
+(1) Der Militärische Abschirmdienst darf unter den zusätzlichen Voraussetzungen mindestens des § 8 Absatz 3 Brief- und Postsendungen öffnen und einsehen sowie Telekommunikationsverkehre überwachen und aufzeichnen. Die Überwachung ist auch unter den Voraussetzungen des § 8 Absatz 2 zulässig, wenn sie beschränkt ist auf
+
+- 1. Umstände der Brief-, Post- und Telekommunikationsverkehre oder
+
+- 2. Inhalte von Telekommunikationsdiensten (§ 3 Nummer 61 des Telekommunikationsgesetzes), soweit der Dienst nicht, auch nicht als untergeordnete Nebenfunktion, im direkten interpersonellen und interaktiven Informationsaustausch im Sinne des § 3 Nummer 24 des Telekommunikationsgesetzes besteht.
+
+Inhalte interpersoneller Kommunikation dürfen nur erhoben werden, wenn die Erlangung der Information auf andere Weise aussichtslos oder wesentlich erschwert wäre.
+
+(2) Maßnahmen nach Absatz 1 dürfen sich nur gegen eine Person richten, bei der aufgrund tatsächlicher Anhaltspunkte anzunehmen ist, dass
+
+- 1. sie eine Zielperson ist,
+
+- 2. sie für die Zielperson bestimmte oder von ihr stammende Mitteilungen entgegennimmt oder weitergibt oder
+
+- 3. im Fall der Erhebung von Telekommunikationsdaten die Zielperson ihre Anschlüsse benutzt.
+
+(3) Die Überwachung und Aufzeichnung der laufenden Telekommunikation, die nach dem Zeitpunkt der Anordnung übertragen worden ist, darf auch in der Art und Weise erfolgen, dass in ein von der Zielperson genutztes informationstechnisches System eingegriffen wird, wenn dies notwendig ist, um die Überwachung und Aufzeichnung insbesondere in unverschlüsselter Form zu ermöglichen. Auf dem informationstechnischen System der Zielperson ab dem Zeitpunkt der Anordnung gespeicherte Inhalte und Umstände der Kommunikation dürfen überwacht und aufgezeichnet werden, wenn sie auch während des laufenden Übertragungsvorgangs im öffentlichen Telekommunikationsnetz in verschlüsselter Form hätten überwacht und aufgezeichnet werden können. Bei den Maßnahmen nach den Sätzen 1 und 2 ist technisch sicherzustellen, dass
+
+- 1. ausschließlich überwacht und aufgezeichnet werden können:
+
+  - a) die laufende interpersonelle Kommunikation (Satz 1) und
+
+  - b) Inhalte und Umstände der Kommunikation, die auch während des laufenden Kommunikationsvorgangs ab dem Zeitpunkt der Anordnung im öffentlichen Telekommunikationsnetz hätten überwacht und aufgezeichnet werden können (Satz 2),
+
+- 2. an dem informationstechnischen System nur Veränderungen vorgenommen werden, die für die Datenerhebung unerlässlich sind,
+
+- 3. die vorgenommenen Veränderungen bei Beendigung der Maßnahme, soweit technisch möglich, automatisiert rückgängig gemacht werden.
+
+Das eingesetzte Mittel ist nach dem Stand der Technik gegen unbefugte Nutzung zu schützen. Kopierte Daten sind nach dem Stand der Technik gegen Veränderung, unbefugte Löschung und unbefugte Kenntnisnahme zu schützen. Bei jedem Einsatz sind zu protokollieren
+
+- 1. die Bezeichnung des technischen Mittels und der Zeitpunkt seines Einsatzes,
+
+- 2. die Angaben zur Identifizierung des informationstechnischen Systems und die daran vorgenommenen nicht nur flüchtigen Veränderungen,
+
+- 3. die Angaben, die die Freistellung der erhobenen Daten ermöglichen, und
+
+- 4. die Organisationseinheit, die die Maßnahme durchführt.
+
+(4) Werden nach der Anordnung weitere Kennungen von Telekommunikationsanschlüssen der Person, gegen die sich die Anordnung richtet, bekannt, darf die Durchführung der Maßnahme auch auf diese Kennungen erstreckt werden. Satz 1 findet keine Anwendung auf weitere Kennungen von Telekommunikationsanschlüssen von Personen, gegen die sich die Anordnung richtet, weil aufgrund bestimmter tatsächlicher Anhaltspunkte anzunehmen ist, dass die Zielperson ihren Anschluss benutzt.
+
+(5) Abgeordnetenpost von Mitgliedern des Deutschen Bundestages und der Landesparlamente sowie von Mitgliedern der Bundesversammlung und des Europäischen Parlaments aus der Bundesrepublik Deutschland darf nicht in eine Maßnahme einbezogen werden, die sich gegen einen Dritten richtet.
+
+(6) Der Militärische Abschirmdienst prüft unverzüglich und im Abstand von höchsten zwei Jahren, ob die erhobenen personenbezogenen Daten für die Zwecke nach § 2 Absatz 1 erforderlich sind. Soweit die Daten für diese Zwecke oder eine zulässige Übermittlung nicht erforderlich sind, sind Aufzeichnungen unverzüglich zu löschen. Die Löschung ist zu protokollieren. Das Protokoll ist zu löschen
+
+- 1. im Fall einer Mitteilung an die betroffene Person sechs Monate nach der Mitteilung, wenn die betroffene Person kein Interesse an einer weiteren Speicherung für eine gerichtliche Nachprüfung der Rechtmäßigkeit der Beschränkungsmaßnahme geltend gemacht hat, frühestens jedoch zum Ende des zweiten Kalenderjahres, das dem Jahr der Protokollierung folgt,
+
+- 2. im Fall des endgültigen Absehens von einer Mitteilung nach § 23 Absatz 4 unverzüglich.
+
+Die Löschung kann unterbleiben, wenn die Trennung der nicht erforderlichen personenbezogenen Daten von den Informationen, die zur Erfüllung der Aufgaben erforderlich sind, nicht oder nur mit unvertretbarem Aufwand möglich ist. Diese weiteren Daten dürfen nicht genutzt werden.
+
+(7) Gegen die Anordnung und den Vollzug von Maßnahmen nach § 8 Absatz 1 Satz 1 Nummer 16 ist der Rechtsweg vor der Mitteilung an die betroffene Person ausgeschlossen.
+
+### § 18a Besondere Pflichten der Anbieter von Brief-, Post- und Telekommunikationsdiensten; Verordnungsermächtigung
+
+(1) Wer öffentlich zugängliche Brief- und Postdienste erbringt oder an der Erbringung solcher Dienste mitwirkt, ist im Fall des Vorliegens einer vollziehbaren Anordnung im Rahmen der Überwachung von Brief- und Postverkehren nach § 18 Absatz 1 Satz 1 verpflichtet, Sendungen, die ihm zum Einsammeln, Weiterleiten oder Ausliefern anvertraut sind, dem Militärischen Abschirmdienst auszuhändigen. Die verpflichtete Stelle hat dem Militärischen Abschirmdienst auf Verlangen die zur Vorbereitung der Überwachung von Brief- und Postverkehren erforderlichen Auskünfte zu Postfächern zu erteilen, ohne dass es hierzu einer gesonderten Anordnung bedarf.
+
+(2) Wer öffentlich zugängliche Telekommunikationsdienste erbringt oder an der Erbringung solcher Dienste mitwirkt, ist im Fall des Vorliegens einer vollziehbaren Anordnung nach § 18 Absatz 1 verpflichtet,
+
+- 1. die Überwachung und Aufzeichnung der Telekommunikation zu ermöglichen, auch durch Zugangsgewährung zu seinen Einrichtungen während seiner üblichen Geschäftszeiten, sowie
+
+- 2. die Einbringung von technischen Mitteln zur Durchführung einer Maßnahme nach § 18 durch Unterstützung bei der Bereitstellung von Telekommunikation durch die berechtigte Stelle zu ermöglichen
+
+  - a) durch Mitteilung der zur Erbringung in den bereitgestellten Datenstrom erforderlichen Informationen über die Strukturen der von ihm betriebenen Telekommunikationsnetze und Telekommunikationsanlagen sowie die von ihm erbrachten Telekommunikationsdienste sowie
+
+  - b) durch sonstige Unterstützung bei der Umleitung einschließlich der Gewährung des Zugangs zu seinen Einrichtungen während seiner üblichen Geschäftszeiten sowie der Ermöglichung der Aufstellung und des Betriebs von Geräten für die Durchführung der Maßnahme.
+
+(3) Das Nähere zur technischen und organisatorischen Umsetzung der Mitwirkungspflichten nach Absatz 2 Nummer 1 bestimmt sich nach § 170 des Telekommunikationsgesetzes und der dazu erlassenen Rechtsverordnung. Das Bundesministerium der Verteidigung wird ermächtigt, durch Rechtsverordnung im Einvernehmen mit dem Bundeskanzleramt, dem Bundesministerium der Finanzen, dem Bundesministerium des Innern, dem Bundesministerium für Wirtschaft und Energie, dem Bundesministerium der Justiz und für Verbraucherschutz, dem Bundesministerium für Digitales und Staatsmodernisierung und dem Bundesministerium für Verkehr das Nähere zur technischen und organisatorischen Umsetzung der Einbringung von technischen Mitteln des Militärischen Abschirmdienstes nach Absatz 2 Nummer 2 zu regeln.
+
+(4) Die nach den Absätzen 1 und 2 Verpflichteten dürfen über Maßnahmen nach § 18 Absatz 1 den betroffenen Personen oder Dritten keine Mitteilung machen.
+
+(5) Die nach den Absätzen 1 und 2 Verpflichteten haben vor der Durchführung einer beabsichtigten Maßnahme nach § 18 unverzüglich die Personen, die mit der Durchführung der Maßnahme betraut werden sollen,
+
+- 1. auszuwählen,
+
+- 2. einer einfachen Sicherheitsüberprüfung nach dem Sicherheitsüberprüfungsgesetz unterziehen zu lassen und
+
+- 3. über Mitteilungsverbote nach Absatz 4 sowie über die Strafbarkeit eines Verstoßes nach § 54 zu belehren; die Belehrung ist aktenkundig zu machen.
+
+Mit der Durchführung einer Maßnahme dürfen nur Personen betraut werden, die nach Maßgabe des Satzes 1 Nummer 2 und 3 überprüft und belehrt worden sind. Nach Zustimmung des Bundesministeriums der Verteidigung kann die Leitung des Militärischen Abschirmdienstes oder eine von ihr bestimmte Vertretung die nach Absatz 1 Satz 1 oder Absatz 2 Satz 1 Verpflichteten schriftlich auffordern, die Maßnahme bereits vor Abschluss der Sicherheitsüberprüfung durchzuführen. Die nach Absatz 1 Satz 1 oder Absatz 2 Satz 1 Verpflichteten haben sicherzustellen, dass die Geheimschutzmaßnahmen zum Schutz als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestufter Informationen gemäß der nach § 35 Absatz 1 des Sicherheitsüberprüfungsgesetzes vom Bundesministerium des Innern zu erlassenden allgemeinen Verwaltungsvorschrift zum materiellen Geheimschutz in der jeweils geltenden Fassung getroffen werden.
+
+(6) Zuständig für die Sicherheitsüberprüfung nach Absatz 5 Satz 1 Nummer 2 ist das Bundesamt für Verfassungsschutz. Soll mit der Durchführung einer Maßnahme eine Person betraut werden, für die innerhalb der letzten fünf Jahre bereits eine gleich- oder höherwertige Sicherheitsüberprüfung nach Bundes- oder Landesrecht durchgeführt worden ist, soll von einer erneuten Sicherheitsüberprüfung abgesehen werden.
+
+(7) Der Militärische Abschirmdienst hat den nach den Absätzen 1 und 2 Verpflichteten für ihre Leistungen nach den Absätzen 1 und 2 eine Entschädigung zu gewähren. § 19 Absatz 6 gilt entsprechend.
 
 ## Unterabschnitt 3 – Besondere Auskunftsverlangen
 
@@ -410,7 +496,7 @@ Wenn dem Verpflichteten eine Auskunft nach Satz 2 Nummer 2 technisch nicht mögl
 
 (1) Einer gerichtlichen Anordnung bedarf der Einsatz der folgenden besonderen Befugnisse:
 
-- 1. besondere Befugnisse, die nur unter den zusätzlichen Voraussetzungen mindestens des § 8 Absatz 3 zulässig sind,
+- 1. besondere Befugnisse, die nur unter den zusätzlichen Voraussetzungen mindestens des § 8 Absatz 3 zulässig sind, mit Ausnahme der Befugnisse nach § 18,
 
 - 2. Vertrauenspersonen gegen eine Person länger als sechs Monate (§ 13 Absatz 2 Satz 1),
 
@@ -422,7 +508,9 @@ Wenn dem Verpflichteten eine Auskunft nach Satz 2 Nummer 2 technisch nicht mögl
 
 Die gerichtliche Anordnung setzt einen Antrag der Leitung des Militärischen Abschirmdienstes oder einer von ihr bestimmten Vertretung voraus. Der Antrag auf gerichtliche Anordnung ist zu begründen; insbesondere sind dem Gericht alle beurteilungsrelevanten Aspekte mitzuteilen. Der Schutz menschlicher Quellen ist im gerichtlichen Verfahren zu berücksichtigen.
 
-(2) Bei Gefahr im Verzug kann der Einsatz der in Absatz 1 Satz 1 genannten besonderen Befugnisse auch durch die Leitung des Militärischen Abschirmdienstes angeordnet werden (Eilanordnung). Eine gerichtliche Bestätigung der Eilanordnung ist unverzüglich nachzuholen. Absatz 1 Satz 3 und 4 gilt entsprechend. Soweit die Eilanordnung nicht binnen drei Werktagen gerichtlich bestätigt wird, tritt sie außer Kraft. Tritt die Eilanordnung nach Satz 4 außer Kraft, dürften die aufgrund dieser Eilanordnung bis zum Zeitpunkt des Außerkrafttretens erhobenen personenbezogenen Daten nur zur Abwehr einer Gefahr für Leib und Leben verwendet werden; im Übrigen sind sie unverzüglich zu löschen.
+(1a) Die Anordnung von Maßnahmen nach § 18 darf erst vollzogen werden, wenn zuvor der Unabhängige Kontrollrat nach § 27 Absatz 3 Nummer 3 des UKRat-Gesetzes die Rechtmäßigkeit festgestellt hat. Im Fall des Telekommunikationsverkehrs gilt dies nur bei der Überwachung von interpersoneller Kommunikation. Absatz 1 Satz 3 und 4 gilt entsprechend. Zuständig für die Erklärung der sofortigen Vollziehbarkeit nach § 31 des UKRat-Gesetzes ist die Leitung des Militärischen Abschirmdienstes oder eine von ihr bestimmte Vertretung.
+
+(2) Bei Gefahr im Verzug kann der Einsatz der in Absatz 1 Satz 1 und § 18 genannten besonderen Befugnisse auch durch die Leitung des Militärischen Abschirmdienstes angeordnet werden (Eilanordnung). Eine gerichtliche Bestätigung der Eilanordnung ist unverzüglich nachzuholen. Absatz 1 Satz 3 und 4 gilt entsprechend. Soweit die Eilanordnung nicht binnen drei Werktagen gerichtlich bestätigt wird, tritt sie außer Kraft. Tritt die Eilanordnung nach Satz 4 außer Kraft, dürften die aufgrund dieser Eilanordnung bis zum Zeitpunkt des Außerkrafttretens erhobenen personenbezogenen Daten nur zur Abwehr einer Gefahr für Leib und Leben verwendet werden; im Übrigen sind sie unverzüglich zu löschen. Im Fall des § 18 tritt an die Stelle der Bestätigung des Gerichts die Bestätigung des Unabhängigen Kontrollrats.
 
 (3) Sofern eine gerichtliche Anordnung nach Absatz 1 nicht erforderlich ist, ist der Einsatz besonderer Befugnisse durch die Leitung des Militärischen Abschirmdienstes oder durch eine von ihr bestimmte Vertretung anzuordnen.
 
@@ -433,6 +521,8 @@ Die gerichtliche Anordnung setzt einen Antrag der Leitung des Militärischen Abs
 - 1. der Aufklärungsgegenstand, im Fall einer gegen eine Person gerichteten Maßnahme die Person, soweit möglich mit Namen und Anschrift, und
 
 - 2. Art, Umfang und Dauer der angeordneten Maßnahme.
+
+Bei Maßnahmen der Überwachung des Telekommunikationsverkehrs nach § 18 ist zusätzlich auch die Rufnummer oder eine andere Kennung des zu überwachenden Anschlusses anzugeben. Im Fall der Durchführung einer Maßnahme nach § 18 Absatz 3 ist darüber hinaus auch eine möglichst genaue Bezeichnung des informationstechnischen Systems erforderlich, in das zur Datenerhebung eingegriffen werden soll.
 
 (6) Der Einsatz eines nachrichtendienstlichen Mittels ist wie folgt zu befristen:
 
@@ -476,11 +566,15 @@ Eine Mitteilungspflicht besteht nicht über den Einsatz menschlicher Quellen. Ei
 
 - 2. sie mit an Sicherheit grenzender Wahrscheinlichkeit auch in Zukunft vorliegt.
 
+Im Fall des § 18 tritt an die Stelle der gerichtlichen Zustimmung die Zustimmung des Unabhängigen Kontrollrats.
+
 (4) Von einer Mitteilung nach Absatz 1 kann der Militärische Abschirmdienst mit gerichtlicher Zustimmung absehen, wenn
 
 - 1. aufgrund der Umstände des jeweiligen Einzelfalls zum Zeitpunkt der Begründung der Mitteilungspflicht mit an Sicherheit grenzender Wahrscheinlichkeit feststeht, dass die Voraussetzungen der Zurückstellung dauerhaft vorliegen, oder
 
 - 2. tatsächliche Anhaltspunkte dafür bestehen, dass eine Mitteilung für die betroffene Person mit nachteiligen Folgen verbunden wäre.
+
+Im Fall des § 18 tritt an die Stelle der Zustimmung des Gerichts die Zustimmung des Unabhängigen Kontrollrats.
 
 (5) Wurden Daten, die auf Grundlage der besonderen Befugnis erhoben wurden, an eine andere Stelle übermittelt, erfolgt die Mitteilung im Benehmen mit der empfangenden Stelle.
 
@@ -884,7 +978,7 @@ Soweit nicht durch dieses Gesetz anderes bestimmt ist, gelten für das Verfahren
 
 ### § 46 Unabhängige Datenschutzkontrolle
 
-(1) Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit kontrolliert beim Militärischen Abschirmdienst die Einhaltung der Vorschriften über den Datenschutz. Soweit die Einhaltung von Vorschriften der Kontrolle durch die G 10-Kommission unterliegt, unterliegt sie nicht der Kontrolle durch die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit, es sei denn die G 10-Kommission ersucht die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit, die Einhaltung der Vorschriften über den Datenschutz bei bestimmten Vorgängen oder in bestimmten Bereichen zu kontrollieren und ausschließlich ihr darüber zu berichten.
+(1) Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit kontrolliert beim Militärischen Abschirmdienst die Einhaltung der Vorschriften über den Datenschutz. Der Unabhängige Kontrollrat ist im Rahmen der administrativen Kontrolle nach § 32 Absatz 1 Nummer 1 des UKRat-Gesetzes für die Kontrolle über die Verarbeitung personenbezogener Daten durch den Militärischen Abschirmdienst zuständig, soweit diese durch Maßnahmen nach § 18 des MAD-Gesetzes erhoben werden. Soweit die Einhaltung von Vorschriften der Kontrolle durch den Unabhängigen Kontrollrat unterliegt, unterliegt sie nicht der Kontrolle durch die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit.
 
 (2) Der Militärische Abschirmdienst ist verpflichtet, die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit und ihre oder seine schriftlich besonders Beauftragten bei der Erfüllung ihrer oder seiner Aufgaben zu unterstützen. Den in Satz 1 genannten Personen ist dabei insbesondere
 
@@ -994,13 +1088,25 @@ Die Bundesregierung hat die Feststellung aufzuheben, wenn die Voraussetzungen hi
 
 ### § 54 Strafvorschriften
 
-Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird bestraft, wer entgegen § 19 Absatz 5 Satz 2, auch in Verbindung mit § 20 Absatz 3 oder § 21 Absatz 3, eine Mitteilung macht.
+Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird bestraft, wer entgegen § 18a Absatz 4 oder § 19 Absatz 5 Satz 2, auch in Verbindung mit § 20 Absatz 3 oder § 21 Absatz 3, eine Mitteilung macht.
 
 ### § 55 Bußgeldvorschriften
 
-(1) Ordnungswidrig handelt, wer einer vollziehbaren Anordnung nach § 19 Absatz 1 Satz 1 Nummer 3, § 20 Absatz 1 Satz 1 oder § 21 Absatz 1 Satz 1 zuwiderhandelt.
+(1) Ordnungswidrig handelt, wer
 
-(2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu zwanzigtausend Euro geahndet werden.
+- 1. entgegen § 18a Absatz 1 Satz 1 eine Sendung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig aushändigt,
+
+- 2. entgegen § 18a Absatz 2 die Überwachung oder Aufzeichnung der Telekommunikation oder die Einbringung eines technischen Mittels nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ermöglicht,
+
+- 3. entgegen § 18a Absatz 5 Satz 1 Nummer 1 eine Person nicht oder nicht rechtzeitig auswählt,
+
+- 4. entgegen § 18a Absatz 5 Satz 2 eine Person betraut,
+
+- 5. entgegen § 18a Absatz 5 Satz 4 nicht sicherstellt, dass eine Geheimschutzmaßnahme getroffen wird, oder
+
+- 6. einer vollziehbaren Anordnung nach § 19 Absatz 1 Satz 1 Nummer 3, § 20 Absatz 1 Satz 1 oder § 21 Absatz 1 Satz 1 zuwiderhandelt.
+
+(2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 2 mit einer Geldbuße bis zu fünfhunderttausend Euro, in den Fällen des Absatzes 1 Nummer 1 und 6 mit einer Geldbuße bis zu dreihunderttausend Euro und in den übrigen Fällen des Absatzes 1 mit einer Geldbuße bis zu hunderttausend Euro geahndet werden.
 
 (3) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist das Bundesministerium der Verteidigung.
 
@@ -1010,6 +1116,6 @@ Die Grundrechte auf körperliche Unversehrtheit (Artikel 2 Absatz 2 Satz 1 des G
 
 ### § 57 Übergangsvorschriften
 
-(1) Maßnahmen nach den §§ 4 und 4a des MAD-Gesetzes in der bis zum 15. Januar 2026 geltenden Fassung in Verbindung mit § 8 Absatz 2, 4 und 5 und den §§ 8a und 8b des Bundesverfassungsschutzgesetzes, die vor dem 16. Januar 2026 begonnen wurden, dürfen vorbehaltlich von Satz 2 längstens bis zum 16. April 2026 fortgeführt werden. Ist die Maßnahme nach Satz 1 befristet und endet die Befristung vor dem 16. April 2026, so darf diese bis zum Zeitpunkt des Befristungsendes fortgeführt werden. Soll eine Maßnahme nach Satz 1 oder Satz 2 über die jeweils dort genannten Zeitpunkte hinaus verlängert werden, so richtet sich die Verlängerung nach den Vorschriften dieses Gesetzes.
+(1) Für Anordnungen von Maßnahmen, die auf Grundlage des Artikel 10-Gesetzes in der bis einschließlich 30. Dezember 2026 geltenden Fassung erlassen worden sind und deren Befristung am 31. Dezember 2026 noch nicht abgelaufen ist, beträgt die Befristung einheitlich sechs Monate. Satz 1 gilt nicht für Eilanordnungen nach § 15a des Artikel 10-Gesetzes in der bis einschließlich 30. Dezember 2026 geltenden Fassung, die nur vorläufig durch ein Mitglied der G 10-Kommission bestätigt wurden, ohne dass auch bereits die G 10-Kommission nach § 15a Absatz 3 des Artikel 10-Gesetzes in der bis einschließlich 30. Dezember 2026 geltenden Fassung entschieden hat. Eilanordnungen nach Satz 2 dürfen bis einschließlich 1. Januar 2027 vollzogen werden; die erhobenen Daten dürfen darüber hinaus weiterverarbeitet werden.
 
-(2) Für Maßnahmen nach § 4a des MAD-Gesetzes in der bis zum 15. Januar 2026 geltenden Fassung in Verbindung mit den §§ 8a und 8b des Bundesverfassungsschutzgesetzes, die vor dem 15. Januar 2026 angeordnet wurden und die nach Ablauf der Anordnungsdauer nicht verlängert werden, ist § 4a des MAD-Gesetzes in der bis zum 15. Januar 2026 in Verbindung mit § 8b Absatz 7 des Bundesverfassungsschutzgesetzes und § 12 des Artikel 10-Gesetzes weiterhin anzuwenden.
+(2) Abweichend von § 18a Absatz 6 Satz 1 ist das Bundesministerium des Innern für die Sicherheitsüberprüfung nach § 18a Absatz 5 Satz 1 Nummer 2 zuständig, wenn es vor dem 31. Dezember 2026 bereits nach § 2 Absatz 3 Satz 3 des Artikel 10-Gesetzes in der bis einschließlich 30. Dezember 2026 geltenden Fassung ein Sicherheitsüberprüfungsverfahren eingeleitet hat.

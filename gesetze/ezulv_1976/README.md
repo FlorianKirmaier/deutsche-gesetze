@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1976, 1101
 - **Neuf:** Neugefasst durch Bek. v. 3.12.1998 I 3497;
 - **Stand:** zuletzt geändert durch Art. 23 G v. 22.12.2023 I Nr. 414
+- **Hinweis:** Änderung durch Art. 24 Abs. 25 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/ezulv_1976/> (BJNR011010976.xml)
 
 > (+++ Textnachweis Geltung ab: 1.9.1980 +++)

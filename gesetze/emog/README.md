@@ -5,19 +5,20 @@
 - **Fundstelle:** BGBl I 2015, 898
 - **Aufh:** Das G tritt gem. § 8 Abs. 2 dieses G mit Ablauf des 31.12.2026 außer Kraft
 - **Stand:** Zuletzt geändert durch Art. 2 Abs. 34 G v. 20.12.2022 I 2752
+- **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 428 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/emog/> (BJNR089800015.xml)
 
 > (+++ Textnachweis ab: 12.6.2015 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Notifizierung der EGRL 34/98 (CELEX Nr: 31998L0034) +++)
 
 ### § 1 Anwendungsbereich
 
-Mit diesem Gesetz werden Maßnahmen zur Bevorrechtigung der Teilnahme elektrisch betriebener Fahrzeuge
+Mit diesem Gesetz werden Maßnahmen zur Bevorrechtigung der Teilnahme
 
-- 1. der Klassen M1 und N1 im Sinne des Anhangs II Teil A der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (ABl. L 263 vom 9.10.2007, S. 1), die zuletzt durch die Richtlinie 2013/15/EU (ABl. L 158 vom 10.6.2013, S. 172) geändert worden ist, und
+- 1. elektrisch betriebener Fahrzeuge der Klassen M und N im Sinne des Artikels 4 Absatz 1 Buchstabe a und b der Verordnung (EU) 2018/858 und
 
-- 2. der Klassen L3e, L4e, L5e und L7e im Sinne des Anhangs I der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates vom 15. Januar 2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen (ABl. L 60 vom 2.3.2013, S. 52)
+- 2. reiner Batterieelektrofahrzeuge der Klassen L3e, L4e, L5e, L6e und L7e im Sinne des Artikels 4 Absatz 2 Buchstabe c bis g der Verordnung (EU) Nr. 168/2013
 
-am Straßenverkehr ermöglicht, um deren Verwendung zur Verringerung insbesondere klima- und umweltschädlicher Auswirkungen des motorisierten Individualverkehrs zu fördern. Satz 1 gilt auch für ein elektrisch betriebenes Fahrzeug der Klasse N2 im Sinne des Anhangs II Teil A der Richtlinie 2007/46/EG, soweit es im Inland mit der Fahrerlaubnis der Klasse B geführt werden darf.
+am Straßenverkehr ermöglicht, um deren Verwendung zur Verringerung insbesondere klima- und umweltschädlicher Auswirkungen des motorisierten Verkehrs zu fördern und um die Nutzbarkeit von Ladestationen für elektrisch betriebene Fahrzeuge sicherzustellen.
 
 ### § 2 Begriffsbestimmungen
 
@@ -39,7 +40,7 @@ Im Sinne dieses Gesetzes sind
 
   verfügt,
 
-- 4. ein Brennstoffzellenfahrzeug: ein Kraftfahrzeug mit einem Antrieb, dessen Energiewandler ausschließlich aus den Brennstoffzellen und mindestens einer elektrischen Antriebsmaschine bestehen,
+- 4. ein Brennstoffzellenfahrzeug: ein Kraftfahrzeug mit einem Antrieb, dessen Energiewandler ausschließlich aus Brennstoffzellen und elektrischen Antriebsmaschinen bestehen und das über ein wieder aufladbares elektrisches Energiespeichersystem als Antriebsenergiespeicher verfügen kann,
 
 - 5. Energiewandler: die Bauteile des Kraftfahrzeugantriebes, die dauerhaft oder zeitweise Energie von einer Form in eine andere umwandeln, welche zur Fortbewegung des Kraftfahrzeuges genutzt werden,
 
@@ -47,41 +48,47 @@ Im Sinne dieses Gesetzes sind
 
 ### § 3 Bevorrechtigungen
 
-(1) Wer ein Fahrzeug im Sinne des § 2 führt, kann nach Maßgabe der folgenden Vorschriften Bevorrechtigungen bei der Teilnahme am Straßenverkehr erhalten, soweit dadurch die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt werden.
+(1) Wer ein Fahrzeug im Sinne des § 2 führt, kann nach Maßgabe der folgenden Vorschriften Bevorrechtigungen bei der Teilnahme am Straßenverkehr erhalten, soweit dadurch die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt werden. Dies gilt auch dann, wenn an das Fahrzeug ein Anhänger der Klasse O im Sinne des Artikels 4 Absatz 1 Buchstabe c der Verordnung (EU) 2018/858 angehängt ist.
 
-(2) Im Falle eines von außen aufladbaren Hybridelektrofahrzeuges dürfen Bevorrechtigungen nur für ein Fahrzeug in Anspruch genommen werden, wenn sich aus der Übereinstimmungsbescheinigung nach Anhang IX der Richtlinie 2007/46/EG oder aus der Übereinstimmungsbescheinigung nach Artikel 38 der Verordnung (EU) Nr. 168/2013 ergibt, dass das Fahrzeug
+(2) Im Falle eines von außen aufladbaren Hybridelektrofahrzeuges der Klasse M1 im Sinne des Artikels 4 Absatz 1 Buchstabe a (i) der Verordnung (EU) 2018/858 und der Klasse N1 im Sinne des Artikels 4 Absatz 1 Buchstabe b (i) der Verordnung (EU) 2018/858 dürfen Bevorrechtigungen nur für ein Fahrzeug in Anspruch genommen werden, wenn sich aus der Übereinstimmungsbescheinigung nach den Artikeln 36 und 37 der Verordnung (EU) 2018/858 ergibt, dass das Fahrzeug
 
-- 1. eine Kohlendioxidemission von höchstens 50 Gramm je gefahrenen Kilometer hat oder
+- 1. eine gewichtet kombinierte Kohlendioxidemission von höchstens 50 Gramm je gefahrenen Kilometer nach Nummer 49.4 der Übereinstimmungsbescheinigung hat oder
 
-- 2. dessen Reichweite unter ausschließlicher Nutzung der elektrischen Antriebsmaschine mindestens 40 Kilometer beträgt.
+- 2. gemäß Nummer 49.5 der Übereinstimmungsbescheinigung unter Nutzung der elektrischen Antriebsmaschine nach der gleichwertigen elektromotorischen Reichweite, innerorts eine elektrische Reichweite von mindestens 80 Kilometern hat.
 
 (3) Kann das Vorliegen der Anforderungen des Absatzes 2 nicht über die Übereinstimmungsbescheinigung nachgewiesen werden oder gibt es für ein Fahrzeug keine Übereinstimmungsbescheinigung, kann der Nachweis auch in anderer geeigneter Weise erbracht werden.
 
-(4) Bevorrechtigungen sind möglich
+(4) Im Falle eines von außen aufladbaren Hybridelektrofahrzeuges der Klassen N2 und N3 im Sinne des Artikels 4 Absatz 1 Buchstabe b (ii) und (iii) der Verordnung (EU) 2018/858 dürfen Bevorrechtigungen nur für ein Fahrzeug in Anspruch genommen werden, das einem emissionsarmen schweren Nutzfahrzeug nach Artikel 3 Nummer 12 der Verordnung (EU) 2019/1242 entspricht.
 
-- 1. für das Parken auf öffentlichen Straßen oder Wegen,
+(5) Bevorrechtigungen sind möglich
 
-- 2. bei der Nutzung von für besondere Zwecke bestimmten öffentlichen Straßen oder Wegen oder Teilen von diesen,
+- 1. für das Parken auf öffentlichen Straßen oder Wegen zur Sicherstellung der Nutzbarkeit von Ladestationen für elektrisch betriebene Fahrzeuge, auch unabhängig von den Anforderungen der Absätze 2 und 3,
 
-- 3. durch das Zulassen von Ausnahmen von Zufahrtbeschränkungen oder Durchfahrtverboten,
+- 2. für das Halten und Parken auf öffentlichen Straßen oder Wegen im Übrigen,
 
-- 4. im Hinblick auf das Erheben von Gebühren für das Parken auf öffentlichen Straßen oder Wegen.
+- 3. bei der Nutzung von für besondere Zwecke bestimmten öffentlichen Straßen oder Wegen oder Teilen von diesen,
 
-(5) In Rechtsverordnungen nach § 6 Absatz 1, auch in Verbindung mit Absatz 3, des Straßenverkehrsgesetzes können
+- 4. durch das Zulassen von Ausnahmen von Zufahrtbeschränkungen oder Durchfahrtverboten,
+
+- 5. im Hinblick auf das Erheben von Gebühren für das Parken auf öffentlichen Straßen oder Wegen,
+
+- 6. im Hinblick auf das Erheben von Gebühren für die Erteilung von Parkberechtigungen in Gebieten nach § 6 Absatz 1 Satz 1 Nummer 15 Buchstabe b des Straßenverkehrsgesetzes.
+
+(6) In Rechtsverordnungen nach § 6 Absatz 1, auch in Verbindung mit Absatz 3, des Straßenverkehrsgesetzes können
 
 - 1. die Bevorrechtigungen näher bestimmt werden,
 
-- 2. die Einzelheiten der Anforderungen an deren Inanspruchnahme festgelegt werden,
+- 2. die Einzelheiten der Anforderungen an deren Inanspruchnahme festgelegt werden und
 
 - 3. die erforderlichen straßenverkehrsrechtlichen Anordnungen, insbesondere Verkehrszeichen und Verkehrseinrichtungen, bestimmt werden.
 
-Rechtsverordnungen mit Regelungen nach Satz 1 erlässt das Bundesministerium für Verkehr und digitale Infrastruktur gemeinsam mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit. § 6 Absatz 7 des Straßenverkehrsgesetzes ist auf eine Rechtsverordnung mit Regelungen nach Satz 1 nicht anzuwenden.
+§ 6 Absatz 7 des Straßenverkehrsgesetzes ist auf eine Rechtsverordnung mit Regelungen nach Satz 1 nicht anzuwenden.
 
-(6) In Rechtsverordnungen nach § 6a Absatz 6 Satz 2, auch in Verbindung mit Satz 4, des Straßenverkehrsgesetzes können als Bevorrechtigungen Ermäßigungen der Gebühren oder Befreiungen von der Gebührenpflicht vorgesehen werden.
+(7) In Gebührenordnungen nach § 6a Absatz 5a Satz 2, auch in Verbindung mit Satz 5 oder Absatz 6 Satz 2, auch in Verbindung mit Satz 4, des Straßenverkehrsgesetzes können als Bevorrechtigungen Ermäßigungen der Gebühren oder Befreiungen von der Gebührenpflicht vorgesehen werden.
 
 ### § 4 Kennzeichnung
 
-(1) Bevorrechtigungen nach § 3 dürfen nur für Fahrzeuge gewährt werden, die mit einer deutlich sichtbaren Kennzeichnung versehen sind.
+(1) Bevorrechtigungen nach § 3 Absatz 5 Nummer 2 bis 6 dürfen nur für Fahrzeuge gewährt werden, die mit einer deutlich sichtbaren Kennzeichnung versehen sind. Für Bevorrechtigungen nach § 3 Absatz 5 Nummer 1 kann eine Kennzeichnung vorgeschrieben werden.
 
 (2) In Rechtsverordnungen nach § 6 Absatz 1 Satz 1 Nummer 6 oder 11 des Straßenverkehrsgesetzes können die Art und Weise der Kennzeichnung im Sinne des Absatzes 1 näher bestimmt werden, insbesondere können
 
@@ -91,26 +98,14 @@ Rechtsverordnungen mit Regelungen nach Satz 1 erlässt das Bundesministerium fü
 
 - 3. das Verfahren für das Erteilen der Kennzeichnung
 
-geregelt werden. In Rechtsverordnungen nach Satz 1 kann die Kennzeichnung im Inland gehaltener Fahrzeuge durch das Zuteilen eines für den Betrieb des Fahrzeuges auf öffentlichen Straßen erforderlichen Kennzeichens geregelt werden. Rechtsverordnungen mit Regelungen nach Satz 1 erlässt das Bundesministerium für Verkehr und digitale Infrastruktur gemeinsam mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit. § 6 Absatz 7 des Straßenverkehrsgesetzes ist auf Rechtsverordnungen mit Regelungen nach Satz 1 nicht anzuwenden.
+geregelt werden. In Rechtsverordnungen nach Satz 1 kann die Kennzeichnung von Fahrzeugen mit regelmäßigem Standort in der Bundesrepublik Deutschland auch durch das Zuteilen eines für den Betrieb des Fahrzeuges auf öffentlichen Straßen erforderlichen Kennzeichens geregelt werden. § 6 Absatz 7 des Straßenverkehrsgesetzes ist auf Rechtsverordnungen mit Regelungen nach Satz 1 nicht anzuwenden.
 
 (3) Für individuell zurechenbare öffentliche Leistungen nach Absatz 1 in Verbindung mit Rechtsverordnungen nach Absatz 2 werden Gebühren und Auslagen erhoben. § 6a Absatz 2 bis 5 und 8 des Straßenverkehrsgesetzes gilt entsprechend.
 
 ### § 5 Übergangsregelung
 
-(1) Bis zum 1. Januar 2016 tritt an die Stelle des Artikels 38 der Verordnung (EU) Nr. 168/2013 der Artikel 7 der Richtlinie 2002/24/EG des Europäischen Parlaments und des Rates vom 18. März 2002 über die Typgenehmigung für zweirädrige oder dreirädrige Kraftfahrzeuge und zur Aufhebung der Richtlinie 92/61/EWG des Rates (ABl. L 124 vom 9.5.2002, S. 1), die zuletzt durch die Richtlinie 2013/60/EU (ABl. L 329 vom 10.12.2013, S. 15) geändert worden ist.
+Mit einem von außen aufladbaren Hybridelektrofahrzeug nach § 2 Nummer 3, das eine vor dem 29. Dezember 2026 zugeteilte oder ausgegebene Kennzeichnung für elektrisch betriebene Fahrzeuge im Sinne des § 4 führt, dürfen Bevorrechtigungen nach § 3 Absatz 5 auch abweichend von § 3 Absatz 2 in Anspruch genommen werden.
 
-(2) Abweichend von § 3 Absatz 2 Nummer 2 beträgt bis zum Ablauf des 31. Dezember 2017 die erforderliche Reichweite mindestens 30 Kilometer.
+### § 6 Außerkrafttreten
 
-(3) Fahrzeugen, die die Anforderung des Absatzes 2 erfüllen, dürfen auch nach dem 31. Dezember 2017 die Bevorrechtigungen gewährt werden, die Fahrzeugen nach § 3 Absatz 2 gewährt werden können.
-
-### § 6 (weggefallen)
-
-### § 7 Berichterstattung
-
-Das Bundesministerium für Verkehr und digitale Infrastruktur und das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit veröffentlichen gemeinsam alle drei Jahre, erstmals bis zum 1. Juli 2018, einen Bericht über die Beschaffenheit, die Ausrüstung und den Betrieb elektrisch betriebener Fahrzeuge im Sinne des § 2 Nummer 1, über das Ladeverhalten solcher Fahrzeuge und über die Entwicklung der Ladeinfrastruktur, um Erkenntnisse hinsichtlich der weiteren Verringerung der klima-und umweltschädlichen Auswirkungen des motorisierten Individualverkehrs, insbesondere der Fortschreibung der Umweltkriterien nach § 3 Absatz 2 Nummer 2, zu gewinnen.
-
-### § 8 Inkrafttreten, Außerkrafttreten
-
-(1) Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.
-
-(2) Dieses Gesetz tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
+Dieses Gesetz tritt mit Ablauf des 31. Dezember 2035 außer Kraft.

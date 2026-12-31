@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2023-12-21
 - **Fundstelle:** BGBl I 2023, Nr. 397
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 353
-- **Hinweis:** Änderung durch Art. 25 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 25 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/minstg/> (BJNR18D0B0023.xml)
 
 > (+++ Textnachweis ab: 28.12.2023 +++) (+++ Zur Anwendung: §§ 1, 5, 12, 18, 27, 49, 52, 53, 99, 101 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 535 +++)
@@ -289,6 +289,14 @@ Safe-Harbour-Regelung bei anerkannter nationaler Ergänzungssteuer
 
 | § 81 | Safe-Harbour bei anerkannter nationaler Ergänzungssteuer |
 | --- | --- |
+
+Unterabschnitt 4
+
+Besondere Safe-Harbour-Regelungen
+
+| § 81a | Side-by-Side-Safe-Harbour |
+| --- | --- |
+| § 81b | UPE-Safe-Harbour |
 
 Teil 9
 
@@ -752,7 +760,7 @@ Eine Einheit, die keine transparente Einheit ist, gilt als hybride Einheit, sowe
 
   - c) die Kreditwürdigkeit der Verbriefungszweckeinheit in angemessener Weise zu verbessern oder aufrechtzuerhalten.
 
-Eine Einheit ist für Zwecke dieses Gesetzes keine Verbriefungszweckeinheit, wenn der in Satz 1 Nummer 3 Buchstabe a genannte Gewinn für ein bestimmtes Geschäftsjahr im Verhältnis zum Umsatz der Einheit unwesentlich ist.
+Eine Einheit ist für Zwecke dieses Gesetzes nur dann eine Verbriefungszweckeinheit, wenn der in Satz 1 Nummer 3 Buchstabe a genannte Gewinn für ein bestimmtes Geschäftsjahr im Verhältnis zum Umsatz der Einheit unwesentlich ist.
 
 (34) Versicherungsinvestmenteinheit ist eine Einheit, die die Voraussetzungen nach Absatz 15 oder Absatz 19 erfüllt, im Zusammenhang mit Schulden im Rahmen eines Versicherungs- oder Rentenversicherungsvertrags errichtet wurde und vollständig im Besitz eines den aufsichtsrechtlichen Bestimmungen des Belegenheitsstaats unterliegenden Versicherungsunternehmens steht.
 
@@ -1494,7 +1502,7 @@ Ein ähnlicher Umkehrtrend liegt vor, wenn die latenten Steuerschulden in höchs
 
 (3) In dem Geschäftsjahr, in dem die Inanspruchnahme des Wahlrechts nach Absatz 1 widerrufen wird, ist der latente Steueranspruch aufzulösen. Die erstmalige Anwendung des § 50 in einem Geschäftsjahr gilt als Widerruf nach Satz 1.
 
-(4) Absatz 1 gilt nicht für ein Steuerhoheitsgebiet mit einem zulässigen Ausschüttungssteuersystem. Für den Fall, dass die oberste Muttergesellschaft eine transparente Einheit ist, gelten Satz 1 und die Absätze 1 bis 3 für den Mindeststeuer-Verlust der transparenten Einheit, der sich nach Anwendung des § 69 Absatz 2 ergibt, entsprechend. Sofern die Voraussetzungen nach § 83 oder nach den §§ 84 bis 87 erfüllt sind und die Unternehmensgruppe den CbCR-Safe-Harbour tatsächlich anwendet, verschiebt sich die Anwendung des Mindeststeuer-Verlustwahlrechts entsprechend.
+(4) Absatz 1 gilt nicht für ein Steuerhoheitsgebiet mit einem zulässigen Ausschüttungssteuersystem. Für den Fall, dass die oberste Muttergesellschaft eine transparente Einheit ist, gelten Satz 1 und die Absätze 1 bis 3 für den Mindeststeuer-Verlust der transparenten Einheit, der sich nach Anwendung des § 69 Absatz 2 ergibt, entsprechend. Sofern die Voraussetzungen nach § 83 oder nach den §§ 84 bis 87b erfüllt sind und die Unternehmensgruppe den CbCR-Safe-Harbour tatsächlich anwendet, verschiebt sich die Anwendung des Mindeststeuer-Verlustwahlrechts entsprechend.
 
 ### § 52 Nachträgliche Anpassungen und Änderungen der erfassten Steuern
 
@@ -2058,7 +2066,7 @@ In dem Mindeststeuer-Bericht sind anzugeben:
 
 ### § 78 Überprüfung der Anspruchsberechtigung
 
-(1) Die Safe-Harbour-Regelungen, die nach den §§ 79 bis 81, 84 bis 87 und 89 für ein Steuerhoheitsgebiet (Safe-Harbour-Steuerhoheitsgebiet) in Anspruch genommen werden können, gelten nicht in den Fällen, in denen
+(1) Die Safe-Harbour-Regelungen, die nach den §§ 79 bis 81, 84 bis 87b und 89 für ein Steuerhoheitsgebiet (Safe-Harbour-Steuerhoheitsgebiet) in Anspruch genommen werden können, gelten nicht in den Fällen, in denen
 
 - 1. eine Mindeststeuer nach § 2 entstehen könnte, wenn der für das Safe-Harbour-Steuerhoheitsgebiet berechnete effektive Steuersatz unter dem Mindeststeuersatz läge,
 
@@ -2100,7 +2108,7 @@ Unternehmensgruppen, die nicht zur Erstellung eines länderbezogenen Berichts ve
 
 ### § 81 Safe-Harbour bei anerkannter nationaler Ergänzungssteuer
 
-(1) Auf Antrag der berichtspflichtigen Geschäftseinheit wird der Steuererhöhungsbetrag bezogen auf einen Teil der Unternehmensgruppe für Zwecke des § 54 auf null reduziert, wenn in dem Steuerhoheitsgebiet für das betreffende Geschäftsjahr eine anerkannte nationale Ergänzungssteuer (§ 7 Absatz 2) in Übereinstimmung mit dem Ergänzungssteuer-Rechnungslegungsstandard, dem Ergänzungssteuer-Konsistenzstandard und dem Ergänzungssteuer-Administrationsstandard erhoben wird. Der Antrag nach Satz 1 ist für jeden Teil der Unternehmensgruppe, für den eine separate Ermittlung des effektiven Steuersatzes vorzunehmen ist, gesondert zu stellen. Der Antrag nach Satz 1 ist nicht zulässig, wenn:
+(1) Auf Antrag der berichtspflichtigen Geschäftseinheit wird der Steuererhöhungsbetrag bezogen auf einen Teil der Unternehmensgruppe für Zwecke des § 54 auf null reduziert, wenn in dem Steuerhoheitsgebiet für das betreffende Geschäftsjahr eine anerkannte nationale Ergänzungssteuer (§ 7 Absatz 2) in Übereinstimmung mit dem Ergänzungssteuer-Rechnungslegungsstandard, dem Ergänzungssteuer-Konsistenzstandard und dem Ergänzungssteuer-Administrationsstandard erhoben wird. Der Antrag nach Satz 1 ist für jeden Teil einer Unternehmensgruppe, für den eine separate Ermittlung des effektiven Steuersatzes vorzunehmen ist, gesondert zu stellen. Ein Antrag nach Satz 1 ist nicht zulässig, wenn
 
 - 1. nach dem Recht des jeweiligen Steuerhoheitsgebiets gegründete transparente Einheiten für Zwecke der anerkannten nationalen Ergänzungssteuer keiner mit § 1 in Verbindung mit § 90 vergleichbaren Steuerpflicht unterliegen oder die anerkannte nationale Ergänzungssteuer von diesen Einheiten nicht unmittelbar erhoben wird; letztgenanntes gilt nicht, wenn in einem solchen Fall nach dem Recht des Steuerhoheitsgebiets eine mit § 3 Absatz 6 vergleichbare Ausgleichsverpflichtung besteht,
 
@@ -2110,9 +2118,11 @@ Unternehmensgruppen, die nicht zur Erstellung eines länderbezogenen Berichts ve
 
 - 4. die anerkannte nationale Ergänzungssteuer für Joint Ventures, Joint-Venture-Tochtergesellschaften oder Betriebsstätten eines Joint Venture oder einer Joint-Venture-Tochtergesellschaft nicht unmittelbar von diesen erhoben wird; dies gilt nicht, wenn in einem solchen Fall nach dem Recht des Steuerhoheitsgebiets eine mit § 3 Absatz 6 vergleichbare Ausgleichsverpflichtung besteht,
 
-- 5. in dem jeweiligen Steuerhoheitsgebiet Verbriefungszweckeinheiten keiner mit § 1 in Verbindung mit § 90 vergleichbaren Steuerpflicht unterliegen,
+- 5. für die Unternehmensgruppe die anerkannte nationale Ergänzungssteuer ganz oder teilweise nicht nach § 54 Absatz 2 Satz 2 zu berücksichtigen wäre,
 
-- 6. in dem jeweiligen Steuerhoheitsgebiet aktive latente Steuern sowie der aus deren Umkehrung resultierende latente Steueraufwand, der
+- 6. in dem jeweiligen Steuerhoheitsgebiet Verbriefungszweckeinheiten keiner mit § 1 in Verbindung mit § 90 vergleichbaren Steuerpflicht unterliegen,
+
+- 7. in dem jeweiligen Steuerhoheitsgebiet aktive latente Steuern sowie der aus deren Umkehrung resultierende latente Steueraufwand, der
 
   - a) im Zusammenhang mit einer staatlichen Maßnahme im Sinne des § 82a Absatz 3 steht, die nach dem 30. November 2021 beschlossen oder erweitert worden ist,
 
@@ -2122,11 +2132,9 @@ Unternehmensgruppen, die nicht zur Erstellung eines länderbezogenen Berichts ve
 
   bei der Berechnung des effektiven Steuersatzes oder der vereinfacht erfassten Steuern zu berücksichtigen ist, weil in dem jeweiligen Steuerhoheitsgebiet keine mit den §§ 82a und 87 Absatz 3 vergleichbare Regelung Anwendung findet,
 
-- 7. in dem jeweiligen Steuerhoheitsgebiet eine Wahlmöglichkeit zu einer mit § 1 in Verbindung mit § 90 vergleichbaren Steuerpflicht besteht, die nicht unwiderruflich ausgeübt worden ist.
+- 8. in dem jeweiligen Steuerhoheitsgebiet eine Wahlmöglichkeit zu einer mit § 1 in Verbindung mit § 90 vergleichbaren Steuerpflicht besteht, die nicht unwiderruflich ausgeübt worden ist.
 
-- 5. für die Unternehmensgruppe die anerkannte nationale Ergänzungssteuer ganz oder teilweise nicht nach § 54 Absatz 2 Satz 2 zu berücksichtigen wäre.
-
-Der Ausschluss von dem Safe-Harbour nach Satz 3 gilt im Fall der
+Der Ausschluss von dem Safe Harbour nach Satz 3 gilt im Falle der
 
 - 1. Nummer 1 für das jeweilige Steuerhoheitsgebiet, wenn eine nach dem Recht des Steuerhoheitsgebiets gegründete transparente Einheit oberste Muttergesellschaft oder eine transparente Einheit ist, die einer Primärergänzungssteuerregelung unterliegt; andernfalls betrifft der Ausschluss nur die jeweiligen transparenten Einheiten,
 
@@ -2136,7 +2144,7 @@ Der Ausschluss von dem Safe-Harbour nach Satz 3 gilt im Fall der
 
 - 4. Nummer 4 für die jeweiligen Joint Ventures, Joint-Venture-Tochtergesellschaften oder Betriebsstätten eines Joint Venture oder einer Joint-Venture-Tochtergesellschaft und
 
-- 5. Nummern 5 bis 7 für das jeweilige Steuerhoheitsgebiet.
+- 5. Nummern 5 bis 8 für das jeweilige Steuerhoheitsgebiet.
 
 (2) Eine anerkannte nationale Ergänzungssteuer wird in Übereinstimmung mit dem Ergänzungssteuer-Rechnungslegungsstandard erhoben, wenn die Ergänzungssteuer auf der Grundlage einer mit § 15 vergleichbaren ausländischen Regelung ermittelt wird. Abweichend von § 15 ist dabei die Verwendung eines lokalen Rechnungslegungsstandards nur zulässig, wenn die folgenden Voraussetzungen erfüllt sind:
 
@@ -2159,6 +2167,48 @@ Der Ausschluss von dem Safe-Harbour nach Satz 3 gilt im Fall der
 - 3. einen höheren Mindeststeuersatz als § 54 Absatz 1 vorsieht.
 
 (4) Eine anerkannte nationale Ergänzungssteuer wird in Übereinstimmung mit dem Ergänzungssteuer-Administrationsstandard erhoben, wenn die Besteuerung der jeweiligen anerkannten nationalen Ergänzungssteuer auf der Grundlage eines mit § 76 vergleichbaren Berichtsstandards erfolgt.
+
+## Unterabschnitt 4 – Besondere Safe-Harbour-Regelungen
+
+### § 81a Side-by-Side-Safe-Harbour
+
+(1) Auf Antrag der berichtspflichtigen Geschäftseinheit wird für die Berechnung der Primärergänzungssteuer und der Sekundärergänzungssteuer der Steuererhöhungsbetrag für ein Geschäftsjahr für Zwecke des § 54 auf Null reduziert, wenn die oberste Muttergesellschaft während des gesamten Geschäftsjahres ununterbrochen in einem Steuerhoheitsgebiet belegen ist, das für dieses Geschäftsjahr über ein anerkanntes Side-by-Side-Besteuerungsregime verfügt. Dies gilt nicht, soweit ein zusätzlicher Steuererhöhungsbetrag entsteht.
+
+(2) Ein Steuerhoheitsgebiet verfügt über ein anerkanntes Side-by-Side-Besteuerungsregime, wenn es
+
+- 1. über ein geeignetes nationales und internationales Besteuerungsregime verfügt, das spätestens vor dem 1. Januar 2029 in Kraft getreten ist, und
+
+- 2. anerkannte nationale Ergänzungssteuern in gleicher Weise anrechnet wie bei anderen Steuern auf ausländische Einkünfte.
+
+(3) Ein geeignetes nationales Besteuerungsregime liegt vor, wenn es
+
+- 1. einen nominalen Körperschaftsteuersatz von mindestens 20 Prozent, angepasst um steuerliche Vorzugsregelungen und regionalen Körperschaftsteuern, aufweist,
+
+- 2. eine anerkannte nationale Ergänzungssteuer oder alternative Mindeststeuer ist, die
+
+  - a) einen nominalen Steuersatz von mindestens 15 Prozent, angepasst um angemessene Korrekturen im Einklang mit den Zielen der globalen effektiven Mindestbesteuerung, vorsieht und
+
+  - b) auf den hauptsächlichen Teil des Gesamteinkommens der im Steuerhoheitsgebiet tätigen Unternehmensgruppen anwendbar ist, und
+
+- 3. kein wesentliches Risiko birgt, dass Unternehmensgruppen, deren oberste Muttergesellschaften in diesem Steuerhoheitsgebiet belegen sind, einer effektiven Steuerbelastung von weniger als 15 Prozent der Gewinne aus ihren inländischen Geschäftstätigkeiten unterliegen.
+
+(4) Ein geeignetes internationales Besteuerungsregime liegt vor, wenn es
+
+- 1. eine breite Bemessungsgrundlage und die Besteuerung sämtlicher ausländischer Einkünfte vorsieht, die auf alle ansässigen Steuerpflichtigen gleichermaßen Anwendung findet, und
+
+  - a) aktive und passive Einkünfte ausländischer Betriebsstätten und von beherrschten ausländischen Gesellschaften unabhängig davon in die Bemessungsgrundlage einbezieht, ob die Einkünfte ausgeschüttet werden, und
+
+  - b) nur begrenzte Ausnahmen von der Bemessungsgrundlage vorsieht, die mit den Zielen der globalen effektiven Mindestbesteuerung vereinbar sind,
+
+- 2. Mechanismen vorsieht, die in geeigneter Weise die Aushöhlung der Bemessungsgrundlage und Gewinnverlagerungen verhindern, und
+
+- 3. kein wesentliches Risiko birgt, dass Unternehmensgruppen, deren oberste Muttergesellschaften in diesem Steuerhoheitsgebiet belegen sind, einer effektiven Steuerbelastung von weniger als 15 Prozent der Gewinne aus ihren ausländischen Geschäftstätigkeiten unterliegen.
+
+### § 81b UPE-Safe-Harbour
+
+(1) Auf Antrag der berichtspflichtigen Geschäftseinheit wird bei der Berechnung der Sekundärergänzungssteuer der Steuererhöhungsbetrag für ein Geschäftsjahr im Rahmen des § 54 für den Belegenheitsstaat der obersten Muttergesellschaft auf null reduziert, wenn die oberste Muttergesellschaft während des gesamten Geschäftsjahrs ununterbrochen in einem Steuerhoheitsgebiet belegen ist, das für dieses Geschäftsjahr über ein anerkanntes UPE-Besteuerungsregime verfügt. Dies gilt nicht, soweit ein zusätzlicher Steuererhöhungsbetrag entsteht.
+
+(2) Ein Steuerhoheitsgebiet verfügt über ein anerkanntes UPE-Besteuerungsregime, wenn es über ein geeignetes nationales Besteuerungsregime im Sinne des § 81a Absatz 3 verfügt, das zum 1. Januar 2026 in Kraft und anwendbar war.
 
 ## Teil 9 – Übergangsregelungen
 
@@ -2226,7 +2276,7 @@ sind abweichend von Absatz 1 innerhalb der Schonfrist nach Absatz 4 insgesamt bi
 
 ### § 82c Übergangsjahr
 
-Übergangsjahr ist, bezogen auf ein Steuerhoheitsgebiet, das erste Geschäftsjahr, in dem die Unternehmensgruppe in diesem Steuerhoheitsgebiet einer Besteuerung nach dem zweiten Teil dieses Gesetzes oder einer damit ähnlichen ausländischen Vorschrift unterliegt, die den Vorschriften der Richtlinie (EU) 2022/2523 entspricht. Sofern die Voraussetzungen des § 83 oder der §§ 84 bis 87 erfüllt sind und die Unternehmensgruppe einen Antrag nach § 84 Absatz 1 stellt, verschiebt sich das Übergangsjahr entsprechend.
+Übergangsjahr ist, bezogen auf ein Steuerhoheitsgebiet, das erste Geschäftsjahr, in dem die Unternehmensgruppe in diesem Steuerhoheitsgebiet einer Besteuerung nach dem zweiten Teil dieses Gesetzes oder einer damit ähnlichen ausländischen Vorschrift unterliegt, die den Vorschriften der Richtlinie (EU) 2022/2523 entspricht. Sofern die Voraussetzungen des § 83 oder der §§ 84 bis 87b erfüllt sind und die Unternehmensgruppe einen Antrag nach § 84 Absatz 1 stellt, verschiebt sich das Übergangsjahr entsprechend.
 
 ## Abschnitt 2 – Untergeordnete internationale Tätigkeit
 
@@ -2248,7 +2298,7 @@ sind abweichend von Absatz 1 innerhalb der Schonfrist nach Absatz 4 insgesamt bi
 
 ### § 84 Verwendung länderbezogener Berichte multinationaler Unternehmensgruppen (CbCR-Safe-Harbour)
 
-(1) Auf Antrag der berichtspflichtigen Geschäftseinheit wird der Steuererhöhungsbetrag (§ 54), einschließlich des zusätzlichen Steuererhöhungsbetrags (§ 57), in den Geschäftsjahren, die am oder vor dem 31. Dezember 2026 beginnen und vor dem 1. Juli 2028 enden (Übergangszeit), für ein getestetes Steuerhoheitsgebiet für das Geschäftsjahr mit null angesetzt, wenn die Unternehmensgruppe
+(1) Auf Antrag der berichtspflichtigen Geschäftseinheit wird der Steuererhöhungsbetrag (§ 54), einschließlich des zusätzlichen Steuererhöhungsbetrags (§ 57), in den Geschäftsjahren, die am oder vor dem 31. Dezember 2027 beginnen und vor dem 1. Juli 2029 enden (Übergangszeit), für ein getestetes Steuerhoheitsgebiet für das Geschäftsjahr mit null angesetzt, wenn die Unternehmensgruppe
 
 - 1. in diesem Steuerhoheitsgebiet unter Einbeziehung der zum Verkauf stehenden Einheiten (§ 4 Absatz 1 Satz 1 Nummer 2) weniger als 10 Millionen Euro Umsatzerlöse und weniger als 1 Million Euro Gewinn oder einen Verlust vor Steuern in ihrem qualifizierten länderbezogenen Bericht für ihre Geschäftseinheiten ausweist (CbCR-Wesentlichkeitsgrenze-Test) oder
 
@@ -2264,7 +2314,7 @@ Unternehmensgruppen, die nicht zur Erstellung eines länderbezogenen Berichts ve
 
 ### § 85 Besonderheiten bei bestimmten Einheiten
 
-(1) Die Vorschriften zum CbCR-Safe-Harbour gelten für Joint Ventures und Joint-Venture-Tochtergesellschaften (§ 67) entsprechend. Hierfür sind jedes Joint Venture und dessen Joint-Venture-Tochtergesellschaften als Geschäftseinheiten einer eigenständigen Unternehmensgruppe zu behandeln. Sofern sie in demselben Steuerhoheitsgebiet wie Geschäftseinheiten der Unternehmensgruppe belegen sind, sind sie als vom getesteten Steuerhoheitsgebiet der Unternehmensgruppe eigenständig zu testendes Steuerhoheitsgebiet zu behandeln. Anstelle von im länderbezogenen Bericht ausgewiesenen Informationen, ist auf die in den qualifizierten Rechnungslegungsinformationen enthaltenen Informationen abzustellen.
+(1) Die Vorschriften zum CbCR-Safe-Harbour gelten für Joint Ventures und Joint-Venture-Tochtergesellschaften (§ 67) entsprechend. Hierfür sind jedes Joint Venture und dessen Joint-Venture-Tochtergesellschaften als Geschäftseinheiten einer eigenständigen Unternehmensgruppe zu behandeln. Sofern sie in demselben Steuerhoheitsgebiet wie Geschäftseinheiten der Unternehmensgruppe belegen sind, sind sie als vom getesteten Steuerhoheitsgebiet der Unternehmensgruppe eigenständig zu testendes Steuerhoheitsgebiet zu behandeln. Anstelle von im länderbezogenen Bericht ausgewiesenen Informationen, ist auf die in den qualifizierten Rechnungslegungsdaten enthaltenen Informationen abzustellen.
 
 (2) § 84 gilt nicht für den Belegenheitsstaat der obersten Muttergesellschaft, wenn es sich bei dieser um eine transparente Einheit (§ 7 Absatz 32) handelt. Dies gilt nicht, wenn alle an der obersten Muttergesellschaft gehaltenen Eigenkapitalbeteiligungen von qualifizierten Gesellschaftern gehalten werden.
 
@@ -2300,7 +2350,7 @@ Abweichend von § 6 Absatz 2 Satz 1 gilt für die Anwendung von Satz 1 Nummer 1 
 
 Die konsistente Verwendung von Rechnungslegungsdaten erfordert, dass
 
-- 1. für die in Satz 2 Nummer 3 und 4 genannten Geschäftseinheiten dürfen davon abweichend die anderen nach Satz 2 Nummer 2 bis 4 zugelassenen Rechnungslegungsdaten verwendet werden;
+- 1. für alle Geschäftseinheiten eines getesteten Steuerhoheitsgebiets einheitlich nur die Rechnungslegungsdaten nach Satz 2 Nummer 1 oder 2 verwendet werden. Für die in Satz 2 Nummer 3 und 4 genannten Geschäftseinheiten dürfen davon abweichend die anderen nach Satz 2 Nummer 2 bis 4 zugelassenen Rechnungslegungsdaten verwendet werden;
 
 - 2. von der Betriebsstätte ausgewiesene Steuern oder ein von der Betriebsstätte ausgewiesener Verlust nicht auch beim Stammhaus berücksichtigt werden; die qualifizierten Rechnungslegungsdaten sind dementsprechend anzupassen;
 
@@ -2329,9 +2379,9 @@ Dies gilt nicht, soweit diese latenten Steuern gemäß § 82a Absatz 2 zu berüc
 |  | ![](bgbl1_2025_j03530_0010.jpg) |
 | --- | --- |
 
-(9) Der Übergangssteuersatz beträgt für die Geschäftsjahre, die in den Jahren 2023 und 2024 beginnen, 15 Prozent, für die im Jahr 2025 beginnen 16 Prozent und für die im Jahr 2026 beginnen 17 Prozent.
+(9) Der Übergangssteuersatz beträgt für die Geschäftsjahre, die in den Jahren 2023 und 2024 beginnen, 15 Prozent, für die im Jahr 2025 beginnen 16 Prozent und für die im Jahr 2026 oder danach beginnen 17 Prozent.
 
-(10) Qualifizierte Gesellschafter einer obersten Muttergesellschaft, die eine transparente Einheit sind, sind die in § 69 Absatz 1 Satz 1 Nummer 1 bis 3 genannten Gesellschafter. Bei einer obersten Muttergesellschaft, die einem Dividendenabzugsregime unterliegt, sind qualifizierte Gesellschaft die in § 70 Absatz 1 Satz 1 Nummer 1 genannten Gesellschafter.
+(10) Qualifizierte Gesellschafter einer obersten Muttergesellschaft, die eine transparente Einheit ist, sind die in § 69 Absatz 1 Satz 1 Nummer 1 bis 3 genannten Gesellschafter. Bei einer obersten Muttergesellschaft, die einem Dividendenabzugsregime unterliegt, sind qualifizierte Gesellschafter die in § 70 Absatz 1 Satz 1 Nummer 2 bis 4 genannten Gesellschafter.
 
 ### § 87a Anwendung der Erwerbsmethode
 
@@ -2375,7 +2425,7 @@ Aufwendungen oder Verluste im Jahresabschluss einer steuertransparenten Einheit 
 
 (4) Findet § 53 Absatz 1 auf eine Unternehmensgruppe keine Anwendung, berechnet sich der effektive Steuersatz abweichend von Absatz 2 Satz 2 wie folgt:
 
-- 1. Nimmt eine Unternehmensgruppe die Übergangsregelungen nach den §§ 84 bis 87 für ein Steuerhoheitsgebiet in Anspruch, hat die Unternehmensgruppe den vereinfacht berechneten effektiven Steuersatz (§ 87 Absatz 6) zugrunde zu legen.
+- 1. Nimmt eine Unternehmensgruppe die Übergangsregelungen nach den §§ 84 bis 87b für ein Steuerhoheitsgebiet in Anspruch, hat die Unternehmensgruppe den vereinfacht berechneten effektiven Steuersatz (§ 87 Absatz 6) zugrunde zu legen.
 
 - 2. Nimmt eine Unternehmensgruppe die Ausnahmeregelung nach § 81 Absatz 1 Satz 1 für ein Steuerhoheitsgebiet in Anspruch, ist der effektive Steuersatz wie folgt zu berechnen:
 
@@ -2388,7 +2438,7 @@ Aufwendungen oder Verluste im Jahresabschluss einer steuertransparenten Einheit 
 
 ### § 89 Sekundärergänzungssteuerbetrag-Safe-Harbour
 
-(1) Auf Antrag der berichtspflichtigen Geschäftseinheit wird für die Berechnung der Sekundärergänzungssteuer der Steuererhöhungsbetrag für Zwecke des § 54 für den Belegenheitsstaat der obersten Muttergesellschaft auf null reduziert, wenn der kombinierte nominelle Körperschaftsteuersatz in diesem Steuerhoheitsgebiet im jeweiligen Geschäftsjahr mindestens 20 Prozent beträgt. Satz 1 gilt für Geschäftsjahre, die nicht mehr als zwölf Monate umfassen und am oder vor dem 31. Dezember 2025 beginnen und vor dem 31. Dezember 2026 enden.
+(1) Auf Antrag der berichtspflichtigen Geschäftseinheit wird für die Berechnung der Sekundärergänzungssteuer der Steuererhöhungsbetrag für Zwecke des § 54 für den Belegenheitsstaat der obersten Muttergesellschaft auf null reduziert, wenn der kombinierte nominelle Körperschaftsteuersatz in diesem Steuerhoheitsgebiet im jeweiligen Geschäftsjahr mindestens 20 Prozent beträgt. Satz 1 gilt für Geschäftsjahre, die nicht mehr als zwölf Monate umfassen und am oder vor dem 31. Dezember 2025 beginnen und am oder vor dem 31. Dezember 2026 oder im Falle eines 53-Wochen-Geschäftsjahrs am oder vor dem 3. Januar 2027 enden.
 
 (2) Wird der Antrag nach Absatz 1 gestellt, ist die Unternehmensgruppe für dieses Steuerhoheitsgebiet für alle den Geschäftsjahren im Sinne des Absatzes 1 Satz 2 folgenden Geschäftsjahre von der Anwendung des § 84 Absatz 1 ausgeschlossen.
 
@@ -2470,7 +2520,7 @@ Die Mindeststeuer (§ 2) für ein Geschäftsjahr entsteht mit Ablauf des Kalende
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, mit Zustimmung des Bundesrates Vorschriften durch Rechtsverordnung zum Umfang, zur näheren Ausgestaltung und zum Informationsaustausch betreffend des Mindeststeuer-Berichts (§ 76) zu erlassen.
 
-(4) Der Steuererhöhungsbetrag einer Unternehmensgruppe oder eines Teils der Unternehmensgruppe wird für Zwecke des § 54 mit null angesetzt, wenn für das betreffende Geschäftsjahr und das betreffende Steuerhoheitsgebiet die Voraussetzungen des Artikels 32 der Richtlinie (EU) 2022/2523 erfüllt sind und die berichtspflichtige Geschäftseinheit für einen Safe Harbour optiert hat. Das Bundesministerium der Finanzen wird zur Gewährleistung einer einheitlichen Rechtsanwendung ermächtigt, mit Zustimmung des Bundesrates Vorschriften durch Rechtsverordnung zu den Voraussetzungen und zum Umfang der Rechtsfolge (gesamte Unternehmensgruppe oder Teil der Unternehmensgruppe) der Safe-Harbour, die die Voraussetzungen des Artikels 32 der Richtlinie (EU) 2022/2523 erfüllen, zu erlassen.
+(4) Der Steuererhöhungsbetrag einer Unternehmensgruppe oder eines Teils der Unternehmensgruppe wird für Zwecke des § 54 auf bis zu Null gemindert, wenn für das betreffende Geschäftsjahr und das betreffende Steuerhoheitsgebiet die Voraussetzungen des Artikels 32 der Richtlinie (EU) 2022/2523 erfüllt sind und die berichtspflichtige Geschäftseinheit für einen Safe Harbour optiert hat. Das Bundesministerium der Finanzen wird zur Gewährleistung einer einheitlichen Rechtsanwendung ermächtigt, mit Zustimmung des Bundesrates Vorschriften durch Rechtsverordnung zu den Voraussetzungen und zum Umfang der Rechtsfolge (gesamte Unternehmensgruppe oder Teil der Unternehmensgruppe) der Safe-Harbour, die die Voraussetzungen des Artikels 32 der Richtlinie (EU) 2022/2523 erfüllen, zu erlassen.
 
 (5) Zur Sicherstellung einer einheitlichen Rechtsanwendung bestimmt das Bundesministerium der Finanzen mit Zustimmung des Bundesrates durch Rechtsverordnung die Steuerhoheitsgebiete,
 
@@ -2478,9 +2528,13 @@ Die Mindeststeuer (§ 2) für ein Geschäftsjahr entsteht mit Ablauf des Kalende
 
 - 2. die eine anerkannte Primärergänzungssteuerregelung (§ 7 Absatz 3) eingeführt haben,
 
-- 3. die eine anerkannte Sekundärergänzungssteuerregelung (§ 7 Absatz 5) eingeführt haben und
+- 3. die eine anerkannte Sekundärergänzungssteuerregelung (§ 7 Absatz 5) eingeführt haben,
 
-- 4. in welchem die Voraussetzungen des § 81 Absatz 1 Satz 1 erfüllt sind.
+- 4. in welchen die Voraussetzungen des § 81 Absatz 1 Satz 1 erfüllt sind,
+
+- 5. die über ein anerkanntes Side-by-Side-Besteuerungsregime (§ 81a Absatz 2) verfügen und
+
+- 6. die über ein anerkanntes UPE-Besteuerungsregime (§ 81b Absatz 2) verfügen.
 
 ### § 100 Auswirkung auf die Abkommensberechtigung
 
@@ -2492,6 +2546,8 @@ Die Besteuerung nach diesem Gesetz oder nach einer ausländischen Vorschrift, di
 
 (2) § 11 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2024 beginnen. Satz 1 gilt nicht für Unternehmensgruppen, deren oberste Muttergesellschaften in Mitgliedstaaten der Europäischen Union belegen sind, die die Option nach Artikel 50 Absatz 1 der Richtlinie (EU) 2022/2523 ausgeübt haben.
 
-(3) Für die Übergangszeit (§ 84 Absatz 1) findet § 98 Absatz 1 keine Anwendung, wenn nachgewiesen wird, dass angemessene Maßnahmen ergriffen wurden, die eine nicht rechtzeitige oder nicht in vorgeschriebener Weise oder eine nicht richtige oder nicht vollständige (§ 98 Absatz 1) Übermittlung rechtfertigen.
+(3) Für Geschäftsjahre, die am oder vor dem 31. Dezember 2026 beginnen und vor dem 1. Juli 2028 enden, findet § 98 Absatz 1 keine Anwendung, wenn nachgewiesen wird, dass angemessene Maßnahmen ergriffen wurden, die eine nicht rechtzeitige oder nicht in vorgeschriebener Weise oder eine nicht richtige oder nicht vollständige (§ 98 Absatz 1) Übermittlung rechtfertigen.
 
 (4) § 87b in der Fassung des Artikels 1 des Gesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 353) ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2024 beginnen.
+
+(5) Die §§ 81a und 81b in der Fassung des Artikels 25 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) sind erstmals für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2025 beginnen.

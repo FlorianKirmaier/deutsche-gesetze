@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1992-07-14
 - **Fundstelle:** BGBl I 1992, 1257, 1268 (1993 I 1811)
 - **Neuf:** Neugefasst durch Bek. v. 4.8.1997 I 1996;
-- **Stand:** zuletzt geändert durch Art. 588 V v. 31.8.2015 I 1474
+- **Stand:** zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 436
 - **Sonst:** Das G ist gem. Art. 15 G III-19-2 v. 14.7.1992 I 1257 am 22.7.1992 in Kraft getreten.
 - **Quelle:** <https://www.gesetze-im-internet.de/invorg/> (BJNR012680992.xml)
 
@@ -100,7 +100,7 @@ Das Grundstück oder Gebäude darf nur insoweit für den besonderen Investitions
 
 ### § 6 Unterrichtung der Gemeinde
 
-Soweit ein Grundstück nach diesem Gesetz veräußert wird, besteht kein Vorkaufsrecht der Gemeinde nach den Vorschriften des Bauplanungsrechts. Die Mitteilungspflicht nach § 28 des Baugesetzbuchs entfällt.
+Soweit ein Grundstück nach diesem Gesetz veräußert wird, besteht kein Vorkaufsrecht der Gemeinde nach den Vorschriften des Bauplanungsrechts. Die Mitteilungspflicht nach den §§ 28 und 28b des Baugesetzbuchs entfällt.
 
 ### § 7 Entscheidung
 

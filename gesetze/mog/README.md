@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1972-08-31
 - **Fundstelle:** BGBl I 1972, 1617
 - **Neuf:** Neugefasst durch Bek. v. 7.11.2017 I 3746;
-- **Stand:** zuletzt geändert durch Art. 2 G v. 23.10.2024 I Nr. 327
+- **Stand:** zuletzt geändert durch Art. 23 Abs. 62 G v. 21.12.2026 I Nr. 432
 - **Quelle:** <https://www.gesetze-im-internet.de/mog/> (BJNR016170972.xml)
 
 > (+++ Textnachweis Geltung ab: 31.8.1986 +++)(+++ Zur Weiteranwendung der mit G v. 16.1.2016 geänderten Vorschriften dieses G in der am 22.1.2016 geltenden Fassung vgl. § 44 Abs. 1 u. 2 F. 16.1.2016 +++)(+++ Zur Anwendung vgl. § 2 Nr. 1 LwErzgSchulproG +++)(+++ Zur Anwendung d. Abschnitt 3 vgl. § 1 Abs. 2 Nr. 2 HopfG +++)

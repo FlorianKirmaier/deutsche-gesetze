@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1961-05-24
 - **Fundstelle:** BGBl I 1961, 607
 - **Stand:** Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 345
+- **Hinweis:** Änderung durch Art. 23 Abs. 1 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/verbrverbg/> (BJNR006070961.xml)
 
 > (+++ Textnachweis Geltung ab: 3.3.1974 +++)

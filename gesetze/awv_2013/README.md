@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2013-08-02
 - **Fundstelle:** BGBl I 2013, 2865
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 14.10.2026 I Nr. 300
+- **Hinweis:** Änderung durch Art. 24 Abs. 31 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** V in Kraft gem. § 83 Satz 1 iVm Art. 4 Abs. 1 Satz 1 G v. 6.6.2013 I 1482 mWv 1.9.2013
 - **Quelle:** <https://www.gesetze-im-internet.de/awv_2013/> (BJNR286500013.xml)
 

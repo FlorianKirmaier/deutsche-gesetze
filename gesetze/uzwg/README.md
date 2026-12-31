@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1961-03-10
 - **Fundstelle:** BGBl I 1961, 165
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 25.11.2025 I Nr. 281
+- **Hinweis:** Änderung durch Art. 4 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/uzwg/> (BJNR001650961.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1975 +++)

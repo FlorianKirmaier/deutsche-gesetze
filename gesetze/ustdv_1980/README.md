@@ -5,8 +5,9 @@
 - **Fundstelle:** BGBl I 1979, 2359
 - **Neuf:** Neugefasst durch Bek. v. 21.2.2005 I 434;
 - **Stand:** zuletzt geändert durch Art. 7 V v. 19.12.2025 I Nr. 372
-- **Hinweis:** Änderung durch Art. 16 G v. 21.12.2026 I Nr. 408 mWv 1.1.2027 noch nicht berücksichtigt
-- **Hinweis:** Änderung durch Art. 17 G v. 21.12.2026 I Nr. 408 mWv 1.7.2029 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 16 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 17 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 24 Abs. 8 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/ustdv_1980/> (BJNR023590979.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++)(+++ Zur Anwendung vgl. § 74a +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2017/2455 (CELEX Nr: 32017L2455) vgl. G v. 21.12.2020 I 3096 +++)

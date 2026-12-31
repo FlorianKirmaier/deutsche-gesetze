@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1999-07-01
 - **Fundstelle:** BGBl I 1999, 1525
 - **Stand:** Zuletzt geändert durch Art. 17 V v. 11.12.2024 I Nr. 411
+- **Hinweis:** Änderung durch Art. 24 Abs. 22 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/atz_v/> (BJNR152500999.xml)
 
 > (+++ Textnachweis ab: 1.8.1999 +++)

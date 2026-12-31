@@ -3,6 +3,7 @@
 - **Abkürzung:** BewachRV
 - **Ausfertigung:** 2019-06-24
 - **Fundstelle:** BGBl I 2019, 882
+- **Stand:** Geändert durch Art. 22 Abs. 16 G v. 22.12.2026 I Nr. 429
 - **Quelle:** <https://www.gesetze-im-internet.de/bewachrv/> (BJNR088210019.xml)
 
 > (+++ Textnachweis ab: 28.6.2019 +++)
@@ -147,7 +148,7 @@ Enthält das Abrufersuchen der nach § 9 Absatz 1 Satz 3 zugelassenen Behörden 
 
 - 3. die Identität der Person oder der angemeldeten Stelle, die die Daten übermittelt oder abgefragt hat.
 
-Abweichend von Satz 1 sind Abrufe von Verfassungsschutzbehörden des Bundes und der Länder ausschließlich von diesen entsprechend § 6 Absatz 3 Satz 2 bis 5 des Bundesverfassungsschutzgesetzes zu protokollieren.
+Abweichend von Satz 1 sind Abrufe der Verfassungsschutzbehörden des Bundes und der Länder ausschließlich von diesen entsprechend § 6 Absatz 3 Satz 2 des Bundesverfassungsschutzgesetzes zu protokollieren. In Bezug auf die Verwendung, Aufbewahrung und Löschung dieser Protokolldaten gilt § 40 des Bundesverfassungsschutzgesetzes entsprechend.
 
 (2) Die protokollierten Daten dürfen nur für Zwecke der Auskunftserteilung an die betroffene Person und zum Zwecke der Datenschutzkontrolle verwendet werden. Sie sind gegen zweckfremde Verwendung und gegen sonstigen Missbrauch zu schützen.
 

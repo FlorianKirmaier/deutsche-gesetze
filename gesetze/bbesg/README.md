@@ -5,6 +5,8 @@
 - **Fundstelle:** BGBl I 1975, 1173, 1174
 - **Neuf:** Neugefasst durch Bek. v. 19.6.2009 I 1434;
 - **Stand:** Zuletzt geändert durch Art. 12 Abs. 18 G v. 22.10.2026 I Nr. 318
+- **Hinweis:** Änderung durch Art. 9 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 13 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bbesg/> (BJNR011740975.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++)(+++ Maßgaben aufgrund EinigVtr vgl. BBesG Anhang EV +++)(+++ Änderungen aufgrund EinigVtr vgl. § 73 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 88/2003 (CELEX Nr: 32003L0088) EWGRL 391/89 (CELEX Nr: 31989L0391) vgl. G v. 13.5.2015 I 706 +++)
@@ -156,7 +158,7 @@ Auslandsbesoldung
 | § 53 | Auslandszuschlag |
 | § 54 | Mietzuschuss |
 | § 55 | Kaufkraftausgleich |
-| § 56 | Auslandsverwendungszuschlag |
+| § 56 | Auslandsverwendungszuschlag; besondere Auslandsverwendung; Verordnungsermächtigung |
 | § 57 | Auslandsverpflichtungsprämie |
 | § 58 | Zulage für Kanzler an großen Botschaften |
 
@@ -1173,7 +1175,7 @@ der Bezüge nach Satz 1, so wird der volle Mehrbetrag als Mietzuschuss erstattet
 
 (4) Die Einzelheiten zur Festsetzung des Kaufkraftausgleichs regelt das Auswärtige Amt im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat und dem Bundesministerium der Finanzen, hinsichtlich der Bundeswehrstandorte im Ausland auch im Einvernehmen mit dem Bundesministerium der Verteidigung, durch allgemeine Verwaltungsvorschrift.
 
-### § 56 Auslandsverwendungszuschlag
+### § 56 Auslandsverwendungszuschlag; besondere Auslandsverwendung; Verordnungsermächtigung
 
 (1) Auslandsverwendungszuschlag wird gezahlt bei einer Verwendung im Rahmen einer humanitären oder unterstützenden Maßnahme, die auf Grund eines Übereinkommens, eines Vertrages oder einer Vereinbarung mit einer zwischenstaatlichen oder überstaatlichen Einrichtung oder mit einem auswärtigen Staat im Ausland oder außerhalb des deutschen Hoheitsgebietes auf Schiffen oder in Luftfahrzeugen stattfindet (besondere Verwendung im Ausland). Dies gilt für
 
@@ -1197,7 +1199,9 @@ Satz 1 gilt entsprechend für eine Verwendung im Ausland oder außerhalb des deu
 
 - 1. Angehörige der Spezialkräfte der Bundeswehr sowie Soldaten, die zur unmittelbaren Unterstützung der Spezialkräfte der Bundeswehr in dieser besonderen Verwendung im Ausland unter entsprechenden Belastungen eingesetzt werden, wenn das Bundesministerium der Verteidigung eine Maßnahme als entsprechende Verwendung festgelegt hat,
 
-- 2. Angehörige der GSG 9 der Bundespolizei sowie Beamte, die zur unmittelbaren Unterstützung der GSG 9 der Bundespolizei in dieser besonderen Verwendung im Ausland unter entsprechenden Belastungen eingesetzt werden, wenn das Bundesministerium des Innern, für Bau und Heimat eine Maßnahme als entsprechende Verwendung festgelegt hat.
+- 2. Angehörige der GSG 9 der Bundespolizei sowie Beamte, die zur unmittelbaren Unterstützung der GSG 9 der Bundespolizei in dieser besonderen Verwendung im Ausland unter entsprechenden Belastungen eingesetzt werden, wenn das Bundesministerium des Innern eine Maßnahme als entsprechende Verwendung festgelegt hat,
+
+- 3. Angehörige des Bundesnachrichtendienstes, wenn das Bundeskanzleramt eine Maßnahme als entsprechende Verwendung festgelegt hat.
 
 (3) Der Auslandsverwendungszuschlag gilt alle materiellen Mehraufwendungen und immateriellen Belastungen der besonderen Verwendung im Ausland mit Ausnahme der nach deutschem Reisekostenrecht zustehenden Reisekostenvergütung ab. Dazu gehören insbesondere Mehraufwendungen auf Grund besonders schwieriger Bedingungen im Rahmen der Verwendung oder Belastungen durch Unterbringung in provisorischen Unterkünften sowie Belastungen durch eine spezifische Bedrohung der Mission oder deren Durchführung in einem Konfliktgebiet. Er wird für jeden Tag der Verwendung gewährt und bei einer Verwendung nach Absatz 1 als einheitlicher Tagessatz abgestuft nach dem Umfang der Mehraufwendungen und Belastungen für jede Verwendung festgesetzt. Der Tagessatz der höchsten Stufe beträgt 153 Euro. Dauert die Verwendung im Einzelfall weniger als 15 Tage, kann der Satz der nächstniedrigeren Stufe ausgezahlt werden. In den Fällen des Absatzes 2 wird der Tagessatz der höchsten Stufe gewährt. Die endgültige Abrechnung erfolgt nach Abschluss der Verwendung. Abschlagszahlungen können monatlich im Voraus geleistet werden. Ein Anspruch auf Auslandsdienstbezüge an einem anderen ausländischen Dienstort bleibt unberührt; auf den Auslandsverwendungszuschlag wird jedoch auf Grund der geringeren Aufwendungen und Belastungen am bisherigen ausländischen Dienstort pauschaliert ein Anteil des Auslandszuschlags nach § 53 angerechnet.
 

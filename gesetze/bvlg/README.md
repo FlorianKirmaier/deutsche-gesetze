@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2002-08-06
 - **Fundstelle:** BGBl I 2002, 3082, 3084
 - **Stand:** Zuletzt geändert durch Art. 8 Abs. 3 G v. 27.9.2021 I 4530
+- **Hinweis:** Änderung durch Art. 10 G v. 21.12.2026 I Nr. 433 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bvlg/> (BJNR308400002.xml)
 
 > (+++ Textnachweis ab: 1.11.2002 +++)
@@ -30,7 +31,7 @@ Im Geschäftsbereich des Bundesministeriums für Ernährung und Landwirtschaft (
 
 - 6. Zulassung und Registrierung von Tierarzneimitteln, ausgenommen immunologische Tierarzneimittel und die weiteren in § 65 Absatz 1 Nummer 1 des Tierarzneimittelgesetzes genannten Tierarzneimittel, nach den tierarzneimittelrechtlichen Vorschriften,
 
-- 7. Wahrnehmung der Funktion eines gemeinschaftlichen und nationalen Referenzlabors für Rückstände nach der Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. EG Nr. L 125 S. 10) in ihrer jeweils geltenden Fassung, soweit für diese Tätigkeit durch Rechtsakte oder auf der Grundlage von Rechtsakten der Europäischen Gemeinschaft das Bundesgesundheitsamt oder das Bundesinstitut für gesundheitlichen Verbraucherschutz und Veterinärmedizin benannt ist, sowie Wahrnehmung der Funktion einer Zentralstelle nach Artikel 4 Abs. 1 der Richtlinie 96/23/EG,
+- 7. (weggefallen)
 
 - 8. Wahrnehmung der Funktion eines gemeinschaftlichen oder nationalen Referenzlabors, soweit für diese Tätigkeit durch Rechtsakte oder auf der Grundlage von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union das Bundesamt benannt wird,
 

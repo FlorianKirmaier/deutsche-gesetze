@@ -3,7 +3,7 @@
 - **Abkürzung:** KStTG
 - **Ausfertigung:** 2025-12-22
 - **Fundstelle:** BGBl. I 2025, Nr. 352
-- **Hinweis:** Änderung durch Art. 30 G v. 21.12.2026 I Nr. 408 mWv 1.1.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 30 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/ksttg/> (BJNR1600B0025.xml)
 
 > (+++ Textnachweis ab: 24.12.2025 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 352 +++)
@@ -192,6 +192,8 @@ Rechtsweg und Anwendungsbestimmung
   - c) ihren Verwaltungssitz im Inland haben oder
 
   - d) ihre reguläre Geschäftstätigkeit im Inland ausüben.
+
+Anbieter, die den Pflichten dieses Gesetzes allein wegen ihrer durch eine Zweigniederlassung im Inland ausgeübten regulären Geschäftstätigkeit unterliegen, müssen diese Pflichten für die Meldezeiträume 2026 und 2027 nur in Bezug auf zu meldende Transaktionen erfüllen, die über die inländische Zweigniederlassung durchgeführt werden. Satz 2 gilt nur, wenn der Anbieter die Voraussetzungen des Satzes 1 Nummer 2 Buchstabe a, b oder c in einem Steuerhoheitsgebiet erfüllt, das den Melderahmen für Kryptowerte bisher nicht umgesetzt, aber die Umsetzung zugesagt hat.
 
 (2) Ein Kryptowerte-Betreiber, der die Voraussetzungen des Absatzes 1 Nummer 2 Buchstabe b, c oder d erfüllt, unterliegt nicht den Pflichten dieses Gesetzes, wenn er solche Pflichten in einem anderen Mitgliedstaat der Europäischen Union oder einem qualifizierten Drittstaat erfüllt, weil er dort steuerlich ansässig ist.
 
@@ -485,4 +487,6 @@ Gegen Maßnahmen der Finanzbehörden nach diesem Gesetz ist vorbehaltlich des §
 
 ### § 21 Anwendungsbestimmung
 
-Die Pflichten nach den Abschnitten 2 bis 5 sind erstmals für das Kalenderjahr 2026 zu erfüllen.
+(1) Die Pflichten nach den Abschnitten 2 bis 5 sind erstmals für das Kalenderjahr 2026 zu erfüllen.
+
+(2) § 2 Absatz 1 Satz 2 ist auf die Meldezeiträume 2026 und 2027 anzuwenden.

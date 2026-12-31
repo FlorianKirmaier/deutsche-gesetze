@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2014-11-26
 - **Fundstelle:** BGBl I 2014, 1825
 - **Stand:** Zuletzt geändert durch Art. 19 Abs. 6 G v. 22.12.2025 I Nr. 369
+- **Hinweis:** Änderung durch Art. 23 Abs. 46 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/milomeldv/> (BJNR182500014.xml)
 
 > (+++ Textnachweis ab: 1.1.2015 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2020/1057 (CELEX Nr: 32020L1057) vgl. G v. 28.6.2023 I Nr. 172 EURL 67/2014 (CELEX Nr: 32014L0067) vgl. G v. 28.6.2023 I Nr. 172 +++)

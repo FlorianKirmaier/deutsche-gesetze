@@ -3,6 +3,7 @@
 - **Abkürzung:** StiftFinG
 - **Ausfertigung:** 2023-12-19
 - **Fundstelle:** BGBl I 2023, Nr. 383
+- **Hinweis:** Änderung durch Art. 22 Abs. 10 G v. 22.12.2026 I Nr. 429 mWv 31.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/stiftfing/> (BJNR17F0A0023.xml)
 
 > (+++ Textnachweis ab: 23.12.2023 +++)

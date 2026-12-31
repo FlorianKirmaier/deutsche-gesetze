@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2006-05-03
 - **Fundstelle:** BGBl I 2006, 1138
 - **Stand:** Zuletzt geändert durch Art. 23 G v. 22.12.2025 I Nr. 355
+- **Hinweis:** Änderung durch Art. 13 G v. 22.12.2026 I Nr. 438 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/beitrvv/> (BJNR113800006.xml)
 
 > (+++ Textnachweis ab: 1.7.2006 +++)

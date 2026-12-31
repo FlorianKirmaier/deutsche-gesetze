@@ -3,9 +3,9 @@
 - **Abkürzung:** BImSchV 38 2017
 - **Ausfertigung:** 2017-12-08
 - **Fundstelle:** BGBl I 2017, 3892
-- **Stand:** Zuletzt geändert durch Art. 2 V v. 23.12.2025 I Nr. 367
-- **Hinweis:** Änderung durch Art. 3 G v. 1.6.2026 I Nr. 163 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- **Hinweis:** Änderung durch Art. 3 V v. 22.12.2026 I Nr. 401 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 3 G v. 1.6.2026 I Nr. 163
+- **Hinweis:** Änderung durch Art. 3 V v. 17.12.2026 I Nr. 401 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 24 Abs. 28 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bimschv_38_2017/> (BJNR389200017.xml)
 
 > (+++ Textnachweis ab: 14.12.2017 +++) (+++ Zur Anwendung vgl. § 21 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2015/652 (CELEX Nr: 32015L0652) EURL 2015/1513 (CELEX Nr: 32015L1513) EGRL 70/98 (CELEX Nr: 31998L0070) vgl. V v. 21.5.2019 I 742 EGRL 28/2009 (CELEX Nr: 32009L0028) vgl. V v. 21.5.2019 I 742 EURL 2018/2001 (CELEX Nr: 32018L2001) vgl. V v. 12.11.2021 I 4932 Notifizierung der EURL 2015/1535 (CELEX Nr: 32015L1535) vgl. auch V v. 21.5.2019 I 742 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 23.12.2025 I Nr. 367 u. G v. 1.6.2026 I Nr. 163 +++)

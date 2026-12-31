@@ -4,6 +4,8 @@
 - **Ausfertigung:** 2023-07-20
 - **Fundstelle:** BGBl I 2023, Nr. 199, 2
 - **Stand:** Zuletzt geändert durch Art. 5 G v. 12.5.2026 I Nr. 142
+- **Hinweis:** Änderung durch Art. 4 G v. 21.12.2026 I Nr. 428 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 24 Abs. 34 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** Ersetzt V 9232-14 v. 3.2.2011 I 139 (FZV 2011)
 - **Quelle:** <https://www.gesetze-im-internet.de/fzv_2023/> (BJNR0C70B0023.xml)
 
@@ -632,7 +634,7 @@ auf öffentlichen Straßen nur anordnen oder zulassen, wenn die Voraussetzungen 
 
 ### § 11 Kennzeichnung elektrisch betriebener Fahrzeuge
 
-(1) Auf Antrag ist für ein Fahrzeug im Sinne des § 2 Nummer 1 des Elektromobilitätsgesetzes ein Kennzeichen für elektrisch betriebene Fahrzeuge zuzuteilen. Für ein Fahrzeug im Sinne des § 2 Nummer 3 des Elektromobilitätsgesetzes gilt Satz 1 jedoch nur, wenn das Fahrzeug die Anforderungen des § 3 Absatz 3 in Verbindung mit § 5 Absatz 2 des Elektromobilitätsgesetzes erfüllt.
+(1) Auf Antrag ist für ein Fahrzeug im Sinne des § 2 Nummer 1 des Elektromobilitätsgesetzes ein Kennzeichen für elektrisch betriebene Fahrzeuge zuzuteilen. Für ein Fahrzeug im Sinne des § 2 Nummer 3 des Elektromobilitätsgesetzes gilt Satz 1 jedoch nur, wenn das Fahrzeug die Anforderungen des § 3 Absatz 2 des Elektromobilitätsgesetzes erfüllt.
 
 (2) Das Kennzeichen nach Absatz 1 Satz 1 ist das nach § 9 Absatz 1, auch in Verbindung mit § 10 Absatz 2 und 3, zugeteilte Kennzeichen. Es hat den Kennbuchstaben „E“ als amtlichen Zusatz hinter der Erkennungsnummer zu führen, der von der Zulassungsbehörde auch in der Zulassungsbescheinigung Teil I und Teil II zu vermerken ist. Wird ein Wechselkennzeichen nach § 9 Absatz 2 zugeteilt, ist der Kennbuchstabe „E“ auf dem fahrzeugbezogenen Teil anzubringen.
 
@@ -648,7 +650,9 @@ auf öffentlichen Straßen nur anordnen oder zulassen, wenn die Voraussetzungen 
 
 In die Plakette ist von der Ausgabestelle im dafür vorgesehenen Sichtfeld mit lichtechter Schrift das Kennzeichen des jeweiligen Fahrzeuges einzutragen.
 
-(5) Im Ausland erteilte Kennzeichen für elektrisch betriebene Fahrzeuge oder für elektrisch betriebene Fahrzeuge erteilte Plaketten stehen in der Bundesrepublik Deutschland erteilten Kennzeichen oder Plaketten für elektrisch betriebene Fahrzeuge gleich.
+(5) Bei einem nicht zulassungspflichtigen und nicht zugelassenen Fahrzeug mit regelmäßigem Standort im Inland erfolgt die Kennzeichnung entsprechend Absatz 4 mit der Maßgabe, dass an die Stelle des nach Absatz 4 Satz 5 einzutragenden Kennzeichens das Versicherungskennzeichen tritt.
+
+(6) Im Ausland erteilte Kennzeichen für elektrisch betriebene Fahrzeuge oder für elektrisch betriebene Fahrzeuge erteilte Plaketten stehen in der Bundesrepublik Deutschland erteilten Kennzeichen oder Plaketten für elektrisch betriebene Fahrzeuge gleich.
 
 (+++ § 11: Zur Nichtanwendung vgl. § 79 Abs. 9 +++)
 
@@ -2926,6 +2930,8 @@ Ordnungswidrig im Sinne des § 24 Absatz 1 des Straßenverkehrsgesetzes handelt,
 
 (3a) Ein Kennzeichen, das vor dem 1. September 2023 nach Maßgabe der vor diesem Zeitpunkt geltenden Fahrzeug-Zulassungsverordnung zugeteilt worden ist, bleibt gültig, sofern nichts Abweichendes bestimmt ist.
 
+(3b) Ein Kennzeichen für ein von außen aufladbares Hybridelektrofahrzeug nach § 2 Nummer 3 des Elektromobilitätsgesetzes, das vor dem 29. Dezember 2026 nach Maßgabe der vor diesem Zeitpunkt geltenden Fahrzeug-Zulassungsverordnung zugeteilt worden ist, bleibt gültig. Ein Kennzeichen für ein elektrisch betriebenes Fahrzeug im Sinne des Elektromobilitätsgesetzes, das vor dem 1. Januar 2036 nach Maßgabe der vor diesem Zeitpunkt geltenden Fahrzeug-Zulassungsverordnung zugeteilt worden ist, bleibt gültig. Satz 1 gilt entsprechend für eine nach § 11 Absatz 4 ausgegebene Plakette.
+
 (4) Ein Unterscheidungszeichen nach Anlage 1 Nummer 1 in der bis zum 31. Oktober 2012 geltenden Fassung dieser Verordnung gilt als beantragt und festgelegt im Sinne des § 9 Absatz 3 Satz 1 und 6. Ein Unterscheidungszeichen nach Anlage 1 Nummer 2 in der bis zum 31. Oktober 2012 geltenden Fassung dieser Verordnung gilt als aufgehoben im Sinne des § 9 Absatz 3 Satz 1 und 6. Abweichend von § 9 Absatz 3 Satz 4 darf ein Unterscheidungszeichen nach Anlage 1 in der bis zum 31. Oktober 2012 geltenden Fassung ohne Rücksicht auf den bevorstehenden Verbrauch verfügbarer Kennzeichenkombinationen festgelegt werden.
 
 (5) Folgende Fahrzeugdokumente gelten als Fahrzeugdokumente im Sinne dieser Verordnung fort:
@@ -3000,7 +3006,7 @@ Eine Nacherfassung der Daten nach Satz 1 für Fahrzeuge, die zu diesem Zeitpunkt
 
 (8) Ein Fahrzeug, das nach der bis zum 2. Juli 2021 geltenden Fassung dieser Verordnung als zulassungspflichtig zugelassen worden ist und welches die Voraussetzungen nach § 2 Nummer 12 erfüllt, gilt ab dem 3. Juli 2021 als nach § 3 Absatz 4 zugelassen. Ein Fahrzeug, das nach § 2 Nummer 12 in Verbindung mit § 3 Absatz 3 Satz 1 Nummer 1 Buchstabe f, jeweils in der bis zum 2. Juli 2021 geltenden Fassung, von den Vorschriften über das Zulassungsverfahren ausgenommen war, vor dem 2. Juli 2021 erstmals rechtmäßig in den Verkehr gekommen ist und nicht zugleich ein leichtes vierrädriges Kraftfahrzeug im Sinne von § 2 Satz 1 Nummer 12 ist, bleibt weiterhin von den Vorschriften über das Zulassungsverfahren ausgenommen.
 
-(9) § 11 und Anlage 3 sind mit Ablauf des 31. Dezember 2026 nicht mehr anzuwenden.
+(9) Die §§ 11 und 26 Absatz 1 Nummer 3 Buchstabe d sowie die Anlagen 3 und 4 Abschnitt 5a sind mit Ablauf des 31. Dezember 2035 nicht mehr anzuwenden.
 
 (10) Bis zum 2. Mai 2025 kann die Großkundenschnittstelle entgegen § 38 Absatz 5 und 6 einen in der Großkundenschnittstelle eingehenden Antrag an ein anderes von der Zulassungsbehörde bestimmtes informationstechnisches System senden.
 

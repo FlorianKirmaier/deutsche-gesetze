@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2006-07-31
 - **Fundstelle:** BGBl I 2006, 1753
 - **Stand:** Zuletzt geändert durch Art. 12 G v. 25.9.2026 I Nr. 275
+- **Hinweis:** Änderung durch Art. 24 Abs. 17 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/energiestv/> (BJNR175310006.xml)
 
 > (+++ Textnachweis ab: 4.8.2006 +++) (+++ Zur Anwendung vgl. §§ 112 u. 109a +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 340 +++)

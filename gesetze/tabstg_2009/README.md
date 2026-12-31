@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-07-15
 - **Fundstelle:** BGBl I 2009, 1870
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 20.11.2026 I Nr. 354
+- **Hinweis:** Änderung durch Art. 23 Abs. 33 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/tabstg_2009/> (BJNR187010009.xml)
 
 > (+++ Textnachweis ab: 1.4.2010 +++)

@@ -5,6 +5,8 @@
 - **Fundstelle:** BGBl I 1961, 881
 - **Neuf:** Neugefasst durch Bek. v. 9.9.1998 I 2776
 - **Stand:** Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
+- **Hinweis:** Änderung durch Art. 17 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 18 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/kredwg/> (BJNR008810961.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1987 +++) (+++ Zur Geltung vgl. § 2 Abs. 3 +++)(+++ Zur Anwendung vgl. § 53d Abs. 3 +++)(+++ In der bis 31.12.2013 geltenden Fassung: Zur Geltung vgl. § 64r Abs. 18 +++)(+++ In der bis 28.12.2020 geltenden Fassung (außer § 2g): Zur Anwendung bis 26.06.2021 vgl. § 64a Abs. 3 +++)(+++ In der bis 17.3.2009 geltenden Fassung: Zur Anwendung vgl. § 64k +++)(+++ In der bis 21.7.2013 geltenden Fassung: Zur Weiteranwendung vgl. § 64q Abs. 2 +++) (+++ § 1 Abs. 1a FG 21.7.2013: Zur Weiteranwendung vgl. § 64q Abs. 1 +++)(+++ § 1a: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)(+++ § 1a Abs. 2a: Zur Anwendung vgl. § 65a Abs. 3 Satz 1 +++)(+++ § 2 Abs. 8a: Zur Anwendung bis 31.12.2014 vgl. § 64h Abs. 7 +++)(+++ § 2 Abs. 9a u. 9b: Zur Nichtanwendung vgl. § 64o Abs. 1 Satz 1 +++)(+++ § 2 Abs. 9e u. 9f: Zur Nichtanwendung vgl. § 64v Abs. 1 Satz 2 u. Abs. 2 Satz 2 +++)(+++ § 2a: Zur Nichtanwendung vgl. § 25f Abs. 2 +++)(+++ § 2c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e, Abs. 9f +++)(+++ § 2c: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)(+++ § 2c: Zur Anwendung vgl. § 64k +++)(+++ § 2c Abs. 1: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)(+++ § 2c Abs. 2 iVm Abs. 1b Satz 1 Nr. 1, 3, 4 bis 6: Zur Geltung vgl. § 53e Halbsatz 1 +++)(+++ § 2c Abs. 2 Satz 2 bis 9: Zur Geltung vgl. § 53q Abs. 2 Satz 2 +++)(+++ § 2c Abs. 4 Satz 2: Zur Geltung vgl. § 2h Abs. 5 Satz 2 +++)(+++ § 2g Abs. 5: Zur Anwendung vgl. § 53cq +++)(+++ § 3 Abs. 1: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 1 +++)(+++ § 3 Abs. 1: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)(+++ § 6 Abs. 1c: Zur Geltung vgl. § 53o Abs. 3 +++)(+++ § 6 Abs. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 1 +++)(+++ § 6a: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 +++)(+++ § 6b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. § 51c Abs. 4 +++)(+++ § 6b Abs. 1 Nr. 1, Abs. 2 u. 3: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)(+++ § 6c: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)(+++ § 6d: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)(+++ § 7 Abs. 3 u. 4: Zur Geltung vgl. § 6 Abs. 1g Satz 4 +++)(+++ § 7a: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)(+++ § 7b Abs. 2 Nr. 1a: Zur Anwendung vgl. § 53cq +++)(+++ § 7b Abs. 2 Nr. 12: Zur Anwendung vgl. § 53cn Abs. 4 Satz 1 +++)(+++ § 9: Zur Geltung vgl. § 53o Abs. 3 +++)(+++ § 9 Abs. 1 Satz 5, 6 u. Abs. 2: Zur Geltung vgl. § 24c Abs. 3 Satz 8 +++)(+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++)(+++ § 10: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 7b, Abs. 9a Satz 1, Abs. 9e +++)(+++ § 10 Abs. 1 bis 8: Zur Anwendung ab 1.1.1999 vgl. § 64e Abs. 3 Satz 4 +++)(+++ § 10 Abs. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 1a +++)(+++ § 10a: Zur Anwendung ab 1.1.1999 vgl. § 64e Abs. 3 Satz 4 +++)(+++ § 10a: Zur Anwendung vgl. § 53d Abs. 2 Satz 2 +++)(+++ § 10a Abs. 1 u. 2: Zur Geltung ab 28.6.2021 vgl. § 11 Abs. 3 Satz 4 +++)(+++ § 10a Abs. 1 bis 3: Zur Geltung bis 27.6.2021 vgl. § 11 Abs. 3 Satz 4 +++)(+++ § 10a Abs. 8: Zur Geltung vgl. § 13c Abs. 4 Satz 2 +++)(+++ §§ 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 9a Satz 1 +++)(+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++)(+++ § 10d: Zur Nichtanwendung vgl. § 2 Abs. 9c +++)(+++ § 11: Zur Anwendung ab 1.1.1999 vgl. § 64e Abs. 3 Satz 4 +++)(+++ § 11: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)(+++ §§ 11 bis 13c: Zur Nichtanwendung vgl. § 2 Abs. 7a +++)(+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)(+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)(+++ §§ 13 bis 13b: Zur Anwendung ab 1.1.1999 vgl. § 64e Abs. 3 Satz 4 +++)(+++ § 13 Abs. 2 Satz 2 bis 5: Zur Geltung vgl. § 13c Abs. 2 Halbsatz 2 +++)(+++ § 14: Zur Geltung vgl. § 2 Abs. 2 +++)(+++ § 14: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++)(+++ § 14 Abs. 1: Zur Anwendung vgl. § 32 Abs. 6 Satz 2 +++)(+++ § 14 Abs. 2 bis 4: Zur Anwendung vgl. § 32 Abs. 6 Satz 2 +++)(+++ §§ 15 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7a +++)(+++ § 15 Abs. 1 Satz 1 Nr. 6 bis 11: Zur Nichtgeltung vgl. § 21 Abs. 3 +++)(+++ § 18: Zur Nichtgeltung vgl. § 21 Abs. 3 +++)(+++ § 18a: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++)(+++ § 18a: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)(+++ § 19 Abs. 3: Zur Geltung vgl. § 15 Abs. 6 +++)(+++ § 21 Abs. 2 Nr. 1: Zur Geltung vgl. § 15 Abs. 6 +++)(+++ §§ 22 u. 23: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++)(+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++)(+++ § 22a Abs. 2 u. 3, 4: Zur Anwendung vgl. § 22b Abs. 4 +++)(+++ § 22b: Zur Anwendung vgl. § 22k Abs. 2 Satz 3 +++)(+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)(+++ § 22i Abs. 2 u. 3 Satz 1: Zur Geltung vgl. § 22n Abs. 5 Satz 4 +++)(+++ § 22i Abs. 3 Satz 2: Zur Anwendung vgl. § 22n Abs. 5 Satz 5 +++)(+++ § 22k Abs. 1a Satz 3: Zur Geltung vgl. § 22b Abs. 2 Satz 3 +++)(+++ §§ 22l bis 22n: Zur Geltung vgl. § 22o Abs. 2 Satz 1 +++)(+++ § 23a: Zur Nichtanwendung vgl. § 53b Abs. 3 Satz 3 +++)(+++ § 23a: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 4 +++)(+++ § 23a: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)(+++ § 24: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)(+++ § 24 Abs. 1 Nr. 1 u. 2: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)(+++ § 24 Abs. 1 Nr. 1, 2 u. 11, Abs. 1a Nr. 2: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)(+++ § 24 Abs. 1 Nr. 1 Halbsatz 2, Abs. 3a Nr. 1 Halbsatz 2: Zur erstmaligen Anwendung vgl. § 64c Abs. 2 +++)(+++ § 24 Abs. 1 Nr. 15 Halbsatz 2, Abs. 3a Nr. 4 Halbsatz 2: Zur erstmaligen Anwendung vgl. § 64c Abs. 2 +++)(+++ § 24 Abs. 1 Nr. 4, 6, 9, 11, 14, 14a, 16 u. 17, Abs. 1a Nr. 4 bis 8, Abs. 1b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)(+++ § 24 Abs. 1 Nr. 4, 6, 9, 11, 14 bis 14b, 16 u. 17, Abs. 1a Nr. 5: Zur Nichtanwendung vgl. § 2 Abs. 7a +++)(+++ § 24 Abs. 1 Nr. 4, 9, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)(+++ § 24 Abs. 1 Nr. 4, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7b +++)(+++ § 24 Abs. 1 Nr. 5 u. 7: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 5 +++)(+++ § 24 Abs. 1 Nr. 6, 10, 14 bis 14b, 16, Abs. 1a Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)(+++ § 24 Abs. 1 Nr. 9: Zur Anwendung ab 1.1.2003 vgl. § 64e Abs. 3 Satz 1 +++)(+++ § 24 Abs. 1 Nr. 9: Zur Geltung vgl. § 2 Abs. 9a Satz 2 +++)(+++ § 24 Abs. 1 Nr. 14 bis 14b: Zur Nichtgeltung vgl. § 2 Abs. 8a +++) (+++ § 24 Abs. 1 Nr. 16, 17 u. Abs. 1a Nr. 5: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)(+++ § 24a: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, Abs. 7b, Abs. 9a Satz 1, Abs. 9e +++)(+++ § 24b: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)(+++ § 24b Abs. 5: Zur Anwendung vgl. § 46b Abs. 2 Satz 2 +++)(+++ § 24c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 2, Abs. 9a Satz 1, Abs. 9e u. § 51c Abs. 4 +++)(+++ § 24c: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)(+++ § 25: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7a u. § 51c Abs. 4 +++)(+++ § 25: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)(+++ § 25 Abs. 1 Satz 2: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++)(+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++)(+++ § 25a: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)(+++ § 25a Abs. 1 Satz 2: Zur Geltung vgl. § 13c Abs. 4 Satz 2 +++)(+++ § 25a Abs. 1 Satz 6 Nr. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++)(+++ § 25a Abs. 2 Satz 1: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)(+++ § 25a Abs. 3: Zur Geltung vgl. § 25 Abs. 2 Satz 5 +++)(+++ § 25a Abs. 5: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7b +++)(+++ § 25a Abs. 5: Zur Nichtgeltung vgl. § 2 Abs. 8a +++)(+++ § 25a Abs. 5 u. 5b: Zur Nichtanwendung vgl. § 2 Abs. 7a +++)(+++ § 25a Abs. 5a FG 29.3.2019: Zur Anwendung vgl. § 64m Abs. 1 +++)(+++ § 25b: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)(+++ § 25b Abs. 3 Satz 1 u. 2, Abs. 4: Zur Geltung vgl. § 53k +++)(+++ § 25c: Zur Geltung vgl. § 2d Abs. 1 Satz 2 +++)(+++ § 25c Abs. 1: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)(+++ § 25c Abs. 2 FG 1.1.2014: Zur Nichtanwendung vgl. § 64r Abs. 13 Satz 1 +++)(+++ § 25c Abs. 2 ab 1.7.2014: Zur Geltung vgl. § 64r Abs. 13 Satz 2 +++)(+++ § 25d Abs. 2 Satz 2 u. 3: Zur Geltung vgl. § 24 Abs. 1 Nr. 15 u. Abs. 3a Nr. 4 +++)(+++ § 25d Abs. 3 in der am 1.1.2014 geltenden Fassung: Zur Nichtanwendung vgl. § 64r Abs. 14 Satz 1 +++)(+++ § 25d Abs. 3 ab 1.7.2014: Zur Geltung vgl. § 64r Abs. 14 Satz 2 +++)(+++ § 25d Abs. 7 bis 12: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)(+++ § 25d Abs. 7 Satz 2: Zur Nichtanwendung vgl. § 2 Abs. 7a +++)(+++ § 25h Abs. 1 bis 3: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 7 +++)(+++ § 25h Abs. 4 u. 5: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 7 +++)(+++ §§ 25i bis 25k: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ § 25m: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ §§ 26, 28 u. 29: Zur Geltung vgl. § 53cg Abs. 8 Satz 3 +++)(+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)(+++ § 26 Abs. 1 Satz 3: Zur Geltung vgl. § 29 Abs. 2 Satz 6 +++)(+++ § 26a: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 7b, Abs. 9a Satz 1, Abs. 9i Satz 1 u. § 51c Abs. 4 +++)(+++ § 26a: Zur Nichtgeltung vgl. § 2 Abs. 8a +++)(+++ §§ 26c u. 26d: Zur Geltung vgl. § 51c Abs. 6 +++)(+++ § 26c: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)(+++ § 26d: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)(+++ § 29 Abs. 1 Satz 2 in der ab 16.2.2013 geltenden Fassung: Zur Anwendung vgl. § 64o Abs. 2 +++)(+++ § 29 Abs. 1 Satz 2 Nr. 2 Buchst. m: Zur erstmaligen Anwendung vgl. § 65a Abs. 2 +++)(+++ § 29 Abs. 1a in der ab 16.2.2013 geltenden Fassung: Zur Anwendung vgl. § 64o Abs. 3 +++)(+++ § 29 Abs. 1b: Zur Nichtanwendung vgl. § 64v Abs. 1 Satz 2 u. Abs. 2 Satz 2 +++)(++ §§ 32, 33, 34: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)(+++ § 32 Abs. 1 Satz 5 u. 6: Zur Anwendung vgl. § 53cc Abs. 3 Satz 1 +++)(+++ § 32 Abs. 1a: Zur Nichtanwendung vgl. § 51c Abs. 4 +++)(+++ § 32 Abs. 2 u. 3 bis 5: Zur Anwendung vgl. § 53cc Abs. 7 +++)(+++ §§ 33 bis 33b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)(+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++)(+++ § 33: Zur Anwendung vgl. § 53cd Abs. 4 +++)(+++ § 33 Abs. 1 Satz 1: Zur Geltung vgl. § 51c Abs. 5 +++)(+++ § 33 Abs. 1 Satz 1 Nr. 1: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a +++)(+++ § 33 Abs. 1 Satz 1 Nr. 1 Buchst. a bis c: Zur Anwendung ab 1.1.2003 vgl. § 64e Abs. 3 Satz 1 +++)(+++ § 33 Abs. 1 Satz 1 Nr. 1 Buchst. d: Zur Geltung vgl. § 53 Abs. 2 Nr. 4 Satz 1 +++)(+++ § 33 Abs. 1 Nr. 1 bis 4: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++)(+++ § 33 Abs. 1 Nr. 2 u. 4a: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)(+++ § 35: Zur Nichtanwendung vgl. § 2 Abs. 9f +++)(+++ § 35: Zur Anwendung vgl. § 53cd Abs. 4 +++)(+++ § 35 Abs. 1 Satz 2: Zur Anwendung vgl. § 53cd Abs. 2 Satz 2 +++)(+++ § 35 Abs. 2 Nr. 3: Zur Anwendung ab 1.1.2003 vgl. § 64e Abs. 3 Satz 1 +++)(+++ § 35 Abs. 2 Nr. 4: Zur Anwendung vgl. § 36 Abs. 1 Satz 2 +++)(+++ § 36 Abs. 3: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++)(+++ § 37: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ § 37: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)(+++ § 37 Abs. 1 Satz 1: Zur Nichtanwendung vgl. § 64o Abs. 1 Satz 2 +++)(+++ §§ 39 u. 40: Zur Nichtgeltung vgl. § 41 Satz 1 +++)(+++ §§ 39 bis 42: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ § 43 Abs. 2 u. 3: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++)(+++ § 44 Abs. 1, 5, 6, 8 u. 9: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)(+++ § 44 Abs. 1 u. 6: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ § 44 Abs. 5: Zur Geltung vgl. § 44b Abs. 4 Satz 2 +++)(+++ § 44 Abs. 6: Zur Anwendung vgl. § 44c Abs. 5 Satz 2 +++)(+++ § 44 Abs. 6: Zur Geltung vgl. § 47a Abs. 2 Satz 3 +++)(+++ § 44 Abs. 9: Zur Anwendung vgl. § 44c Abs. 5 Satz 2 u. § 47a Abs. 2 Satz 3 +++)(+++ § 44a Abs. 1 u. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ § 44b: Zur Geltung vgl. § 53e Halbsatz 2 u. § 53q Abs. 2 Satz 2 +++)(+++ § 44c: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ § 44c: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)(+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++)(+++ § 45: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, Abs. 7a, Abs. 7b +++)(+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)(+++ § 46 Abs. 1 Satz 2 Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 7 +++)(+++ §§ 46b u. 46c: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a +++)(+++ § 46d Abs. 1 Satz 2 u. 3: Zur Geltung vgl. § 53co Abs. 4 +++)(+++ § 46g Abs. 1 Nr. 2: Zur Geltung vgl. § 2 Abs. 2 +++)(+++ § 46h: Zur Geltung vgl. § 2 Abs. 2 +++)(+++ § 48u: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ § 48u Abs. 1: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)(+++ § 49: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)(+++ § 49: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)(+++ § 51 Abs. 1: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++)(+++ § 53: Zur Nichtanwendung vgl. § 2 Abs. 9e u. § 53b Abs. 1 Satz 3 +++)(+++ § 53 Abs. 1: Zur Anwendung vgl. § 53c Abs. 1 Satz 1 +++)(+++ § 53 Abs. 2a bis 6: Zur Anwendung vgl. § 53c Abs. 3 +++)(+++ § 53a: Zur Nichtanwendung vgl. § 2 Abs. 9e +++)(+++ § 53b Abs. 1 u. 3: Zur Anwendung vgl. § 53c Abs. 8 Satz 2 +++)(+++ § 53b Abs. 4, 5 u. 8 FG 1.1.2014: Zur Anwendung ab 1.1.2015 vgl. § 64r Abs. 16 Satz 1 +++)(+++ § 53b Abs. 4, 5 u. 8 FG 31.12.2013: Zur Weiteranwendung vgl. § 64r Abs. 16 Satz 2 +++)(+++ § 53b Abs. 7: Zur Geltung vgl. § 2 Abs. 2 +++)(+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)(+++ §§ 53ck u. 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)(+++ § 54 Abs. 1a: Zur Nichtanwendung vgl. § 64o Abs. 1 Satz 2 +++)(+++ § 60c Abs. 3 u. 5: Zur Geltung vgl. § 47 Satz 2 Nr. 4 Halbsatz 2 +++)(+++ § 64e Abs. 2 Satz 2 bis 5: Zur Geltung vgl. § 64f Abs. 2 Satz 2 +++)(+++ § 64x Abs. 7 Satz 1: Zur Anwendung vgl. § 64m Abs. 2 +++) (+++ § 18a Abs. 3: Zur Geltung ab 3.2.2021 vgl. § 6 Abs. 2 Satz 2, § 10 Abs. 3 Satz 5 u. § 11 Abs. 1 Satz 3 WoImmoDarlRV +++) (+++ § 2c Abs. 1 bis 3: Zur Anwendung vgl. § 14 Abs. 1 Satz 2 ZAG 2018 +++)(+++ § 2c Abs. 1 Satz 4: Zur Geltung vgl. § 10 Abs. 2 Nr. 13 ZAG 2018 +++)(+++ § 6a: Zur Geltung vgl. § 27 Abs. 2 Satz 1 ZAG 2018 +++)(+++ § 7: Zur Geltung vgl. § 4 Abs. 3 ZAG 2018 +++)(+++ §§ 7a bis 8a: Zur Geltung vgl. § 5 Satz 2 ZAG 2018 +++)(+++ § 9: Zur Geltung vgl. § 6 Satz 3 ZAG 2018 +++)(+++ § 24c: Zur Geltung vgl. § 27 Abs. 2 ZAG 2018 +++)(+++ § 25i: Zur Geltung vgl. § 27 Abs. 2 Satz 1 ZAG 2018 +++)(+++ § 25m: Zur Geltung vgl. § 27 Abs. 2 Satz 1 ZAG 2018 +++)(+++ § 38: Zur Geltung vgl. § 13 Abs. 3 Satz 1 u. § 37 Abs. 3 Satz 1 ZAG 2018 +++)(+++ § 44b: Zur Geltung vgl. § 14 Abs. 2 ZAG 2018 +++)(+++ § 45c: Zur Geltung vgl. § 20 Abs. 2 Satz 2 ZAG 2018 +++)(+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 21 Abs. 3 Satz 2 ZAG 2018 +++)(+++ § 46c: Zur Geltung vgl. § 21 Abs. 3 Satz 2 ZAG 2018 +++)(+++ § 60a Abs. 1a bis 3: Zur Geltung vgl. § 65 Satz 3 ZAG 2018 +++)(+++ § 60b: Zur Geltung vgl. § 27 Abs. 2 Satz 1 ZAG 2018 +++) (+++ § 9: Zur Anwendung vgl. § 8 Satz 2 KAGB +++)(+++ § 23: Zur Anwendung vgl. § 33 KAGB +++)(+++ § 23a Abs. 1 Satz 2 u. 12, Abs. 2: Zur Anwendung vgl. § 32 KAGB +++)(+++ § 24c Abs. 4: Zur Anwendung vgl. § 16 Abs. 6 Satz 2 KAGB +++)(+++ § 28: Zur Anwendung vgl. § 38 Abs. 2 KAGB +++)(+++ § 38: Zur Anwendung vgl. § 39 Abs. 4 KAGB +++)(+++ §§ 42 u. 43: Zur Anwendung vgl. § 3 Abs. 5 KAGB +++)(+++ § 45 Abs. 5 Satz 1: Zur Anwendung vgl. § 41 Satz 4 KAGB +++)(+++ § 46b Abs. 1, 1a u. 3: Zur Anwendung vgl. § 43 Abs. 1 KAGB +++)(+++ § 46f: Zur Anwendung vgl. § 43 Abs. 2 KAGB +++)(+++ § 53: Zur Nichtanwendung vgl. § 51 Abs. 1 Satz 3 KAGB +++) (+++ § 1: Zur Anwendung vgl. § 2 Nr. 2 KfWV +++)(+++ § 2a: Zur Anwendung vgl. § 2 Nr. 3 KfWV +++)(+++ § 2d: Zur Anwendung vgl. § 2 Nr. 4 KfWV +++)(+++ §§ 6, 6a u. 7: Zur Anwendung vgl. § 2 Nr. 5 KfWV +++)(+++ § 6b bis 6d: Zur Anwendung vgl. § 2 Nr. 6 KfWV +++)(+++ § 8 Abs. 2: Zur Anwendung vgl. § 2 Nr. 7 KfWV +++)(+++ § 9 (außer Abs. 1 Satz 4 Nr. 7, 9 bis 11 u. 16 bis 18): Zur Geltung vgl. § 9 Abs. 3 KfWV +++)(+++ §§ 10 u. 12a: Zur Anwendung vgl. § 3 Nr. 1 KfWV +++)(+++ §§ 10a: Zur Anwendung vgl. § 3 Nr. 3 KfWV +++)(+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)(+++ § 12: Zur Anwendung vgl. § 3 Nr. 5 KfWV +++)(+++ §§ 13 bis 13c: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)(+++ § 15: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)(+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)(+++ § 23: Zur Anwendung vgl. § 3 Nr. 7 KfWV +++)(+++ §§ 24 bis 24b u. 25: Zur Anwendung vgl. § 3 Nr. 8 KfWV +++)(+++ §§ 25a u. 25b: Zur Anwendung vgl. § 3 Nr. 9 KfWV +++)(+++ §§ 25a u. 25b: Zur Nichtanwendung vgl. § 8 Satz 1 KfWV +++) (+++ §§ 25c bis 25f: Zur Anwendung vgl. § 3 Nr. 10 KfWV +++)(+++ §§ 25g bis 25m: Zur Anwendung vgl. § 3 Nr. 11 KfWV +++)(+++ § 26: Zur Anwendung vgl. § 3 Nr. 12 KfWV +++)(+++ §§ 28 bis 30: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)(+++ § 31 Abs. 3: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)(+++ § 33 Abs. 1 Nr. 2 u. 4 bis 4b: Zur Anwendung vgl. § 4 Nr. 1 KfWV +++)(+++ § 36: Zur Anwendung vgl. § 4 Nr. 2 KfWV +++)(+++ §§ 44 u. 44a: Zur Anwendung vgl. § 4 Nr. 3 KfWV +++)(+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)(+++ § 49: Zur Anwendung vgl. § 4 Nr. 5 KfWV +++)(+++ §§ 52, 52a: Zur Anwendung vgl. § 6 KfWV +++)(+++ §§ 53e bis 53n: Zur Anwendung vgl. § 6 KfWV +++)(+++ §§ 60a u. 60b: Zur Anwendung vgl. § 7 KfWV +++) (+++ § 9: Zur Anwendung vgl. § 53 Abs. 3 Satz 2 EinSiG +++) (+++ § 7 Abs. 3 u. 4: Zur Geltung vgl. § 295 Abs. 3 Satz 3 VAG 2016 +++)(+++ § 24c Abs. 4: Zur Anwendung vgl. § 305 Abs. 6 Satz 2 VAG 2016 +++) (+++ § 45c: Zur Anwendung vgl. § 88 Abs. 5 Satz 2 SAG +++) (+++ § 14 Abs. 2 bis 4: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)(+++ § 19 u. 20: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)(+++ § 53: Zur Nichtanwendung vgl. § 73 Abs. 1 Satz 2 WpIG +++) (+++ § 1b: Zur Geltung vgl. § 15 Abs. 1 Satz 6 KrZwMG +++)(+++ § 2c: Zur Anwendung vgl. § 16 Abs. 1 Satz 3 KrZwMG +++)(+++ § 7 Abs. 1 Satz 2 bis 4 u. Abs. 1a bis 5: Zur Geltung vgl. § 3 Abs. 2 Satz 2 KrZwMG +++)(+++ § 8 Abs. 5: Zur Geltung vgl. § 4 Abs. 3 KrZwMG +++)(+++ § 9: Zur Geltung vgl. § 5 Satz 3 KrZwMG +++)(+++ § 24 Abs. 3b: Zur Anwendung vgl. § 35 Abs. 2 KrZwMG +++)(+++ § 38: Zur Geltung vgl. § 13 Abs. 4 Satz 1 KrZwMG +++)(+++ § 44: Zur Geltung vgl. § 25 Abs. 5 Satz 2 Halbsatz 2 KrZwMG +++)(+++ § 45c: Zur Anwendung vgl. § 37 Abs. 4 Satz 2 KrZwMG +++)(+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 36 Abs. 2 Satz 2 KrZwMG +++)(+++ § 46c: Zur Geltung vgl. § 36 Abs. 2 Satz 2 KrZwMG +++)(+++ § 60b: Zur Geltung vgl. § 41 Abs. 1 KrZwMG +++) (+++ Amtliche Hinweise des Normgebers auf EG-Recht: Umsetzung der EGRL 27/2009 (CELEX Nr: 32009L0027) EGRL 44/2009 (CELEX Nr: 32009L0044) EGRL 83/2009 (CELEX Nr: 32009L0083) EGRL 111/2009 (CELEX Nr: 32009L0111) vgl. G v. 19.11.2010 I 1592 EURL 2024/1619 (CELEX Nr: 32024L1619) EURL 2024/2994 (CELEX Nr. 32024L2994 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 9.4.2026 I Nr. 97, G v. 12.5.2026 I Nr. 139 +++)
@@ -147,7 +149,7 @@
 | § 25k | Verstärkte Sorgfaltspflichten |
 | § 25l | Geldwäscherechtliche Pflichten für Finanzholding-Gesellschaften |
 | § 25m | Verbotene Geschäfte |
-| § 25n | (weggefallen) |
+| § 25n | Unterstützung Verdeckter Ermittlungen und des Zeugenschutzes |
 |  |  |
 |  | 5b. Vorlage von Rechnungslegungsunterlagen |
 |  |  |
@@ -2820,17 +2822,7 @@ Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung
 
 ### § 13d (weggefallen)
 
-### § 14 Millionenkredite
-
-(1) Kreditinstitute, Finanzdienstleistungsinstitute im Sinne des § 1 Absatz 1a Satz 2 Nummer 4, 9 oder 10, Finanzinstitute im Sinne des Artikels 4 Absatz 1 Nummer 26 der Verordnung (EU) Nr. 575/2013 in Verbindung mit Anhang I Nummer 2 der Richtlinie 2013/36/EU, die das Factoring betreiben, und die in § 2 Absatz 2 genannten Unternehmen und Stellen (am Millionenkreditmeldeverfahren beteiligte Unternehmen) haben der bei der Deutschen Bundesbank geführten Evidenzzentrale vierteljährlich (Beobachtungszeitraum) die Kreditnehmer (Millionenkreditnehmer) anzuzeigen, deren Kreditvolumen 1 Million Euro oder mehr beträgt (Millionenkreditmeldegrenze); Anzeigeinhalte, Anzeigefristen und nähere Bestimmungen zum Beobachtungszeitraum sind durch die Rechtsverordnung nach § 22 zu regeln. Übergeordnete Unternehmen im Sinne des § 10a haben zugleich für die gruppenangehörigen Unternehmen deren Kreditnehmer im Sinne des entsprechend anzuwendenden Satzes 1 anzuzeigen. Dies gilt nicht, soweit diese Unternehmen selbst nach Satz 1 anzeigepflichtig sind oder nach § 2 Absatz 4, 7, 8, 9a oder 9e von der Anzeigepflicht befreit oder ausgenommen sind oder der Buchwert der Beteiligung an dem gruppenangehörigen Unternehmen gemäß Artikel 36 in Verbindung mit Artikel 19 Absatz 2 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der jeweils gültigen Fassung von den Eigenmitteln des übergeordneten Unternehmens abgezogen wird. Die nicht selbst nach Satz 1 anzeigepflichtigen gruppenangehörigen Unternehmen haben dem übergeordneten Unternehmen die hierfür erforderlichen Angaben zu übermitteln. Satz 1 gilt bei Gemeinschaftskrediten von 1 Million Euro und mehr auch dann, wenn der Anteil des einzelnen Unternehmens 1 Million Euro nicht erreicht.
-
-(2) Ergibt sich, dass einem Kreditnehmer von einem oder mehreren Unternehmen Millionenkredite gewährt worden sind, hat die Deutsche Bundesbank die anzeigenden Unternehmen zu benachrichtigen. Die Benachrichtigung umfasst Angaben über die Gesamtverschuldung des Kreditnehmers und über die Gesamtverschuldung der Kreditnehmereinheit, der dieser zugehört, über die Anzahl der beteiligten Unternehmen sowie Informationen über die prognostizierte Ausfallwahrscheinlichkeit im Sinne der Artikel 92 bis 386 der Verordnung (EU) Nr. 575/2013 für diesen Kreditnehmer, soweit ein Unternehmen selbst eine solche gemeldet hat. Die Benachrichtigung ist nach Maßgabe der Rechtsverordnung nach § 22 aufzugliedern. Die Deutsche Bundesbank teilt einem anzeigepflichtigen Unternehmen auf Antrag den Schuldenstand eines Kreditnehmers oder voraussichtlichen Kreditnehmers oder, sofern der Kreditnehmer oder der voraussichtliche Kreditnehmer einer Kreditnehmereinheit angehört, den Schuldenstand der Kreditnehmereinheit mit. Sofern es sich um einen voraussichtlichen Kreditnehmer handelt, hat das Unternehmen auf Verlangen der Deutschen Bundesbank die Höhe der beabsichtigten Kreditgewährung mitzuteilen und nachzuweisen, dass der voraussichtliche Kreditnehmer in die Mitteilung eingewilligt hat. Die am Millionenkreditmeldeverfahren beteiligten Unternehmen und die Deutsche Bundesbank dürfen die Meldung nach Absatz 1, die Benachrichtigung nach Satz 1 sowie die Mitteilung nach Satz 4 auch im Wege der elektronischen Datenübertragung durchführen. Einzelheiten des Verfahrens regelt die Rechtsverordnung nach § 22. Soweit es für die Zwecke der Zuordnung der Meldung nach Absatz 1 zu einem bestimmten Kreditnehmer unerlässlich ist, darf die Deutsche Bundesbank personenbezogene Daten mehrerer Kreditnehmer an das anzeigepflichtige Unternehmen übermitteln. Diese Daten dürfen keine Angaben über finanzielle Verhältnisse der Kreditnehmer enthalten. Die bei einem anzeigepflichtigen Unternehmen beschäftigten Personen dürfen Angaben, die dem Unternehmen nach diesem Absatz mitgeteilt werden, Dritten nicht offenbaren und nicht verwerten. Die Deutsche Bundesbank protokolliert zum Zwecke der Datenschutzkontrolle durch die jeweils zuständige Stelle bei jeder Datenübertragung den Zeitpunkt, die übertragenen Daten und die beteiligten Stellen. Eine Verarbeitung der Protokolldaten für andere Zwecke ist unzulässig. Die Protokolldaten sind mindestens 18 Monate aufzubewahren und spätestens nach 24 Monaten zu löschen.
-
-(3) Gelten nach § 19 Abs. 2 mehrere Schuldner als ein Kreditnehmer, so sind in den Anzeigen nach Absatz 1 auch die Verschuldung und Informationen über die prognostizierten Ausfallwahrscheinlichkeiten der einzelnen Schuldner anzugeben. Die Verschuldung einzelner Schuldner sowie die Informationen über die prognostizierten Ausfallwahrscheinlichkeiten sind jeweils nur den Unternehmen mitzuteilen, die selbst oder deren gruppenangehörige Unternehmen im Sinne des Absatzes 1 diesen Schuldnern Kredite gewährt oder Informationen über die prognostizierten Ausfallwahrscheinlichkeiten dieses Schuldners gemeldet haben.
-
-(4) Die Deutsche Bundesbank darf im Einvernehmen mit der Bundesanstalt nach Maßgabe der allgemeinen datenschutzrechtlichen Vorschriften ausländischen Evidenzzentralen die bei ihr gespeicherten Daten über Kreditnehmer, auch zur Weitergabe an dort ansässige Kreditgeber, zur Verfügung stellen.
-
-(+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) <br>(+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) <br>(+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) <br>(+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) <br>(+++ § 14: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++) <br>(+++ § 14: Zur Geltung vgl. § 2 Abs. 2 +++) <br>(+++ § 14 Abs. 2 bis 4: Zur Anwendung vgl. § 32 Abs. 6 Satz 2 +++) <br>(+++ § 14 Abs. 2 bis 4: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
+### § 14 (weggefallen)
 
 ### § 15 Organtransaktionen
 
@@ -2996,111 +2988,25 @@ Bei einem Immobiliar-Verbraucherdarlehensvertrag umfassen die Umstände, die bei
 
 (+++ § 18a: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 3 u. Abs. 3 Satz 2 +++) <br>(+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
 
-### § 19 Begriff des Kredits für § 14 und des Kreditnehmers für die §§ 14, 15 und 18
+### § 19 Begriff des Kreditnehmers für die §§ 15 und 18 und des Aufsichtsorgans für die §§ 15 und 17
 
-(1) Kredite im Sinne des § 14 sind Bilanzaktiva, Derivate mit Ausnahme der Stillhalterverpflichtungen aus Kaufoptionen sowie die dafür übernommenen Gewährleistungen und andere außerbilanzielle Geschäfte. Bilanzaktiva im Sinne des Satzes 1 sind
+(1) (weggefallen)
 
-- 1. Guthaben bei Zentralnotenbanken und Postgiroämtern,
+(1a) (weggefallen)
 
-- 2. Schuldtitel öffentlicher Stellen und Wechsel, die zur Refinanzierung bei Zentralnotenbanken zugelassen sind,
-
-- 3. im Einzug befindliche Werte, für die entsprechende Zahlungen bereits bevorschußt wurden,
-
-- 4. Forderungen an Kreditinstitute und Kunden, einschließlich der Warenforderungen von Kreditinstituten mit Warengeschäft sowie in der Bilanz aktivierte Ansprüche aus Leasingverträgen auf Zahlungen, zu denen der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, und Optionsrechte des Leasingnehmers zum Kauf der Leasinggegenstände, die einen Anreiz zur Ausübung des Optionsrechts bieten,
-
-- 5. Schuldverschreibungen und andere festverzinsliche Wertpapiere, soweit sie kein Recht verbriefen, das unter die in Satz 1 genannten Derivate fällt,
-
-- 6. Aktien und andere nicht festverzinsliche Wertpapiere, soweit sie kein Recht verbriefen, das unter die in Satz 1 genannten Derivate fällt,
-
-- 7. Beteiligungen,
-
-- 8. Anteile an verbundenen Unternehmen,
-
-- 9. (weggefallen)
-
-- 10. sonstige Vermögensgegenstände, sofern sie einem Adressenausfallrisiko unterliegen.
-
-Als andere außerbilanzielle Geschäfte im Sinne des Satzes 1 sind anzusehen
-
-- 1. den Kreditnehmern abgerechnete eigene Ziehungen im Umlauf,
-
-- 2. Indossamentsverbindlichkeiten aus weitergegebenen Wechseln,
-
-- 3. Bürgschaften und Garantien für Bilanzaktiva,
-
-- 4. Erfüllungsgarantien und andere als die in Nummer 3 genannten Garantien und Gewährleistungen, soweit sie sich nicht auf die in Satz 1 genannten Derivate beziehen,
-
-- 5. Eröffnung und Bestätigung von Akkreditiven,
-
-- 6. unbedingte Verpflichtungen der Bausparkassen zur Ablösung fremder Vorfinanzierungs- und Zwischenkredite an Bausparer,
-
-- 7. Haftung aus der Bestellung von Sicherheiten für fremde Verbindlichkeiten,
-
-- 8. beim Pensionsgeber vom Bestand abgesetzte Bilanzaktiva, die dieser mit der Vereinbarung auf einen anderen übertragen hat, daß er sie auf Verlangen zurücknehmen muß,
-
-- 9. Verkäufe von Bilanzaktiva mit Rückgriff, bei denen das Kreditrisiko bei dem verkaufenden Institut verbleibt,
-
-- 10. Terminkäufe auf Bilanzaktiva, bei denen eine unbedingte Verpflichtung zur Abnahme des Liefergegenstandes besteht,
-
-- 11. Plazierung von Termineinlagen auf Termin,
-
-- 12. Ankaufs- und Refinanzierungszusagen,
-
-- 13. noch nicht in Anspruch genommene Kreditzusagen,
-
-- 14. Kreditderivate,
-
-- 15. noch nicht in der Bilanz aktivierte Ansprüche aus Leasingverträgen auf Zahlungen, zu denen der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, und Optionsrechte des Leasingnehmers zum Kauf der Leasinggegenstände, die einen Anreiz zur Ausübung des Optionsrechts bieten, sowie
-
-- 16. außerbilanzielle Geschäfte, sofern sie einem Adressenausfallrisiko unterliegen und von den Nummern 1 bis 14 nicht erfasst sind.
-
-(1a) Derivate im Sinne dieser Vorschrift sind als Kauf, Tausch oder durch anderweitigen Bezug auf einen Basiswert ausgestaltete Festgeschäfte oder Optionsgeschäfte, deren Wert durch den Basiswert bestimmt wird und deren Wert sich infolge eines für wenigstens einen Vertragspartner zeitlich hinausgeschobenen Erfüllungszeitpunkts künftig ändern kann, einschließlich finanzieller Differenzgeschäfte. Basiswert im Sinne von Satz 1 kann auch ein Derivat sein.
-
-(2) Als ein Kreditnehmer im Sinne des § 14 gelten
-
-- 1. zwei oder mehr natürliche oder juristische Personen oder Personenhandelsgesellschaften, wenn eine von ihnen unmittelbar oder mittelbar beherrschenden Einfluss auf die andere oder die anderen ausüben kann. Unmittelbar oder mittelbar beherrschender Einfluss liegt insbesondere vor,
-
-  - a) bei allen Unternehmen, die im Sinne des § 290 Absatz 2 des Handelsgesetzbuchs konsolidiert werden, oder
-
-  - b) bei allen Unternehmen, die durch Verträge verbunden sind, die vorsehen, dass das eine Unternehmen verpflichtet ist, seinen ganzen Gewinn an ein anderes abzuführen, oder
-
-  - c) beim Halten von Stimmrechts- oder Kapitalanteilen an einem Unternehmen in Höhe von 50 Prozent oder mehr durch ein anderes Unternehmen oder eine Person, unabhängig davon, ob diese Anteile im Rahmen eines Treuhandverhältnisses verwaltet werden,
-
-- 2. Personenhandelsgesellschaften oder Kapitalgesellschaften und jeder persönlich haftende Gesellschafter sowie Partnerschaften und jeder Partner,
-
-- 3. alle Unternehmen, die demselben Konzern im Sinne des § 18 des Aktiengesetzes angehören.
-
-Die Zusammenfassungstatbestände nach den Nummern 1 bis 3 sind kumulativ anzuwenden.
+(2) (weggefallen)
 
 (3) Als ein Kreditnehmer im Sinne der §§ 15 und 18 gelten zwei oder mehr natürliche oder juristische Personen, die gemäß Artikel 4 Absatz 1 Nummer 39 der Verordnung (EU) Nr. 575/2013 eine Gruppe verbundener Kunden bilden.
 
 (4) Aufsichtsorgan im Sinne der §§ 15 und 17 ist ein zur Überwachung der Geschäftsleitung bestelltes Organ des Instituts, wenn die Überwachungsbefugnisse des Organs durch Gesetz geregelt sind.
 
-(5) Bei dem entgeltlichen Erwerb von Geldforderungen gilt der Veräußerer der Forderungen als Kreditnehmer im Sinne der §§ 14 bis 18, wenn er für die Erfüllung der übertragenen Forderung einzustehen oder sie auf Verlangen des Erwerbers zurückzuerwerben hat; andernfalls gilt der Schuldner der Verbindlichkeit als Kreditnehmer.
+(5) Bei dem entgeltlichen Erwerb von Geldforderungen gilt der Veräußerer der Forderungen als Kreditnehmer im Sinne der §§ 15 bis 18, wenn er für die Erfüllung der übertragenen Forderung einzustehen oder sie auf Verlangen des Erwerbers zurückzuerwerben hat; andernfalls gilt der Schuldner der Verbindlichkeit als Kreditnehmer.
 
 (6) (weggefallen)
 
 (+++ § 19 Abs. 3: Zur Geltung vgl. § 15 Abs. 6 +++) <br>(+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++) <br>(+++ § 19: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
 
-### § 20 Ausnahmen von den Verpflichtungen nach § 14
-
-Als Kredite im Sinne des § 14 gelten nicht:
-
-- 1. Kredite bei Wechselkursgeschäften, die im Rahmen des üblichen Abrechnungsverfahrens innerhalb von zwei Geschäftstagen ab Vorleistung abgewickelt werden,
-
-- 2. Kredite bei Wertpapiergeschäften, die im Rahmen des üblichen Abrechnungsverfahrens innerhalb von fünf Geschäftstagen ab Vorleistung abgewickelt werden,
-
-- 3. im Fall der Durchführung des Zahlungsverkehrs, einschließlich der Ausführung von Zahlungsdiensten, der Verrechnung und Abwicklung in jedweder Währung und des Korrespondenzbankgeschäfts, oder der Erbringung von Dienstleistungen für Kunden zur Verrechnung, Abwicklung und Verwahrung von Finanzinstrumenten, verspätete Zahlungseingänge bei Finanzierungen und andere Kredite im Kundengeschäft, die längstens bis zum folgenden Geschäftstag bestehen,
-
-- 4. Geldsicherheiten, die im Kontext von Finanzmarktgeschäften für Kunden hinterlegt werden und deren vereinbarte Laufzeit oder Kündigungsfrist einen Geschäftstag nicht überschreitet,
-
-- 5. Kredite, die im Fall der Durchführung des Zahlungsverkehrs, einschließlich der Ausführung von Zahlungsdiensten, der Verrechnung und Abwicklung in jedweder Währung und des Korrespondenzbankgeschäfts, an Institute vergeben werden, die diese Dienste erbringen, sofern die Kredite bis zum Geschäftsschluss zurückzuzahlen sind,
-
-- 6. abgeschriebene Kredite und
-
-- 7. Verfügungen über gutgeschriebene Beträge aus dem Lastschrifteinzugsverfahren, die mit dem Vermerk „Eingang vorbehalten“ versehen werden.
-
-(+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++) <br>(+++ § 20: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
+### § 20 (weggefallen)
 
 ### (XXXX) §§ 20a bis 20c (weggefallen)
 
@@ -3162,27 +3068,7 @@ Zugunsten des Instituts bestehende Sicherheiten sowie Guthaben des Kreditnehmers
 
 (+++ § 21 Abs. 2 Nr. 1: Zur Geltung vgl. § 15 Abs. 6 +++) <br>(+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
 
-### § 22 Verordnungsermächtigung für Millionenkredite
-
-Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Benehmen mit der Deutschen Bundesbank für Millionenkredite nähere Bestimmungen zu erlassen über
-
-- 1. die Ermittlung der Kreditbeträge und Kreditnehmer,
-
-- 2. die Ermittlung der Kreditäquivalenzbeträge von Derivaten sowie die Ermittlung von Pensions- und Leihgeschäften und von anderen mit diesen vergleichbaren Geschäften sowie der für diese Geschäfte übernommenen Gewährleistungen,
-
-- 3. die Zurechnung von Krediten zu Kreditnehmern,
-
-- 4. die Anzeigeinhalte, Anzeigefristen und den Beobachtungszeitraum nach § 14 Absatz 1 Satz 1,
-
-- 5. weitere Angaben in der Benachrichtigung nach § 14 Absatz 2 Satz 2, soweit dies auf Grund von Informationen, die die Deutsche Bundesbank von ausländischen Evidenzzentralen erhalten hat, erforderlich ist,
-
-- 6. Einzelheiten zu den Angaben in der Benachrichtigung nach § 14 Absatz 2 Satz 2, insbesondere zu den Voraussetzungen und den Inhalten der Rückmeldungen der Informationen über prognostizierte Ausfallwahrscheinlichkeiten, sowie die Aufgliederung dieser Benachrichtigung nach § 14 Absatz 2 Satz 3 und
-
-- 7. Einzelheiten des Verfahrens der elektronischen Datenübertragung nach § 14 Absatz 2 Satz 6.
-
-Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute anzuhören.
-
-(+++ §§ 22 u. 23: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++) <br>(+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
+### § 22 (weggefallen)
 
 ## 2a. – Refinanzierungsregister
 
@@ -3648,9 +3534,13 @@ Bei jeder Änderung einer Angabe nach Satz 1 ist unverzüglich ein neuer Datensa
 
 - 4. den nach § 13 Absatz 1 und § 22 Absatz 3 Satz 1 des Außenwirtschaftsgesetzes zuständigen Behörden, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist,
 
-- 5. dem Zollkriminalamt, soweit dies zur Erfüllung seiner gesetzlichen Aufgaben nach § 4 Absatz 2 und 3 des Zollfahndungsdienstgesetzes erforderlich ist und
+- 5. dem Zollkriminalamt, soweit dies zur Erfüllung seiner gesetzlichen Aufgaben nach § 4 Absatz 2 und 3 des Zollfahndungsdienstgesetzes erforderlich ist,
 
-- 6. der Zentralstelle für Sanktionsdurchsetzung, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
+- 6. der Zentralstelle für Sanktionsdurchsetzung, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist,
+
+- 7. der registerführenden Stelle des Transparenzregisters nach § 18 des Geldwäschegesetzes, soweit dies zur Überprüfung der Daten nach § 18 Absatz 3b des Geldwäschegesetzes erforderlich ist, und
+
+- 8. dem Bundesverwaltungsamt, soweit dies für die Erfüllung seiner Aufgaben nach § 25 Absatz 6 und § 56 Absatz 5 Satz 2 des Geldwäschegesetzes erforderlich ist.
 
 Kontenabrufersuchen an die Bundesanstalt sind nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmten Schnittstellen elektronisch zu übermitteln. Die Bundesanstalt kann Ausnahmen von der elektronischen Übermittlung zulassen. Die Bundesanstalt hat die in den Dateisystemen gespeicherten Daten im automatisierten Verfahren abzurufen und sie an die ersuchende Stelle weiter zu übermitteln. Die Bundesanstalt prüft die Zulässigkeit der Übermittlung nur, soweit hierzu besonderer Anlass besteht. Die Verantwortung für die Zulässigkeit der Übermittlung trägt die ersuchende Stelle. Die Bundesanstalt darf zu den in Satz 1 genannten Zwecken ausländischen Stellen Auskunft aus dem Dateisystem nach Absatz 1 Satz 1 nach Maßgabe der allgemeinen datenschutzrechtlichen Vorschriften erteilen. § 9 Absatz 1 Satz 6 und 7 und Absatz 2 gilt entsprechend. Die Regelungen über die internationale Rechtshilfe in Strafsachen bleiben unberührt.
 
@@ -4214,6 +4104,16 @@ Verboten sind:
 
 (+++ § 25m: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) <br>(+++ § 25m: Zur Geltung vgl. § 27 Abs. 2 Satz 1 ZAG 2018 +++) <br>(+++ §§ 25g bis 25m: Zur Anwendung vgl. § 3 Nr. 11 KfWV +++)
 
+### § 25n Unterstützung Verdeckter Ermittlungen und des Zeugenschutzes
+
+(1) Zum Aufbau und zur Aufrechterhaltung von Legenden im Sinne des § 110a Absatz 2 der Strafprozessordnung und zum Zweck vorübergehender Tarnidentitäten im Sinne des § 5 des Zeugenschutz-Harmonisierungsgesetzes haben die Kreditinstitute und Finanzdienstleistungsinstitute im für die Umsetzung dieser Maßnahme erforderlichen Maße unterstützende Handlungen für die Strafverfolgungsbehörden vorzunehmen.
+
+(2) Handlungen nach Absatz 1 sind insbesondere
+
+- 1. das Eröffnen und die Führung von Konten oder Depots auf Legendendaten und
+
+- 2. die Weiterleitung von Zahlungen unter Legendendaten in das Inland und das Ausland.
+
 ## 5b. – Vorlage von Rechnungslegungsunterlagen
 
 ### § 26 Vorlage von Jahresabschluß, Lagebericht und Prüfungsberichten
@@ -4352,7 +4252,7 @@ Die Bestellung durch das Gericht ist endgültig. § 318 Abs. 5 des Handelsgesetz
 
 (1) Als Teil der Prüfung des Jahresabschlusses sowie eines Zwischenabschlusses hat der Prüfer auch die wirtschaftlichen Verhältnisse des Instituts zu prüfen. Bei der Prüfung des Jahresabschlusses hat er insbesondere festzustellen, ob das Institut die folgenden Anzeigepflichten und Anforderungen erfüllt hat:
 
-- 1. die Anzeigepflichten nach den §§ 11, 12a, 14 Absatz 1 sowie nach der Verordnung (EU) Nr. 575/2013 in ihrer jeweils geltenden Fassung, nach den §§ 15, 24 und 24a jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24 Absatz 4 Satz 1, nach § 24a auch in Verbindung mit einer Rechtsverordnung nach § 24a Absatz 5, sowie
+- 1. die Anzeigepflichten nach den §§ 11, 12a sowie nach der Verordnung (EU) Nr. 575/2013 in ihrer jeweils geltenden Fassung, nach den §§ 15, 24 und 24a jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24 Absatz 4 Satz 1, nach § 24a auch in Verbindung mit einer Rechtsverordnung nach § 24a Absatz 5, sowie
 
 - 2. die Anforderungen
 
@@ -4402,7 +4302,7 @@ Ist ein Institut nach § 2a Absatz 1 freigestellt, hat der Prüfer den Fortbesta
 
 zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere um Missstände, welche die Sicherheit der einem Institut anvertrauten Vermögenswerte gefährden oder die ordnungsgemäße Durchführung der Bankgeschäfte oder Finanzdienstleistungen beeinträchtigen können, zu erkennen sowie einheitliche Unterlagen zur Beurteilung der von den Instituten durchgeführten Geschäfte zu erhalten. In der Rechtsverordnung kann bestimmt werden, dass die in den Absätzen 1 bis 3 geregelten Pflichten auch bei der Prüfung des Konzernabschlusses einer Institutsgruppe, Finanzholding-Gruppe oder gemischten Finanzholding-Gruppe oder eines Finanzkonglomerats einzuhalten sind; nähere Bestimmungen über den Gegenstand der Prüfung, den Zeitpunkt ihrer Durchführung und den Inhalt des Prüfungsberichts können dabei nach Maßgabe des Satzes 1 erlassen werden. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
-(+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) <br>(+++ § 29 Abs. 1 Satz 2 in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 2 +++) <br>(+++ § 29 Abs. 1 Satz 2 Nr. 2 Buchst. m: Zur erstmaligen Anwendung vgl. § 65a Abs. 2 +++) <br>(+++ § 29 Abs. 1a in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 3 +++) <br>(+++ § 29 Abs. 1b: Zur Nichtanwendung vgl. § 64v Abs. 1 Satz 2 u. Abs. 2 Satz 2 +++) <br>(+++ §§ 28 bis 30: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)
+(+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) <br>(+++ § 29 Abs. 1 Satz 2 in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 2 +++) <br>(+++ § 29 Abs. 1 Satz 2 Nr. 2 Buchst. m: Zur erstmaligen Anwendung vgl. § 65a As. 2 +++) <br>(+++ § 29 Abs. 1a in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 3 +++) <br>(+++ § 29 Abs. 1b: Zur Nichtanwendung vgl. § 64v Abs. 1 Satz 2 u. Abs. 2 Satz 2 +++) <br>(+++ §§ 28 bis 30: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)
 
 ### § 30 Bestimmung von Prüfungsinhalten
 
@@ -4416,7 +4316,7 @@ Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanst
 
 (1) Das Bundesministerium der Finanzen kann nach Anhörung der Deutschen Bundesbank durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
 
-- 1. alle Institute oder Arten oder Gruppen von Instituten von der Pflicht zur Anzeige bestimmter Kredite und Tatbestände nach § 14 Abs. 1 sowie § 24 Abs. 1 Nr. 1 bis 4 und 6 und Abs. 1a, Arten oder Gruppen von Instituten von der Pflicht zur Einreichung von Finanzinformationen nach § 25 oder von der Pflicht nach § 26 Abs. 1 Satz 2, den Jahresabschluß in einer Anlage zu erläutern, sowie Geschäftsleiter eines Instituts von der Pflicht zur Anzeige von Beteiligungen nach § 24 Abs. 3 Nr. 2 freistellen, wenn die Angaben für die Aufsicht ohne Bedeutung sind;
+- 1. alle Institute oder Arten oder Gruppen von Instituten von der Pflicht zur Anzeige bestimmter Tatbestände nach § 24 Abs. 1 Nr. 1 bis 4 und 6 und Abs. 1a, Arten oder Gruppen von Instituten von der Pflicht zur Einreichung von Finanzinformationen nach § 25 oder von der Pflicht nach § 26 Abs. 1 Satz 2, den Jahresabschluß in einer Anlage zu erläutern, sowie Geschäftsleiter eines Instituts von der Pflicht zur Anzeige von Beteiligungen nach § 24 Abs. 3 Nr. 2 freistellen, wenn die Angaben für die Aufsicht ohne Bedeutung sind;
 
 - 2. Arten oder Gruppen von Instituten von der Einhaltung des § 26 freistellen, wenn die Eigenart des Geschäftsbetriebes dies rechtfertigt;
 
@@ -5046,7 +4946,7 @@ Ist anzunehmen, dass das Institut einen Teil der variablen Vergütungsbestandtei
 
 (11) Zur Umsetzung der Anordnungen nach Absatz 8 oder § 10 Absatz 4 gelten für Beschlussfassungen der Anteilsinhaberversammlung des Instituts, die Kapitalmaßnahmen betreffen, die §§ 7 bis 7f, 9, 10, 12, 13 und 15 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes entsprechend. Dies gilt auch dann, wenn andere private oder öffentliche Stellen als der Finanzmarktstabilisierungsfonds zur Erreichung der Kapitalanforderungen teilweise oder vollständig beitragen.
 
-(+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) <br>(+++ § 45: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, 7a u. 7b +++) <br>(+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++) <br>(+++ § 45 Abs. 5 Satz 1: Zur Anwendung vgl. § 41 Satz 4 KAGB +++) <br>(+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)
+(+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) <br>(+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++) <br>(+++ § 45: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, Abs. 7a, Abs. 7b +++) <br>(+++ § 45 Abs. 5 Satz 1: Zur Anwendung vgl. § 41 Satz 4 KAGB +++) <br>(+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)
 
 ### § 45a Maßnahmen gegenüber Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften
 
@@ -5072,7 +4972,7 @@ Ist anzunehmen, dass das Institut einen Teil der variablen Vergütungsbestandtei
 
 - 2. weitere Zweigstellen nur mit Zustimmung der Aufsichtsbehörde errichten darf und
 
-- 3. einzelne Geschäftsarten, namentlich die Annahme von Einlagen, Geldern oder Wertpapieren von Kunden und die Gewährung von Krediten nach § 19 Abs. 1 nicht oder nur in beschränktem Umfang betreiben darf.
+- 3. einzelne Geschäftsarten, namentlich die Annahme von Einlagen, Geldern oder Wertpapieren von Kunden und das Eingehen von Risikopositionen nach Artikel 5 Absatz 1 der Verordnung (EU) Nr. 575/2013, nicht oder nur in beschränktem Umfang betreiben darf.
 
 Die Aufsichtsbehörde ist berechtigt, Maßnahmen nach Satz 1 zusätzlich zu einer Festsetzung erhöhter Eigenmittelanforderungen nach § 10 Absatz 3 Satz 2 Nummer 2 sowie zusammen oder zusätzlich zu einer Festsetzung erhöhter Eigenmittelanforderungen nach § 51a Absatz 2 Nummer 4 anzuordnen.
 
@@ -5130,7 +5030,7 @@ Die Aufsichtsbehörde ist berechtigt, Maßnahmen nach Satz 1 zusätzlich zu eine
 
 - 1. Anweisungen für die Geschäftsführung des Instituts erlassen,
 
-- 2. die Annahme von Einlagen oder Geldern oder Wertpapieren von Kunden und die Gewährung von Krediten (§ 19 Abs. 1) verbieten,
+- 2. die Annahme von Einlagen oder Geldern oder Wertpapieren von Kunden und das Eingehen von Risikopositionen im Sinne von Artikel 5 Absatz 1 der Verordnung (EU) Nr. 575/2013 verbieten,
 
 - 3. Inhabern und Geschäftsleitern die Ausübung ihrer Tätigkeit untersagen oder beschränken,
 
@@ -5156,7 +5056,7 @@ Die Löschung von zur Deckung verwendeten Werten im Deckungsregister steht deren
 
 (3) (weggefallen)
 
-(+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) <br>(+++ §§ 46 bis 46h: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) <br>(+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) <br>(+++ § 46 Abs. 1 Satz 2 Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) <br>(+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 43 Abs. 3 KMAG +++) <br>(+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 21 Abs. 3 Satz 2 ZAG 2018 +++) <br>(+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++) <br>(+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 36 Abs. 2 Satz 2 KrZwMG +++)
+(+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) <br>(+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) <br>(+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) <br>(+++ § 46 Abs. 1 Satz 2 Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) <br>(+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 43 Abs. 3 KMAG +++) <br>(+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 21 Abs. 3 Satz 2 ZAG 2018 +++) <br>(+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++) <br>(+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 36 Abs. 2 Satz 2 KrZwMG +++)
 
 ### § 46a Untersagungs- und Anordnungsbefugnis bei Verwenden externer Ratings
 
@@ -5706,7 +5606,7 @@ Ein Institut mit Sitz im Ausland darf eine Repräsentanz im Inland errichten ode
 
 - 2. (weggefallen)
 
-- 3. die §§ 14, 18a, 22 und 23,
+- 3. die §§ 18a und 23,
 
 - 4. § 23a, sofern es sich um ein CRR-Kreditinstitut handelt,
 
@@ -5736,7 +5636,7 @@ Für die Tätigkeiten im Wege des grenzüberschreitenden Dienstleistungsverkehrs
 
 (6) Die zuständigen Stellen des Herkunftsmitgliedstaates können nach vorheriger Unterrichtung der Aufsichtsbehörde selbst oder durch ihre Beauftragten die für die bankaufsichtliche Überwachung der Zweigniederlassung erforderlichen Informationen bei der Zweigniederlassung prüfen.
 
-(7) Ein Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, das Bankgeschäfte im Sinne des § 1 Absatz 1 Satz 2 Nummer 1 bis 3, 5, 7 bis 9 betreibt, Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 7, 9 und 10, oder Zahlungsdienste im Sinne des Zahlungsdiensteaufsichtsgesetzes erbringt oder sich als Finanzunternehmen im Sinne des § 1 Absatz 3 betätigt, kann diese Tätigkeiten über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Inland abweichend von § 32 ohne Erlaubnis der Aufsichtsbehörde ausüben, wenn
+(7) Ein Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, das Bankgeschäfte im Sinne des § 1 Absatz. 1 Satz 2 Nummer 1 bis 3, 5, 7 bis 9 betreibt, Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 7, 9 und 10, oder Zahlungsdienste im Sinne des Zahlungsdiensteaufsichtsgesetzes erbringt oder sich als Finanzunternehmen im Sinne des § 1 Absatz 3 betätigt, kann diese Tätigkeiten über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Inland abweichend von § 32 ohne Erlaubnis der Aufsichtsbehörde ausüben, wenn
 
 - 1. das Unternehmen ein Tochterunternehmen eines CRR-Kreditinstituts oder ein gemeinsames Tochterunternehmen mehrere CRR-Kreditinstitute ist,
 
@@ -6477,20 +6377,6 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 (1) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer entgegen § 46b Abs. 1 Satz 1, auch in Verbindung mit § 53b Abs. 3 Satz 1, eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet.
 
 (2) Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
-
-### § 55a Unbefugte Verwertung von Angaben über Millionenkredite
-
-(1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird bestraft, wer entgegen § 14 Abs. 2 Satz 10 eine Angabe verwertet.
-
-(2) Die Tat wird nur auf Antrag verfolgt.
-
-### § 55b Unbefugte Offenbarung von Angaben über Millionenkredite
-
-(1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer entgegen § 14 Abs. 2 Satz 10 eine Angabe offenbart.
-
-(2) Handelt der Täter gegen Entgelt oder in der Absicht, sich oder einen anderen zu bereichern oder einen anderen zu schädigen, ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe.
-
-(3) Die Tat wird nur auf Antrag verfolgt.
 
 ### § 56 Bußgeldvorschriften
 
@@ -7314,7 +7200,7 @@ Soweit ein Kreditinstitut bei Inkrafttreten dieses Gesetzes Bankgeschäfte in de
 
 ### § 64 Nachfolgeunternehmen der Deutschen Bundespost
 
-Ab 1. Januar 1995 gilt die Erlaubnis nach § 32 für das Nachfolgeunternehmen der Deutschen Bundespost POSTBANK als erteilt. Bei der Zusammenfassung gemäß § 19 Abs. 2 Satz 1 werden bis zum 31. Dezember 2002 Anteile an den Nachfolgeunternehmen der Deutschen Bundespost nicht berücksichtigt, die von der Bundesanstalt für Post und Telekommunikation Deutsche Bundespost gehalten werden.
+Ab 1. Januar 1995 gilt die Erlaubnis nach § 32 für das Nachfolgeunternehmen der Deutschen Bundespost POSTBANK als erteilt.
 
 ### § 64a Übergangsvorschrift zum Risikoreduzierungsgesetz
 

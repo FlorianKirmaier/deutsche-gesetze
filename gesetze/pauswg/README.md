@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-06-18
 - **Fundstelle:** BGBl I 2009, 1346
 - **Stand:** Zuletzt geändert durch Art. 11 G v. 8.12.2026 I Nr. 372
+- **Hinweis:** Änderung durch Art. 23 Abs. 20 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/pauswg/> (BJNR134610009.xml)
 
 > (+++ Textnachweis ab: 1.11.2010 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 8.12.2026 I Nr. 372 +++)

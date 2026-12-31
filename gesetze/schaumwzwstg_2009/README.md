@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-07-15
 - **Fundstelle:** BGBl I 2009, 1870, 1896
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393
+- **Hinweis:** Änderung durch Art. 23 Abs. 35 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/schaumwzwstg_2009/> (BJNR189600009.xml)
 
 > (+++ Textnachweis ab: 1.4.2010 +++)

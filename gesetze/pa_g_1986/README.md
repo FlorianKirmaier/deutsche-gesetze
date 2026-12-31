@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1986, 537
 - **Neuf:** Neugefasst durch Bek. v. 30.10.2023 I Nr. 291
 - **Stand:** zuletzt geändert durch Art. 9 G v. 8.12.2026 I Nr. 372
+- **Hinweis:** Änderung durch Art. 23 Abs. 19 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/pa_g_1986/> (BJNR105370986.xml)
 
 > (+++ Textnachweis ab: 1.1.1988 +++)(+++ Maßgaben aufgrund EinigVtr vgl. PaßG 1986 Anhang EV +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 27.10.2025 I Nr. 256 +++)

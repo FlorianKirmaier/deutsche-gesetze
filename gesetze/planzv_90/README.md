@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1990-12-18
 - **Fundstelle:** BGBl I 1991, 58
 - **Stand:** Zuletzt geändert Art. 6 G v. 12.8.2025 I Nr. 189
+- **Hinweis:** Änderung durch Art. 4 G v. 21.12.2026 I Nr. 436 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/planzv_90/> (BJNR000580991.xml)
 
 (+++ Textnachweis ab: 1. 4.1991 +++) <br> Überschrift: IdF d. Art. 2 Nr. 1 G v. 22.7.2011 I 1509 mWv 30.7.2011
@@ -14,7 +15,7 @@ Auf Grund des § 2 Abs. 5 Nr. 4 des Baugesetzbuchs in der Fassung der Bekanntmac
 
 ### § 1 Planunterlagen
 
-(1) Als Unterlagen für Bauleitpläne sind Karten zu verwenden, die in Genauigkeit und Vollständigkeit den Zustand des Plangebiets in einem für den Planinhalt ausreichenden Grade erkennen lassen (Planunterlagen). Die Maßstäbe sind so zu wählen, daß der Inhalt der Bauleitpläne eindeutig dargestellt oder festgesetzt werden kann.
+(1) Als Unterlagen für Bauleitpläne sind Karten, auch im elektronischen Format, zu verwenden, die in Genauigkeit und Vollständigkeit den Zustand des Plangebiets in einem für den Planinhalt ausreichenden Grade erkennen lassen (Planunterlagen). Die Maßstäbe sind so zu wählen, daß der Inhalt der Bauleitpläne eindeutig dargestellt oder festgesetzt werden kann.
 
 (2) Aus den Planunterlagen für Bebauungspläne sollen sich die Flurstücke mit ihren Grenzen und Bezeichnungen in Übereinstimmung mit dem Liegenschaftskataster, die vorhandenen baulichen Anlagen, die Straßen, Wege und Plätze sowie die Geländehöhe ergeben. Von diesen Angaben kann insoweit abgesehen werden, als sie für die Festsetzungen nicht erforderlich sind. Der Stand der Planunterlagen (Monat, Jahr) soll angegeben werden.
 
@@ -121,7 +122,7 @@ Planzeichen für Bauleitpläne
 |  |  |  |  |  |  |
 | 1.5. | Beschleunigungsgebiete für die Windenergie an Land<br> (§ 249c BauGB) |  | ![](bgbl1_2025_j01890_0010.jpg) | ![](bgbl1_2025_j01890_0020.jpg) | ![](bgbl1_2025_j01890_0030.jpg)<br>Orange mittel |
 |  |  |  |  |  |  |
-| 1.6. | Beschränkung der Zahl<br>der Wohnungen<br>(§ 9 Abs. 1 Nr. 6 BauGB) | <br><br><br><br>Aus besonderen *städtebaulichen* Gründen kann die höchst-<br>zulässige Zahl der Wohnungen in Wohngebäuden durch<br>Ergänzungen der Planzeichen festgesetzt werden. |  |  |  |
+| 1.6. | Beschränkung der Zahl<br>der Wohnungen<br>(§ 9 Abs. 1 Nr. 6 BauGB) | <br><br><br><br>Aus *städtebaulichen* Gründen kann die höchst-<br>zulässige Zahl der Wohnungen in Wohngebäuden durch<br>Ergänzungen der Planzeichen festgesetzt werden. |  |  |  |
 |  |  |  |  |  |  |
 |  |  | z.B. | ![](bgbl1_1991_ab_j0003_0100.jpg) | ![](bgbl1_1991_ab_j0003_0110.jpg) |  |
 |  |  |  |  |  |  |
@@ -172,6 +173,13 @@ Planzeichen für Bauleitpläne
 |  | als Mindest- und<br> Höchstmaß |  |  | z.B. | **OK** 116,0 m bis 124,5 m<br> über NN |
 |  | zwingend |  |  | z.B. | ![](bgbl1_1991_ab_j0004_0050.jpg) 124,5m über NN |
 |  |  |  |  |  |  |
+| 2.9. | Zulässige Verkaufsfläche (VKF) |  |  |  |  |
+|  | VKF mit Flächenangabe |  |  | z. B. | VKF 800 m<sup>2</sup> |
+|  |  |  |  |  |  |
+| 2.10. | Verkaufsflächenzahl (VKFZ) |  |  |  |  |
+|  | Dezimalzahl in Ellipse |  |  | z. B. | ![](bgbl1_2026_j04360_0010.jpg) |
+|  | oder VKFZ mit Dezimalzahl |  |  | z. B. |  |
+|  |  |  |  |  | VKFZ 0,3 |
 |  |  |  |  |  |  |
 | **3.** | **Bauweise, Baulinien, Baugrenzen**<br>(§ 9 Abs. 1 Nr. 2 BauGB, §§ 22 und 23 BauNVO) |  |  |  |  |
 |  |  |  |  |  |  |
@@ -311,31 +319,29 @@ Planzeichen für Bauleitpläne
 | 6.6. | Luftverkehr | Planzeichen vgl. Abschnitt 5.4. |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
-| **7.** | **Flächen für Versorgungsanlagen, für die Abfallentsorgung und Abwasserbeseitigung sowie für Ablagerungen; Anlagen, Einrichtungen und sonstige Maßnahmen, die dem Klimawandel entgegenwirken**<br>(§ 5 Absatz 2 Nummer 2 Buchstabe b, Nummer 4 und Absatz 4, § 9 Absatz 1 Nummer 12, 14 und Absatz 6 BauGB) |  |  |  |  |
+| **7.** | **Flächen für Versorgungsanlagen, für die Abfallentsorgung und die Ablagerung sowie für Schmutzwasserbeseitigung sowie Flächen und bauliche Maßnahmen zur Bewirtschaftung von Niederschlagswasser; Anlagen, Einrichtungen und sonstige Maßnahmen, die dem Klimawandel entgegenwirken**<br>(§ 5 Absatz 2 Nummer 2 Buchstabe b, Nummer 4 und Absatz 4, § 9 Absatz 1 Nummer 12, 14 und Absatz 6 BauGB) |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  | schwarz/weiß |  | farbig |
-|  |  |  | ![](bgbl1_1991_ab_j0010_0010.jpg) |  | ![](bgbl1_1991_ab_j0010_0020.jpg)<br>Gelb hell |
+|  |  |  | ![](bgbl1_2026_j04360_0020.jpg) |  | ![](bgbl1_2026_j04360_0030.jpg)<br>Gelb hell |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
-|  |  | Im Bebauungsplan kann die farbige Flächensignatur auch<br>als Randsignatur verwendet werden. |  |  |  |
+|  |  | Im Bebauungsplan kann die farbige Flächensignatur auch als Randsignatur verwendet werden. |  |  |  |
 |  |  |  |  |  |  |
-|  | Zweckbestimmung bzw. Anlagen und Einrichtungen: |  |  |  |  |
+|  |  | Zweckbestimmung bzw. Anlagen und Einrichtungen: |  |  |  |
 |  |  |  |  |  |  |
-|  |  | Elektrizität | ![](bgbl1_1991_ab_j0010_0030.jpg) | Abwasser | ![](bgbl1_1991_ab_j0010_0040.jpg) |
+|  |  | Elektrizität | ![](bgbl1_2026_j04360_0040.jpg) | Schmutzwasser | ![](bgbl1_2026_j04360_0050.jpg) |
 |  |  |  |  |  |  |
-|  |  | Gas | ![](bgbl1_1991_ab_j0010_0050.jpg) | Abfall | ![](bgbl1_1991_ab_j0010_0060.jpg) |
+|  |  | Gas | ![](bgbl1_2026_j04360_0060.jpg) | Abfall | ![](bgbl1_2026_j04360_0070.jpg) |
 |  |  |  |  |  |  |
-|  |  | Fernwärme | ![](bgbl1_1991_ab_j0010_0070.jpg) | Ablagerung | ![](bgbl1_1991_ab_j0010_0080.jpg) |
+|  |  | Fernwärme | ![](bgbl1_2026_j04360_0080.jpg) | Ablagerung | ![](bgbl1_2026_j04360_0090.jpg) |
 |  |  |  |  |  |  |
-|  |  | Wasser | ![](bgbl1_1991_ab_j0010_0090.jpg) |  |  |
+|  |  | Wasser | ![](bgbl1_2026_j04360_0100.jpg) | Niederschlagswasser | ![](bgbl1_2026_j04360_0110.jpg) |
 |  |  |  |  |  |  |
-|  |  | Erneuerbare Energien | ![](bgbl1_2011_j1509-1_0010.jpg) |  |  |
-|  |  |  |  |  |  |
-|  |  | Kraft-Wärme-Kopplung | ![](bgbl1_2011_j1509-1_0020.jpg) |  |  |
+|  |  | Erneuerbare Energien | ![](bgbl1_2026_j04360_0120.jpg) | Kraft-Wärme-Kopplung | ![](bgbl1_2026_j04360_0130.jpg) |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
-|  |  | Die vorstehenden Zeichen können bei Bedarf durch Buchstaben<br>ergänzt werden. |  |  |  |
-|  |  | Im Flächennutzungsplan können die vorstehenden Zeichen<br>zur Kennzeichnung der Lage auch ohne Flächendarstellung<br>verwendet werden. |  |  |  |
+|  |  | Die vorstehenden Zeichen können bei Bedarf durch Buchstaben ergänzt werden. |  |  |  |
+|  |  | Im Flächennutzungsplan können die vorstehenden Zeichen zur Kennzeichnung der Lage auch ohne Flächendarstellung verwendet werden. |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 | **8.** | **Hauptversorgungs- und Hauptabwasserleitungen**<br>(§ 5 Abs. 2 Nr. 4 und Abs. 4, § 9 Abs. 1 Nr. 13 und Abs. 6 BauGB) |  |  |  |  |

@@ -5,7 +5,7 @@
 - **Fundstelle:** BGBl I 1965, 1477
 - **Neuf:** Neugefasst durch Bek. v. 28.3.2001 I 442, 2262; 2002 I 679;
 - **Stand:** zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408
-- **Hinweis:** Änderung durch Art. 24 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 23 Abs. 25 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/fgo/> (BJNR014770965.xml)
 

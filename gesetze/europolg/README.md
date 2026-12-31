@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1997-12-16
 - **Fundstelle:** BGBl II 1997, 2150
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 3.2.2026 I Nr. 26
+- **Hinweis:** Änderung durch Art. 23 Abs. 16 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Änderung des § 8 (bezeichnet als Art. 2 § 8) durch Art. 10 Abs. 1 G v. 30.10.2017 I 3618 ist aufgrund bereits erfolgter Aufhebung der §§ 8 bis 10 durch Art. 1 Nr. 10 G v. 23.6.2017 I 1882 gegenstandslos und mithin nicht ausführbar.
 - **Sonst:** Art. 2 §§ 1 bis 8 (nach Aufhebung der Angabe "Artikel 2" durch Art. 1 Nr. 2 G v. 23.6.2017 I 1882 jetzt §§ 1 bis 8) treten gem. Art. 3 Abs. 1 Satz 2 an dem Tage in Kraft, an dem das Übereinkommen nach seinem Art. 45 Abs. 3 in Kraft tritt. Das Übereinkommen ist gem. Bek. v. 9.10.1998 II 2930 mWv 1.10.1998 in Kraft getreten.
 - **Quelle:** <https://www.gesetze-im-internet.de/europolg/> (BJNR215029997.xml)

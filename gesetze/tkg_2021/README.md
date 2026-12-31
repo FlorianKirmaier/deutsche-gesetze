@@ -4,6 +4,8 @@
 - **Ausfertigung:** 2021-06-23
 - **Fundstelle:** BGBl I 2021, 1858
 - **Stand:** Zuletzt geändert durch Art. 2 G v. 20.11.2026 I Nr. 355
+- **Hinweis:** Änderung durch Art. 20 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 12 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Ersetzt G v. 22.6.2004 I 1190 (TKG 2004)
 - **Quelle:** <https://www.gesetze-im-internet.de/tkg_2021/> (BJNR185810021.xml)
 
@@ -3969,7 +3971,7 @@ Diese Angaben müssen ausreichend sein, um der Bundesnetzagentur und der oder de
 
 - 5. der Bundesnetzagentur auf deren besondere Aufforderung insbesondere zur Beseitigung von Fehlfunktionen eine erneute unentgeltliche Prüfung seiner technischen und organisatorischen Vorkehrungen zu gestatten sowie
 
-- 6. die Aufstellung und den Betrieb von technischen Mitteln der zur Überwachung der Telekommunikation berechtigten Stellen für die Durchführung von Maßnahmen nach den §§ 3, 5 und 8 des Artikel 10-Gesetzes oder nach den §§ 19, 24, 26, 32 und 33 des BND-Gesetzes in seinen Räumen zu dulden und Bediensteten der für diese Maßnahmen zuständigen Stelle sowie bei Maßnahmen nach den §§ 3, 5 und 8 des Artikel 10-Gesetzes den Mitgliedern und Mitarbeitern der G 10-Kommission (§ 1 Absatz 2 des Artikel 10-Gesetzes) Zugang zu diesen technischen Mitteln zur Erfüllung ihrer gesetzlichen Aufgaben zu gewähren.
+- 6. die Aufstellung und den Betrieb von technischen Mitteln der zur Überwachung der Telekommunikation berechtigten Stellen für die Durchführung von Maßnahmen nach § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, oder nach den §§ 32, 35, 37 und 43 bis 45 des BND-Gesetzes oder nach § 18 Absatz 1 des MAD-Gesetzes in seinen Räumen zu dulden und Bediensteten der für diese Maßnahmen zuständigen Stelle sowie den Bediensteten des Unabhängigen Kontrollrats und den Mitgliedern und Bediensteten der nach Landesrecht für die Kontrolle dieser Maßnahmen zuständigen Kontrollorgane Zugang zu diesen technischen Mitteln zur Erfüllung ihrer gesetzlichen Aufgaben zu gewähren.
 
 (2) Wer öffentlich zugängliche Telekommunikationsdienste erbringt und sich hierfür eines Betreibers einer Telekommunikationsanlage bedient, hat
 
@@ -3985,7 +3987,7 @@ Diese Angaben müssen ausreichend sein, um der Bundesnetzagentur und der oder de
 
 (3) Änderungen der den Mitteilungen nach Absatz 1 Nummer 3 Buchstabe b und Absatz 2 Nummer 2 zugrunde liegenden Daten sind der Bundesnetzagentur unverzüglich mitzuteilen. In Fällen, in denen noch keine Vorschriften nach Absatz 6 vorhanden sind, hat der Verpflichtete die technischen Einrichtungen nach Absatz 1 Nummer 1 und 2 in Absprache mit der Bundesnetzagentur zu gestalten, die entsprechende Festlegungen im Benehmen mit den berechtigten Stellen trifft.
 
-(4) Die Absätze 1 bis 3 gelten nicht, soweit die Rechtsverordnung nach Absatz 5 Ausnahmen für die Telekommunikationsanlage vorsieht. § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 2 Absatz 1a Satz 1 Nummer 1 bis 3 des Artikel 10-Gesetzes, § 51 Absatz 6 Satz 1 des Bundeskriminalamtgesetzes, § 25 Absatz 1 Satz 1 des BND-Gesetzes sowie entsprechende landesgesetzliche Regelungen zur polizeilich-präventiven Telekommunikationsüberwachung bleiben unberührt.
+(4) Die Absätze 1 bis 3 gelten nicht, soweit die Rechtsverordnung nach Absatz 5 Ausnahmen für die Telekommunikationsanlage vorsieht. § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 13 Absatz 3 bis 5, auch in Verbindung mit § 76 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 18a Absatz 2 Nummer 1 des MAD-Gesetzes, § 13 Absatz 5 des BND-Gesetzes, § 51 Absatz 6 Satz 1 des Bundeskriminalamtgesetzes sowie entsprechende landesgesetzliche Regelungen zur polizeilich-präventiven Telekommunikationsüberwachung bleiben unberührt.
 
 (5) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
@@ -4027,7 +4029,7 @@ Diese Angaben müssen ausreichend sein, um der Bundesnetzagentur und der oder de
 
 ### § 171 Mitwirkung bei technischen Ermittlungsmaßnahmen bei Mobilfunkendgeräten
 
-Jeder Betreiber eines öffentlichen Mobilfunknetzes hat den berechtigten Stellen nach § 100i Absatz 1 der Strafprozessordnung, § 53 des Bundeskriminalamtgesetzes, § 41 des Bundespolizeigesetzes, § 12 Absatz 1 des MAD-Gesetzes, § 9 Absatz 4 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 5 des BND-Gesetzes, oder nach Landesrecht nach Maßgabe der Rechtsverordnung nach § 170 Absatz 5 und der Technischen Richtlinie nach § 170 Absatz 6 ohne dass dies dem Endnutzer bekannt wird,
+Jeder Betreiber eines öffentlichen Mobilfunknetzes hat den berechtigten Stellen nach § 100i Absatz 1 der Strafprozessordnung, § 53 des Bundeskriminalamtgesetzes, § 41 des Bundespolizeigesetzes, § 12 Absatz 1 des MAD-Gesetzes, § 16 Absatz 1 des Bundesverfassungsschutzgesetzes, § 32 des BND-Gesetzes oder nach Landesrecht nach Maßgabe der Rechtsverordnung nach § 170 Absatz 5 und der Technischen Richtlinie nach § 170 Absatz 6 ohne dass dies dem Endnutzer bekannt wird,
 
 - 1. den Einsatz von technischen Mitteln der berechtigten Stellen in seinem Mobilfunknetz zu ermöglichen, die der Ermittlung folgender Informationen von Mobilfunkendgeräten dienen:
 
@@ -4257,17 +4259,13 @@ Eine Verwendung der Protokolldaten für andere Zwecke ist unzulässig. Die Proto
 
 - 5. an die Verfassungsschutzbehörden des Bundes und der Länder, soweit dies aufgrund tatsächlicher Anhaltspunkte im Einzelfall erforderlich ist zur Aufklärung bestimmter Bestrebungen oder Tätigkeiten nach
 
-  - a) § 3 Absatz 1 des Bundesverfassungsschutzgesetzes oder
+  - a) § 2 Absatz 1 des Bundesverfassungsschutzgesetzes oder
 
   - b) einem zum Verfassungsschutz (§ 1 Absatz 1 des Bundesverfassungsschutzgesetzes) landesgesetzlich begründeten Beobachtungsauftrag der Landesbehörde, insbesondere zum Schutz der verfassungsmäßigen Ordnung vor Bestrebungen und Tätigkeiten der organisierten Kriminalität,
 
 - 6. an den Militärischen Abschirmdienst, soweit dies aufgrund tatsächlicher Anhaltspunkte im Einzelfall zur Wahrnehmung der Aufgaben nach § 2 Absatz 1, 4 oder 5 des MAD-Gesetzes erforderlich ist,
 
-- 7. an den Bundesnachrichtendienst, soweit dies erforderlich ist
-
-  - a) zur politischen Unterrichtung der Bundesregierung, wenn im Einzelfall tatsächliche Anhaltspunkte dafür vorliegen, dass durch die Auskunft Informationen über das Ausland gewonnen werden können, die von außen- und sicherheitspolitischer Bedeutung für die Bundesrepublik Deutschland sind und zu deren Aufklärung das Bundeskanzleramt den Bundesnachrichtendienst beauftragt hat, oder
-
-  - b) zur Früherkennung von aus dem Ausland drohenden Gefahren von internationaler Bedeutung, wenn im Einzelfall tatsächliche Anhaltspunkte dafür vorliegen, dass durch die Auskunft Erkenntnisse gewonnen werden können mit Bezug zu den in § 4 Absatz 3 Nummer 1 des BND-Gesetzes genannten Gefahrenbereichen oder zum Schutz der in § 4 Absatz 3 Nummer 2 und 3 des BND-Gesetzes genannten Rechtsgüter,
+- 7. an den Bundesnachrichtendienst, soweit tatsächliche Anhaltspunkte dafür vorliegen, dass dies im Einzelfall zur Erfüllung seiner Aufgaben erforderlich ist,
 
 - 8. an das Bundesamt für Sicherheit in der Informationstechnik zum Schutz der Versorgung der Bevölkerung in den Sektoren des § 2 Nummer 4 des KRITIS-Dachgesetzes oder der öffentlichen Sicherheit, um damit eine Beeinträchtigung der Sicherheit oder Funktionsfähigkeit informationstechnischer Systeme einer kritischen Anlage oder eines Unternehmens im besonderen öffentlichen Interesse abzuwenden, wenn Tatsachen den Schluss auf ein wenigstens seiner Art nach konkretisiertes und zeitlich absehbares Geschehen zulassen, das auf die informationstechnischen Systeme bestimmbarer Infrastrukturen oder Unternehmen abzielen wird, und die in die Auskunft aufzunehmenden Daten im Einzelfall erforderlich sind, um den Betreiber der betroffenen kritischen Anlage oder das betroffene Unternehmen im besonderen öffentlichen Interesse vor dieser Beeinträchtigung zu warnen, über diese zu informieren oder bei deren Beseitigung zu beraten oder zu unterstützen.
 
@@ -4341,17 +4339,13 @@ Eine Verwendung der Protokolldaten für andere Zwecke ist unzulässig. Die Proto
 
 - 5. die Verfassungsschutzbehörden des Bundes und der Länder, soweit dies aufgrund tatsächlicher Anhaltspunkte im Einzelfall erforderlich ist zur Aufklärung bestimmter Bestrebungen oder Tätigkeiten nach
 
-  - a) § 3 Absatz 1 des Bundesverfassungsschutzgesetzes oder
+  - a) § 2 Absatz 1 des Bundesverfassungsschutzgesetzes oder
 
   - b) einem zum Verfassungsschutz (§ 1 Absatz 1 des Bundesverfassungsschutzgesetzes) landesgesetzlich begründeten Beobachtungsauftrag der Landesbehörde, insbesondere zum Schutz der verfassungsmäßigen Ordnung vor Bestrebungen und Tätigkeiten der organisierten Kriminalität,
 
 - 6. an den Militärischen Abschirmdienst, soweit dies aufgrund tatsächlicher Anhaltspunkte im Einzelfall zur Wahrnehmung der Aufgaben nach § 2 Absatz 1, 4 oder 5 des MAD-Gesetzes erforderlich ist,
 
-- 7. den Bundesnachrichtendienst, soweit dies erforderlich ist
-
-  - a) zur politischen Unterrichtung der Bundesregierung, wenn im Einzelfall tatsächliche Anhaltspunkte dafür vorliegen, dass durch die Auskunft Informationen über das Ausland gewonnen werden können, die von außen- und sicherheitspolitischer Bedeutung für die Bundesrepublik Deutschland sind und zu deren Aufklärung das Bundeskanzleramt den Bundesnachrichtendienst beauftragt hat, oder
-
-  - b) zur Früherkennung von aus dem Ausland drohenden Gefahren von internationaler Bedeutung, wenn im Einzelfall tatsächliche Anhaltspunkte dafür vorliegen, dass durch die Auskunft Erkenntnisse gewonnen werden können mit Bezug zu den in § 4 Absatz 3 Nummer 1 des BND-Gesetzes genannten Gefahrenbereichen oder zum Schutz der in § 4 Absatz 3 Nummer 2 und 3 des BND-Gesetzes genannten Rechtsgüter,
+- 7. den Bundesnachrichtendienst, soweit tatsächliche Anhaltspunkte dafür vorliegen, dass dies im Einzelfall zur nachrichtendienstlichen Auslandsaufklärung erforderlich ist,
 
 - 8. an das Bundesamt für Sicherheit in der Informationstechnik zum Schutz der Versorgung der Bevölkerung in den Sektoren des § 2 Nummer 4 des KRITIS-Dachgesetzes oder der öffentlichen Sicherheit, um damit eine Beeinträchtigung der Sicherheit oder Funktionsfähigkeit informationstechnischer Systeme einer kritischen Anlage oder eines Unternehmens im besonderen öffentlichen Interesse abzuwenden, wenn Tatsachen den Schluss auf ein wenigstens seiner Art nach konkretisiertes und zeitlich absehbares Geschehen zulassen, das auf die informationstechnischen Systeme bestimmbarer Infrastrukturen oder Unternehmen abzielen wird, und die in die Auskunft aufzunehmenden Daten im Einzelfall erforderlich sind, um den Betreiber der betroffenen kritischen Anlage oder das betroffene Unternehmen im besonderen öffentlichen Interesse vor dieser Beeinträchtigung zu warnen, über diese zu informieren oder bei deren Beseitigung zu beraten oder zu unterstützen.
 
@@ -4487,7 +4481,7 @@ Der nach § 175 Absatz 1 Verpflichtete hat der Bundesnetzagentur das Sicherheits
 
 (1) Betreiber öffentlicher Telekommunikationsnetze haben dem Bundesministerium für Digitales und Staatsmodernisierung auf Anfrage entgeltfrei Auskünfte über die Strukturen der Telekommunikationsnetze sowie bevorstehende Änderungen zu erteilen. Einzelne Telekommunikationsvorgänge und Bestandsdaten von Endnutzern dürfen nicht Gegenstand einer Auskunft nach dieser Vorschrift sein.
 
-(2) Anfragen nach Absatz 1 sind nur zulässig, wenn ein entsprechendes Ersuchen des Bundesnachrichtendienstes vorliegt und soweit die Auskunft zur Erfüllung der Aufgaben nach den §§ 5 und 8 des Artikel 10-Gesetzes oder den §§ 19, 24, 26, 32 und 33 des BND-Gesetzes erforderlich ist. Die Verwendung einer nach dieser Vorschrift erlangten Auskunft zu anderen Zwecken ist ausgeschlossen.
+(2) Anfragen nach Absatz 1 sind nur zulässig, wenn ein entsprechendes Ersuchen des Bundesnachrichtendienstes vorliegt und soweit die Auskunft zur Erfüllung der Aufgaben nach § 2 Absatz 1 und § 49 Absatz 1 Satz 1 des BND-Gesetzes erforderlich ist. Die Verwendung einer nach dieser Vorschrift erlangten Auskunft zu anderen Zwecken ist ausgeschlossen.
 
 ### § 183 Kontrolle und Durchsetzung von Verpflichtungen
 

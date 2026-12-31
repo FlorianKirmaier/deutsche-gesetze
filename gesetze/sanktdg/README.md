@@ -3,6 +3,7 @@
 - **Abkürzung:** SanktDG
 - **Ausfertigung:** 2022-12-19
 - **Fundstelle:** BGBl I 2022, 2606
+- **Hinweis:** Änderung durch Art. 16 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/sanktdg/> (BJNR260610022.xml)
 
 > (+++ Textnachweis ab: 28.12.2022 +++)

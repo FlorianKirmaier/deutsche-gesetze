@@ -3,8 +3,7 @@
 - **Abkürzung:** MessbG
 - **Ausfertigung:** 2016-08-29
 - **Fundstelle:** BGBl I 2016, 2034
-- **Stand:** Zuletzt geändert durch Art. 17 G v. 18.12.2025 I Nr. 347
-- **Hinweis:** Änderung durch Art. 4 G v. 21.12.2026 I Nr. 426 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Stand:** Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 426
 - **Sonst:** Das G ist gem. Art. 16 G v. 29.8.2016 I 2034 am 2.9.2016 in Kraft getreten
 - **Quelle:** <https://www.gesetze-im-internet.de/messbg/> (BJNR203410016.xml)
 

@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1994-08-02
 - **Fundstelle:** BGBl I 1994, 1954
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 27.2.2024 I Nr. 71
+- **Hinweis:** Änderung durch Art. 23 Abs. 15 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** G tritt gem. § 21 Abs. 1 Satz 2 iVm Abschn. I Bek. v. 4.11.1996 II 2618 mWv 29.4.1997 in Kraft.
 - **Sonst:** §§ 1 bis 7, 12, 15 Abs. 1 Nr. 1 Buchst. b u. Nr. 3, Abs. 2 u. 3, § 16 Abs. 1 Nr. 1, Abs. 5 u. 6 u. §§ 19 u. 20 sind gem. § 21 Abs. 1 Satz 1 iVm Abschn. I Bek. v. 4.11.1996 II 2618 mWv 16.11.1996 in Kraft getreten.
 - **Quelle:** <https://www.gesetze-im-internet.de/cw_ag/> (BJNR195400994.xml)

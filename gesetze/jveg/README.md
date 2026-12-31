@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2004-05-05
 - **Fundstelle:** BGBl I 2004, 718, 776
 - **Stand:** Zuletzt geändert durch Art. 13 G v. 8.12.2025 I Nr. 318
+- **Hinweis:** Änderung durch Art. 23 Abs. 26 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/jveg/> (BJNR077600004.xml)
 
 > (+++ Textnachweis ab: 1.7.2004 +++)

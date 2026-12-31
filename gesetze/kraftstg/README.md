@@ -5,6 +5,7 @@
 - **Fundstelle:** RGBl I 1927, 509
 - **Neuf:** Neugefasst durch Bek. v. 26.9.2002 I 3818;
 - **Stand:** zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 342
+- **Hinweis:** Änderung durch Art. 23 Abs. 31 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/kraftstg/> (BJNR005090927.xml)
 
 Dieses Gesetz dient der Umsetzung folgender Richtlinien: 1. Richtlinie 1999/62/EG des Europäischen Parlaments und des Rates vom 17. Juni 1999 über die Erhebung von Gebühren für die Benutzung bestimmter Verkehrswege durch schwere Nutzfahrzeuge (ABl. EG Nr. L 187 S. 42), 2. Richtlinie 98/69/EG des Europäischen Parlaments und des Rates vom 13. Oktober 1998 über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen und zur Änderung der Richtlinie 70/220/EWG des Rates (ABl. EG Nr. L 350 S. 1).

@@ -6,6 +6,7 @@
 - **Stand:** Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
 - **Hinweis:** Änderung durch Art. 8c G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Hinweis:** Änderung durch Art. 8d G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 23 Abs. 49 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/aentg_2009/> (BJNR079900009.xml)
 
 > (+++ Textnachweis ab: 24.4.2009 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2018/957 (CELEX Nr: 32018L0957) vgl. Art. 2 G v. 11.7.2019 I 1066 EURL 2020/1057 (CELEX Nr: 32020L1057) vgl. G v. 28.6.2023 I Nr. 172 EURL 67/2014 (CELEX Nr: 32014L0067) vgl. G v. 28.6.2023 I Nr. 172 +++)

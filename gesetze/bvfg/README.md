@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1953, 201
 - **Neuf:** Neugefasst durch Bek. v. 10.8.2007 I 1902;
 - **Stand:** zuletzt geändert durch Art. 12 Abs. 1 G v. 29.6.2026 I Nr. 197
+- **Hinweis:** Änderung durch Art. 23 Abs. 23 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bvfg/> (BJNR002010953.xml)
 
 > (+++ Textnachweis Geltung ab: 28.6.1985 +++)(+++ Maßgaben aufgrund des EinigVtr vgl. BVFG Anhang EV +++)

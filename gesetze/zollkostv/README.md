@@ -4,7 +4,8 @@
 - **Ausfertigung:** 2009-09-06
 - **Fundstelle:** BGBl I 2009, 3001
 - **Stand:** Zuletzt geändert durch Art. 3 V v. 21.10.2019 I 1514
-- **Hinweis:** Änderung durch Art. 4 V v. 21.12.2026 I Nr. 419 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 4 V v. 21.12.2026 I Nr. 419 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 24 Abs. 7 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/zollkostv/> (BJNR300100009.xml)
 
 > (+++ Textnachweis ab: 1.10.2009 +++)(+++ Zur Anwendung vgl. § 12 +++)

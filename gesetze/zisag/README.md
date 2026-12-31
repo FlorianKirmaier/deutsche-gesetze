@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2004-03-31
 - **Fundstelle:** BGBl I 2004, 482
 - **Stand:** Zuletzt geändert durch Art. 26 Abs. 7 G v. 20.11.2019 I 1724
+- **Hinweis:** Änderung durch Art. 23 Abs. 27 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** Zum Inkrafttreten vgl. § 7
 - **Quelle:** <https://www.gesetze-im-internet.de/zisag/> (BJNR048200004.xml)
 

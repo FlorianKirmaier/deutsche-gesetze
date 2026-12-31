@@ -66,7 +66,7 @@ Folgende Vorschriften der Verordnung (EU) Nr. 575/2013, der Verordnung (EU) 2022
 
 - 5. § 12 des Kreditwesengesetzes,
 
-- 6. die Artikel 387 bis 410 der Verordnung (EU) Nr. 575/2013 sowie die §§ 13 bis 13c, 15 und 17 bis 22 des Kreditwesengesetzes,
+- 6. die Artikel 387 bis 410 der Verordnung (EU) Nr. 575/2013 sowie die §§ 13 bis 13c, 15, 17 bis 19 und 21 des Kreditwesengesetzes,
 
 - 7. § 23 des Kreditwesengesetzes,
 

@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1971, 243
 - **Neuf:** Neugefasst durch Bek. v. 21.9.1984 I 1229, 1985 I 195;
 - **Stand:** zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199
+- **Hinweis:** Änderung durch Art. 23 Abs. 24 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/bzrg/> (BJNR002430971.xml)
 

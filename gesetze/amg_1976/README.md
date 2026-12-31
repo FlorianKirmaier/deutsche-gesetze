@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1976, 2445 (2448)
 - **Neuf:** Neugefasst durch Bek. v. 12.12.2005 I 3394;
 - **Stand:** zuletzt geändert durch Art. 5 G v. 14.12.2026 I Nr. 383
+- **Hinweis:** Änderung durch Art. 9 G v. 22.12.2026 I Nr. 438 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/amg_1976/> (BJNR024480976.xml)
 
 > (+++ Textnachweis Geltung ab: 6.6.1986 +++) (+++ Zur Anwendung vgl. §§ 63j, 109, 141 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 84/2010 (CELEX Nr.: 32010L0084) EURL 62/2011 (CELEX Nr.: 32011L0062) EURL 24/2011 (CELEX Nr.: 32011L0024) vgl. G v. 19.10.2012 I 2192 +++)

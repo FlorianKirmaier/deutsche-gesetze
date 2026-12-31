@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-07-15
 - **Fundstelle:** BGBl I 2009, 1870, 1908
 - **Stand:** Zuletzt geändert durch Art. 47 G v. 2.12.2024 I Nr. 387
+- **Hinweis:** Änderung durch Art. 23 Abs. 34 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/bierstg_2009/> (BJNR190800009.xml)
 
 > (+++ Textnachweis ab: 1.4.2010 +++)

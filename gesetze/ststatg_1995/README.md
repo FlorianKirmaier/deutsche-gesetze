@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1995-10-11
 - **Fundstelle:** BGBl I 1995, 1250, 1409
 - **Stand:** Zuletzt geändert durch Art. 46 G v. 2.12.2024 I Nr. 387
-- **Hinweis:** Änderung durch Art. 33 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 33 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/ststatg_1995/> (BJNR140900995.xml)
 
 > (+++ Textnachweis ab: 21.10.1995 +++)
@@ -250,6 +250,8 @@ die Einzelangaben ohne Hilfsmerkmale aus den Statistiken nach § 1 Abs. 1. Absat
 sowie für alle später durchgeführten Statistiken, die nach § 1 Abs. 1 Nr. 1 bis 6 des Gesetzes über Steuerstatistiken vom 6. Dezember 1966 (BGBl. I S. 665), zuletzt geändert durch Artikel 3 des Gesetzes vom 19. Dezember 1986 (BGBl. I S. 2555), oder nach Maßgabe dieses Gesetzes durchgeführt werden.
 
 (8) Für die Zerlegung des Kirchensteueraufkommens der öffentlich-rechtlichen Religionsgesellschaften auf die Diözesen, Landeskirchen und sonstigen regionalen Gliederungen dürfen den öffentlich-rechtlichen Religionsgesellschaften von den statistischen Ämtern der Länder aus der Lohn- und Einkommensteuerstatistik für ihre Steuerschuldner mit Kirchenlohnsteuer die Einzelangaben Kirchenlohnsteuer und Religionszugehörigkeit mit dem amtlichen Gemeindeschlüssel der Wohnsitzgemeinde übermittelt werden.
+
+(9) Das Statistische Bundesamt erstellt nach erfolgreicher fachlicher und technischer Eignungsprüfung Forschungsdatensätze aus den Einzelangaben zu den Steuerstatistiken nach § 1 Absatz 1 und stellt diese für die Durchführung wissenschaftlicher Vorhaben gemäß § 16 Absatz 6 des Bundesstatistikgesetzes zur Verfügung.
 
 ### § 7a Zusammenführung von Einzelangaben
 

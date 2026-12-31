@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-10-05
 - **Fundstelle:** BGBl I 2009, 3262, 3319
 - **Stand:** Zuletzt geändert durch Art. 48 G v. 2.12.2024 I Nr. 387
+- **Hinweis:** Änderung durch Art. 24 Abs. 14 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/bierstv_2010/> (BJNR331900009.xml)
 
 > (+++ Textnachweis ab: 1.4.2010 +++)

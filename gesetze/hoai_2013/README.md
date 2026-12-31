@@ -3,7 +3,7 @@
 - **Abkürzung:** HOAI 2013
 - **Ausfertigung:** 2013-07-10
 - **Fundstelle:** BGBl I 2013, 2276
-- **Stand:** Zuletzt geändert durch Art. 3 G v. 22.3.2023 I Nr. 88
+- **Stand:** Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 436
 - **Quelle:** <https://www.gesetze-im-internet.de/hoai_2013/> (BJNR227600013.xml)
 
 > (+++ Textnachweis ab: 17.7.2013 +++)(+++ Zur Anwendung vgl. § 44, § 52, § 56 und § 57 +++)
@@ -260,7 +260,7 @@ Der Vorentwurf, Entwurf oder Plan ist jeweils in der vorgeschriebenen Fassung mi
 
 - 2. für die Leistungsphase 2 (Entwurf zur öffentlichen Auslegung)
 
-  Entwurf für die öffentliche Auslegung nach den Bestimmungen des Baugesetzbuches mit 30 Prozent,
+  Entwurf für die Öffentlichkeits- und Behördenbeteiligung nach § 3 Absatz 1 und § 4 Absatz 2 des Baugesetzbuches mit 30 Prozent,
 
 - 3. für die Leistungsphase 3 (Plan zur Beschlussfassung)
 
@@ -2331,7 +2331,7 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 2 (zu § 18 Absatz 2)Grundleistungen im Leistungsbild Flächennutzungsplan
 
-(Fundstelle: BGBl. I 2013, 2324)
+(Fundstelle: BGBl. I 2013, 2324; bzgl. einzelner Änderungen vgl. Fußnote)
 
 Das Leistungsbild Flächennutzungsplan setzt sich aus folgenden Grundleistungen je Leistungsphase zusammen:
 
@@ -2367,7 +2367,7 @@ Das Leistungsbild Flächennutzungsplan setzt sich aus folgenden Grundleistungen 
 
 - 2. Leistungsphase 2:
 
-  Entwurf zur öffentlichen Auslegung
+  Entwurf zur Öffentlichkeits- und Behördenbeteiligung nach § 3 Absatz 1 und § 4 Absatz 2 des Baugesetzbuches
 
   - a) Erarbeiten des Entwurfes in der vorgeschriebenen Fassung mit Begründung für die Öffentlichkeits- und Behördenbeteiligung nach den Bestimmungen des Baugesetzbuchs
 
@@ -2393,7 +2393,7 @@ Das Leistungsbild Flächennutzungsplan setzt sich aus folgenden Grundleistungen 
 
 ### Anlage 3 (zu § 19 Absatz 2)Grundleistungen im Leistungsbild Bebauungsplan
 
-(Fundstelle: BGBl. I 2013, 2325)
+(Fundstelle: BGBl. I 2013, 2325; bzgl. einzelner Änderungen vgl. Fußnote)
 
 Das Leistungsbild Bebauungsplan setzt sich aus folgenden Grundleistungen je Leistungsphase zusammen:
 
@@ -2429,7 +2429,7 @@ Das Leistungsbild Bebauungsplan setzt sich aus folgenden Grundleistungen je Leis
 
 - 2. Leistungsphase 2:
 
-  Entwurf zur öffentlichen Auslegung
+  Entwurf zur Öffentlichkeits- und Behördenbeteiligung nach § 3 Absatz 1 und § 4 Absatz 2 des Baugesetzbuches
 
   - a) Erarbeiten des Entwurfes in der vorgeschriebenen Fassung mit Begründung für die Öffentlichkeits- und Behördenbeteiligung nach den Bestimmungen des Baugesetzbuchs
 

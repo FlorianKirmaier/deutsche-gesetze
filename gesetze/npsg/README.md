@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2016-11-21
 - **Fundstelle:** BGBl I 2016, 2615
 - **Stand:** Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383
+- **Hinweis:** Änderung durch Art. 23 Abs. 53 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/npsg/> (BJNR261510016.xml)
 
 > (+++ Textnachweis ab: 26.11.2016 +++) (+++ Zur Anwendung vgl. §§ 1, 5 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Notifizierung der EURL 2015/1535 (CELEX Nr: 32015L1535) vgl. V v. 27.9.2022 I 1552 vgl. V v. 21.6.2024 I Nr. 210 vgl. V v. 26.11.2025 I Nr. 292 vgl. G v. 7.1.2026 I Nr. 2 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 7.1.2026 I Nr. 2 +++)

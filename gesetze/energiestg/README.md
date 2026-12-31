@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2006-07-15
 - **Fundstelle:** BGBl I 2006, 1534 (2008 I 660, 1007)
 - **Stand:** Zuletzt geändert durch Art. 11 G v. 25.9.2026 I Nr. 275
+- **Hinweis:** Änderung durch Art. 23 Abs. 37 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** § 66 ist gem. Art. 3 Abs. 2 G v. 15.7.2006 I 1534 am 20.7.2006 in Kraft getreten
 - **Sonst:** § 3a ist gem. Art. 3 Abs. 4 Satz 1 G v. 15.7.2006 I 1534 iVm Bek. v. 7.4.2008 I 660 am 1.4.2008 in Kraft getreten
 - **Sonst:** § 58 ist gem. Art. 3 Abs. 3 Satz 1 G v. 15.7.2006 I 1534 iVm Bek. v. 8.5.2008 I 838, diese ersetzt durch Bek. v. 12.6.2008 I 1007, nach Maßgabe der Bek. v. 12.6.2008 I 1007 am 1.8.2006 in Kraft getreten

@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2016-04-12
 - **Fundstelle:** BGBl I 2016, 624
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 2.9.2026 I Nr. 250
+- **Hinweis:** Änderung durch Art. 3 G v. 22.12.2026 I Nr. 437 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/vgv_2016/> (BJNR062410016.xml)
 
 Diese Verordnung dient der Umsetzung der Richtlinie 2014/24/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die öffentliche Auftragsvergabe und zur Aufhebung der Richtlinie 2004/18/EG (ABl. L 94 vom 28.3.2014, S. 65).
@@ -632,7 +633,7 @@ Jede Bezugnahme auf eine Anforderung nach Nummer 2 Buchstabe a bis e ist mit dem
 
 (4) In der Leistungsbeschreibung kann ferner festgelegt werden, ob Rechte des geistigen Eigentums übertragen oder dem öffentlichen Auftraggeber daran Nutzungsrechte eingeräumt werden müssen.
 
-(5) Werden verpflichtende Zugänglichkeitserfordernisse im Sinne des § 121 Absatz 2 des Gesetzes gegen Wettbewerbsbeschränkungen mit einem Rechtsakt der Europäischen Union erlassen, so muss die Leistungsbeschreibung, soweit die Kriterien der Zugänglichkeit für Menschen mit Behinderungen oder der Konzeption für alle Nutzer betroffen sind, darauf Bezug nehmen.
+(5) Werden verpflichtende Zugänglichkeitserfordernisse im Sinne des § 121 Absatz 2 des Gesetzes gegen Wettbewerbsbeschränkungen mit einem Rechtsakt der Europäischen Union erlassen, so muss die Leistungsbeschreibung, soweit die Kriterien der Zugänglichkeit für Menschen mit Behinderungen oder der Konzeption für alle Nutzer betroffen sind, darauf Bezug nehmen. Für die in Artikel 2 der Richtlinie (EU) 2019/882 genannten Produkte und Dienstleistungen stellen die Barrierefreiheitsanforderungen des Anhangs I dieser Richtlinie verpflichtende Zugänglichkeitserfordernisse im Sinne des Satzes 1 dar.
 
 (6) In der Leistungsbeschreibung darf nicht auf eine bestimmte Produktion oder Herkunft oder ein besonderes Verfahren, das die Erzeugnisse oder Dienstleistungen eines bestimmten Unternehmens kennzeichnet, oder auf gewerbliche Schutzrechte, Typen oder einen bestimmten Ursprung verwiesen werden, wenn dadurch bestimmte Unternehmen oder bestimmte Produkte begünstigt oder ausgeschlossen werden, es sei denn, dieser Verweis ist durch den Auftragsgegenstand gerechtfertigt. Solche Verweise sind ausnahmsweise zulässig, wenn der Auftragsgegenstand anderenfalls nicht hinreichend genau und allgemein verständlich beschrieben werden kann; diese Verweise sind mit dem Zusatz „oder gleichwertig“ zu versehen.
 
@@ -1228,27 +1229,35 @@ Im Übrigen ist der öffentliche Auftraggeber grundsätzlich nicht verpflichtet,
 
 ### § 67 Beschaffung energieverbrauchsrelevanter Liefer- oder Dienstleistungen
 
-(1) Wenn energieverbrauchsrelevante Waren, technische Geräte oder Ausrüstungen Gegenstand einer Lieferleistung oder wesentliche Voraussetzung zur Ausführung einer Dienstleistung sind (energieverbrauchsrelevante Liefer- oder Dienstleistungen), sind die Anforderungen der Absätze 2 bis 5 zu beachten.
+(1) Sind energieverbrauchsrelevante Produkte Gegenstand einer Lieferleistung und besteht für die jeweilige Produktgruppe eine Eintragungspflicht in die nach Artikel 12 der Verordnung (EU) 2017/1369 eingerichtete Produktdatenbank,
 
-(2) In der Leistungsbeschreibung sollen im Hinblick auf die Energieeffizienz insbesondere folgende Anforderungen gestellt werden:
+- 1. ist im Falle einer Eintragungspflicht nach Artikel 4 Absatz 1 oder 2 der Verordnung (EU) 2017/1369 in der Leistungsbeschreibung mindestens die untere der beiden höchsten in der Produktdatenbank für die Produktgruppe aufgeführten Energieeffizienzklassen zu fordern, in denen eine wesentliche Anzahl von Produkten verfügbar ist, und
 
-- 1. das höchste Leistungsniveau an Energieeffizienz und,
+- 2. ist bei der Beschaffung von Reifen, für die eine Eintragungspflicht nach Artikel 5 Absatz 1 oder 2 der Verordnung (EU) 2020/740 besteht, in der Leistungsbeschreibung die höchste in der Produktdatenbank für die Produktgruppe aufgeführte Energieeffizienzklasse zu fordern, sofern nicht mit Blick auf die Nasshaftungseigenschaften oder die Abrollgeräusche Gründe der öffentlichen Sicherheit oder der öffentlichen Gesundheit ein Absehen von dieser Anforderung rechtfertigen.
 
-- 2. soweit vorhanden, die höchste Energieeffizienzklasse im Sinne der Energieverbrauchskennzeichnungsverordnung.
+Sind von Satz 1 Nummer 1 erfasste energieverbrauchsrelevante Produkte Teile einer zu beschaffenden Verbundanlage im Sinne des Artikels 4 Absatz 5 der Verordnung (EU) 2017/1369, so kann mit Blick auf die einzelnen von Satz 1 Nummer 1 erfassten Bestandteile der Verbundanlage von der Vorgabe des Satzes 1 Nummer 1 abgewichen werden, wenn für die Verbundanlage als solche in der Leistungsbeschreibung die höchste laut der Produktdatenbank verfügbare Energieeffizienzklasse gefordert wird.
 
-(3) In der Leistungsbeschreibung oder an anderer geeigneter Stelle in den Vergabeunterlagen sind von den Bietern folgende Informationen zu fordern:
+(2) Werden energieverbrauchsrelevante Produkte beschafft, die nicht unter Absatz 1 fallen und die von einer Durchführungsmaßnahme nach Artikel 15 der Richtlinie 2009/125/EG oder einem delegierten Rechtsakt nach Artikel 4 der Verordnung (EU) 2024/1781 erfasst sind, so sind in der Leistungsbeschreibung mindestens die jeweils in der produktspezifischen Durchführungsmaßnahme oder dem produktspezifischen delegierten Rechtsakt festgelegten Referenzwerte für die Energieeffizienz zu fordern.
 
-- 1. konkrete Angaben zum Energieverbrauch, es sei denn, die auf dem Markt angebotenen Waren, technischen Geräte oder Ausrüstungen unterscheiden sich im zulässigen Energieverbrauch nur geringfügig, und
+(3) Sind zur Ausführung eines Dienstleistungsauftrags energieverbrauchsrelevante Produkte erforderlich, die unter die Absätze 1 oder 2 fallen, so ist als besondere Bedingung für die Ausführung des Auftrags festzulegen, dass nur solche Produkte verwendet werden, welche die Anforderungen nach den Absätzen 1 oder 2 erfüllen. Dies gilt jedoch nur, soweit die Produkte neu sind und sie ausschließlich oder teilweise zum Zweck der Ausführung der Dienstleistung erworben werden.
+
+(4) Werden energieverbrauchsrelevante Produkte beschafft, die nicht unter die Absätze 1 oder 2 fallen, oder werden Dienstleistungen beschafft, für deren Ausführung energieverbrauchsrelevante Produkte, die nicht unter die Absätze 1 oder 2 fallen, eine wesentliche Voraussetzung sind, soll in der Leistungsbeschreibung oder in den Ausführungsbedingungen im Hinblick auf die Energieeffizienz dieser Produkte das höchste Leistungsniveau gefordert werden. Für die in Satz 1 genannten Produkte, die wesentliche Voraussetzung für die Ausführung einer Dienstleistung sind, gilt Absatz 3 Satz 2 entsprechend.
+
+(5) Werden energieverbrauchsrelevante Produkte beschafft, die unter die Absätze 1, 2 oder 4 fallen, oder werden Dienstleistungen beschafft, für deren Ausführung energieverbrauchsrelevante Produkte, die unter die Absätze 1, 2 oder 4 fallen, eine wesentliche Voraussetzung sind, sollen in der Leistungsbeschreibung oder an anderer geeigneter Stelle in den Vergabeunterlagen von den Bietern folgende Informationen gefordert werden:
+
+- 1. konkrete Angaben zum Energieverbrauch, es sei denn, die auf dem Markt angebotenen Produkte unterscheiden sich im zulässigen Energieverbrauch nur geringfügig, und
 
 - 2. in geeigneten Fällen
 
   - a) eine Analyse minimierter Lebenszykluskosten oder
 
-  - b) die Ergebnisse einer Buchstabe a vergleichbaren Methode zur Überprüfung der Wirtschaftlichkeit.
+  - b) die Ergebnisse einer der Analyse nach Buchstabe a vergleichbaren Methode zur Überprüfung der Wirtschaftlichkeit.
 
-(4) Der öffentliche Auftraggeber darf nach Absatz 3 übermittelte Informationen überprüfen und hierzu ergänzende Erläuterungen von den Bietern fordern.
+Der öffentliche Auftraggeber darf nach Satz 1 übermittelte Informationen überprüfen und hierzu ergänzende Erläuterungen von den Bietern fordern. Bei der Ermittlung des wirtschaftlichsten Angebotes soll die anhand der Informationen nach den Sätzen 1 und 2 ermittelte Energieeffizienz als Zuschlagskriterium angemessen berücksichtigt werden. Für die in Satz 1 genannten Produkte, die wesentliche Voraussetzung für die Ausführung einer Dienstleistung sind, gilt Absatz 3 Satz 2 entsprechend.
 
-(5) Im Rahmen der Ermittlung des wirtschaftlichsten Angebotes ist die anhand der Informationen nach Absatz 3 oder der Ergebnisse einer Überprüfung nach Absatz 4 zu ermittelnde Energieeffizienz als Zuschlagskriterium angemessen zu berücksichtigen.
+(6) Die Anforderungen der Absätze 1 bis 3 gelten nicht, wenn ihre Einhaltung im konkreten Fall technisch nicht durchführbar ist, insbesondere wenn ihre Einhaltung eine technische Unvereinbarkeit der zu beschaffenden Leistungen mit den Eigenschaften bereits vorhandener Infrastrukturen oder Systeme mit sich bringen würde. Die Anforderungen der Absätze 1 bis 5 gelten nicht, wenn ihre Einhaltung zu einer erheblichen Gefahr für die öffentliche Sicherheit führen, die zeitnahe Vermeidung oder Beseitigung einer Notlage im Bereich der öffentlichen Gesundheit oder die Einsatzfähigkeit der Bundeswehr beeinträchtigen würde.
+
+(7) Bei der Vergabe von Aufträgen, die in erheblicher Weise energieverbrauchsrelevante Dienstleistungen zum Gegenstand haben, ist zu prüfen, ob anstelle eines herkömmlichen Vertrags zur Erbringung der Dienstleistung mit Blick auf eine langfristige Energieeinsparung der Abschluss eines Energieleistungsvertrages im Sinne des § 3 Absatz 1 Nummer 8a des Gebäudemodernisierungsgesetzes vom 8. August 2020 (BGBl. I S. 1728), das zuletzt durch Artikel 1 des Gesetzes vom 23. Juli 2026 (BGBl. 2026 I Nr. 226) geändert worden ist, in der jeweils geltenden Fassung zweckmäßig ist. Die Dokumentationspflichten nach § 8 finden auf die Prüfpflicht nach Satz 1 keine Anwendung.
 
 ### § 68 (weggefallen)
 
@@ -1374,9 +1383,9 @@ Architekten- und Ingenieurleistungen werden in der Regel im Verhandlungsverfahre
 
 ## Abschnitt 7 – Übergangs- und Schlussbestimmungen
 
-### § 81 Übergangsbestimmungen
+### § 81 Übergangsbestimmung
 
-Zentrale Beschaffungsstellen im Sinne von § 120 Absatz 4 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen können bis zum 18. April 2017, andere öffentliche Auftraggeber bis zum 18. Oktober 2018, abweichend von § 53 Absatz 1 die Übermittlung der Angebote, Teilnahmeanträge und Interessensbestätigungen auch auf dem Postweg, anderem geeigneten Weg, Fax oder durch die Kombination dieser Mittel verlangen. Dasselbe gilt für die sonstige Kommunikation im Sinne des § 9 Absatz 1, soweit sie nicht die Übermittlung von Bekanntmachungen und die Bereitstellung der Vergabeunterlagen betrifft.
+§ 67 ist nicht auf Vergabeverfahren anzuwenden, die vor dem 31. Dezember 2026 eingeleitet worden sind.
 
 ### § 82 Fristenberechnung
 

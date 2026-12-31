@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2020-12-17
 - **Fundstelle:** BGBl I 2020, 3026
 - **Stand:** Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 359
+- **Hinweis:** Änderung durch Art. 24 Abs. 30 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/behv/> (BJNR302600020.xml)
 
 > (+++ Textnachweis ab: 24.12.2020 +++) (+++ Zur Nichtanwendung vgl. § 11 Abs. 2 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 11.9.2025 I Nr. 209 +++)

@@ -5,6 +5,7 @@
 - **Fundstelle:** RGBl 1897, 139
 - **Neuf:** Neugefasst durch Bek. v. 26.5.1994 I 1114;
 - **Stand:** zuletzt geändert durch Art. 3 G v. 22.6.2026 I Nr. 192
+- **Hinweis:** Änderung durch Art. 6 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/gbo/> (BJNR001390897.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1978 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2016/680 (CELEX Nr: 32016L0680) vgl. Art. 15 G v. 20.11.2019 I 1724 +++)

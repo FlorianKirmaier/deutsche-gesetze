@@ -4,7 +4,8 @@
 - **Ausfertigung:** 2002-04-22
 - **Fundstelle:** BGBl I 2002, 1310
 - **Stand:** Zuletzt geändert Art. 9 G v. 22.10.2026 I Nr. 320
-- **Hinweis:** Mittelbare Änderung durch Art. 10 G v. 22.10.2026 I Nr. 320 ist berücksichtigt
+- **Hinweis:** Änderung durch Art. 23 Abs. 60 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
+- **Sonst:** Mittelbare Änderung durch Art. 10 G v. 22.10.2026 I Nr. 320 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/findag/> (BJNR131010002.xml)
 
 > (+++ Textnachweis ab: 26.4.2002 +++) (+++ Zur Anwendung vgl. §§ 4j +++)(+++ Zur Anwendung vgl. § 16j Abs. 5a +++)(+++ Zur Anwendung vgl. § 16k +++)(+++ Zur Anwendung vgl. § 16n Abs. 1 +++)(+++ Zur Anwendung vgl. § 16n Abs. 6 +++)(+++ Zur Anwendung vgl. §§ 22, 23 u. 24 +++)(+++ Zur Anwendung d. § 4j Abs. 1 vgl. § 18 Abs. 4 Nr. 2 BerVersV 2017 +++)(+++ Zur Anwendung d. § 16b Abs. 1 Satz 1 vgl. § 23 Abs. 18 +++)(+++ Zur Anwendung d. § 16ka vgl. § 23 Abs. 18 +++)(+++ Zur Anwendung d. § 17 vgl. § 46 Abs. 3 ZKG +++)(+++ Zur Anwendung d. § 17 vgl. § 39 Abs. 3 ZAG 2018 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 25.9.2026 I Nr. 275 +++)

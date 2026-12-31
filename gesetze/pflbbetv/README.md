@@ -3,6 +3,7 @@
 - **Abkürzung:** PflBBetV
 - **Ausfertigung:** 2026-02-10
 - **Fundstelle:** BGBl. I 2026, Nr. 41
+- **Hinweis:** Änderung durch Art. 11 G v. 22.12.2026 I Nr. 438 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/pflbbetv/> (BJNR0290A0026.xml)
 
 > (+++ Textnachweis ab: 14.2.2026 +++)

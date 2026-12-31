@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2001-06-20
 - **Fundstelle:** BGBl I 2001, 1201
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 28.4.2014 I 442
-- **Hinweis:** Änderung durch Art. 8 V v. 21.12.2026 I Nr. 419 mWv 1.3.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 8 V v. 21.12.2026 I Nr. 419 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/frhfbremhgrv_2001/> (BJNR120100001.xml)
 
 > (+++ Textnachweis ab: 26.6.2001 +++)

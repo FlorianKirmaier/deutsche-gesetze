@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2016-05-04
 - **Fundstelle:** BGBl I 2016, 1158
 - **Stand:** Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 340
+- **Hinweis:** Änderung durch Art. 24 Abs. 18 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/enstransv/> (BJNR115810016.xml)
 
 > (+++ Textnachweis ab: 18.5.2016 +++)

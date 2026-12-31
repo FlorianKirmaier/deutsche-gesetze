@@ -8,6 +8,8 @@
 - **Hinweis:** Mittelbare Änderung durch Art. 10a Nr. 1 G v. 14.12.2026 I Nr. 383 ist berücksichtigt
 - **Hinweis:** Änderung durch Art. 10c G v. 14.12.2026 I Nr. 383 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Hinweis:** Änderung durch Art. 4 G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 6 G v. 21.12.2026 I Nr. 433 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 4 G v. 22.12.2026 I Nr. 438 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_4/> (BJNR138450976.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++)(+++ Maßgaben aufgrund EinigVtr vgl. SGB 4 Anhang EV; teilweise nicht mehr anzuwenden +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 355 +++)
@@ -2357,9 +2359,9 @@ Das Verwaltungsvermögen umfasst alle Vermögensgegenstände der Versicherungstr
 
   - c) Kreditinstitute unter den Voraussetzungen der Nummer 2 Buchstabe b und c,
 
-- 5. Anteilen an Sondervermögen nach dem Kapitalanlagegesetzbuch, wenn sichergestellt ist, dass für das Sondervermögen nur Vermögensgegenstände gemäß den Nummern 1 bis 4 und 6 dieser Vorschrift erworben werden dürfen; soweit danach eine Sicherungseinrichtung der Kreditwirtschaft vorausgesetzt ist, ist dies für die Vermögensgegenstände des Sondervermögens nicht erforderlich; das Sondervermögen muss von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach dem Kapitalanlagegesetzbuch verfügt, oder von einer Kapitalverwaltungsgesellschaft mit Sitz in einem Mitgliedstaat der Europäischen Union, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine vergleichbare Erlaubnis verfügt; eine damit verbundene Aufnahme von kurzfristigen Krediten durch die Kapitalverwaltungsgesellschaft für Rechnung des Sondervermögens ist bis zur Höhe von 10 Prozent des Wertes des Sondervermögens zulässig,
+- 5. Anteilen an Sondervermögen nach dem Kapitalanlagegesetzbuch, wenn sichergestellt ist, dass für das Sondervermögen nur Vermögensgegenstände gemäß den Nummern 1 bis 4 dieser Vorschrift erworben werden dürfen; soweit danach eine Sicherungseinrichtung der Kreditwirtschaft vorausgesetzt ist, ist dies für die Vermögensgegenstände des Sondervermögens nicht erforderlich; das Sondervermögen muss von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach dem Kapitalanlagegesetzbuch verfügt, oder von einer Kapitalverwaltungsgesellschaft mit Sitz in einem Mitgliedstaat der Europäischen Union, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine vergleichbare Erlaubnis verfügt; eine damit verbundene Aufnahme von kurzfristigen Krediten durch die Kapitalverwaltungsgesellschaft für Rechnung des Sondervermögens ist bis zur Höhe von 10 Prozent des Wertes des Sondervermögens zulässig,
 
-- 6. Forderungen, für die eine sichere Hypothek, Grund- oder Rentenschuld an einem Grundstück, Wohnungseigentum oder Erbbaurecht im Bereich der Europäischen Union besteht.
+- 6. (weggefallen)
 
 (1a) Das Verwaltungsvermögen kann mit Ausnahme der Mittel zur Finanzierung des Deckungskapitals für Altersrückstellungen, soweit in den besonderen Vorschriften für die einzelnen Versicherungszweige nichts Abweichendes bestimmt ist, auch angelegt werden in
 
@@ -2381,9 +2383,7 @@ Das Verwaltungsvermögen umfasst alle Vermögensgegenstände der Versicherungstr
 
 (4) Den Staaten der Europäischen Union stehen bei der Anwendung der Absätze 1 und 2 die Staaten des Abkommens über den Europäischen Wirtschaftsraum und die Schweiz gleich. Das gilt entsprechend auch für die weiteren Mitgliedstaaten der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung unter der Maßgabe, dass nur der Erwerb von Anlagen nach Absatz 1 Satz 1 Nummer 1, 2 Buchstabe a und Nummer 4 Buchstabe a und b auch von Ausstellern mit Sitz in einem dieser Staaten zulässig ist.
 
-### § 84 Beleihung von Grundstücken
-
-Eine Hypothek, Grundschuld oder Rentenschuld ist als sicher anzusehen, wenn die Beleihung die ersten zwei Drittel des Wertes des Grundstücks, Wohnungseigentums oder Erbbaurechts nicht übersteigt.
+### § 84 (weggefallen)
 
 ### § 85 Genehmigungs- und anzeigepflichtige Vermögensanlagen
 
@@ -2405,11 +2405,9 @@ Eine Hypothek, Grundschuld oder Rentenschuld ist als sicher anzusehen, wenn die 
 
 (3b) Der Versicherungsträger hat der Aufsichtsbehörde die Absicht anzuzeigen,
 
-- 1. Datenverarbeitungsanlagen und -systeme anzukaufen, zu leasen oder anzumieten oder sich an solchen zu beteiligen, soweit dadurch das Systemkonzept der Datenverarbeitung grundlegend verändert wird; dies gilt für die Beschaffung und bei den Rentenversicherungsträgern auch für die Eigenentwicklung von Datenverarbeitungsprogrammen entsprechend,
+- 1. eine Einrichtung zu gründen oder zu erwerben, sich an einer Einrichtung zu beteiligen oder eine Beteiligung an einer Einrichtung zu erhöhen,
 
-- 2. eine Einrichtung zu gründen oder zu erwerben, sich an einer Einrichtung zu beteiligen oder eine Beteiligung an einer Einrichtung zu erhöhen,
-
-- 3. eine Einrichtung zu veräußern oder aufzulösen oder eine Beteiligung an einer Einrichtung ganz oder teilweise zu veräußern oder zu übertragen.
+- 2. eine Einrichtung zu veräußern oder aufzulösen oder eine Beteiligung an einer Einrichtung ganz oder teilweise zu veräußern oder zu übertragen.
 
 Jede Anzeige hat so umfassend und rechtzeitig zu erfolgen, dass vor Abschluss verbindlicher Vereinbarungen ausreichend Zeit zur Prüfung und Beratung des Versicherungsträgers bleibt. Die Aufsichtsbehörde kann auf eine Anzeige verzichten.
 
@@ -2503,7 +2501,7 @@ Versicherungsamt ist die untere Verwaltungsbehörde. Die Landesregierungen werde
 
 (2) Das Bundesamt für Soziale Sicherung hat die ihm durch Gesetz oder sonstiges Recht übertragenen Aufgaben wahrzunehmen. Es untersteht dem Bundesministerium für Arbeit und Soziales, für den Bereich der gesetzlichen Krankenversicherung und sozialen Pflegeversicherung dem Bundesministerium für Gesundheit. Es ist, soweit es die Aufsicht nach diesem Gesetz ausübt, nur an allgemeine Weisungen des zuständigen Bundesministeriums gebunden.
 
-(3) Das Bundesamt für Soziale Sicherung begleitet in Abstimmung mit dem Bundesministerium für Arbeit und Soziales und dem Bundesministerium für Ernährung und Landwirtschaft die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau bei der Weiterentwicklung der Informationstechnik. Die Kosten des Bundesamtes für Soziale Sicherung werden von der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau erstattet. Die Kosten werden nach dem tatsächlich entstandenen Personal- und Sachaufwand berechnet.
+(3) (weggefallen)
 
 ## Sechster Abschnitt – Verarbeitung von elektronischen Daten in der Sozialversicherung
 
@@ -3099,7 +3097,7 @@ Bei der Anwendung von § 7 Absatz 3 Satz 3, § 18a Absatz 3 Satz 1 Nummer 1 und 
 
 (2) Vermögensgegenstände, die der Versicherungsträger vor dem 1. Januar 2023 nach den §§ 80 bis 86 in der bis dahin geltenden Fassung zulässigerweise erworben hat, dürfen zur Vermeidung von Verlusten längstens bis zu ihrer Fälligkeit im Vermögen gehalten werden oder, soweit keine Fälligkeit besteht, längstens bis zum 31. Dezember 2024, wenn die Anlage in diese Vermögensgegenstände in der ab dem 1. Januar 2023 geltenden Fassung nicht mehr zulässig ist. Grundstücke und grundstücksgleiche Rechte, die bis zum 31. Dezember 2022 in das Deckungskapital für Altersrückstellungen überführt wurden, dürfen längstens bis zum 31. Dezember 2042 gehalten werden.
 
-(3) Vermögensgenstände, die dem Verwaltungsvermögen zuzuordnen sind und die der Versicherungsträger am 31. August 2022 der Rücklage zugeordnet hat, müssen spätestens bis zum 31. Dezember 2025 dem Verwaltungsvermögen zugewiesen werden.
+(3) Bei Forderungen, die der Versicherungsträger vor dem 1. Januar 2027 gemäß § 83 Absatz 1 Nummer 6 in der bis dahin geltenden Fassung erworben hat, darf die Vertragslaufzeit längstens bis zum 31. Dezember 2030 verlängert werden. Die Forderungen dürfen längstens bis zum 31. Dezember 2035 im Vermögen gehalten werden. Der Versicherungsträger hat der Aufsicht die Absicht, die Vertragslaufzeit zu verlängern, anzuzeigen. Jede Anzeige hat so umfassend und rechtzeitig zu erfolgen, dass vor Abschluss verbindlicher Vereinbarungen ausreichend Zeit zur Prüfung und Beratung des Versicherungsträgers bleibt. Die Aufsichtsbehörde kann auf eine Anzeige verzichten.
 
 ### § 124 (weggefallen)
 

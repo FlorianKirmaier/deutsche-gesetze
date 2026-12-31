@@ -4,8 +4,8 @@
 - **Ausfertigung:** 2019-12-14
 - **Fundstelle:** BGBl I 2019, 2763
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 363
-- **Hinweis:** Änderung durch Art. 11 G v. 21.12.2026 I Nr. 408 mWv 1.1.2026 noch nicht berücksichtigt
-- **Hinweis:** Änderung durch Art. 12 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 11 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 12 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Hinweis:** Änderung durch Art. 12 Abs. 5 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/fzulg/> (BJNR276310019.xml)
 
@@ -83,7 +83,7 @@ Bei der Ermittlung der Wertminderung nach Satz 3 sind Wertminderungen nach § 6 
 
 (2) Der Anspruch auf Forschungszulage entsteht mit Ablauf des Wirtschaftsjahres, in dem die förderfähigen Aufwendungen im Sinne des § 3 Absatz 1 und 2 vom Arbeitnehmer bezogen worden sind oder die nach § 3 Absatz 3 bis 4 förderfähigen Aufwendungen beim Anspruchsberechtigten entstanden sind.
 
-(3) Die Summe der für ein Forschungs- und Entwicklungsvorhaben gewährten staatlichen Beihilfen darf einschließlich der Forschungszulagen nach diesem Gesetz pro Unternehmen und Forschungs- und Entwicklungsvorhaben den Betrag von 15 000 000 Euro nicht überschreiten.
+(3) Die Summe der für ein Forschungs- und Entwicklungsvorhaben gewährten staatlichen Beihilfen darf einschließlich der Forschungszulagen nach diesem Gesetz pro Unternehmen und Forschungs- und Entwicklungsvorhaben den Betrag von 25 000 000 Euro nicht überschreiten.
 
 ### § 5 Antrag auf Forschungszulage
 
@@ -147,7 +147,13 @@ Ist der Forschungszulagenbescheid nach § 10 aufgehoben oder zuungunsten des Ans
 
 ### § 12 Anwendung der Abgabenordnung
 
-Die für Steuervergütungen geltenden Vorschriften der Abgabenordnung sind mit Ausnahme des § 163 der Abgabenordnung entsprechend anzuwenden. In öffentlich-rechtlichen Streitigkeiten über die aufgrund dieses Gesetzes ergehenden Verwaltungsakte der Finanzbehörden ist der Finanzrechtsweg gegeben.
+(1) Die für Steuervergütungen geltenden Vorschriften der Abgabenordnung sind mit Ausnahme des § 163 der Abgabenordnung entsprechend anzuwenden.
+
+(2) Wird der Antrag auf Erteilung einer Bescheinigung nach § 6 Absatz 1 spätestens vier Jahre nach Ablauf des Kalenderjahres gestellt, in dem das nach § 5 Absatz 1 Satz 1 maßgebliche Wirtschaftsjahr endet, so läuft die Festsetzungsfrist für die Forschungszulage nicht vor Ablauf von zwei Jahren nach Ablauf des Kalenderjahres ab, in dem unanfechtbar über den Antrag entschieden worden ist. Eine weitergehende Ablaufhemmung nach anderen Vorschriften bleibt unberührt.
+
+(3) Abweichend von § 170 Absatz 3 der Abgabenordnung beginnt die Frist für die Aufhebung, Änderung oder Berichtigung des Forschungszulagenbescheids nicht vor Ablauf des zweiten Kalenderjahres, das auf das Kalenderjahr folgt, in dem die Forschungszulage beantragt worden ist.
+
+(4) In öffentlich-rechtlichen Streitigkeiten über die aufgrund dieses Gesetzes ergehenden Verwaltungsakte der Finanzbehörden ist der Finanzrechtsweg gegeben.
 
 ### § 13 Verfolgung von Straftaten
 
@@ -190,6 +196,8 @@ Das Bundesministerium der Finanzen kann den Wortlaut dieses Gesetzes in der jewe
 - 2. den Tag des Wegfalls der Freistellungsvoraussetzungen
 
 im Bundesgesetzblatt bekannt zu machen.
+
+(4) § 12 Absatz 2 und 3 in der Fassung des Artikels 12 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) gilt für alle am 31. Dezember 2026 noch nicht abgelaufenen Festsetzungsfristen.
 
 ### § 16a Anonymisierung und Datenverarbeitung
 

@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2004-07-30
 - **Fundstelle:** BGBl I 2004, 1950
 - **Neuf:** Neugefasst durch Bek. v. 25.2.2008 I 162;
-- **Stand:** zuletzt geändert durch Art. 5 G v. 22.10.2026 I Nr. 318
+- **Stand:** zuletzt geändert durch Art. 23 Abs. 11 G v. 21.12.2026 I Nr. 432
 - **Sonst:** Mittelbare Änderung durch Art. 4 G v. 20.12.2023 I Nr. 390 betreffend § 104 Abs. 17 ist nicht mehr ausführbar
 - **Quelle:** <https://www.gesetze-im-internet.de/aufenthg_2004/> (BJNR195010004.xml)
 
@@ -2516,7 +2516,11 @@ Eine Aufenthaltserlaubnis nach § 25 Absatz 4a Satz 1 soll auch dann widerrufen 
 
 - 2. die freiheitliche demokratische Grundordnung oder die Sicherheit der Bundesrepublik Deutschland gefährdet; hiervon ist auszugehen, wenn Tatsachen die Schlussfolgerung rechtfertigen, dass er einer Vereinigung angehört oder angehört hat, die den Terrorismus unterstützt oder er eine derartige Vereinigung unterstützt oder unterstützt hat oder er eine in § 89a Absatz 1 des Strafgesetzbuchs bezeichnete terroristische Straftat nach § 89a Absatz 2 des Strafgesetzbuchs vorbereitet oder vorbereitet hat, es sei denn, der Ausländer nimmt erkennbar und glaubhaft von seinem sicherheitsgefährdenden Handeln Abstand,
 
-- 2a. die Sicherheit der Bundesrepublik Deutschland gefährdet; hiervon ist auszugehen, wenn Tatsachen die Schlussfolgerung rechtfertigen, dass er einer Vereinigung im Sinne des § 129 des Strafgesetzbuches angehört oder angehört hat,
+- 2a. die Sicherheit der Bundesrepublik Deutschland gefährdet; hiervon ist auszugehen, wenn Tatsachen die Schlussfolgerung rechtfertigen, dass
+
+  - a) er einer Vereinigung im Sinne des § 129 des Strafgesetzbuches angehört oder angehört hat oder
+
+  - b) er eine nach § 98 oder § 99 des Strafgesetzbuches strafbare Handlung vorbereitet, vorbereitet hat, ausübt oder ausgeübt hat,
 
 - 3. zu den Leitern eines Vereins gehörte, der unanfechtbar verboten wurde, weil seine Zwecke oder seine Tätigkeit den Strafgesetzen zuwiderlaufen oder er sich gegen die verfassungsmäßige Ordnung oder den Gedanken der Völkerverständigung richtet,
 

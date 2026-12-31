@@ -4,7 +4,8 @@
 - **Ausfertigung:** 2011-12-07
 - **Fundstelle:** BGBl I 2011, 2592
 - **Stand:** Geändert durch Art. 21 G v. 26.6.2013 I 1809
-- **Hinweis:** Änderung durch Art. 26 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 26 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 23 Abs. 28 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/eubeitrg/> (BJNR259210011.xml)
 
 > (+++ Textnachweis ab: 1.1.2012 +++)
@@ -134,6 +135,8 @@ Die örtliche Zuständigkeit richtet sich nach dem Dritten Abschnitt des Ersten 
 (3) Absatz 2 ist in keinem Fall so auszulegen, dass die Erteilung von Auskünften nur deshalb abgelehnt werden kann, weil die betreffenden Informationen sich bei einer Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Vertreter oder Treuhänder befinden oder sich auf Eigentumsanteile an einer Person beziehen.
 
 (4) Kann das Verbindungsbüro dem Auskunftsersuchen nicht stattgeben, so sind dem anderen Mitgliedstaat die Gründe hierfür mitzuteilen.
+
+(5) § 93 Absatz 9 der Abgabenordnung findet mit der Maßgabe Anwendung, dass ein Hinweis nach § 93 Absatz 9 Satz 1 erster Halbsatz der Abgabenordnung und eine Benachrichtigung nach § 93 Absatz 9 Satz 2 der Abgabenordnung unterbleiben, wenn eine Anhörung Beteiligter nach § 117 Absatz 4 Satz 3 zweiter Halbsatz der Abgabenordnung nicht erfolgt. Satz 1 findet sinngemäß für die Steuern Anwendung, die von der Zollverwaltung verwaltet werden. § 93b Absatz 2 Satz 2 der Abgabenordnung findet mit der Maßgabe Anwendung, dass als Finanzbehörde auch die zuständige Behörde eines anderen Mitgliedstaats gilt.
 
 ### § 6 Erteilen von Auskünften an andere Mitgliedstaaten ohne Ersuchen
 

@@ -5,7 +5,7 @@
 - **Fundstelle:** WiGBl 1949, 157
 - **Neuf:** Neugefasst durch Bek. v. 10.10.1989 I 1848;
 - **Stand:** zuletzt geändert durch Art. 3 V v. 19.12.2025 I Nr. 372
-- **Hinweis:** Änderung durch Art. 10 G v. 21.12.2026 I Nr. 408 mWv 1.1.2029 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 10 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/lstdv/> (BJNR701570949.xml)
 
 > (+++ Textnachweis Geltung ab: 30.12.1980 +++)(+++ Zur Anwendung vgl. § 8 +++)

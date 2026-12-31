@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-10-05
 - **Fundstelle:** BGBl I 2009, 3262, 3334
 - **Stand:** Zuletzt geändert durch Art. 9 G v. 24.10.2022 I 1838
+- **Hinweis:** Änderung durch Art. 24 Abs. 16 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/kaffeestv_2010/> (BJNR333400009.xml)
 
 > (+++ Textnachweis ab: 1.4.2010 +++)

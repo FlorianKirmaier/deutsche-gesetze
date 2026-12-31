@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2016-07-31
 - **Fundstelle:** BGBl I 2016, 1914
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 17.7.2025 I Nr. 167
+- **Hinweis:** Änderung durch Art. 23 Abs. 22 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/kgsg/> (BJNR191410016.xml)
 
 Dieses Gesetz dient der Umsetzung der Richtlinie 2014/60/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über die Rückgabe von unrechtmäßig aus dem Hoheitsgebiet eines Mitgliedstaats verbrachten Kulturgütern und zur Änderung der Verordnung (EU) Nr. 1024/2012 (Neufassung) (ABl. L 159 vom 28.5.2014, S. 1).

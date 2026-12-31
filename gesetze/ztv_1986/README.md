@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1986-09-24
 - **Fundstelle:** BGBl II 1986, 896
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 3.9.2000 II 1138
-- **Hinweis:** Änderung durch Art. 6 V v. 21.12.2026 I Nr. 419 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 6 V v. 21.12.2026 I Nr. 419 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/ztv_1986/> (BJNR208960986.xml)
 
 (+++ Textnachweis ab: 1.10.1986 +++)

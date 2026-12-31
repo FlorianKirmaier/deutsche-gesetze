@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2015-04-01
 - **Fundstelle:** BGBl I 2015, 434
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 25.9.2026 I Nr. 275
+- **Hinweis:** Änderung durch Art. 21 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** Mittelbare Änderung durch Art. 10 G v. 25.9.2026 I Nr. 275 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/vag_2016/> (BJNR043410015.xml)
 

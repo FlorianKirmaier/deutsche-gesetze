@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1959, 814
 - **Neuf:** Neugefasst durch Bek. v. 15.7.1985 I 1565
 - **Stand:** zuletzt geändert durch Art. 16 G v. 22.7.2026 I Nr. 224
+- **Hinweis:** Änderung durch Art. 23 Abs. 41 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/atg/> (BJNR008140959.xml)
 
 > (+++ Textnachweis Geltung ab: 1.5.1986 +++)(+++ Zur Anwendung vgl. § 7 +++)(+++ Zur Anwendung d. § 12b vgl. § 75 StrlSchG +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EARL 3/92 (CELEX Nr: 392L0003) vgl. G v. 6.4.1998 I 694 EARL 71/2009 (CELEX Nr: 32009L0071) vgl. G v. 8.12.2010 I 1817 EARL 87/2014 (CELEX Nr: 32014L0087) vgl. G v. 1.6.2017 I 1434 EARL 59/2013 (CELEX Nr: 32013L0059) vgl. G v. 1.6.2017 I 1434 +++)

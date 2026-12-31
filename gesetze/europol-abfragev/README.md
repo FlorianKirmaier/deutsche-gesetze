@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2007-05-22
 - **Fundstelle:** BGBl I 2007, 940
 - **Aufh:** Die Verordnung tritt gem. § 2 Abs. 2 dieser V an dem Tag außer Kraft, an dem das Gesetz zu dem Protokoll vom 27. November 2003 zur Änderung des Europol-Übereinkommens und zur Änderung des Europol-Gesetzes außer Kraft tritt
+- **Hinweis:** Änderung durch Art. 24 Abs. 3 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/europol-abfragev/> (BJNR094000007.xml)
 
 > (+++ Textnachweis ab: 2.6.2007 +++)

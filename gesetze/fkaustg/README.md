@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2015-12-21
 - **Fundstelle:** BGBl I 2015, 2531
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 22.12.2025 I Nr. 352
-- **Hinweis:** Änderung durch Art. 29 G v. 21.12.2026 I Nr. 408 mWv 6.12.2024 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 29 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/fkaustg/> (BJNR253110015.xml)
 
 Dieses Gesetz dient der Umsetzung der Richtlinie 2011/16/EU des Rates vom 15. Februar 2011 über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG (ABl. L 64 vom 11.3.2011, S. 1; Amtshilferichtlinie) in der Fassung der Richtlinie 2014/107/EU (ABl. L 359 vom 16.12.2014, S. 1) sowie der Umsetzung des Gesetzes zu der Mehrseitigen Vereinbarung vom 29. Oktober 2014 zwischen den zuständigen Behörden über den automatischen Austausch von Informationen über Finanzkonten (CRS-MCAA) vom 21. Dezember 2015 (BGBl. 2015 II S. 1630).
@@ -179,7 +179,7 @@ Zur Beschaffung der in Satz 2 genannten Informationen bis zu dem in Satz 2 Numme
 
 - 2. elektronisch durchsuchbare Informationen eines verbundenen Rechtsträgers des meldenden Finanzinstituts zu überprüfen.
 
-Hätte das meldende Finanzinstitut seiner Verpflichtung nach den Sätzen 2 und 3 bereits bis zum 6. Dezember 2024 nachkommen müssen und ist dies unterblieben, so hat es die Verpflichtung nach den Sätzen 2 und 3 bis zum 31. Dezember 2025 und danach im Falle der Nichterlangung der nach Satz 2 zu beschaffenden Informationen bis zum Ende eines jeden Folgejahres nachzuholen.
+Hätte das meldende Finanzinstitut seiner Verpflichtung nach den Sätzen 2 und 3 bereits bis zum 6. Dezember 2024 nachkommen müssen und ist dies unterblieben, so hat es die Verpflichtung nach den Sätzen 2 und 3 bis zum 31. Dezember 2025 nachzuholen.
 
 (3) Die Steueridentifikationsnummer ist nicht zu melden, wenn vom betreffenden Staat keine Steueridentifikationsnummer ausgegeben wird.
 

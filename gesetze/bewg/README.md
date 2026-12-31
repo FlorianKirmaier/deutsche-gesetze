@@ -5,7 +5,8 @@
 - **Fundstelle:** RGBl I 1934, 1035
 - **Neuf:** Neugefasst durch Bek. v. 1.2.1991 I 230;
 - **Stand:** zuletzt geändert durch Art. 19 G v. 22.6.2026 I Nr. 192
-- **Hinweis:** Änderung durch Art. 19 G v. 21.12.2026 I Nr. 408 mWv 1.1.2029 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 19 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 8 G v. 21.12.2026 I Nr. 436 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/bewg/> (BJNR010350934.xml)
 
 > (+++ Textnachweis Geltung ab: 1.7.1981 +++)(+++ Zur Anwendung vgl. § 265 +++)(+++ Zur Anwendung vgl. Art. 2 G v. 13. 8.1965 I 851 +++)(+++ Zur Anwendung vgl. Art. 3 G v. 24.12.2008 I 3018 +++)(+++ Zur Anwendung d. § 126 vgl. § 48 GNotKG +++)
@@ -918,7 +919,7 @@ soweit es sich nicht um land- und forstwirtschaftliches Vermögen (§§ 158 und 
 
 (1) Den Bewertungen nach den §§ 179 und 182 bis 196 ist der gemeine Wert (§ 9) zu Grunde zu legen.
 
-(2) Bei den Bewertungen nach den §§ 182 bis 196 sind die von den Gutachterausschüssen im Sinne der §§ 192 ff. des Baugesetzbuchs ermittelten sonstigen für die Wertermittlung erforderlichen Daten im Sinne des § 193 Absatz 5 Satz 2 des Baugesetzbuchs anzuwenden, wenn diese Daten im Sinne des Absatzes 3 als geeignet anzusehen sind. Hat der Gutachterausschuss diese Daten auf einen Stichtag bezogen, ist der letzte Stichtag vor dem Bewertungsstichtag maßgeblich, sofern dieser nicht mehr als drei Jahre vor dem Bewertungsstichtag liegt. Liegt der Bezugsstichtag mehr als drei Jahre zurück oder ist kein Bezugsstichtag bestimmt, sind die sonstigen für die Wertermittlung erforderlichen Daten anzuwenden, die von den Gutachterausschüssen für den letzten Auswertungszeitraum abgeleitet werden, der vor dem Kalenderjahr endet, in dem der Bewertungsstichtag liegt. Diese Daten sind für längstens drei Jahre ab dem Ende des Kalenderjahres maßgeblich, in dem der vom Gutachterausschuss zugrunde gelegte Auswertungszeitraum endet. Soweit sich die maßgeblichen Wertverhältnisse nicht wesentlich geändert haben, können die Daten auch über einen längeren Zeitraum als drei Jahre hinaus angewendet werden.
+(2) Bei den Bewertungen nach den §§ 182 bis 196 sind die von den Gutachterausschüssen im Sinne der §§ 192 ff. des Baugesetzbuchs ermittelten sonstigen für die Wertermittlung erforderlichen Daten im Sinne des § 193 Absatz 1 Satz 2 des Baugesetzbuchs anzuwenden, wenn diese Daten im Sinne des Absatzes 3 als geeignet anzusehen sind. Hat der Gutachterausschuss diese Daten auf einen Stichtag bezogen, ist der letzte Stichtag vor dem Bewertungsstichtag maßgeblich, sofern dieser nicht mehr als drei Jahre vor dem Bewertungsstichtag liegt. Liegt der Bezugsstichtag mehr als drei Jahre zurück oder ist kein Bezugsstichtag bestimmt, sind die sonstigen für die Wertermittlung erforderlichen Daten anzuwenden, die von den Gutachterausschüssen für den letzten Auswertungszeitraum abgeleitet werden, der vor dem Kalenderjahr endet, in dem der Bewertungsstichtag liegt. Diese Daten sind für längstens drei Jahre ab dem Ende des Kalenderjahres maßgeblich, in dem der vom Gutachterausschuss zugrunde gelegte Auswertungszeitraum endet. Soweit sich die maßgeblichen Wertverhältnisse nicht wesentlich geändert haben, können die Daten auch über einen längeren Zeitraum als drei Jahre hinaus angewendet werden.
 
 (3) Die sonstigen für die Wertermittlung erforderlichen Daten nach Absatz 2 sind als geeignet anzusehen, wenn deren Ableitung weitgehend in demselben Modell erfolgt ist wie die Bewertung.
 

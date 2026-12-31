@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2022-09-29
 - **Fundstelle:** BGBl I 2022, 1568
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
+- **Hinweis:** Änderung durch Art. 10 G v. 22.12.2026 I Nr. 438 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/dipav/> (BJNR156800022.xml)
 
 > (+++ Textnachweis ab: 7.10.2022 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 22.6.2026 I Nr. 190 +++)

@@ -4,7 +4,7 @@
 - **Ausfertigung:** 1976-12-14
 - **Fundstelle:** BGBl I 1976, 3341 (1977 I 667)
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 29.6.2026 I Nr. 197
-- **Hinweis:** Änderung durch Art. 22 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 22 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Hinweis:** Änderung durch Art. 5 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/aoeg_1977/> (BJNR033419976.xml)
 
@@ -239,6 +239,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, mit Zustimmung des Bundesra
 
 (5) Wurde eine Lebenspartnerschaft bis zum 31. Dezember 2019 gemäß § 20a des Lebenspartnerschaftsgesetzes in eine Ehe umgewandelt, sind § 175 Absatz 1 Satz 1 Nummer 2 und Satz 2 sowie § 233a Absatz 2a der Abgabenordnung entsprechend anzuwenden, soweit die Ehegatten bis zum 31. Dezember 2020 den Erlass, die Aufhebung oder Änderung eines Steuerbescheids zur nachträglichen Berücksichtigung an eine Ehe anknüpfender und bislang nicht berücksichtigter Rechtsfolgen beantragt haben.
 
+(6) Ist über einen Antrag auf Aufhebung oder Änderung eines Steuerbescheids zu entscheiden, ist § 172 Absatz 1 Satz 3 der Abgabenordnung in der bis zum 22. Dezember 2026 geltenden Fassung weiterhin anzuwenden, wenn die Einspruchsentscheidung vor dem 1. Juli 2027 wirksam geworden ist.
+
 ## Art 97
 
 ### § 9a Absehen von Steuerfestsetzung, Abrundung
@@ -411,6 +413,8 @@ Die Vorschriften des § 203 der Reichsabgabenordnung sind auch nach dem 31. Deze
 
 (19) § 235 Absatz 5 der Abgabenordnung gilt in allen Fällen, in denen Zinsen zu hinterzogenen Vorauszahlungen nach dem 6. Dezember 2024 festgesetzt werden.
 
+(20) § 238 Absatz 1a der Abgabenordnung in der Fassung des Artikels 20 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) gilt in allen Fällen, in denen Zinsen nach dem 31. Dezember 2026 entstehen. Soweit Zinsen, die nach dem 31. Dezember 2026 entstanden sind, auf Grundlage des § 238 Absatz 1a der Abgabenordnung in der Fassung des Artikels 1 des Gesetzes vom 12. Juli 2022 (BGBl. I S. 1142) festgesetzt oder nicht festgesetzt wurden, sind diese Zinsbescheide zu erlassen, aufzuheben oder zu ändern.
+
 ## Art 97
 
 ### § 16 Säumniszuschläge
@@ -473,6 +477,12 @@ Die Höhe der Gebühren und Auslagen im Vollstreckungsverfahren richtet sich nac
 
 ## Art 97
 
+### § 17f Elektronische Pfändung bei einem Kreditinstitut
+
+§ 309a der Abgabenordnung in der Fassung des Artikels 20 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) ist erstmals ab dem Tag anzuwenden, an dem das Bundesministerium der Finanzen im Bundesgesetzblatt Teil I gesondert bekannt macht, dass die technischen Voraussetzungen für die elektronische Pfändung bei einem Kreditinstitut nach § 309a der Abgabenordnung vorliegen.
+
+## Art 97
+
 ### § 18 Außergerichtliche Rechtsbehelfe
 
 (1) Wird ein Verwaltungsakt angefochten, der vor dem 1. Januar 1977 wirksam geworden ist, bestimmt sich die Zulässigkeit des außergerichtlichen Rechtsbehelfs nach den bisherigen Vorschriften; ist über den Rechtsbehelf nach dem 31. Dezember 1976 zu entscheiden, richten sich die Art des außergerichtlichen Rechtsbehelfs sowie das weitere Verfahren nach den neuen Vorschriften.
@@ -509,7 +519,7 @@ Die Höhe der Gebühren und Auslagen im Vollstreckungsverfahren richtet sich nac
 
 (11) Wurde mit einem am 31. Dezember 2006 anhängigen Einspruch gegen die Entscheidung über die Festsetzung von Kindergeld nach Abschnitt X des Einkommensteuergesetzes die Verfassungswidrigkeit der für die Jahre 1996 bis 2000 geltenden Regelungen zur Höhe des Kindergeldes gerügt, gilt der Einspruch mit Wirkung vom 1. Januar 2007 ohne Einspruchsentscheidung insoweit als zurückgewiesen; dies gilt auch, wenn der Einspruch unzulässig ist. Abweichend von § 47 Abs. 1 und § 55 der Finanzgerichtsordnung endet die Klagefrist mit Ablauf des 31. Dezember 2007.
 
-(12) § 172 Abs. 3 und § 367 Abs. 2b der Abgabenordnung in der Fassung des Artikels 10 Nr. 12 und 16 des Gesetzes vom 13. Dezember 2006 (BGBl. I S. 2878) gelten auch, soweit Aufhebungs- oder Änderungsanträge oder Einsprüche vor dem 19. Dezember 2006 gestellt oder eingelegt wurden und die Allgemeinverfügung nach dem 19. Dezember 2006 im Bundessteuerblatt veröffentlicht wird.
+(12) § 172 Absatz 3 und § 367 Absatz 2b der Abgabenordnung in der Fassung des Artikels 10 Nummer 12 und 16 des Gesetzes vom 13. Dezember 2006 (BGBl. I S. 2878) gelten auch, soweit Aufhebungs- oder Änderungsanträge oder Einsprüche vor dem 19. Dezember 2006 gestellt oder eingelegt wurden und die Allgemeinverfügung nach dem 19. Dezember 2006 im Bundessteuerblatt veröffentlicht wird. § 367 Absatz 2c der Abgabenordnung in der Fassung des Artikels 20 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) gilt auch, soweit Einsprüche vor dem 23. Dezember 2026 eingelegt wurden und die Allgemeinverfügung gemäß § 367 Absatz 2c der Abgabenordnung zur Zurückweisung dieser Einsprüche nach dem 23. Dezember 2026 im Bundessteuerblatt veröffentlicht wird.
 
 ## Art 97
 
@@ -629,6 +639,10 @@ Bei Selbstanzeigen nach § 371 der Abgabenordnung, die bis zum 28. April 2011 be
 
 - 4. § 154 Absatz 2d der Abgabenordnung in der am 25. Juni 2017 geltenden Fassung bleibt unberührt.
 
+(6) § 154 Absatz 2b Satz 4 der Abgabenordnung in der Fassung des Artikels 20 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) ist erstmals auf Geschäftsbeziehungen zu Instituten des Zahlungsdiensteaufsichtsgesetzes anzuwenden, die nach dem 31. Dezember 2026 begründet werden. Auf Geschäftsbeziehungen die vor dem 1. Januar 2027 begründet worden sind und am 1. Januar 2027 noch bestehen, ist § 154 Absatz 2b Satz 4 der Abgabenordnung in der bis zum 22. Dezember 2026 geltenden Fassung mit der Maßgabe anzuwenden, dass die nach § 154 Absatz 2a Satz 1 der Abgabenordnung zu erfassende Identifikationsnummer bis zum 31. Juli 2027 in einem maschinellen Verfahren beim Bundeszentralamt für Steuern zu erfragen ist, sofern der Vertragspartner oder gegebenenfalls für ihn handelnde Personen dem Institut die Identifikationsnummer bei Begründung dieser Geschäftsbeziehung nicht mitgeteilt hat und das Institut die Identifikationsnummer dieser Person auch nicht aus anderem Anlass rechtmäßig erfasst hat.
+
+(7) § 154 Absatz 2c Satz 2 der Abgabenordnung in der am 22. Dezember 2026 geltenden Fassung ist letztmals auf im Kalenderjahr 2023 begründete Geschäftsbeziehungen anzuwenden.
+
 ## Art 97
 
 ### § 27 Elektronische Datenübermittlung an Finanzbehörden
@@ -671,7 +685,7 @@ Bei Selbstanzeigen nach § 371 der Abgabenordnung, die bis zum 28. April 2011 be
 
 ### § 31 Länderbezogener Bericht multinationaler Unternehmensgruppen
 
-§ 138a Absatz 1, 2, 3, 6 und 7 der Abgabenordnung in der am 24. Dezember 2016 geltenden Fassung ist erstmals für Wirtschaftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. § 138a Absatz 4 und 5 der Abgabenordnung in der am 24. Dezember 2016 geltenden Fassung ist erstmals für Wirtschaftsjahre anzuwenden, die nach dem 31. Dezember 2016 beginnen. § 138a Absatz 2 der Abgabenordnung in der am 29. Dezember 2020 geltenden Fassung ist auf alle offenen Fälle anzuwenden.
+§ 138a Absatz 1, 2, 3, 6 und 7 der Abgabenordnung in der am 24. Dezember 2016 geltenden Fassung ist erstmals für Wirtschaftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. § 138a Absatz 4 und 5 der Abgabenordnung in der am 24. Dezember 2016 geltenden Fassung ist erstmals für Wirtschaftsjahre anzuwenden, die nach dem 31. Dezember 2016 beginnen. § 138a Absatz 2 der Abgabenordnung in der am 29. Dezember 2020 geltenden Fassung ist auf alle offenen Fälle anzuwenden. § 138a Absatz 8 der Abgabenordnung in der Fassung des Artikels 20 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) ist erstmals für Wirtschaftsjahre anzuwenden, die nach dem 31. Dezember 2023 beginnen. § 379 Absatz 2 Nummer 1c in der Fassung des Artikels 20 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) ist ab dem 1. Juli 2027 anzuwenden.
 
 ## Art 97
 

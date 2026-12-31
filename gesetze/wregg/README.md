@@ -5,7 +5,7 @@
 - **Fundstelle:** BGBl I 2017, 2739
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 12.5.2026 I Nr. 137
 - **Hinweis:** Änderung durch Art. 4 G v. 21.12.2026 I Nr. 421 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 424 mWv 24.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 424 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/wregg/> (BJNR273910017.xml)
 
 > (+++ Textnachweis ab: 29.7.2017 +++)(+++ Zur Anwendung vgl. § 5 Abs. 1 u. § 12 Abs. 2 +++)
@@ -48,9 +48,11 @@ Das G wurde als Artikel 1 des G v. 18.7.2017 I 2739 vom Bundestag beschlossen. E
 
   - e) nach § 23 Absatz 1 Nummer 1 bis 11 und 13 sowie Absatz 2 des Arbeitnehmer-Entsendegesetzes;
 
-- 3. rechtskräftige Bußgeldentscheidungen, die nach § 30 des Gesetzes über Ordnungswidrigkeiten, auch in Verbindung mit § 130 des Gesetzes über Ordnungswidrigkeiten, wegen Straftaten nach Nummer 1 Buchstabe a bis d oder Straftaten oder Ordnungswidrigkeiten nach Nummer 2 ergangen sind; oder
+- 3. rechtskräftige Bußgeldentscheidungen, die nach § 30 des Gesetzes über Ordnungswidrigkeiten, auch in Verbindung mit § 130 des Gesetzes über Ordnungswidrigkeiten, wegen Straftaten nach Nummer 1 Buchstabe a bis d oder Straftaten oder Ordnungswidrigkeiten nach Nummer 2 ergangen sind;
 
-- 4. rechtskräftige Bußgeldentscheidungen, die wegen Ordnungswidrigkeiten nach § 24 Absatz 1 des Lieferkettensorgfaltspflichtengesetzes vom 16. Juli 2021 (BGBl. I S. 2959) ergangen sind, wenn ein Bußgeld von wenigstens einhundertfünfundsiebzigtausend Euro festgesetzt worden ist.
+- 4. rechtskräftige Bußgeldentscheidungen, die wegen Ordnungswidrigkeiten nach § 24 Absatz 1 des Lieferkettensorgfaltspflichtengesetzes vom 16. Juli 2021 (BGBl. I S. 2959) ergangen sind, wenn eine Geldbuße von wenigstens einhundertfünfundsiebzigtausend Euro festgesetzt worden ist; oder
+
+- 5. rechtskräftige strafgerichtliche Verurteilungen und Strafbefehle wegen Straftaten nach § 11 des Gesetzes zur Durchführung der EU-Verordnung für entwaldungsfreie Produkte sowie rechtskräftige Bußgeldentscheidungen, die wegen Ordnungswidrigkeiten nach § 13 Absatz 1 des Gesetzes zur Durchführung der EU-Verordnung für entwaldungsfreie Produkte ergangen sind, wenn eine Geldbuße von wenigstens fünftausend Euro festgesetzt worden ist.
 
 (2) In das Wettbewerbsregister werden ferner Bußgeldentscheidungen eingetragen, die wegen Ordnungswidrigkeiten nach § 81 Absatz 1 Nummer 1, Absatz 2 Nummer 1 in Verbindung mit § 1 des Gesetzes gegen Wettbewerbsbeschränkungen oder wegen Straftaten nach § 298 des Strafgesetzbuches ergangen sind, wenn eine Geldbuße von wenigstens fünfzigtausend Euro festgesetzt worden ist. Nicht eingetragen werden Bußgeldentscheidungen, die nach § 81a Absatz 1 bis 3 des Gesetzes gegen Wettbewerbsbeschränkungen ergangen sind.
 
@@ -86,7 +88,7 @@ Das G wurde als Artikel 1 des G v. 18.7.2017 I 2739 vom Bundestag beschlossen. E
 
   - g) bei ausländischen Unternehmen anstelle der in Buchstabe f genannten Angaben eine der Registernummer vergleichbare Nummer und die registerführende Stelle, soweit vorhanden, sowie
 
-  - h) soweit vorhanden, die Umsatzsteueridentifikationsnummer,
+  - h) soweit vorhanden, die Umsatzsteuer-Identifikationsnummer und die bundeseinheitliche Wirtschaftsnummer für Unternehmen,
 
 - 5. von der natürlichen Person, gegen die sich die einzutragende Entscheidung richtet oder die im Bußgeldbescheid nach § 30 des Gesetzes gegen Ordnungswidrigkeiten genannt wird,
 
@@ -104,7 +106,7 @@ Das G wurde als Artikel 1 des G v. 18.7.2017 I 2739 vom Bundestag beschlossen. E
 
 (3) Die in dem Wettbewerbsregister gespeicherten Daten und die Verfahrensakten der Registerbehörde sind vertraulich.
 
-(4) Die Registerbehörde kann zur Überprüfung und Vervollständigung der in Absatz 1 Nummer 4 genannten Daten das Bundeszentralamt für Steuern um Übermittlung der gültigen Umsatzsteuer-Identifikationsnummer eines Unternehmens, das in das Wettbewerbsregister eingetragen ist oder eingetragen werden soll, ersuchen. In dem Ersuchen hat die Registerbehörde Name oder Firma sowie Rechtsform und Anschrift des betroffenen Unternehmens anzugeben. § 27a Absatz 2 Satz 2 des Umsatzsteuergesetzes bleibt unberührt.
+(4) Die Registerbehörde kann zur Überprüfung und Vervollständigung der in Absatz 1 Nummer 4 genannten Daten das Bundeszentralamt für Steuern um Übermittlung der gültigen Umsatzsteuer-Identifikationsnummer sowie das Statistische Bundesamt um Übermittlung von Unternehmensbasisdaten eines Unternehmens, das in das Wettbewerbsregister eingetragen ist oder eingetragen werden soll, ersuchen. In dem Ersuchen hat die Registerbehörde Name oder Firma sowie Rechtsform und Anschrift des betroffenen Unternehmens anzugeben; im Falle des Ersuchens beim Statistischen Bundesamt kann sie alternativ oder zusätzlich die Daten nach Absatz 1 Nummer 4 Buchstabe f oder die bundeseinheitliche Wirtschaftsnummer angeben. § 27a Absatz 2 Satz 2 des Umsatzsteuergesetzes bleibt unberührt.
 
 ### § 4 Mitteilungen
 
@@ -182,7 +184,7 @@ Die §§ 57 und 59 bis 59b des Gesetzes gegen Wettbewerbsbeschränkungen sind en
 
 (5) Die Registerbehörde erlässt Leitlinien zur Anwendung der Absätze 1 bis 4.
 
-(6) Bei Anträgen auf vorzeitige Löschung aus dem Wettbewerbsregister wegen Selbstreinigung werden zur Deckung des Verwaltungsaufwands der Registerbehörde Gebühren und Auslagen erhoben. § 62 des Gesetzes gegen Wettbewerbsbeschränkungen und die auf dieser Grundlage erlassenen Rechtsverordnungen sind entsprechend anzuwenden; der Gebührenrahmen richtet sich nach § 62 Absatz 2 Satz 2 Nummer 2 des Gesetzes gegen Wettbewerbsbeschränkungen.
+(6) Bei Anträgen auf vorzeitige Löschung aus dem Wettbewerbsregister wegen Selbstreinigung werden zur Deckung des Verwaltungsaufwands der Registerbehörde Gebühren und Auslagen erhoben. § 62 des Gesetzes gegen Wettbewerbsbeschränkungen und die auf dieser Grundlage erlassenen Rechtsverordnungen sind entsprechend anzuwenden; der Gebührenrahmen richtet sich nach § 62 Absatz 2 Satz 2 Nummer 4 des Gesetzes gegen Wettbewerbsbeschränkungen.
 
 (+++ § 8 Abs. 3: zur Anwendung vgl. § 5 Abs. 1 +++)
 
@@ -220,7 +222,7 @@ Die Bundesregierung erlässt mit Zustimmung des Bundesrates eine Rechtsverordnun
 
 ### § 11 Rechtsweg
 
-(1) Gegen Entscheidungen der Registerbehörde ist die Beschwerde zulässig. § 63 Absatz 1 Nummer 1 und 2, die §§ 64, 69, 70 Absatz 1 und 2, die §§ 71 bis 73 Absatz 1 Satz 2, Absatz 2 Satz 1 in Verbindung mit § 54 Absatz 2 Nummer 1 und 2, § 73 Absatz 3 und 4 Satz 1 erster Halbsatz und Satz 2, die §§ 74, 75 Absatz 1 bis 3, § 76 Absatz 1 Satz 1 und 2, Absatz 2 und 4 bis 6 sowie § 171 Absatz 3 des Gesetzes gegen Wettbewerbsbeschränkungen sind entsprechend anzuwenden, soweit nichts anderes bestimmt ist.
+(1) Gegen Entscheidungen der Registerbehörde ist die Beschwerde zulässig. § 63 Absatz 1 Nummer 1 und 2, die §§ 64, 69, 70 Absatz 1 und 2, die § 71 Satz 1, 2 und 4, die §§ 72 bis 73 Absatz 1 Satz 3 und Absatz 2 in Verbindung mit § 54 Absatz 2 Nummer 1 und 2, § 73 Absatz 3 und 4 Satz 1 erster Halbsatz und Satz 2, die §§ 74, 75 Absatz 1 bis 3, § 76 Absatz 1 Satz 1 und 2, Absatz 2 und 4 bis 6 sowie § 171 Absatz 3 des Gesetzes gegen Wettbewerbsbeschränkungen sind entsprechend anzuwenden, soweit nichts anderes bestimmt ist.
 
 (2) Das Beschwerdegericht entscheidet durch eines seiner Mitglieder als Einzelrichter. Der Einzelrichter überträgt das Verfahren dem Beschwerdegericht zur Entscheidung in der im Gerichtsverfassungsgesetz vorgeschriebenen Besetzung, wenn
 

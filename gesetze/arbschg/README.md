@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1996, 1246
 - **Stand:** Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369
 - **Hinweis:** Änderung durch Art. 11 G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 23 Abs. 48 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Änderung der Inhaltsübersicht durch Art. 1 Nr. 1 V v. 23.10.2013 I 3882 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat
 - **Quelle:** <https://www.gesetze-im-internet.de/arbschg/> (BJNR124610996.xml)
 

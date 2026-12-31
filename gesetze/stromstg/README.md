@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1999-03-24
 - **Fundstelle:** BGBl I 1999, 378 (2000 I 147)
 - **Stand:** Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393
+- **Hinweis:** Änderung durch Art. 23 Abs. 39 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/stromstg/> (BJNR037810999.xml)
 
 > (+++ Textnachweis ab: 1.4.1999 +++)(+++ Zur Anwendung vgl. § 14 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 340 +++)

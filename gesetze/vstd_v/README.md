@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2020-08-14
 - **Fundstelle:** BGBl I 2020, 1960, 1961
 - **Stand:** Geändert durch Art. 11 G v. 24.10.2022 I 1838
+- **Hinweis:** Änderung durch Art. 24 Abs. 12 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/vstd_v/> (BJNR196100020.xml)
 
 > (+++ Textnachweis ab: 1.1.2021 +++)

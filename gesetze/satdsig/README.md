@@ -3,7 +3,7 @@
 - **Abkürzung:** SatDSiG
 - **Ausfertigung:** 2007-11-23
 - **Fundstelle:** BGBl I 2007, 2590
-- **Stand:** Zuletzt geändert durch Art. 5 G v. 19.4.2021 I 771
+- **Stand:** Zuletzt geändert durch Art. 22 Abs. 15 G v. 22.12.2026 I Nr. 429
 - **Quelle:** <https://www.gesetze-im-internet.de/satdsig/> (BJNR259000007.xml)
 
 > (+++ Textnachweis ab: 1.12.2007 +++)
@@ -362,7 +362,7 @@ Der Betreiber eines hochwertigen Erdfernerkundungssystems ist verpflichtet, in d
 
 - 2. zur Verhütung oder zur Verfolgung von Straftaten.
 
-Eine Übermittlung nach Satz 1 Nr. 2 ist nur zulässig, wenn tatsächliche Anhaltspunkte für die zukünftige Begehung oder das Vorliegen von Straftaten bestehen. Darüber hinaus kann die zuständige Behörde diese personenbezogenen Daten an den Bundesnachrichtendienst übermitteln, wenn die Voraussetzungen des § 10 Absatz 3 des BND-Gesetzes erfüllt sind. Der Dritte, an den die personenbezogenen Daten übermittelt werden, darf diese nur für den Zweck verwenden, zu dessen Erfüllung sie übermittelt werden.
+Eine Übermittlung nach Satz 1 Nr. 2 ist nur zulässig, wenn tatsächliche Anhaltspunkte für die zukünftige Begehung oder das Vorliegen von Straftaten bestehen. Darüber hinaus übermittelt die zuständige Behörde diese personenbezogenen Daten an den Bundesnachrichtendienst, wenn die Voraussetzungen des § 11 des BND-Gesetzes erfüllt sind. Der Dritte, an den die personenbezogenen Daten übermittelt werden, darf diese nur für den Zweck verwenden, zu dessen Erfüllung sie übermittelt werden.
 
 (2) In Strafverfahren wegen eines Verstoßes gegen dieses Gesetz dürfen Gerichte und Staatsanwaltschaften obersten Bundesbehörden personenbezogene Daten übermitteln, wenn dies zur Abwehr einer Gefahr für die wesentlichen Sicherheitsinteressen der Bundesrepublik Deutschland oder zur Verhinderung einer Störung des friedlichen Zusammenlebens der Völker oder einer erheblichen Störung der auswärtigen Beziehungen der Bundesrepublik Deutschland erforderlich ist. Die nach Satz 1 erlangten personenbezogenen Daten dürfen nur zu den dort genannten Zwecken verwendet werden. Der Dritte, an den die personenbezogenen Daten übermittelt werden, darf diese an eine nicht in Satz 1 genannte öffentliche Stelle zudem nur weiter übermitteln, wenn das Interesse an der Verwendung der übermittelten personenbezogenen Daten das Interesse des Betroffenen an der Geheimhaltung erheblich überwiegt und der Untersuchungszweck des Strafverfahrens nicht gefährdet werden kann.
 

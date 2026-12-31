@@ -4,6 +4,10 @@
 - **Ausfertigung:** 1995-05-17
 - **Fundstelle:** BGBl I 1995, 695
 - **Stand:** Zuletzt geändert durch Art. 12 Abs. 8 G v. 22.10.2026 I Nr. 318
+- **Hinweis:** Änderung durch Art. 23 Abs. 8 Nr. 1 G v. 21.12.2026 I Nr. 432 ist berücksichtigt
+- **Hinweis:** Änderung durch Art. 23 Abs. 8 Nr. 2 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 23 Abs. 9 G v. 21.12.2026 I Nr. 432 mit zukünftiger Wirkung noch nicht berücksichtigt
+- **Hinweis:** Mittelbare Änderung durch Art. 23 Abs. 10 G v. 21.12.2026 I Nr. 432 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/azrg-dv/> (BJNR069500995.xml)
 
 > (+++ Textnachweis ab: 25.5.1995 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Durchführung der EUV 2018/1860 (CELEX Nr.: 32018R1860) EUV 2018/1861 (CELEX Nr.: 32018R1861) EUV 2018/1862 (CELEX Nr.: 32018R1862) vgl. G v. 19.12.2022 I 2632 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 23.4.2026 I Nr. 112 u. G v. 22.7.2026 I Nr. 222 +++)

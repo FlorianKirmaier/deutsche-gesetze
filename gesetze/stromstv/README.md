@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2000-05-31
 - **Fundstelle:** BGBl I 2000, 794
 - **Stand:** Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393
+- **Hinweis:** Änderung durch Art. 24 Abs. 20 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/stromstv/> (BJNR079400000.xml)
 
 > (+++ Textnachweis ab: 16.6.2000 +++)(+++ Zur Anwendung vgl. § 21 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 340 +++)

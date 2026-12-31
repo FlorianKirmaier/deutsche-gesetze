@@ -3,7 +3,7 @@
 - **Abkürzung:** EF-VO 2008
 - **Ausfertigung:** 2008-11-24
 - **Fundstelle:** BGBl I 2008, 2235 (2009 I 403)
-- **Hinweis:** Änderung durch Art. 5 V v. 21.12.2026 I Nr. 419 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 5 V v. 21.12.2026 I Nr. 419 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/ef-vo_2008/> (BJNR223500008.xml)
 
 > (+++ Textnachweis ab: 1.12.2008 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 74/2007 (CELEX Nr: 32007L0074) +++)

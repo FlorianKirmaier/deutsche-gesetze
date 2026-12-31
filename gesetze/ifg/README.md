@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2005-09-05
 - **Fundstelle:** BGBl I 2005, 2722
 - **Stand:** Zuletzt geändert durch Art. 44 V v. 19.6.2020 I 1328
+- **Hinweis:** Änderung durch Art. 7 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/ifg/> (BJNR272200005.xml)
 
 > (+++ Textnachweis ab: 1.1.2006 +++)
@@ -60,7 +61,17 @@ Der Anspruch auf Informationszugang besteht nicht,
 
 - 7. bei vertraulich erhobener oder übermittelter Information, soweit das Interesse des Dritten an einer vertraulichen Behandlung im Zeitpunkt des Antrags auf Informationszugang noch fortbesteht,
 
-- 8. gegenüber den Nachrichtendiensten sowie den Behörden und sonstigen öffentlichen Stellen des Bundes, soweit sie Aufgaben im Sinne des § 10 Nr. 3 des Sicherheitsüberprüfungsgesetzes wahrnehmen.
+- 8. gegenüber
+
+  - a) den Nachrichtendiensten des Bundes,
+
+  - b) dem Bundeskanzleramt, dem Bundesministerium des Innern und dem Bundesministerium der Verteidigung in ihrer Eigenschaft als zuständige Aufsichtsbehörden über die Nachrichtendienste und im Fall des Bundeskanzleramtes auch als Koordinierungsstelle über die Nachrichtendienste,
+
+  - c) dem Unabhängigen Kontrollrat in seiner Eigenschaft als Kontrollbehörde über die Nachrichtendienste des Bundes und
+
+  - d) anderen Behörden und sonstigen öffentlichen Stellen des Bundes, soweit sie Aufgaben im Sinne des § 10 Nummer 3 des Sicherheitsüberprüfungsgesetzes wahrnehmen,
+
+- 9. wenn die Information Vorgänge oder Tätigkeiten von in Nummer 8 Buchstabe a genannten Stellen oder von Landesbehörden für Verfassungsschutz betrifft, insbesondere von diesen stammt oder deren Tätigkeit betreffen oder Rückschlüsse auf diese zulässt.
 
 ### § 4 Schutz des behördlichen Entscheidungsprozesses
 

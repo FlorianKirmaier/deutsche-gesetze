@@ -4,7 +4,8 @@
 - **Ausfertigung:** 1993-12-23
 - **Fundstelle:** BGBl I 1993, 2449 (1994 I 162)
 - **Stand:** Zuletzt geändert durch Art. 26 G v. 21.12.2020 I 3096
-- **Hinweis:** Änderung durch Art. 1 V v. 21.12.2026 I Nr. 419 mWv 1.3.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 1 V v. 21.12.2026 I Nr. 419 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 24 Abs. 21 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/zollv/> (BJNR244900993.xml)
 
 > (+++ Textnachweis ab: 1.1.1994 +++)(+++ Zur Anwendung d. § 17 vgl. § 18 AlkStV +++)

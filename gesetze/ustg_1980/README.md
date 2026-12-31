@@ -5,9 +5,10 @@
 - **Fundstelle:** BGBl I 1979, 1953
 - **Neuf:** Neugefasst durch Bek. v. 21.2.2005 I 386;
 - **Stand:** zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197
-- **Hinweis:** Änderung durch Art. 13 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
-- **Hinweis:** Änderung durch Art. 14 G v. 21.12.2026 I Nr. 408 mWv 1.1.2027 noch nicht berücksichtigt
-- **Hinweis:** Änderung durch Art. 15 G v. 21.12.2026 I Nr. 408 mWv 1.7.2029 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 13 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 14 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 15 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 23 Abs. 30 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/ustg_1980/> (BJNR119530979.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1982 +++)(+++ Zur Anwendung vgl. §§ 18, 18a, 18g, 18h, 18i, 18j, 18k, 25f, 27 u. 28 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 112/2006 (CELEX Nr: 32006L0112) EGRL 117/2008 (CELEX Nr: 32008L0117) EGV 37/2009 (CELEX Nr: 32009R0037) vgl. G v. 8.4.2010 I 386 Umsetzung der EURL 162/2009 (CELEX Nr: 32009L0162) EGRL 112/2006 (CELEX Nr: 32006L0112) EGRL 69/2009 (CELEX Nr: 32009L0069) vgl. G v. 8.12.2010 I 1768 Umsetzung des EUBes 710/2010 (CELEX Nr: 32010D0710) vgl. G v. 16.6.2011 I 1090 Umsetzung der EURL 2017/2455 (CELEX Nr: 32017L2455) EURL 2016/1065 (CELEX Nr: 32016L1065) vgl. G v. 11.12.2018 I 2338 Umsetzung der EURL 2018/1713 (CELEX Nr: 32018L1713) EGRL 112/2006 (CELEX Nr: 32006L0112) vgl. G v. 12.12.2019 I 2451 Umsetzung der EURL 2017/2455 (CELEX Nr: 32017L2455) EURL 2019/1995 (CELEX Nr: 32019L1995) EGRL 112/2006 (CELEX Nr: 32006L0112) vgl. G v. 21.12.2020 I 3096 Umsetzung der EURL 2021/1159 (CELEX Nr: 32021L1159) vgl. G v. 21.12.2021 I 5250 Umsetzung der EGRL 112/2006 (CELEX Nr: 32006L0112) EGRL 9/2008 (CELEX Nr: 32008L0009) EURL 2020/284 (CELEX Nr: 32020L0284) vgl. G v. 16.12.2022 I 2294 +++)
@@ -1021,7 +1022,7 @@ Eine Zweigniederlassung im Inland oder in den in § 1 Abs. 3 bezeichneten Gebiet
 
 - 3. der Gesamtwert der Lieferung einschließlich Umsatzsteuer 50 Euro übersteigt.
 
-Nummer 3 tritt zum Ende des Jahres außer Kraft, in dem die Ausfuhr- und Abnehmernachweise in Deutschland erstmals elektronisch erteilt werden.
+Satz 1 Nummer 3 tritt mit Ablauf des 31. Dezember 2028 außer Kraft.
 
 (4) Die Voraussetzungen der Absätze 1, 3 und 3a sowie die Bearbeitung oder Verarbeitung im Sinne des Absatzes 1 Satz 2 müssen vom Unternehmer nachgewiesen sein. Das Bundesministerium der Finanzen kann mit Zustimmung des Bundesrates durch Rechtsverordnung bestimmen, wie der Unternehmer die Nachweise zu führen hat.
 
@@ -1487,7 +1488,7 @@ In den Fällen des § 10 Abs. 5 sind die Nummern 7 und 8 mit der Maßgabe anzuwe
 
 Das Bundesministerium der Finanzen kann mit Zustimmung des Bundesrates zur Vereinfachung des Besteuerungsverfahrens durch Rechtsverordnung nähere Bestimmungen zur Ausgestaltung des strukturierten elektronischen Formats einer elektronischen Rechnung erlassen.
 
-(7) Führt der Unternehmer einen Umsatz im Inland aus, für den der Leistungsempfänger die Steuer nach § 13b schuldet, und hat der Unternehmer im Inland weder seinen Sitz noch seine Geschäftsleitung, eine Betriebsstätte, von der aus der Umsatz ausgeführt wird oder die an der Erbringung dieses Umsatzes beteiligt ist, oder in Ermangelung eines Sitzes seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland, so gelten abweichend von den Absätzen 1 bis 6 für die Rechnungserteilung die Vorschriften des Mitgliedstaats, in dem der Unternehmer seinen Sitz, seine Geschäftsleitung, eine Betriebsstätte, von der aus der Umsatz ausgeführt wird, oder in Ermangelung eines Sitzes seinen Wohnsitz oder gewöhnlichen Aufenthalt hat. Satz 1 gilt nicht, wenn eine Gutschrift gemäß Absatz 2 Satz 2 vereinbart worden ist. Nimmt der Unternehmer in einem anderen Mitgliedstaat an einem der besonderen Besteuerungsverfahren entsprechend Titel XII Kapitel 6 der Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. L 347 vom 11.12.2006, S. 1) in der jeweils gültigen Fassung teil, so gelten für die in den besonderen Besteuerungsverfahren zu erklärenden Umsätze abweichend von den Absätzen 1 bis 6 für die Rechnungserteilung die Vorschriften des Mitgliedstaates, in dem der Unternehmer seine Teilnahme anzeigt.
+(7) Führt der Unternehmer einen Umsatz im Inland aus, für den der Leistungsempfänger die Steuer nach § 13b schuldet, und hat der Unternehmer im Inland weder seinen Sitz noch seine Geschäftsleitung, eine Betriebsstätte, von der aus der Umsatz ausgeführt wird oder die an der Erbringung dieses Umsatzes beteiligt ist, oder in Ermangelung eines Sitzes seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland, so gelten abweichend von den Absätzen 1 bis 6 für die Rechnungserteilung die Vorschriften des Mitgliedstaats, in dem der Unternehmer seinen Sitz, seine Geschäftsleitung, eine Betriebsstätte, von der aus der Umsatz ausgeführt wird, oder in Ermangelung eines Sitzes seinen Wohnsitz oder gewöhnlichen Aufenthalt hat. Satz 1 gilt nicht, wenn eine Gutschrift gemäß Absatz 2 Satz 5 vereinbart worden ist. Nimmt der Unternehmer in einem anderen Mitgliedstaat an einem der besonderen Besteuerungsverfahren entsprechend Titel XII Kapitel 6 der Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. L 347 vom 11.12.2006, S. 1) in der jeweils gültigen Fassung teil, so gelten für die in den besonderen Besteuerungsverfahren zu erklärenden Umsätze abweichend von den Absätzen 1 bis 6 für die Rechnungserteilung die Vorschriften des Mitgliedstaates, in dem der Unternehmer seine Teilnahme anzeigt.
 
 (+++ § 14 Abs. 1 und 3: Zur Anwendung vgl. § 27 Abs. 18 +++) <br>(+++ § 14 Abs. 2 Satz 1 Nr. 2, Abs. 3 Nr. 2: Zur Anwendung vgl. § 27 Abs. 15 +++) <br>(+++ § 14 Abs. 7 Satz 3: Zur Anwendung vgl. § 27 Abs. 24 Satz 1 +++)
 
@@ -1607,7 +1608,7 @@ Satz 1 gilt nicht für Umsätze, die auch unter Absatz 2 Satz 1 Nummer 3 oder §
 
 - 1. in welchen Fällen und unter welchen Voraussetzungen zur Vereinfachung des Besteuerungsverfahrens für den Vorsteuerabzug auf eine Rechnung im Sinne des § 14 oder auf einzelne Angaben in der Rechnung verzichtet werden kann,
 
-- 2. unter welchen Voraussetzungen, für welchen Besteuerungszeitraum und in welchem Umfang zur Vereinfachung oder zur Vermeidung von Härten in den Fällen, in denen ein anderer als der Leistungsempfänger ein Entgelt gewährt (§ 10 Abs. 1 Satz 3), der andere den Vorsteuerabzug in Anspruch nehmen kann, und
+- 2. unter welchen Voraussetzungen, für welchen Besteuerungszeitraum und in welchem Umfang zur Vereinfachung oder zur Vermeidung von Härten in den Fällen, in denen ein anderer als der Leistungsempfänger ein Entgelt gewährt (§ 10 Absatz 1 Satz 2), der andere den Vorsteuerabzug in Anspruch nehmen kann, und
 
 - 3. wann in Fällen von geringer steuerlicher Bedeutung zur Vereinfachung oder zur Vermeidung von Härten bei der Aufteilung der Vorsteuerbeträge (Absatz 4) Umsätze, die den Vorsteuerabzug ausschließen, unberücksichtigt bleiben können oder von der Zuordnung von Vorsteuerbeträgen zu diesen Umsätzen abgesehen werden kann.
 
@@ -1653,7 +1654,7 @@ Satz 1 gilt nicht für Umsätze, die auch unter Absatz 2 Satz 1 Nummer 3 oder §
 
 ### § 16 Steuerberechnung, Besteuerungszeitraum und Einzelbesteuerung
 
-(1) Die Steuer ist, soweit nicht § 20 gilt, nach vereinbarten Entgelten zu berechnen. Besteuerungszeitraum ist das Kalenderjahr. Bei der Berechnung der Steuer ist von der Summe der Umsätze nach § 1 Abs. 1 Nr. 1 und 5 auszugehen, soweit für sie die Steuer in dem Besteuerungszeitraum entstanden und die Steuerschuldnerschaft gegeben ist. Der Steuer sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Abs. 1 Satz 6 geschuldeten Steuerbeträge hinzuzurechnen.
+(1) Die Steuer ist, soweit nicht § 20 gilt, nach vereinbarten Entgelten zu berechnen. Besteuerungszeitraum ist das Kalenderjahr. Bei der Berechnung der Steuer ist von der Summe der Umsätze nach § 1 Abs. 1 Nr. 1 und 5 auszugehen, soweit für sie die Steuer in dem Besteuerungszeitraum entstanden und die Steuerschuldnerschaft gegeben ist. Der Steuer sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Absatz 1 Satz 7 geschuldeten Steuerbeträge hinzuzurechnen.
 
 (1a) Macht ein nicht im Gemeinschaftsgebiet ansässiger Unternehmer von § 18 Abs. 4c Gebrauch, ist Besteuerungszeitraum das Kalendervierteljahr. Bei der Berechnung der Steuer ist von der Summe der Umsätze nach § 3a Abs. 5 auszugehen, die im Gemeinschaftsgebiet steuerbar sind, soweit für sie in dem Besteuerungszeitraum die Steuer entstanden und die Steuerschuldnerschaft gegeben ist. Absatz 2 ist nicht anzuwenden.
 
@@ -1665,7 +1666,7 @@ Satz 1 gilt nicht für Umsätze, die auch unter Absatz 2 Satz 1 Nummer 3 oder §
 
 (1e) Macht ein Unternehmer oder ein in seinem Auftrag handelnder Vertreter von § 18k Gebrauch, ist Besteuerungszeitraum der Kalendermonat. Sofern die Teilnahme an dem Verfahren nach § 18k im Inland angezeigt wurde, ist bei der Berechnung der Steuer von der Summe der Fernverkäufe nach § 3 Absatz 3a Satz 2 und § 3c Absatz 2 und 3, die im Gemeinschaftsgebiet steuerbar sind, auszugehen, soweit für sie in dem Besteuerungszeitraum die Steuer entstanden und die Steuerschuldnerschaft gegeben ist. Sofern die Teilnahme an dem Verfahren nach § 18k in einem anderen Mitgliedstaat der Europäischen Union angezeigt wurde, ist bei der Berechnung der Steuer von der Summe der Fernverkäufe nach § 3 Absatz 3a Satz 2 und § 3c Absatz 2 und 3 auszugehen, die im Inland steuerbar sind, soweit für sie in dem Besteuerungszeitraum die Steuer entstanden und die Steuerschuldnerschaft gegeben ist. Absatz 2 ist nicht anzuwenden.
 
-(2) Von der nach Absatz 1 berechneten Steuer sind vorbehaltlich des § 18 Absatz 9 Satz 3 die in den Besteuerungszeitraum fallenden, nach § 15 abziehbaren Vorsteuerbeträge abzusetzen. § 15a ist zu berücksichtigen.
+(2) Von der nach Absatz 1 berechneten Steuer sind vorbehaltlich des § 18 Absatz 9 Satz 4 die in den Besteuerungszeitraum fallenden, nach § 15 abziehbaren Vorsteuerbeträge abzusetzen. § 15a ist zu berücksichtigen.
 
 (3) Hat der Unternehmer seine gewerbliche oder berufliche Tätigkeit nur in einem Teil des Kalenderjahres ausgeübt, so tritt dieser Teil an die Stelle des Kalenderjahres.
 
@@ -2191,7 +2192,7 @@ Dies gilt für eine Änderung der Zollanmeldung entsprechend, die gegenüber der
 
 (2) Aus den Aufzeichnungen müssen zu ersehen sein:
 
-- 1. die vereinbarten Entgelte für die vom Unternehmer ausgeführten Lieferungen und sonstigen Leistungen. Dabei ist ersichtlich zu machen, wie sich die Entgelte auf die steuerpflichtigen Umsätze, getrennt nach Steuersätzen, und auf die steuerfreien Umsätze verteilen. Dies gilt entsprechend für die Bemessungsgrundlagen nach § 10 Abs. 4, wenn Lieferungen im Sinne des § 3 Abs. 1b, sonstige Leistungen im Sinne des § 3 Abs. 9a sowie des § 10 Abs. 5 ausgeführt werden. Aus den Aufzeichnungen muss außerdem hervorgehen, welche Umsätze der Unternehmer nach § 9 als steuerpflichtig behandelt. Bei der Berechnung der Steuer nach vereinnahmten Entgelten (§ 20) treten an die Stelle der vereinbarten Entgelte die vereinnahmten Entgelte. Im Falle des § 17 Abs. 1 Satz 6 hat der Unternehmer, der die auf die Minderung des Entgelts entfallende Steuer an das Finanzamt entrichtet, den Betrag der Entgeltsminderung gesondert aufzuzeichnen;
+- 1. die vereinbarten Entgelte für die vom Unternehmer ausgeführten Lieferungen und sonstigen Leistungen. Dabei ist ersichtlich zu machen, wie sich die Entgelte auf die steuerpflichtigen Umsätze, getrennt nach Steuersätzen, und auf die steuerfreien Umsätze verteilen. Dies gilt entsprechend für die Bemessungsgrundlagen nach § 10 Abs. 4, wenn Lieferungen im Sinne des § 3 Abs. 1b, sonstige Leistungen im Sinne des § 3 Abs. 9a sowie des § 10 Abs. 5 ausgeführt werden. Aus den Aufzeichnungen muss außerdem hervorgehen, welche Umsätze der Unternehmer nach § 9 als steuerpflichtig behandelt. Bei der Berechnung der Steuer nach vereinnahmten Entgelten (§ 20) treten an die Stelle der vereinbarten Entgelte die vereinnahmten Entgelte. Im Falle des § 17 Absatz 1 Satz 7 hat der Unternehmer, der die auf die Minderung des Entgelts entfallende Steuer an das Finanzamt entrichtet, den Betrag der Entgeltsminderung gesondert aufzuzeichnen;
 
 - 2. die vereinnahmten Entgelte und Teilentgelte für noch nicht ausgeführte Lieferungen und sonstige Leistungen. Dabei ist ersichtlich zu machen, wie sich die Entgelte und Teilentgelte auf die steuerpflichtigen Umsätze, getrennt nach Steuersätzen, und auf die steuerfreien Umsätze verteilen.
 
@@ -2725,7 +2726,7 @@ Satz 1 gilt entsprechend für die von einem Konsortium nach § 13b Absatz 5 gesc
 
 - 3. entgegen § 14b Abs. 1 Satz 5 eine dort bezeichnete Rechnung, einen Zahlungsbeleg oder eine andere beweiskräftige Unterlage nicht oder nicht mindestens zwei Jahre aufbewahrt,
 
-- 4. entgegen § 18 Abs. 12 Satz 3 die dort bezeichnete Bescheinigung nicht oder nicht rechtzeitig vorlegt,
+- 4. (weggefallen)
 
 - 5. entgegen § 18a Absatz 1 bis 3 in Verbindung mit Absatz 7 Satz 1, Absatz 8 oder Absatz 9 eine Zusammenfassende Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig abgibt oder entgegen § 18a Absatz 10 eine Zusammenfassende Meldung nicht oder nicht rechtzeitig berichtigt,
 

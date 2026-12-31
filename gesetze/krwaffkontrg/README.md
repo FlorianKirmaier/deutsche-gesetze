@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1961, 444
 - **Neuf:** Neugefasst durch Bek. v. 22.11.1990 I 2506;
 - **Stand:** zuletzt geändert durch Art. 1 V v. 19.2.2025 I Nr. 47
+- **Hinweis:** Änderung durch Art. 6 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/krwaffkontrg/> (BJNR004440961.xml)
 
 > (+++ Textnachweis Geltung ab: 1.7.1978 +++)
@@ -330,6 +331,8 @@ zuständig.
 ### § 15 Bundeswehr und andere Organe
 
 (1) Die §§ 2 bis 4a und 12 gelten nicht für die Bundeswehr, die Polizeien des Bundes und die Zollverwaltung.
+
+(1a) Die §§ 2 bis 4a und 12 gelten nicht für den Bundesnachrichtendienst.
 
 (2) Die übrigen für die Aufrechterhaltung der öffentlichen Sicherheit zuständigen Behörden oder Dienststellen, das Beschaffungsamt des Bundesministeriums des Innern, die Beschussämter sowie die Behörden des Strafvollzugs bedürfen keiner Genehmigung
 

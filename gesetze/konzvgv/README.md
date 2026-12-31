@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2016-04-12
 - **Fundstelle:** BGBl I 2016, 624, 683
 - **Stand:** Zuletzt geändert durch Art. 11 G v. 12.5.2026 I Nr. 137
+- **Hinweis:** Änderung durch Art. 5 G v. 22.12.2026 I Nr. 437 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/konzvgv/> (BJNR068300016.xml)
 
 Diese Verordnung dient der Umsetzung der Richtlinie 2014/23/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Konzessionsvergabe (ABl. L 94 vom 28.3.2014, S. 1).
@@ -100,13 +101,19 @@ Ausführung der Konzession
 
 Abschnitt 4
 
+Besondere Vorschriften für energieverbrauchsrelevante Konzessionen
+
+| § 33a | Energieverbrauchsrelevante Konzessionen |
+| --- | --- |
+
+Abschnitt 5
+
 Übergangs- und Schlussbestimmungen
 
-| § 34 | Übergangsbestimmung für die elektronische Kommunikation und elektronische Übermittlung von Teilnahmeanträgen und Angeboten |
+| § 34 | Übergangsbestimmung |
 | --- | --- |
 | § 35 | Elektronische Kommunikation durch Auslandsdienststellen |
 | § 36 | Fristberechnung |
-| § 37 | Anwendungsbestimmungen aus Anlass der Einführung von eForms |
 
 ## Abschnitt 1 – Allgemeine Bestimmungen und Kommunikation
 
@@ -512,11 +519,45 @@ Im Übrigen ist der Konzessionsgeber grundsätzlich nicht verpflichtet, den Zusc
 
 (6) Der Konzessionsgeber überprüft vor der Erteilung des Zuschlags, ob Gründe für den Ausschluss von Unterauftragnehmern vorliegen. Bei Vorliegen zwingender Ausschlussgründe verlangt der Konzessionsgeber, dass der Unterauftragnehmer ersetzt wird, bei Vorliegen fakultativer Ausschlussgründe kann der Konzessionsgeber verlangen, dass der Unterauftragnehmer ersetzt wird. Der Konzessionsgeber kann dem Bewerber oder Bieter dafür eine Frist setzen.
 
-## Abschnitt 4 – Übergangs- und Schlussbestimmungen
+## Abschnitt 4 – Besondere Vorschriften für energieverbrauchsrelevante Konzessionen
 
-### § 34 Übergangsbestimmung für die elektronische Kommunikation und elektronische Übermittlung von Teilnahmeanträgen und Angeboten
+### § 33a Energieverbrauchsrelevante Konzessionen
 
-Abweichend von § 28 Absatz 1 kann der Konzessionsgeber bis zum 18. Oktober 2018 die Übermittlung der Teilnahmeanträge und Angebote auch auf dem Postweg, einem anderen geeigneten Weg, Fax oder durch die Kombination dieser Mittel verlangen. Dasselbe gilt für die sonstige Kommunikation im Sinne des § 7 Absatz 1, soweit sie nicht die Übermittlung von Bekanntmachungen gemäß § 23 und die Bereitstellung der Vergabeunterlagen gemäß § 17 betrifft.
+(1) Sind zur Ausführung einer Dienstleistungskonzession energieverbrauchsrelevante Produkte erforderlich, welche unter die Absätze 2 oder 3 fallen, so ist als besondere Bedingung für die Ausführung der Konzession festzulegen, dass nur solche Produkte verwendet werden, welche die Anforderungen der entsprechenden Absätze erfüllen. Dies gilt jedoch nur, soweit die Produkte neu sind und sie ausschließlich oder teilweise zum Zweck der Ausführung der Dienstleistungskonzession erworben werden.
+
+(2) Energieverbrauchsrelevante Produkte, für deren Produktgruppe eine Eintragungspflicht in die nach Artikel 12 der Verordnung (EU) 2017/1369 eingerichtete Produktdatenbank besteht,
+
+- 1. müssen im Falle von Produkten, für die eine Eintragungspflicht nach Artikel 4 Absatz 1 oder 2 der Verordnung (EU) 2017/1369 besteht, mindestens die untere der beiden höchsten in der Produktdatenbank für die Produktgruppe aufgeführten Energieeffizienzklassen aufweisen, in denen eine wesentliche Anzahl von Produkten verfügbar ist, und
+
+- 2. müssen im Falle von Reifen, für die eine Eintragungspflicht nach Artikel 5 Absatz 1 oder 2 der Verordnung (EU) 2020/740 besteht, die höchste in der Produktdatenbank für die Produktgruppe aufgeführte Energieeffizienzklasse aufweisen, sofern nicht mit Blick auf die Nasshaftungseigenschaften oder die Abrollgeräusche Gründe der öffentlichen Sicherheit oder der öffentlichen Gesundheit ein Absehen von dieser Anforderung rechtfertigen.
+
+Sind von Satz 1 Nummer 1 erfasste energieverbrauchsrelevante Produkte Teile einer Verbundanlage im Sinne des Artikels 4 Absatz 5 der Verordnung (EU) 2017/1369, so kann mit Blick auf die einzelnen von Satz 1 Nummer 1 erfassten Bestandteile der Verbundanlage von der Vorgabe des Satzes 1 Nummer 1 abgewichen werden, wenn die Verbundanlage als solche die höchste laut der Produktdatenbank verfügbare Energieeffizienzklasse aufweist.
+
+(3) Energieverbrauchsrelevante Produkte, die nicht unter Absatz 2 fallen und die von einer Durchführungsmaßnahme nach Artikel 15 der Richtlinie 2009/125/EG oder einem delegierten Rechtsakt nach Artikel 4 der Verordnung (EU) 2024/1781 erfasst sind, müssen mindestens die jeweils in der produktspezifischen Durchführungsmaßnahme oder dem produktspezifischen delegierten Rechtsakt festgelegten Referenzwerte für die Energieeffizienz aufweisen.
+
+(4) Sind zur Ausführung einer Dienstleistungs- oder einer Baukonzession energieverbrauchsrelevante Produkte, die nicht unter die Absätze 2 oder 3 fallen, eine wesentliche Voraussetzung, sollen diese Produkte im Hinblick auf ihre Energieeffizienz das höchste Leistungsniveau aufweisen. Für die in Satz 1 genannten Produkte, die wesentliche Voraussetzung für die Ausführung einer Dienstleistungs- oder einer Baukonzession sind, gilt Absatz 1 Satz 2 entsprechend.
+
+(5) Sind zur Ausführung einer Dienstleistungs- oder einer Baukonzession energieverbrauchsrelevante Produkte, die unter die Absätze 2, 3 oder 4 fallen, eine wesentliche Voraussetzung, sollen in der Leistungsbeschreibung oder an anderer geeigneter Stelle in den Vergabeunterlagen von den Bietern folgende Informationen über die für die Ausführung verwendeten Produkte gefordert werden:
+
+- 1. konkrete Angaben zum Energieverbrauch, es sei denn, die auf dem Markt angebotenen Produkte unterscheiden sich im zulässigen Energieverbrauch nur geringfügig, und
+
+- 2. in geeigneten Fällen
+
+  - a) eine Analyse minimierter Lebenszykluskosten oder
+
+  - b) die Ergebnisse einer der Analyse nach Buchstabe a vergleichbaren Methode zur Überprüfung der Wirtschaftlichkeit.
+
+Der Konzessionsgeber darf nach Satz 1 übermittelte Informationen überprüfen und hierzu ergänzende Erläuterungen von den Bietern fordern. Bei der Ermittlung des wirtschaftlichsten Angebots soll die anhand der Informationen nach den Sätzen 1 und 2 ermittelte Energieeffizienz als Zuschlagskriterium angemessen berücksichtigt werden. Für die in Satz 1 genannten Produkte, die wesentliche Voraussetzung für die Ausführung einer Dienstleistungs- oder einer Baukonzession sind, gilt Absatz 1 Satz 2 entsprechend.
+
+(6) Die Anforderungen der Absätze 1 bis 3 gelten nicht, wenn ihre Einhaltung im konkreten Fall technisch nicht durchführbar ist, insbesondere wenn ihre Einhaltung eine technische Unvereinbarkeit der zu beschaffenden Leistungen mit den Eigenschaften bereits vorhandener Infrastrukturen oder Systeme mit sich bringen würde. Die Anforderungen der Absätze 1 bis 5 gelten nicht, wenn ihre Einhaltung zu einer erheblichen Gefahr für die öffentliche Sicherheit führen, die zeitnahe Vermeidung oder Beseitigung einer Notlage im Bereich der öffentlichen Gesundheit oder die Einsatzfähigkeit der Bundeswehr beeinträchtigen würde.
+
+(7) Bei der Vergabe von in erheblicher Weise energieverbrauchsrelevanten Dienstleistungskonzessionen ist zu prüfen, ob anstelle eines herkömmlichen Konzessionsvertrags zur Erbringung der Dienstleistung mit Blick auf eine langfristige Energieeinsparung der Abschluss eines Energieleistungsvertrages im Sinne des § 3 Absatz 1 Nummer 8a des Gebäudemodernisierungsgesetzes vom 8. August 2020 (BGBl. I S. 1728), das zuletzt durch Artikel 1 des Gesetzes vom 23. Juli 2026 (BGBl. 2026 I Nr. 226) geändert worden ist, in der jeweils geltenden Fassung zweckmäßig ist. Die Dokumentationspflichten nach § 6 finden auf die Prüfpflicht nach Satz 1 keine Anwendung.
+
+## Abschnitt 5 – Übergangs- und Schlussbestimmungen
+
+### § 34 Übergangsbestimmung
+
+§ 33a ist nicht auf Vergabeverfahren anzuwenden, die vor dem 31. Dezember 2026 eingeleitet worden sind.
 
 ### § 35 Elektronische Kommunikation durch Auslandsdienststellen
 
@@ -525,11 +566,3 @@ Auslandsdienststellen sind bei der Vergabe von Konzessionen nicht verpflichtet, 
 ### § 36 Fristberechnung
 
 Die Berechnung der in dieser Verordnung geregelten Fristen bestimmt sich nach der Verordnung (EWG, Euratom) Nr. 1182/71 des Rates vom 3. Juni 1971 zur Festlegung der Regeln für die Fristen, Daten und Termine (ABl. L 124 vom 8.6.1971, S. 1).
-
-### § 37 Anwendungsbestimmungen aus Anlass der Einführung von eForms
-
-Bis zum Ablauf des sich nach § 83 Absatz 2 der Vergabeverordnung ergebenden Tages sind
-
-- 1. § 8a nicht anzuwenden und
-
-- 2. die §§ 19, 21, 22 und 23 in ihrer am 23. August 2023 geltenden Fassung weiter anzuwenden.

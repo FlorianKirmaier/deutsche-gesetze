@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2014-08-14
 - **Fundstelle:** BGBl I 2014, 1442
 - **Sonst:** Ersetzt V 613-7-1 v. 1.7.1993 I 1132 (GrenzAV)
-- **Hinweis:** Änderung durch Art. 7 V v. 21.12.2026 I Nr. 419 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 7 V v. 21.12.2026 I Nr. 419 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/grenzav_2014/> (BJNR144200014.xml)
 
 > (+++ Textnachweis ab: 29.8.2014 +++)

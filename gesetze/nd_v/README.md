@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2012-10-11
 - **Fundstelle:** BGBl I 2012, 2117
 - **Stand:** Zuletzt geändert durch Art. 7 Abs. 29 G v. 12.5.2021 I 990
+- **Hinweis:** Änderung durch Art. 22 Abs. 2 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/nd_v/> (BJNR211700012.xml)
 
 > (+++ Textnachweis ab: 17.10.2012 +++)
@@ -14,7 +15,7 @@ Auf Grund des § 8b Absatz 8 Satz 1 bis 3 des Bundesverfassungsschutzgesetzes, d
 
 ### § 1 Anwendungsbereich
 
-(1) Diese Verordnung regelt die Form und das Verfahren von Auskünften, die auf Grund von Anordnungen nach § 8a Absatz 1 Satz 1 Nummer 1, 2 und 5 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 4a Satz 1 des MAD-Gesetzes oder § 3 Satz 1 des BND-Gesetzes, zu erteilen sind.
+(1) Diese Verordnung regelt die Form und das Verfahren von Auskünften, die auf Grund von Anordnungen nach § 11 Absatz 1 oder § 12 Absatz 1 des Bundesverfassungsschutzgesetzes, nach § 19 Absatz 1, § 20 Absatz 1 oder § 21 des MAD-Gesetzes, § 12 Absatz 1 in Verbindung mit Absatz 2 Nummer 1 bis 3, 6 und 7 des BND-Gesetzes, § 13 Absatz 1 oder 14 Absatz 1 des BND-Gesetzes zu erteilen sind.
 
 (2) Durch diese Verordnung wird keine Verpflichtung begründet, personenbezogene Daten zu einem Betroffenen zu erheben oder gespeicherte Daten inhaltlich zu überprüfen.
 
@@ -24,19 +25,11 @@ Auf Grund des § 8b Absatz 8 Satz 1 bis 3 des Bundesverfassungsschutzgesetzes, d
 
 - 1. „Nachrichtendienste des Bundes“ das Bundesamt für Verfassungsschutz, der Militärische Abschirmdienst und der Bundesnachrichtendienst,
 
-- 2. „Auskunftsersuchen“ Ersuchen auf Grund von Anordnungen nach § 8a Absatz 1 Satz 1 Nummer 1, 2 und 5 des Bundesverfassungsschutzgesetzes, die an einen Verpflichteten gerichtet sind,
+- 2. „Auskunftsersuchen“ Ersuchen auf Grund von Anordnungen nach § 11 Absatz 1 und § 12 Absatz 1 des Bundesverfassungsschutzgesetzes, nach § 12 Absatz 1 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1, § 13 Absatz 1 Satz 1 und Absatz 3 Satz 1 und § 14 Absatz 1 Satz 1 des BND-Gesetzes oder nach § 19 Absatz 1, § 20 Absatz 1 und § 21 Absatz 1 des MAD-Gesetzes, die an einen Verpflichteten gerichtet sind,
 
-- 3. „Verpflichteter“ jede nach § 8b Absatz 6 in Verbindung mit § 8a Absatz 1 Satz 1 Nummer 1, 2 und 5 des Bundesverfassungsschutzgesetzes verpflichtete Stelle,
+- 3. „Verpflichteter“ jede nach § 11 Absatz 1 und § 12 Absatz 1 des Bundesverfassungsschutzgesetzes, nach § 16 Absatz 1 Satz 1 in Verbindung mit § 12 Absatz 1 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1, § 13 Absatz 1 Satz 1 und Absatz 3 Satz 1 und § 14 Absatz 1 Satz 1 des BND-Gesetzes oder nach § 19 Absatz 1 Satz 1 Nummer 3 Buchstabe b und c, § 20 Absatz 1 Nummer 1, 3 und 6, § 21 Absatz 1 des MAD-Gesetzes verpflichtete Stelle,
 
-- 4. „Sektoren“ jeweils die folgenden Wirtschaftszweige:
-
-  - a) Luftfahrtunternehmen,
-
-  - b) Computerreservierungssysteme und Globale Distributionssysteme für Flüge,
-
-  - c) Kreditinstitute, Finanzdienstleistungsinstitute, Wertpapierinstituten und Finanzunternehmen sowie
-
-  - d) Teledienste im Sinne des § 8a Absatz 1 Satz 1 Nummer 5 des Bundesverfassungsschutzgesetzes.
+- 4. „Sektoren“ jeweils die in § 11 Absatz 1 des Bundesverfassungsschutzgesetzes aufgeführten Wirtschaftszweige.
 
 (2) DIN-, ISO- und ISO/IEC-Normen, auf die in dieser Verordnung verwiesen wird, sind im Beuth-Verlag GmbH, Berlin und Köln, erschienen und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt, soweit nichts anderes angegeben ist.
 
@@ -72,7 +65,7 @@ Der betroffene Nachrichtendienst des Bundes und ein Verpflichteter können Abwei
 
 ### § 7 Entschädigung
 
-(1) Die für die Erteilung von Auskünften zu leistende Entschädigung richtet sich nach Anlage 2. Die Entschädigung wird ausschließlich unbar durch Überweisung auf ein Zahlungskonto gezahlt.
+(1) Die für die Erteilung von Auskünften nach § 20 Absatz 1 des MAD-Gesetzes zu leistende Entschädigung richtet sich nach Anlage 2. Die Entschädigung wird ausschließlich unbar durch Überweisung auf ein Zahlungskonto gezahlt.
 
 (2) Zur Festsetzung der Entschädigung hat der Verpflichtete beim betreffenden Nachrichtendienst des Bundes einen Antrag auf amtlichem Vordruck zu stellen, in dem der Antragsteller, die ihn vertretende Person, die Fallnummer und die Bankverbindung angegeben sind. Weitere Angaben darf der Antrag nicht enthalten. Sofern zwischen dem betroffenen Nachrichtendienst des Bundes und dem Verpflichteten ein abweichendes Verfahren, insbesondere die Erstellung von Sammelrechnungen, vereinbart wurde oder ein solches Verfahren einvernehmlich praktiziert wird, ist dieses anzuwenden.
 

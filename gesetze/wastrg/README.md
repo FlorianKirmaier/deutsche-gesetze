@@ -6,6 +6,7 @@
 - **Neuf:** Neugefasst durch Bek. v. 23.5.2007 I 962; 2008, 1980;
 - **Stand:** zuletzt geändert durch Art. 3 G v. 12.8.2025 I Nr. 189
 - **Hinweis:** Änderung durch Art. 6 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 23 Abs. 52 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/wastrg/> (BJNR201730968.xml)
 
 > (+++ Textnachweis Geltung ab: 21.12.1986 +++) (+++ Zur Anwendung d. § 1 Abs. 4 vgl. § 4 Abs. 2 BBPlG +++) (+++ Maßgaben aufgrund des EinigVtr vgl. WaStrG Anhang EV +++)

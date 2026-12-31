@@ -3,7 +3,7 @@
 - **Abkürzung:** MntZollDVDV
 - **Ausfertigung:** 2017-05-15
 - **Fundstelle:** BGBl I 2017, 1179
-- **Stand:** Zuletzt geändert durch Art. 2 Abs. 19 V v. 11.3.2026 I Nr. 67
+- **Stand:** Zuletzt geändert durch Art. 24 Abs. 24 G v. 21.12.2026 I Nr. 432
 - **Sonst:** Ersetzt V 2030-7-7-1 v. 20.7.2001 I 1682 (LAP-MDZollV)
 - **Quelle:** <https://www.gesetze-im-internet.de/mntzolldvdv/> (BJNR117910017.xml)
 

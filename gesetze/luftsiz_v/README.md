@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2007-05-23
 - **Fundstelle:** BGBl I 2007, 947
 - **Stand:** Zuletzt geändert durch Art. 5 G v. 22.4.2020 I 840
+- **Hinweis:** Änderung durch Art. 24 Abs. 2 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/luftsiz_v/> (BJNR094700007.xml)
 
 > (+++ Textnachweis ab: 2.6.2007 +++)

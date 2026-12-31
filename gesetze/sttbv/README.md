@@ -3,6 +3,7 @@
 - **Abkürzung:** StTbV
 - **Ausfertigung:** 2023-08-28
 - **Fundstelle:** BGBl I 2023, Nr. 236
+- **Hinweis:** Änderung durch Art. 22 Abs. 18 G v. 22.12.2026 I Nr. 429 mWv 31.12.2026 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/sttbv/> (BJNR0EC0B0023.xml)
 
 > (+++ Textnachweis ab: 7.9.2023 +++)

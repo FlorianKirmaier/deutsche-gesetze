@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-05-19
 - **Fundstelle:** BGBl I 2009, 1090
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 22.12.2025 I Nr. 341
+- **Hinweis:** Änderung durch Art. 23 Abs. 40 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/trzollg/> (BJNR109010009.xml)
 
 > (+++ Textnachweis ab: 1.11.2009 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 341 +++)

@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2014-08-11
 - **Fundstelle:** BGBl I 2014, 1348
 - **Stand:** Zuletzt geändert durch Art. 8 Abs. 3 G v. 12.5.2026 I Nr. 137
+- **Hinweis:** Änderung durch Art. 23 Abs. 45 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/milog/> (BJNR134810014.xml)
 
 > (+++ Textnachweis ab: 16.8.2014 +++)(+++ Zur Anwendung d. § 16 Abs. 1 u. 3 vgl. § 1 Abs. 1 u. 2 MiLoDokV +++)(+++ Zur Anwendung d. § 17 Abs. 1 u. 2 vgl. § 1 Abs. 1 u. 2 MiLoDokV +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2020/1057 (CELEX Nr: 32020L1057) vgl. G v. 28.6.2023 I Nr. 172 EURL 67/2014 (CELEX Nr: 32014L0067) vgl. G v. 28.6.2023 I Nr. 172 EURL 2022/2041 (CELEX Nr: 32022L2041) vgl. Bek. v. 17.10.2024 I Nr. 313 +++)

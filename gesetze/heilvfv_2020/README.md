@@ -3,7 +3,7 @@
 - **Abkürzung:** HeilVfV 2020
 - **Ausfertigung:** 2020-11-09
 - **Fundstelle:** BGBl I 2020, 2349
-- **Stand:** Zuletzt geändert durch Art. 2 V v. 14.10.2025 I Nr. 240
+- **Stand:** Zuletzt geändert durch Art. 12 G v. 22.12.2026 I Nr. 438
 - **Sonst:** Ersetzt V 2030-25-3 v. 25.4.1979 I 502 (HeilvfV)
 - **Quelle:** <https://www.gesetze-im-internet.de/heilvfv_2020/> (BJNR234910020.xml)
 

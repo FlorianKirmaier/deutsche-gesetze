@@ -4,6 +4,8 @@
 - **Ausfertigung:** 2017-06-01
 - **Fundstelle:** BGBl I 2017, 1354 (2019 I 400)
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 364
+- **Hinweis:** Änderung durch Art. 12 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 15 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Ersetzt 2190-2 G v. 7.7.1997 I 1650 (BKAG 1997)
 - **Quelle:** <https://www.gesetze-im-internet.de/bkag_2018/> (BJNR135410017.xml)
 
@@ -1047,7 +1049,7 @@ Das Bundeskriminalamt stellt den nach § 33b Absatz 1 Satz 1 Nummer 1 bis 17 ber
 
 Die nach § 71 Absatz 3 Nummer 9 und Absatz 4a des Aufenthaltsgesetzes zuständigen Behörden sind auf das SIS zugriffsberechtigt für Zwecke der Artikel 14, 15 und 16 der Verordnung (EU) 2024/1356. Die in Satz 2 genannten Behörden können sich bei der Zurverfügungstellung des Zugriffs nach Satz 2 der technischen Unterstützung durch das Bundesverwaltungsamt bedienen. Die in Satz 1 Nummer 1 bis 17 genannten berechtigten staatlichen Stellen haben einen direkten Zugriff auf das N.SIS.
 
-(2) Ausschreibungen des Bundesamtes für Verfassungsschutz, des Militärischen Abschirmdienstes und des Bundesnachrichtendienstes nach Artikel 36 Absatz 4 der Verordnung (EU) 2018/1862 in Verbindung mit § 17 Absatz 3 des Bundesverfassungsschutzgesetzes erfolgen durch das Bundeskriminalamt in Amtshilfe im polizeilichen Informationsverbund. Soweit das Bundeskriminalamt auf eine Ausschreibung einer der in Satz 1 genannten Behörden Informationen nach Artikel 37 Absatz 1 der Verordnung (EU) 2018/1862 erhält, übermittelt es diese Informationen an diejenige in Satz 1 genannte Behörde, für die die Ausschreibung erfolgt ist.
+(2) Ausschreibungen des Bundesamtes für Verfassungsschutz nach § 10 Absatz 3 Satz 2 des Bundesverfassungsschutzgesetzes in Verbindung mit Artikel 36 Absatz 4 der Verordnung (EU) 2018/1862, nach § 4 Absatz 6 des MAD-Gesetzes in Verbindung mit Artikel 36 Absatz 4 der Verordnung (EU) 2018/1862 sowie des Bundesnachrichtendienstes nach § 11 Absatz 3 Satz 2 des BND-Gesetzes in Verbindung mit Artikel 36 Absatz 4 der Verordnung (EU) 2018/1862 erfolgen durch das Bundeskriminalamt in Amtshilfe im polizeilichen Informationsverbund. Soweit das Bundeskriminalamt auf eine Ausschreibung einer der in Satz 1 genannten Behörden Informationen nach Artikel 37 Absatz 1 der Verordnung (EU) 2018/1862 erhält, übermittelt es diese Informationen an diejenige in Satz 1 genannte Behörde, für die die Ausschreibung erfolgt ist.
 
 (3) Nichtstaatliche Stellen im Sinne des Artikels 46 Absatz 3 Satz 1 der Verordnung (EU) 2018/1862 sind die in den §§ 1 bis 4a der Verordnung zur Beauftragung von Luftsportverbänden vom 16. Dezember 1993 (BGBl. I S. 2111), die zuletzt durch Artikel 5 der Verordnung vom 12. Dezember 2016 (BGBl. I S. 2864) geändert worden ist, und die in § 5 Satz 2 der Binnenschifffahrt-Kennzeichnungsverordnung vom 21. Februar 1995 (BGBl. I S. 226), die zuletzt durch Artikel 2 § 4 der Verordnung vom 21. September 2018 (BGBl. I S. 1398) geändert worden ist, genannten Organisationen. Sie erhalten über das Bundeskriminalamt Zugang zu den in Artikel 46 Absatz 1 der Verordnung (EU) 2018/1862 genannten Daten im SIS.
 
@@ -2209,7 +2211,13 @@ Werden personenbezogene Daten von Kindern, die ohne Kenntnis der Sorgeberechtigt
 
 (3) Erfolgt die nach Absatz 2 Satz 1 zurückgestellte Benachrichtigung nicht binnen zwölf Monaten nach Beendigung der Ausschreibung, bedürfen weitere Zurückstellungen auf Antrag der Stelle, die die Ausschreibung veranlasst hat, der gerichtlichen Zustimmung. Das Gericht bestimmt die Dauer weiterer Zurückstellungen. Fünf Jahre nach Beendigung der Ausschreibung kann es dem endgültigen Absehen von der Benachrichtigung zustimmen, wenn die Voraussetzungen für eine Benachrichtigung mit an Sicherheit grenzender Wahrscheinlichkeit auch in Zukunft nicht eintreten werden. Die Zuständigkeit des Gerichts bestimmt sich nach dem jeweils für die Stelle, die die Ausschreibung veranlasst hat, geltenden Bundes- oder Landesrecht. Ist insoweit keine Regelung getroffen, ist das Amtsgericht zuständig, in dessen Bezirk die Stelle, die die Ausschreibung veranlasst hat, ihren Sitz hat. In diesem Fall gelten für das Verfahren die Bestimmungen des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit entsprechend.
 
-(4) Im Falle einer Ausschreibung nach § 17 Absatz 3 des Bundesverfassungsschutzgesetzes erfolgt die Benachrichtigung abweichend von Absatz 2 und 3 durch die Stelle, die die Ausschreibung veranlasst hat, nach Beendigung der Ausschreibung, sobald eine Gefährdung des Zwecks der Ausschreibung ausgeschlossen werden kann.
+(4) Die Absätze 1 bis 3 sind nicht anzuwenden auf Ausschreibungen, die veranlasst sind vom
+
+- 1. Bundesamt für Verfassungsschutz nach § 10 Absatz 3 Satz 2 des Bundesverfassungsschutzgesetzes,
+
+- 2. Militärischen Abschirmdienst nach § 4 Absatz 6 des MAD-Gesetzes und
+
+- 3. Bundesnachrichtendienst nach § 11 Absatz 3 des BND-Gesetzes.
 
 ### § 77 Aussonderungsprüffrist; Mitteilung von Löschungsverpflichtungen
 

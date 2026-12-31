@@ -5,6 +5,8 @@
 - **Fundstelle:** BGBl I 1960, 17
 - **Neuf:** Neugefasst durch Bek. v. 19.3.1991 I 686;
 - **Stand:** zuletzt geändert durch Art. 13 G v. 22.10.2026 I Nr. 321
+- **Hinweis:** Änderung durch Art. 15 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 6 G v. 21.12.2026 I Nr. 436 ist berücksichtigt
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/vwgo/> (BJNR000170960.xml)
 
@@ -421,6 +423,12 @@ Das Oberverwaltungsgericht entscheidet über das Rechtsmittel
 
 (4) Ist ein Verfahren zur Überprüfung der Gültigkeit der Rechtsvorschrift bei einem Verfassungsgericht anhängig, so kann das Oberverwaltungsgericht anordnen, daß die Verhandlung bis zur Erledigung des Verfahrens vor dem Verfassungsgericht auszusetzen sei.
 
+(4a) Ist nach Auffassung des Gerichts eine Rechtsvorschrift nach Absatz 1 Nummer 1 für ungültig zu erklären und kann der zugrundeliegende Mangel offensichtlich in absehbarer Zeit behoben werden, so kann das Gericht das Verfahren durch Beschluss für eine angemessene Dauer zur Behebung des Mangels aussetzen. Ein solcher Mangel kann insbesondere sein:
+
+- 1. eine Verletzung von Verfahrens- oder Formvorschriften oder
+
+- 2. ein Mangel in der Abwägung.
+
 (5) Das Oberverwaltungsgericht entscheidet durch Urteil oder, wenn es eine mündliche Verhandlung nicht für erforderlich hält, durch Beschluß. Kommt das Oberverwaltungsgericht zu der Überzeugung, daß die Rechtsvorschrift ungültig ist, so erklärt es sie für unwirksam; in diesem Fall ist die Entscheidung allgemein verbindlich und die Entscheidungsformel vom Antragsgegner ebenso zu veröffentlichen wie die Rechtsvorschrift bekanntzumachen wäre. Für die Wirkung der Entscheidung gilt § 183 entsprechend.
 
 (6) Das Gericht kann auf Antrag eine einstweilige Anordnung erlassen, wenn dies zur Abwehr schwerer Nachteile oder aus anderen wichtigen Gründen dringend geboten ist.
@@ -522,6 +530,10 @@ Das Bundesverwaltungsgericht entscheidet über das Rechtsmittel
 - 1. über öffentlich-rechtliche Streitigkeiten nichtverfassungsrechtlicher Art zwischen dem Bund und den Ländern und zwischen verschiedenen Ländern,
 
 - 2. über Klagen gegen die vom Bundesminister des Innern, für Bau und Heimat nach § 3 Abs. 2 Nr. 2 des Vereinsgesetzes ausgesprochenen Vereinsverbote und nach § 8 Abs. 2 Satz 1 des Vereinsgesetzes erlassenen Verfügungen,
+
+- 2a. über Feststellungsanträge nach § 34 Absatz 5 des Bundesverfassungsschutzgesetzes oder § 97 Absatz 6 des BND-Gesetzes sowie über Klagen gegen eine Einstufung nach § 4 Absatz 2 des Bundesverfassungsschutzgesetzes oder eine Information der Öffentlichkeit über die Einstufung nach § 45 des Bundesverfassungsschutzgesetzes,
+
+- 2b. über Klagen gegen Maßnahmen nach § 39 des UKRat-Gesetzes,
 
 - 3. über Streitigkeiten gegen Abschiebungsanordnungen nach § 58a des Aufenthaltsgesetzes und ihre Vollziehung sowie den Erlass eines Einreise- und Aufenthaltsverbots auf dieser Grundlage,
 

@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-10-05
 - **Fundstelle:** BGBl I 2009, 3262, 3263
 - **Stand:** Zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 309
+- **Hinweis:** Änderung durch Art. 24 Abs. 13 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/tabstv_2010/> (BJNR326300009.xml)
 
 > (+++ Textnachweis ab: 1.4.2010 +++)

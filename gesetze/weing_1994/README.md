@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 1994, 1467
 - **Neuf:** Neugefasst durch Bek. v. 18.1.2011 I 66;
 - **Stand:** zuletzt geändert durch Art. 2 G v. 11.1.2026 I Nr. 9
+- **Hinweis:** Änderung durch Art. 11 G v. 21.12.2026 I Nr. 433 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/weing_1994/> (BJNR146710994.xml)
 
 > (+++ Textnachweis ab: 16.7.1994 +++)(+++ Zur Anwendung d. § 57 Abs. 1 vgl. Art. 7 Abs. 3 u. 4 V v. 9.5.1995 I 630 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 11.1.2026 I Nr. 9 +++)
@@ -25,7 +26,7 @@ Das G wurde als Artikel 1 G 2125-5-7/1 v. 8.7.1994 I 1467 (WeinRRefG) vom Bundes
 | **2. Abschnitt<br>Genehmigungssystem für Rebpflanzungen, Anbauregelungen** |  |
 | § 4 | Rebanlagen |
 | § 5 | Anerkennung der für Qualitätswein, Prädikatswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. geeigneten Rebflächen |
-| § 6 | Wiederbepflanzungen |
+| § 6 | Wiederbepflanzungen; Verordnungsermächtigung |
 | § 6a | Umwandlung bestehender Pflanzrechte |
 | § 7 | Festsetzung eines Prozentsatzes für Neuanpflanzungen |
 | § 7a | Genehmigungsfähigkeit |
@@ -330,13 +331,13 @@ Satz 1 ist ein Gesetz im Sinne des § 1 Absatz 2 Nummer 4 des Marktorganisations
 
 Rebflächen in den in § 3 Abs. 1 genannten bestimmten Anbaugebieten, die zulässigerweise mit Reben zur Erzeugung von Wein bepflanzt sind oder bepflanzt werden, gelten als zur Erzeugung von Qualitätswein, Prädikatswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. geeignet.
 
-### § 6 Wiederbepflanzungen
+### § 6 Wiederbepflanzungen; Verordnungsermächtigung
 
 (1) Die zuständige Landesbehörde erteilt einem Erzeuger, der eine Rebfläche gerodet hat, auf Antrag eine Genehmigung zur Wiederbepflanzung. Anträge nach Satz 1 können bis zum Ende des fünften auf die Rodung folgenden Weinwirtschaftsjahres gestellt werden.
 
 (2) Die Landesregierungen können durch Rechtsverordnung vorsehen, dass Erzeugern, die sich verpflichtet haben, eine Rebfläche zu roden, genehmigt werden kann, die Wiederbepflanzung auf einer anderen als der zu rodenden Fläche vorzunehmen, soweit die Rodung spätestens bis zum Ablauf des vierten Jahres, gerechnet ab dem Zeitpunkt der Anpflanzung der neuen Reben, vorgenommen wird. In der Rechtsverordnung nach Satz 1 können nähere Einzelheiten sowie das Verfahren geregelt werden.
 
-(3) Die Landesregierungen können auf Empfehlung einer berufsständischen Organisation im Sinne des Artikels 65 Unterabsatz 1 der Verordnung (EU) Nr. 1308/2013 durch Rechtsverordnung Wiederbepflanzungen in einem Gebiet, das für die Erzeugung von Wein mit einer geschützten Ursprungsbezeichnung oder mit einer geschützten geografischen Angabe in Betracht kommt, auf Reben beschränken, die derselben Spezifikation der geschützten Ursprungsbezeichnung oder geografischen Angabe entsprechen wie die gerodeten Reben. Eine berufsständische Organisation ist als repräsentativ anzusehen, wenn ihre Mitglieder über 50 Prozent der in Satz 1 genannten Flächen verfügen.
+(3) Die Landesregierungen werden ermächtigt auf Empfehlung einer Erzeugervereinigung im Sinne des Artikels 32 oder 33 der Verordnung (EU) 2024/1143 durch Rechtsverordnung in einem Gebiet, das für die Erzeugung von Wein mit einer geschützten Ursprungsbezeichnung oder mit einer geschützten geografischen Angabe in Betracht kommt, die Inanspruchnahme von Genehmigungen für Wiederbepflanzungen, die auf Grund der Rodung von Rebflächen außerhalb dieses Gebiets erteilt wurden, nach Artikel 66 Absatz 3 Satz 2 der Verordnung (EU) Nr. 1308/2013 zu beschränken.
 
 (4) Sofern keine Rechtsverordnung nach Absatz 3 Satz 1 erlassen wurde und der Antragsteller nicht der Verpflichtung nach § 7b Absatz 2 unterliegt, kann dem Antragsteller genehmigt werden, eine Wiederbepflanzungsgenehmigung auf einer im Antrag nicht bezeichneten Fläche auszuüben, soweit diese Fläche im Betrieb des Antragstellers belegen ist.
 
@@ -345,6 +346,8 @@ Rebflächen in den in § 3 Abs. 1 genannten bestimmten Anbaugebieten, die zuläs
 (6) Im Zusammenhang mit der Bearbeitung von Anträgen im Sinne des Absatzes 1 Satz 1, die Flächen betreffen, die zuvor vom Antragsteller gerodet wurden, können die Landesregierungen durch Rechtsverordnung das in Artikel 9 Absatz 2 der Durchführungsverordnung (EU) 2018/274 der Kommission vom 11. Dezember 2017 mit Durchführungsbestimmungen zur Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich des Genehmigungssystems für Rebpflanzungen, der Zertifizierung, der Ein- und Ausgangsregister, der obligatorischen Meldungen und Mitteilungen sowie mit Durchführungsvorschriften zur Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates hinsichtlich der einschlägigen Kontrollen und zur Aufhebung der Durchführungsverordnung (EU) 2015/561 der Kommission (ABl. L 58 vom 28.2.2018, S. 60) genannte vereinfachte Verfahren zulassen.
 
 (7) Die Landesregierungen können durch Rechtsverordnung die in § 7c Absatz 1 in Verbindung mit Artikel 9 Absatz 1 Unterabsatz 3 Satz 2 der Durchführungsverordnung (EU) 2018/274 vorgeschriebenen Fristen auch für die Übermittlung von Anträgen und die Gewährung von Genehmigungen nach Absatz 1 und 2 vorsehen.
+
+(8) Sofern eine oder mehrere der Voraussetzungen nach Artikel 3 Absatz 2 oder Artikel 4 Absatz 2 der Delegierten Verordnung (EU) 2026/2093 in einer Erzeugungsregion erfüllt sind, kann die zuständige Landesbehörde für eine solche Erzeugungsregion in ihrem Zuständigkeitsbereich durch Allgemeinverfügung feststellen, dass diese Erzeugungsregion als von einem strukturellen Marktungleichgewicht betroffen eingestuft wird. In einer so eingestuften Region darf eine Genehmigung zur Wiederbepflanzung, die auf Grund der Rodung von Rebflächen außerhalb dieser Erzeugungsregion erteilt wurde, nach Artikel 66 Absatz 3a Unterabsatz 2 Buchstabe c der Verordnung (EU) Nr. 1308/2013 nicht in Anspruch genommen werden.
 
 ### § 6a Umwandlung bestehender Pflanzungsrechte
 
@@ -356,9 +359,9 @@ Rebflächen in den in § 3 Abs. 1 genannten bestimmten Anbaugebieten, die zuläs
 
 ### § 7 Festsetzung eines Prozentsatzes für Neuanpflanzungen
 
-(1) Abweichend von dem in Artikel 63 Absatz 1 der Verordnung (EU) Nr. 1308/2013 bestimmten Prozentsatz wird für Genehmigungen für Neuanpflanzungen in den Jahren 2016 bis 2026 ein Prozentsatz von 0,3 der tatsächlich am 31. Juli des jeweils vorangegangenen Jahres in Deutschland mit Reben bepflanzten Gesamtfläche festgelegt.
+(1) Abweichend von dem in Artikel 63 Absatz 1 der Verordnung (EU) Nr. 1308/2013 bestimmten Prozentsatz wird für Genehmigungen für Neuanpflanzungen ab dem Jahr 2027 ein Prozentsatz von 0 festgelegt.
 
-(2) Von der sich nach Anwendung des in Absatz 1 genannten Prozentsatzes ergebenden Gesamtfläche wird vorab für die Länder Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein und Thüringen jeweils ein Anteil von 5 Hektar für die Genehmigung von Anträgen auf Neuanpflanzung auf dem Gebiet dieser Länder abgezogen, sofern Anträge in dieser Höhe gestellt werden.
+(2) Abweichend von Absatz 1 werden für jedes Land jährlich jeweils bis zu 3 Hektar für die Genehmigung von Anträgen auf Neuanpflanzung auf dem eigenen Hoheitsgebiet zugelassen.
 
 (3) Die Landesregierungen können auf der Grundlage des Artikels 63 Absatz 2 Buchstabe b der Verordnung (EU) Nr. 1308/2013 durch Rechtsverordnung bestimmen, dass Genehmigungen für Neuanpflanzungen, die in Anwendung des Absatzes 1 erteilt worden sind und sich auf Gebiete beziehen, die für die Erzeugung von Weinen mit einer geschützten Ursprungsbezeichnung oder geschützten geografischen Angabe oder ohne geografische Angabe in Betracht kommen, nur bis zu einer in der Rechtsverordnung für ein bestimmtes Anbaugebiet oder Landweingebiet oder Gebiet ohne geografische Angabe festgesetzten Gesamtfläche in Anspruch genommen werden dürfen. Eine Rechtsverordnung nach Satz 1 ist nur zulässig, soweit nachweislich eine Voraussetzung des Artikels 63 Absatz 3 der Verordnung (EU) Nr. 1308/2013 erfüllt ist. Die Festsetzung darf nur in dem Umfang erfolgen, der erforderlich ist, um den wirtschaftlichen Schwierigkeiten im Sinne des Artikels 63 Absatz 3 Buchstabe a oder der drohenden Wertminderung im Sinne des Artikels 63 Absatz 3 Buchstabe b der Verordnung (EU) Nr. 1308/2013 wirksam begegnen zu können. In der Rechtsverordnung ist das erforderliche Verfahren zu regeln.
 

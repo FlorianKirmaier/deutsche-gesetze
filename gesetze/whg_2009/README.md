@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2009-07-31
 - **Fundstelle:** BGBl I 2009, 2585
 - **Stand:** Zuletzt geändert durch Art. 2 G v. 13.10.2026 I Nr. 304
+- **Hinweis:** Änderung durch Art. 9 G v. 21.12.2026 I Nr. 436 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/whg_2009/> (BJNR258510009.xml)
 
 > (+++ Textnachweis ab: 1.3.2010 +++) (+++ § 11a Abs. 1 Satz 2 u. Abs. 2 bis 7: Zur Geltung vgl. § 70 Abs. 1 Satz 2 +++)(+++ § 13 Abs. 1: Zur Geltung vgl. § 59 Abs. 2 Satz 3 +++)(+++ § 57 Abs. 3: Zur Nichtanwendung vgl. § 61a Satz 2 +++)(+++ § 57 Abs. 3 Satz 1 in der am 20.10.2026 geltenden Fassung: zur Anwendung vgl. § 107 Abs. 3 Satz 1 +++)(+++ § 61g Abs. 1: Zur Nichtanwendung vgl. § 107 Abs. 3 Satz 2 +++)(+++ Zur Anwendung vgl. § 7 LNGG +++)(+++ Zur Anwendung vgl. § 3 OffshoreBergV +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Beachtung der EGRL 34/98 (CELEX Nr: 398L0034) Umsetzung der EWGRL 68/80 (CELEX Nr: 380L0068) EWGRL 271/91 (CELEX Nr: 391L0271) EGRL 60/2000 (CELEX Nr: 300L0060) EGRL 35/2004 (CELEX Nr: 304L0035) EGRL 11/2006 (CELEX Nr: 306L0011) EGRL 118/2006 (CELEX Nr: 306L0118) EGRL 60/2007 (CELEX Nr: 307L0060) EWGRL 676/91 (CELEX Nr: 391L0676) vgl. G v. 19.6.2020 I 1408) EWGRL 43/92 (CELEX Nr: 31992L0043 vgl. G v. 12.8.2025 I Nr. 189) EURL 2018/2001 (CELEX Nr: 32018L2001 vgl. G v. 12.8.2025 I Nr. 189) EURL 2023/2413 (CELEX Nr: 32023L2413 vgl. G v. 12.8.2025 I Nr. 189 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 12.8.2025 I Nr. 189, G v. 9.1.2026 I Nr. 4 u. G v. 13.10.2026 I Nr. 304 +++)
@@ -2006,7 +2007,7 @@ Bei der Prüfung der Voraussetzungen des Satzes 1 Nummer 3 bis 8 sind auch die A
 
 - 3. die hochwasserangepasste Errichtung von Bauvorhaben.
 
-Dies gilt für Satzungen nach § 34 Absatz 4 und § 35 Absatz 6 des Baugesetzbuches entsprechend. Die zuständige Behörde hat der Gemeinde die hierfür erforderlichen Informationen nach § 4 Absatz 2 Satz 6 des Baugesetzbuches zur Verfügung zu stellen.
+Dies gilt für Satzungen nach § 34 Absatz 4 und § 35 Absatz 6 des Baugesetzbuches entsprechend. Die zuständige Behörde hat der Gemeinde die hierfür erforderlichen Informationen nach § 4 Absatz 2 Satz 8 des Baugesetzbuches zur Verfügung zu stellen.
 
 (4) In festgesetzten Überschwemmungsgebieten ist die Errichtung oder Erweiterung baulicher Anlagen nach den §§ 30, 33, 34 und 35 des Baugesetzbuches untersagt. Satz 1 gilt nicht für Maßnahmen des Gewässerausbaus, des Baus von Deichen und Dämmen, der Gewässer- und Deichunterhaltung und des Hochwasserschutzes sowie des Messwesens.
 

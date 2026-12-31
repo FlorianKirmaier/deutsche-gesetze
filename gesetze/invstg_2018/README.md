@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2016-07-19
 - **Fundstelle:** BGBl I 2016, 1730
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
-- **Hinweis:** Änderung durch Art. 8 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 8 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Ersetzt G 610-6-15 v. 15.12.2003 I 2676, 2724 (InvStG)
 - **Quelle:** <https://www.gesetze-im-internet.de/invstg_2018/> (BJNR173010016.xml)
 
@@ -122,7 +122,7 @@ Sieht ein Aktienfonds in seinen Anlagebedingungen einen höheren Prozentsatz als
 
 (2) Als gesetzlicher Vertreter von inländischen Investmentfonds gilt für die Zwecke dieses Gesetzes die Kapitalverwaltungsgesellschaft oder die inländische Betriebsstätte oder Zweigniederlassung einer ausländischen Verwaltungsgesellschaft. Wird der inländische Investmentfonds von einer ausländischen Verwaltungsgesellschaft verwaltet, die über keine inländische Betriebsstätte oder Zweigniederlassung verfügt, so gilt die inländische Verwahrstelle als gesetzlicher Vertreter.
 
-(3) Während der Abwicklung eines inländischen Investmentfonds ist die inländische Verwahrstelle oder der an ihrer Stelle bestellte Liquidator gesetzlicher Vertreter des Investmentfonds.
+(3) Erlischt oder endet das Recht der Kapitalverwaltungsgesellschaft, den inländischen Investmentfonds zu verwalten, ist während der Abwicklung des Investmentfonds die inländische Verwahrstelle oder der an ihrer Stelle bestellte Liquidator gesetzlicher Vertreter des Investmentfonds.
 
 (4) Die Verwaltungsgesellschaft eines ausländischen Investmentfonds gilt als gesetzlicher Vertreter, sofern kein davon abweichender gesetzlicher Vertreter nachgewiesen wird.
 
@@ -430,7 +430,13 @@ Satz 1 ist auch dann anzuwenden, wenn nach dem Abkommen die Besteuerung der Auss
 
 (1) Während der Abwicklung eines Investmentfonds gelten Ausschüttungen eines Kalenderjahres insoweit als steuerfreie Kapitalrückzahlung, wie der letzte in diesem Kalenderjahr festgesetzte Rücknahmepreis die fortgeführten Anschaffungskosten unterschreitet. Maßgeblich für die Zwecke des Satzes 1 sind bei bestandsgeschützten Alt-Anteilen die fiktiven Anschaffungskosten nach § 56 Absatz 2 Satz 2 und 3. Im Übrigen ist auf die tatsächlichen Anschaffungskosten abzustellen. Satz 1 ist höchstens für einen Zeitraum von zehn Kalenderjahren nach dem Kalenderjahr, in dem die Abwicklung beginnt, anzuwenden.
 
-(2) Als Beginn der Abwicklung eines inländischen Investmentfonds gilt der Zeitpunkt, zu dem das Recht der Kapitalverwaltungsgesellschaft zur Verwaltung des Investmentfonds erlischt. Als Beginn der Abwicklung eines ausländischen Investmentfonds gilt der Zeitpunkt, zu dem das Recht der Verwaltungsstelle zur Verwaltung des Investmentfonds erlischt, es sei denn, der gesetzliche Vertreter des ausländischen Investmentfonds weist einen davon abweichenden Beginn der Abwicklung nach.
+(2) Als Beginn der Abwicklung eines inländischen Investmentfonds gilt der Zeitpunkt,
+
+- 1. zu dem die Kapitalverwaltungsgesellschaft die Kündigung der Verwaltung des Sondervermögens nach § 99 Absatz 1 Satz 3 des Kapitalanlagegesetzbuchs bekannt macht oder im Fall von Spezialsondervermögen die Anleger über die Kündigung unterrichtet, oder
+
+- 2. zu dem das Recht der Kapitalverwaltungsgesellschaft zur Verwaltung des Investmentfonds nach § 99 Absatz 3 des Kapitalanlagegesetzbuchs erlischt oder nach § 99 Absatz 4 des Kapitalanlagegesetzbuchs endet.
+
+Als Beginn der Abwicklung eines ausländischen Investmentfonds gilt der Zeitpunkt, zu dem die Verwaltungsgesellschaft die Kündigung der Verwaltung des Investmentfonds bekannt macht oder ihr Recht zur Verwaltung des Investmentfonds erlischt, es sei denn, der gesetzliche Vertreter des ausländischen Investmentfonds weist einen davon abweichenden Beginn der Abwicklung nach.
 
 (3) Die Anschaffungskosten eines Investmentanteils sind um die Ausschüttungen, die nach Absatz 1 nicht zu den Erträgen gehören, zu mindern.
 
@@ -1230,6 +1236,8 @@ Satz 1 ist nur anzuwenden, wenn die Summe der nach Absatz 1 bis 3 und § 56 ermi
 
 (3a) Für die Zwecke der Absätze 2 und 3 steht eine fiktive Veräußerung nach § 19 Absatz 2 oder 3, § 49 Absatz 5 oder § 52 Absatz 2 einer tatsächlichen Veräußerung gleich.
 
+(3b) Werden Alt-Anteile in ein anderes Betriebsvermögen überführt oder übertragen, so gilt dies für die Zwecke des Satzes 3 und der Absätze 2 und 3 vorbehaltlich des Satzes 2 als tatsächliche Veräußerung. Eine Überführung oder Übertragung nach Satz 1 zum Buchwert gilt nicht als tatsächliche Veräußerung im Sinne der Absätze 2 und 3. In den Fällen des Satzes 2 ist der Gewinn nach Absatz 3 Satz 1 von dem übernehmenden Rechtsträger in dem Zeitpunkt zu berücksichtigen, in dem dieser die Alt-Anteile tatsächlich veräußert oder die Alt-Anteile nach Absatz 3a als veräußert gelten. Die Sätze 2 und 3 sind nicht anzuwenden, wenn der übertragende Rechtsträger für die Übertragung der Alt-Anteile rückwirkend einen Einbringungsgewinn zu versteuern oder einen höheren Wert anzusetzen hat.
+
 (4) Die inländische Stelle, die die Alt-Anteile verwahrt oder verwaltet, hat bis zum 31. Dezember 2020 Folgendes zu ermitteln und bis zur tatsächlichen Veräußerung vorzuhalten:
 
 - 1. den Gewinn aus der fiktiven Veräußerung nach Absatz 2 Satz 1 und
@@ -1360,7 +1368,9 @@ in der Fassung des Artikels 14 des Gesetzes vom 16. Dezember 2022 (BGBl. I S. 22
 
 - 8. § 49 Absatz 5 erstmals auf Fälle, in denen die unbeschränkte Steuerpflicht des Anlegers nach dem 31. Dezember 2024 endet, die Spezial-Investmentanteile nach dem 31. Dezember 2024 unentgeltlich übertragen werden oder der Ausschluss oder die Beschränkung des Besteuerungsrechts der Bundesrepublik Deutschland hinsichtlich des Gewinns aus der Veräußerung der Spezial-Investmentanteile nach dem 31. Dezember 2024 eingetreten ist.
 
-(11) In der Fassung des Artikels 28 des Gesetzes vom 4. Februar 2026 (BGBl. 2026 I Nr. 33) sind anzuwenden:
+(11) § 37 Absatz 1 Satz 3 in der Fassung des Artikels 7 des Gesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 353) ist erstmals anzuwenden für Geschäftsjahre, die nach dem 23. Dezember 2025 beginnen.
+
+(12) In der Fassung des Artikels 28 des Gesetzes vom 4. Februar 2026 (BGBl. 2026 I Nr. 33) sind anzuwenden:
 
 - 1. § 1 Absatz 2 Satz 2, § 2 Absatz 9 Satz 6, § 7 Absatz 4 Satz 2 und § 26 Nummer 4 Buchstabe g, h und j, Nummer 6 Satz 2 und Nummer 7a ab dem 10. Februar 2026,
 
@@ -1368,4 +1378,4 @@ in der Fassung des Artikels 14 des Gesetzes vom 16. Dezember 2022 (BGBl. I S. 22
 
 - 3. § 6 Absatz 4 Satz 1 Nummer 4 auf Einkünfte, die einem Investmentfonds oder Spezial-Investmentfonds in einem Geschäftsjahr zufließen, das nach dem 9. Februar 2026 beginnt, soweit die Gewinne aus der Veräußerung von Anteilen im Sinne des § 49 Absatz 1 Nummer 2 Buchstabe e Doppelbuchstabe cc des Einkommensteuergesetzes stammen, bei denen die Veräußerung nach dem 27. März 2024 erfolgt und nur soweit den Gewinnen nach dem 27. März 2024 eingetretene Wertveränderungen zugrunde liegen.
 
-(11) § 37 Absatz 1 Satz 3 in der Fassung des Artikels 7 des Gesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 353) ist erstmals anzuwenden für Geschäftsjahre, die nach dem 23. Dezember 2025 beginnen.
+(13) § 3 Absatz 3 und § 17 Absatz 2 in der Fassung des Artikels 8 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) sind anzuwenden ab dem 23. Dezember 2026. § 56 Absatz 3b in der Fassung des Artikel 8 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) ist auf Fälle anzuwenden, in denen Alt-Anteile nach dem 23. Dezember 2026 in ein anderes Betriebsvermögen überführt, übertragen oder tatsächlich veräußert werden.

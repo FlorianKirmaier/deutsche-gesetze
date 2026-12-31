@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2016-10-13
 - **Fundstelle:** BGBl I 2016, 2258, 2310
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 425
-- **Hinweis:** Änderung durch Art. 7 G v. 21.12.2026 I Nr. 426 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 7 G v. 21.12.2026 I Nr. 426 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Zur Umsetzung der BVerfGE v. 30.6.2020 I 1993 - 1 BvR 1679/17 wurde § 10a dieses G durch Art. 1 Nr. 10 G v. 3.12.2020 I 2682 mWv 10.12.2020 eingeführt (vgl. BT-Drucksache 19/24039).
 - **Quelle:** <https://www.gesetze-im-internet.de/windseeg/> (BJNR231000016.xml)
 

@@ -5,7 +5,7 @@
 - **Fundstelle:** RGBl I 1936, 979
 - **Neuf:** Neugefasst durch Bek. v. 15.10.2002 I 4167;
 - **Stand:** zuletzt geändert durch Art. 8 G v. 29.6.2026 I Nr. 197
-- **Hinweis:** Änderung durch Art. 7 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 7 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/gewstg/> (BJNR009790936.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1981 +++)(+++ Zur Anwendung vgl. § 36 +++)
@@ -132,7 +132,7 @@ Von der Gewerbesteuer sind befreit
 
 - 1. das Bundeseisenbahnvermögen, die staatlichen Lotterieunternehmen, die zugelassenen öffentlichen Spielbanken mit ihren der Spielbankenabgabe unterliegenden Tätigkeiten und der Erdölbevorratungsverband nach § 2 Absatz 1 des Erdölbevorratungsgesetzes vom 16. Januar 2012 (BGBl. I S. 74) in der jeweils geltenden Fassung;
 
-- 2. die Deutsche Bundesbank, die Kreditanstalt für Wiederaufbau, die DEG – Deutsche Investitions- und Entwicklungsgesellschaft mbH, die Landwirtschaftliche Rentenbank, die Bayerische Landesanstalt für Aufbaufinanzierung, die Bremer Aufbau-Bank GmbH, die Landeskreditbank Baden-Württemberg - Förderbank, die Bayerische Landesbodenkreditanstalt, die Investitionsbank Berlin, die Hamburgische Investitions- und Förderbank, die NRW.Bank, die Investitions- und Förderbank Niedersachsen, die Saarländische Investitionskreditbank Aktiengesellschaft, die Investitionsbank Schleswig-Holstein, die Investitionsbank des Landes Brandenburg, die Sächsische Aufbaubank - Förderbank -, die Thüringer Aufbaubank, die Investitionsbank Sachsen-Anhalt, die Investitions- und Strukturbank Rheinland-Pfalz, das Landesförderinstitut Mecklenburg-Vorpommern - Geschäftsbereich der Norddeutschen Landesbank Girozentrale -, die Wirtschafts- und Infrastrukturbank Hessen – rechtlich unselbständige Anstalt in der Landesbank Hessen-Thüringen Girozentrale und die Liquiditäts-Konsortialbank Gesellschaft mit beschränkter Haftung;
+- 2. die Deutsche Bundesbank, die Kreditanstalt für Wiederaufbau, die DEG – Deutsche Investitions- und Entwicklungsgesellschaft mbH, die Landwirtschaftliche Rentenbank, die LfA Förderbank Bayern, die Bremer Aufbau-Bank GmbH, die Landeskreditbank Baden-Württemberg - Förderbank, die Bayerische Landesbodenkreditanstalt, die Investitionsbank Berlin, die Hamburgische Investitions- und Förderbank, die NRW.Bank, die Investitions- und Förderbank Niedersachsen, die Saarländische Investitionskreditbank Aktiengesellschaft, die Investitionsbank Schleswig-Holstein, die Investitionsbank des Landes Brandenburg, die Sächsische Aufbaubank - Förderbank -, die Thüringer Aufbaubank, die Investitionsbank Sachsen-Anhalt, die Investitions- und Strukturbank Rheinland-Pfalz, das Landesförderinstitut Mecklenburg-Vorpommern - Geschäftsbereich der Norddeutschen Landesbank Girozentrale -, die Wirtschafts- und Infrastrukturbank Hessen – rechtlich unselbständige Anstalt in der Landesbank Hessen-Thüringen Girozentrale und die Liquiditäts-Konsortialbank Gesellschaft mit beschränkter Haftung;
 
 - 3. die Bundesanstalt für vereinigungsbedingte Sonderaufgaben;
 
@@ -658,7 +658,11 @@ Die Summe des Gewinns und der Hinzurechnungen wird gekürzt um
 
   2
 
-  § 9 Nummer 2a Satz 3 bis 5 gilt entsprechend;
+  § 9 Nummer 2a Satz 3 bis 5 gilt entsprechend.
+
+  3
+
+  Satz 1 gilt für Gewinne aus Anteilen, auf die die Mitgliedstaaten der Europäischen Union Artikel 4 Absatz 1 der Richtlinie 2011/96/EU anzuwenden haben, mit der Maßgabe, dass die Beteiligung zu Beginn des Erhebungszeitraums mindestens 10 Prozent beträgt;
 
 - 8. die Gewinne aus Anteilen an einer ausländischen Gesellschaft, die nach einem Abkommen zur Vermeidung der Doppelbesteuerung unter der Voraussetzung einer Mindestbeteiligung von der Gewerbesteuer befreit sind, wenn die Beteiligung mindestens 15 Prozent beträgt und die Gewinnanteile bei der Ermittlung des Gewinns (§ 7) angesetzt worden sind; ist in einem Abkommen zur Vermeidung der Doppelbesteuerung eine niedrigere Mindestbeteiligungsgrenze vereinbart, ist diese maßgebend.
 
@@ -904,7 +908,7 @@ Dies gilt nicht, wenn dadurch auf keine Gemeinde ein Zerlegungsanteil oder der S
 
     Die übrigen Anlagen sind Anlagen, die nicht unter Satz 3 fallen;
 
-- 3. bei Betrieben, die ausschließlich Energiespeicheranlagen im Sinne des § 3 Nummer 15d des Energiewirtschaftsgesetzes betreiben, zu einem Zehntel das in Nummer 1 bezeichnete Verhältnis und zu neun Zehnteln das Verhältnis, in dem die Summe der installierten Leistung in allen Betriebsstätten (§ 28) zur installierten Leistung in den einzelnen Betriebsstätten steht.
+- 3. bei Betrieben, die ausschließlich Energiespeicheranlagen im Sinne des § 3 Nummer 36 des Energiewirtschaftsgesetzes betreiben, zu einem Zehntel das in Nummer 1 bezeichnete Verhältnis und zu neun Zehnteln das Verhältnis, in dem die Summe der installierten Leistung in allen Betriebsstätten (§ 28) zur installierten Leistung in den einzelnen Betriebsstätten steht.
 
 (2) Bei der Zerlegung nach Absatz 1 sind die Arbeitslöhne anzusetzen, die in den Betriebsstätten der beteiligten Gemeinden (§ 28) während des Erhebungszeitraums (§ 14) erzielt oder gezahlt worden sind.
 
@@ -1040,7 +1044,7 @@ Erstreckt sich die Betriebsstätte auf mehrere Gemeinden, so ist der Steuermessb
 
 (4b) <sup>1</sup>§ 9 Nummer 1 Satz 1 in der Fassung des Artikels 9 des Gesetzes vom 2. Dezember 2024 (BGBl. 2024 I Nr. 387) ist erstmals für den Erhebungszeitraum 2025 anzuwenden. <sup>2</sup>§ 9 Nummer 1 Satz 3 Buchstabe b in der Fassung des Artikels 19 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 108) ist erstmals für den Erhebungszeitraum 2023 anzuwenden.
 
-(5) <sup>1</sup>§ 9 Nummer 3 Satz 1 erster Halbsatz in der Fassung des Artikels 16 des Gesetzes vom 20. Dezember 2016 (BGBl. I S. 3000) ist erstmals für den Erhebungszeitraum 2017 anzuwenden. <sup>2</sup>§ 9 Nummer 5 Satz 12 in der Fassung des Artikels 8 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2451) ist erstmals für Zuwendungen anzuwenden, die nach dem 31. Dezember 2019 geleistet werden.
+(5) <sup>1</sup>§ 9 Nummer 3 Satz 1 erster Halbsatz in der Fassung des Artikels 16 des Gesetzes vom 20. Dezember 2016 (BGBl. I S. 3000) ist erstmals für den Erhebungszeitraum 2017 anzuwenden. <sup>2</sup>§ 9 Nummer 5 Satz 12 in der Fassung des Artikels 8 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2451) ist erstmals für Zuwendungen anzuwenden, die nach dem 31. Dezember 2019 geleistet werden. <sup>3</sup>§ 9 Nummer 7 Satz 3 in der Fassung des Artikels 7 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) ist auf alle offenen Fälle anzuwenden.
 
 (5a) § 10a in der Fassung des Artikels 9 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3096) ist auch für Erhebungszeiträume vor 2020 anzuwenden.
 

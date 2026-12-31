@@ -3,7 +3,7 @@
 - **Abkürzung:** SchwarzArbG 2004
 - **Ausfertigung:** 2004-07-23
 - **Fundstelle:** BGBl I 2004, 1842
-- **Stand:** Zuletzt geändert durch Art. 8 Abs. 1 G v. 12.5.2026 I Nr. 137
+- **Stand:** Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 432
 - **Quelle:** <https://www.gesetze-im-internet.de/schwarzarbg_2004/> (BJNR184210004.xml)
 
 > (+++ Textnachweis ab: 1.8.2004 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2020/1057 (CELEX Nr: 32020L1057) vgl. G v. 28.6.2023 I Nr. 172 EURL 67/2014 (CELEX Nr: 32014L0067) vgl. G v. 28.6.2023 I Nr. 172 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 369 +++)

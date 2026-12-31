@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2013-06-06
 - **Fundstelle:** BGBl I 2013, 1482
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 3.2.2026 I Nr. 27
+- **Hinweis:** Änderung durch Art. 23 Abs. 59 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/awg_2013/> (BJNR148210013.xml)
 
 (+++ Textnachweis ab: 1.9.2013 +++) <br> <br>(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 3.2.2026 I Nr. 27 +++) <br>Das G wurde als Artikel 1 des G v. 6.6.2013 I 1482 vom Bundestag beschlossen. Es tritt gem. Art. 4 Abs. 1 Satz 1 am 1.9.2013 in Kraft. Die §§ 4, 5 und 11 treten gem. Art. 4 Abs. 2 am 14.6.2013 in Kraft. Die § 3 Abs. 3, § 9 Satz 1, § 12, § 19 Abs. 4 Satz 2, § 27 Abs. 4, § 28 Abs. 2 treten gem. Art. 27 Abs. 4 G v. 25.7.2013 I 2722 am 1.8.2013 in Kraft.

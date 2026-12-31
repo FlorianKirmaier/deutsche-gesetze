@@ -4,11 +4,12 @@
 - **Ausfertigung:** 2002-05-22
 - **Fundstelle:** BGBl I 2002, 1658
 - **Stand:** Zuletzt geändert durch Art. 414 V v. 31.8.2015 I 1474
+- **Hinweis:** Änderung durch Art. 23 Abs. 43 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/fovg/> (BJNR165800002.xml)
 
 Dieses Gesetz dient der Umsetzung der Richtlinie 1999/105/EG des Rates vom 22. Dezember 1999 über den Verkehr mit forstlichem Vermehrungsgut (ABl. EG 2000 Nr. L 11 S. 17, 2001 Nr. L 121 S. 48).
 
-> (+++ Textnachweis ab: 1.1.2003 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 105/99 (CELEX Nr: 399L0105) +++)
+> (+++ Textnachweis ab: 1.1.2003 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 105/99 (CELEX Nr: 399L0105) +++)
 
 ### Eingangsformel
 

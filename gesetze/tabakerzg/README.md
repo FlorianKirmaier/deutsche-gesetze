@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2016-04-04
 - **Fundstelle:** BGBl I 2016, 569
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 8.12.2024 I Nr. 405
+- **Hinweis:** Änderung durch Art. 23 Abs. 54 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/tabakerzg/> (BJNR056910016.xml)
 
 > (+++ Textnachweis ab: 20.5.2016 +++)(+++ Zur Anwendung vgl. §§ 1 Abs. 1, 36, 47 Abs. 3, 47 Abs. 4, 47 Abs. 10 +++)

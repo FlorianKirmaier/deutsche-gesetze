@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1964-08-05
 - **Fundstelle:** BGBl I 1964, 593
 - **Stand:** Zuletzt geändert durch Art. 5 G v. 30.11.2020 I 2600
+- **Hinweis:** Änderung durch Art. 11 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/vereinsg/> (BJNR005930964.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1975 +++)
@@ -244,11 +245,13 @@ Die Bundesregierung kann durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 - 3. den organisatorischen Zusammenhalt eines Vereines oder einer Partei der in den Nummern 1 und 2 bezeichneten Art oder deren weitere Betätigung unterstützt,
 
-- 4. einem vollziehbaren Verbot nach § 14 Abs. 3 Satz 1 oder § 18 Satz 2 zuwiderhandelt oder
+- 4. einem vollziehbaren Verbot nach § 14 Absatz 3 Satz 1 oder § 18 Satz 2 zuwiderhandelt,
 
-- 5. Kennzeichen einer der in den Nummern 1 und 2 bezeichneten Vereine oder Parteien oder eines von einem Betätigungsverbot nach § 15 Abs. 1 in Verbindung mit § 14 Abs. 3 Satz 1 betroffenen Vereins während der Vollziehbarkeit des Verbots oder der Feststellung verbreitet oder öffentlich oder in einer Versammlung verwendet,
+- 5. Kennzeichen einer der in den Nummern 1 und 2 bezeichneten Vereine oder Parteien oder eines von einem Betätigungsverbot nach § 15 Absatz 1 Satz 1 in Verbindung mit § 14 Absatz 3 Satz 1 betroffenen Vereins während der Vollziehbarkeit des Verbots oder der Feststellung verbreitet oder öffentlich, in einer Versammlung oder in einem von ihm verbreiteten Inhalt (§ 11 Absatz 3 des Strafgesetzbuches) verwendet oder
 
-wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn die Tat nicht in den §§ 84, 85, 86a oder den §§ 129 bis 129b des Strafgesetzbuches mit Strafe bedroht ist. In den Fällen der Nummer 5 gilt § 9 Absatz 1 Satz 2, Absatz 2 oder 3 entsprechend.
+- 6. einen Inhalt (§ 11 Absatz 3 des Strafgesetzbuches), der ein in Nummer 5 bezeichnetes Kennzeichen darstellt oder enthält, zur Verbreitung oder Verwendung im Inland oder Ausland in der in Nummer 5 bezeichneten Art und Weise während der Vollziehbarkeit des Verbots oder der Feststellung herstellt, vorrätig hält, einführt oder ausführt,
+
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn die Tat nicht in den §§ 84, 85, 86a oder den §§ 129 bis 129b des Strafgesetzbuches mit Strafe bedroht ist. In den Fällen des Satzes 1 Nummer 5 und 6 gilt § 9 Absatz 1 Satz 2, Absatz 2 oder 3 entsprechend.
 
 (2) Das Gericht kann von einer Bestrafung nach Absatz 1 absehen, wenn
 
@@ -256,7 +259,7 @@ wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn di
 
 - 2. der Täter sich freiwillig und ernsthaft bemüht, das Fortbestehen der Partei oder des Vereins zu verhindern; erreicht er dieses Ziel oder wird es ohne sein Bemühen erreicht, so wird der Täter nicht bestraft.
 
-(3) Kennzeichen, auf die sich eine Straftat nach Absatz 1 Nr. 5 bezieht, können eingezogen werden.
+(3) Gegenstände, auf die sich eine Straftat nach Absatz 1 Satz 1 Nummer 5 oder 6 bezieht, können eingezogen werden.
 
 (+++ § 20 Abs. 1: IdF d. Art. 6 Nr. 1, d. in Berlin gem. Art. 9 Abs. 2 Nr. 5 keine Anwendung findet, G v. 25.6.1968 I 741 mWv 1.8.1968 u. Satz 1 idF d. Art. 80 Nr. 2 Buchst. a G v. 2.3.1974 I 469 mWv 1.1.1975 +++) <br>(+++ § 20 Abs. 3: IdF d. Art. 6 Nr. 1, d. in Berlin gem. Art. 9 Abs. 2 Nr. 5 keine Anwendung findet, G v. 25.6.1968 I 741 mWv 1.8.1968 +++) <br>§ 20 Abs. 1 Nr. 1: Mit GG (100-1) vereinbar, soweit hiernach bestraft wird, wer im räumlichen Geltungsbereich des Gesetzes durch eine darin ausgeübte Tätigkeit den organisatorischen Zusammenhalt eines Vereins entgegen einem vollziehbaren Verbot aufrechterhält, BVerfGE v. 15.6.1989 (2 BvL 4/87)
 

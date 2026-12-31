@@ -3,7 +3,7 @@
 - **Abkürzung:** KrWaffKontrGDV 3
 - **Ausfertigung:** 1969-07-11
 - **Fundstelle:** BGBl I 1969, 841
-- **Stand:** Zuletzt geändert durch Art. 32 V v. 31.8.2015 I 1474
+- **Stand:** Zuletzt geändert durch Art. 24 Abs. 4 G v. 21.12.2026 I Nr. 432
 - **Quelle:** <https://www.gesetze-im-internet.de/krwaffkontrgdv_3/> (BJNR008410969.xml)
 
 > (+++ Textnachweis ab: 24.7.1969 +++)

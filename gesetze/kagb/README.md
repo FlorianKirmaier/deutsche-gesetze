@@ -1742,7 +1742,7 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 Als unmittelbare Beteiligung im Sinne des Satzes 1 Nummer 3 gilt das Halten von mindestens 25 Prozent der Anteile am Kapital des Unternehmens.
 
-(6) Für AIF-Kapitalverwaltungsgesellschaften, die für Rechnung eines AIF Gelddarlehen gewähren oder unverbriefte Darlehensforderungen erwerben, gilt § 14 des Kreditwesengesetzes entsprechend.
+(6) (weggefallen)
 
 (+++ § 34 Abs. 3 Nr. 8: Zur Anwendung vgl. § 51 Abs. 4 Satz 1 § 54 Abs. 4 Satz 1 u. § 66 Abs. 4 Satz 1 +++)
 

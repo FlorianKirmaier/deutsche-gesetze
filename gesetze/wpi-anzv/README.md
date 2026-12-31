@@ -69,9 +69,9 @@ Abschnitt 6
 
 Finanzinformationen und Meldungen nach der Verordnung (EU) 2019/2033
 
-| § 19 | Einreichung von Finanzinformationen nach § 66 Absatz 2 des Wertpapierinstitutsgesetzes bei der Deutschen Bundesbank |
+| § 19 | Einreichung von Finanzinformationen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes bei der Deutschen Bundesbank |
 | --- | --- |
-| § 20 | Einreichung von Millionenkreditanzeigen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes |
+| § 20 | (weggefallen) |
 | § 21 | Meldungen nach Artikel 54 oder Artikel 55 der Verordnung (EU) 2019/2033 |
 | § 22 | Inkrafttreten |
 
@@ -413,13 +413,13 @@ Wird der geprüfte Jahresabschluss ohne Änderungen festgestellt, so genügt die
 
 ## Abschnitt 6 – Finanzinformationen und Meldungen nach der Verordnung (EU) 2019/2033
 
-### § 19 Einreichung von Finanzinformationen nach § 66 Absatz 2 des Wertpapierinstitutsgesetzes bei der Deutschen Bundesbank
+### § 19 Einreichung von Finanzinformationen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes bei der Deutschen Bundesbank
 
-(1) Für die Einreichung von Finanzinformationen nach § 66 Absatz 2 des Wertpapierinstitutsgesetzes haben die Kleinen und Mittleren Wertpapierinstitute die folgenden Formulare aus den Anlagen dieser Verordnung zu verwenden:
+(1) Für die Einreichung von Finanzinformationen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes haben die Kleinen und Mittleren Wertpapierinstitute die folgenden Formulare aus den Anlagen dieser Verordnung zu verwenden:
 
-- 1. für die Gewinn- und Verlustrechnung das Formular „Finanzinformationen gemäß § 66 Absatz 2 WpIG – Gewinn- und Verlustrechnung –“ nach Anlage 9 und
+- 1. für die Gewinn- und Verlustrechnung das Formular „Finanzinformationen gemäß § 66 Absatz 1 WpIG – Gewinn- und Verlustrechnung –“ nach Anlage 9 und
 
-- 2. für den Vermögensstatus das Formular „Finanzinformationen gemäß § 66 Absatz 2 WpIG – Vermögensstatus –“ nach Anlage 10.
+- 2. für den Vermögensstatus das Formular „Finanzinformationen gemäß § 66 Absatz 1 WpIG – Vermögensstatus –“ nach Anlage 10.
 
 (2) Der Berichtszeitraum für die Finanzinformationen umfasst ein Quartal. Meldestichtag ist jeweils der letzte Kalendertag des Berichtszeitraums.
 
@@ -427,9 +427,7 @@ Wird der geprüfte Jahresabschluss ohne Änderungen festgestellt, so genügt die
 
 (4) Die Finanzinformationen sind der Deutschen Bundesbank elektronisch zu übermitteln. Die Bundesbank veröffentlicht auf ihrer Internetseite die zu verwendenden Datenformate und den Übertragungsweg.
 
-### § 20 Einreichung von Millionenkreditanzeigen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes
-
-Hinsichtlich der Einreichung von Millionenkreditanzeigen nach § 66 Absatz 1 des Wertpapierinstitutsgesetzes finden die Bestimmungen des Teils 2 der Großkredit- und Millionenkreditverordnung in der jeweils geltenden Fassung auf Kleine und Mittlere Wertpapierinstitute entsprechende Anwendung.
+### § 20 (weggefallen)
 
 ### § 21 Meldungen nach Artikel 54 oder Artikel 55 der Verordnung (EU) 2019/2033
 
@@ -1001,9 +999,9 @@ Beteiligungsstruktur
 | <br> |  |
 | Ort/Datum | eigenhändige Unterschrift |
 
-### Anlage 9 (zu § 19)Formular WpI-GVWIFinanzinformationen gemäß § 66 Absatz 2 WpIG – Gewinn- und Verlustrechnung –
+### Anlage 9 (zu § 19)Formular WpI-GVWIFinanzinformationen gemäß § 66 Absatz 1 WpIG – Gewinn- und Verlustrechnung –
 
-(Fundstelle: BGBl. 2023 I Nr. 349, S. 33 - 35)
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 33 - 35; <br>bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 |  |  |  |  |  |  |  |  |  | Stand: | _____________________ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1049,9 +1047,9 @@ Beteiligungsstruktur
 | 130 | Sonstige betriebliche Aufwendungen |  | 130 | ____________ |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-### Anlage 10 (zu § 19)Formular WpI-STWIFinanzinformationen gemäß § 66 Absatz 2 WpIG – Vermögensstatus –
+### Anlage 10 (zu § 19)Formular WpI-STWIFinanzinformationen gemäß § 66 Absatz 1 WpIG – Vermögensstatus –
 
-(Fundstelle: BGBl. 2023 I Nr. 349, S. 36 - 38)
+(Fundstelle: BGBl. 2023 I Nr. 349, S. 36 - 38; <br>bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 |  |  |  |  |  |  |  |  |  | Stand: | _____________________ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

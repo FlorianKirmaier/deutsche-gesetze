@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2008-12-22
 - **Fundstelle:** BGBl I 2008, 2986
 - **Stand:** Zuletzt geändert durch Art. 13 G v. 22.7.2026 I Nr. 224
+- **Hinweis:** Änderung durch Art. 5 G v. 21.12.2026 I Nr. 436 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/rog_2008/> (BJNR298610008.xml)
 
 > (+++ Textnachweis ab: 30.6.2009 +++) (+++ Zur Anwendung vgl. §§ 7 Abs. 3, 7 Abs. 5, 8, 9 Abs. 5, 10, 11 u. 16 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 42/2001 (CELEX Nr: 301L0042) Umsetzung der EWGRL 409/79 (CELEX Nr: 379L0409) Umsetzung der EWGRL 43/92 (CELEX Nr: 392L0043) Umsetzung der EURL 89/2014 (CELEX Nr: 32014L0089) vgl. Art. 1 G v. 23.5.2017 I 1245 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 12.8.2025 I Nr. 189 +++)

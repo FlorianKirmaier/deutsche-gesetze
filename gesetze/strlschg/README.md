@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2017-06-27
 - **Fundstelle:** BGBl I 2017, 1966
 - **Stand:** Zuletzt geändert durch Art. 12 Abs. 4 G v. 22.10.2026 I Nr. 318
+- **Hinweis:** Änderung durch Art. 23 Abs. 42 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/strlschg/> (BJNR196610017.xml)
 
 > (+++ Textnachweis ab: 1.10.2017 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EARL 59/2013 (CELEX Nr: 32013L0059) vgl. Art. 4 G v. 23.10.2024 I Nr. 324 +++)

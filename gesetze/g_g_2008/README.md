@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2008-03-11
 - **Fundstelle:** BGBl I 2008, 306
 - **Stand:** Zuletzt geändert durch Art. 12 Abs. 3 G v. 22.10.2026 I Nr. 318
+- **Hinweis:** Änderung durch Art. 14 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** G ersetzt G 2121-6-26 v. 7.10.1994 I 2835 (GÜG) mWv 19.3.2008
 - **Quelle:** <https://www.gesetze-im-internet.de/g_g_2008/> (BJNR030610008.xml)
 

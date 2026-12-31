@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2012-04-26
 - **Fundstelle:** BGBl I 2012, 679
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 10.6.2024 I Nr. 191
+- **Hinweis:** Änderung durch Art. 24 Abs. 33 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/stvzo_2012/> (BJNR067910012.xml)
 
 > (+++ Textnachweis ab: 5.5.2012 +++)

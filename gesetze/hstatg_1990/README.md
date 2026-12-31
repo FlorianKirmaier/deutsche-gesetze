@@ -4,6 +4,7 @@
 - **Ausfertigung:** 1990-11-02
 - **Fundstelle:** BGBl I 1990, 2414
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 7.12.2016 I 2826
+- **Hinweis:** Änderung durch Art. 13 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/hstatg_1990/> (BJNR024140990.xml)
 
 > (+++ Textnachweis ab: 1.6.1992 +++)
@@ -22,13 +23,15 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### § 2 Erhebungsbereich
 
-Die Erhebungen erstrecken sich auf:
+(1) Die Erhebungen erstrecken sich auf
 
-- 1. Hochschulen einschließlich der Hochschulkliniken und sonstiger der Ausbildung von Studenten dienenden Krankenanstalten,
+- 1. Hochschulen einschließlich der Hochschulkliniken und sonstiger der Ausbildung von Studierenden dienenden Krankenanstalten,
 
 - 2. staatliche und kirchliche Prüfungsämter, soweit sie Prüfungen abnehmen, die ein Studium an den in Nummer 1 genannten Einrichtungen abschließen, und
 
 - 3. Berufsakademien.
+
+(2) Die Erhebungen nach Absatz 1 erstrecken sich nicht auf Daten von Studierenden, Prüfungsteilnehmenden sowie Exmatrikulierten, die für die Nachrichtendienste des Bundes und der Länder ausgebildet werden.
 
 ### § 3 Erhebungsmerkmale bei Einrichtungen nach § 2 Nummer 1 (Hochschulen und Hochschulkliniken)
 

@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2010-12-09
 - **Fundstelle:** BGBl I 2010, 1885; 2013, 81
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 18.6.2026 I Nr. 182
+- **Hinweis:** Änderung durch Art. 23 Abs. 32 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** § 5 Nr. 5 ist nach Maßgabe der Bek. v. 15.1.2013 I 81 mWv 1.11.2011 in Kraft getreten.
 - **Quelle:** <https://www.gesetze-im-internet.de/luftvstg/> (BJNR188510010.xml)
 

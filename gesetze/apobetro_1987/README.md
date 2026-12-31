@@ -5,9 +5,10 @@
 - **Fundstelle:** BGBl I 1987, 547
 - **Neuf:** Neugefasst durch Bek. v. 26.9.1995 I 1195
 - **Stand:** zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266
+- **Hinweis:** Änderung durch Art. 14 G v. 22.12.2026 I Nr. 438 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/apobetro_1987/> (BJNR005470987.xml)
 
-(+++ Textnachweis ab: 1.7.1987 +++)
+> (+++ Textnachweis ab: 1.7.1987 +++)
 
 ### Inhaltsübersicht
 

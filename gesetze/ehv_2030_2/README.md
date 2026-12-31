@@ -3,6 +3,7 @@
 - **Abkürzung:** EHV 2030/2
 - **Ausfertigung:** 2026-07-10
 - **Fundstelle:** BGBl. I 2026, Nr. 201
+- **Hinweis:** Änderung durch Art. 24 Abs. 29 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Ersetzt V 2129-55-3 v. 29.4.2019 I 538 (EHV 2030)
 - **Quelle:** <https://www.gesetze-im-internet.de/ehv_2030_2/> (BJNR0C90B0026.xml)
 

@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2022-07-20
 - **Fundstelle:** BGBl I 2022, 1237, 1272
 - **Stand:** Zuletzt geändert durch Art. 25 G v. 18.12.2025 I Nr. 347
+- **Hinweis:** Änderung durch Art. 8 G v. 21.12.2026 I Nr. 426 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/enfg/> (BJNR127200022.xml)
 
 > (+++ Textnachweis ab: 1.1.2023 +++)(+++ Amtlicher Hinweis des Normgebers auf EU-Recht: Umsetzung der EURL 2024/1711 (CELEX Nr: 32024L1711) vgl. G v. 18.12.2025 I Nr. 347 +++)

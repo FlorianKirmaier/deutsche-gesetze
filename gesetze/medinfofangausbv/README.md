@@ -3,7 +3,9 @@
 - **Abkürzung:** MedInfoFAngAusbV
 - **Ausfertigung:** 1998-06-03
 - **Fundstelle:** BGBl I 1998, 1257 (2426)
-- **Stand:** Zuletzt geändert durch Art. 1 V v. 15.3.2000 I 222
+- **Aufh:** V aufgeh. durch § 14 dieser V idF d. Art. 2 V v. 18.12.2026 I Nr. 430a mit Ablauf des 31.7.2027
+- **Stand:** Zuletzt geändert durch Art. 2 V v. 18.12.2026 I Nr. 430a
+- **Sonst:** Ersetzt durch V 806-22-1-170 v. 18.12.2026 I Nr. 430a (MedInfoFAngAusbV 2027)
 - **Quelle:** <https://www.gesetze-im-internet.de/medinfofangausbv/> (BJNR125700998.xml)
 
 (+++ Textnachweis ab: 1.8.1998 +++)
@@ -380,9 +382,9 @@ Der Auszubildende hat ein Berichtsheft in Form eines Ausbildungsnachweises zu f�
 
 (2) Für Berufsausbildungsverhältnisse, die bis zum 1. Oktober 1998 beginnen, können die Vertragsparteien die Anwendung der bisherigen Vorschriften vereinbaren.
 
-### § 14 Inkrafttreten/Außerkrafttreten
+### § 14 Außerkrafttreten
 
-Diese Verordnung tritt am 1. August 1998 in Kraft.
+Diese Verordnung tritt mit Ablauf des 31. Juli 2027 außer Kraft.
 
 ### Anlage 1 (zu § 4) Ausbildungsrahmenplan für die Berufsausbildung zum/zur Fachangestellten für Medien- und Informationsdienste
 

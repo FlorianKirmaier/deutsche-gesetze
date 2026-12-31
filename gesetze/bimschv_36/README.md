@@ -4,7 +4,8 @@
 - **Ausfertigung:** 2007-01-29
 - **Fundstelle:** BGBl I 2007, 60
 - **Stand:** Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
-- **Hinweis:** Änderung durch Art. 2 V v. 22.12.2026 I Nr. 401 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 2 V v. 17.12.2026 I Nr. 401 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 24 Abs. 26 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bimschv_36/> (BJNR006010007.xml)
 
 > (+++ Textnachweis ab: 8.2.2007 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2018/2001 (CELEX Nr: 32018L2001) vgl. V v. 12.11.2021 I 4932)

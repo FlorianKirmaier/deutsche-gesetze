@@ -5,8 +5,9 @@
 - **Fundstelle:** BGBl I 1971, 1426, 1427
 - **Neuf:** Neugefasst durch Bek. v. 4.4.2006 I 846, 1202;
 - **Stand:** zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 371
-- **Hinweis:** Änderung durch Art. 23 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 23 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Hinweis:** Änderung durch Art. 12 Abs. 6 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/fvg_1971/> (BJNR014270971.xml)
 
 > (+++ Textnachweis Geltung ab: 1.1.1980 +++)
@@ -149,7 +150,7 @@ Bundesfinanzbehörden sind
 
 - 6. die zentrale Sammlung und Auswertung von Unterlagen über steuerliche Auslandsbeziehungen nach näherer Weisung des Bundesministeriums der Finanzen;
 
-- 7. bei Personen, die nicht im Geltungsbereich dieses Gesetzes ansässig sind, die Bestimmung des für die Besteuerung örtlich zuständigen Finanzamts, wenn sich mehrere Finanzämter für örtlich zuständig oder für örtlich unzuständig halten oder wenn sonst Zweifel über die örtliche Zuständigkeit bestehen;
+- 7. (weggefallen)
 
 - 8. die Vergütung der Vorsteuerbeträge in dem besonderen Verfahren nach § 18 Abs. 9 des Umsatzsteuergesetzes;
 
@@ -285,7 +286,7 @@ Bundesfinanzbehörden sind
 
 Das Bundeszentralamt für Steuern hat Daten, die von ihm oder der zentralen Stelle im Sinne des § 81 des Einkommensteuergesetzes nach § 88 Absatz 4 der Abgabenordnung nicht an die Landesfinanzbehörden weitergeleitet wurden, bis zum Ablauf des 15. Jahres nach dem Jahr des Zugangs der Daten zur Durchführung von Verfahren im Sinne des § 30 Absatz 2 Nummer 1 Buchstabe a und b der Abgabenordnung sowie zur Datenschutzkontrolle zu speichern.
 
-(1a) Soweit durch Absatz 1 Aufgaben der Steuerverwaltung übertragen wurden, ist hiervon auch die Durchführung von Vorfeldermittlungen nach § 208 Absatz 1 Satz 1 Nummer 3 der Abgabenordnung umfasst. Dies gilt nicht für Fälle des Absatzes 1 Satz 1 Nummer 1, 5, 5c bis 5f, 6, 7, 9, 10, 13 bis 17, 19, 22 bis 24, 28 bis 28b, 29a bis 34, 36, 38, 42 bis 45, 46, 46b, 48 und 49.
+(1a) Soweit durch Absatz 1 Aufgaben der Steuerverwaltung übertragen wurden, ist hiervon auch die Durchführung von Vorfeldermittlungen nach § 208 Absatz 1 Satz 1 Nummer 3 der Abgabenordnung umfasst. Dies gilt nicht für Fälle des Absatzes 1 Satz 1 Nummer 1, 5, 5c bis 5f, 6, 9, 10, 13 bis 17, 19, 22 bis 24, 28 bis 28b, 29a bis 34, 36, 38, 42 bis 45, 46, 46b, 48 und 49.
 
 (2) Die vom Bundeszentralamt für Steuern auf Grund gesetzlicher Vorschriften gewährten Steuererstattungen und Steuervergütungen sowie die nach § 44b Absatz 6 Satz 1 bis 3 des Einkommensteuergesetzes erstattete Kapitalertragsteuer werden von den Ländern in dem Verhältnis getragen, in dem sie an dem Aufkommen der betreffenden Steuern beteiligt sind. Kapitalertragsteuer, die das Bundeszentralamt für Steuern anlässlich der Vergütung von Körperschaftsteuer vereinnahmt hat, steht den Ländern in demselben Verhältnis zu. Für die Aufteilung ist das Aufkommen an den betreffenden Steuern in den einzelnen Ländern maßgebend, das sich ohne Berücksichtigung der in den Sätzen 1 und 2 bezeichneten Steuerbeträge für das Vorjahr ergibt. Das Nähere bestimmt das Bundesministerium der Finanzen durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf.
 

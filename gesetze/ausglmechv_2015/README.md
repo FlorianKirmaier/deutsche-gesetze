@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2015-02-17
 - **Fundstelle:** BGBl I 2015, 146
 - **Stand:** Zuletzt geändert durch Art. 5 G v. 21.2.2025 I Nr. 51
+- **Hinweis:** Änderung durch Art. 5 G v. 21.12.2026 I Nr. 426 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/ausglmechv_2015/> (BJNR014610015.xml)
 
 > (+++ Textnachweis ab: 20.2.2015 +++) (+++ Zur Anwendung vgl. §§ 8, 12 +++)

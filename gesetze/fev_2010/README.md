@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2010-12-13
 - **Fundstelle:** BGBl I 2010, 1980
 - **Stand:** Zuletzt geändert durch Art. 3 V v. 12.8.2026 I Nr. 236
+- **Hinweis:** Änderung durch Art. 24 Abs. 32 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 (Nr. 41) ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/fev_2010/> (BJNR198000010.xml)
 

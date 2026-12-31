@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2013-03-22
 - **Fundstelle:** BGBl I 2013, 595 (3245); 2013, 3304
 - **Stand:** Geändert durch Art. 27 G v. 6.5.2024 I Nr. 149
+- **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 424 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Der § 4 Abs. 2 ist gem. Bek. v. 23.8.2013 I 3304 am 31.8.2013 in Kraft getreten.
 - **Sonst:** Die §§ 5 und 7 sind gem. Bek. v. 23.8.2013 I 3304 am 1.12.2013 in Kraft getreten.
 - **Quelle:** <https://www.gesetze-im-internet.de/mtskraftv/> (BJNR059500013.xml)
@@ -74,7 +75,7 @@ Außerdem hat der Meldepflichtige glaubhaft zu machen, dass es sich bei ihm um e
 
 Änderungen der Grunddaten sind der Markttransparenzstelle in der Woche vor ihrer Geltung zu übermitteln.
 
-(2) Der Meldepflichtige hat der Markttransparenzstelle für jede der Tankstellen, bei denen er über die Preissetzungshoheit verfügt, bei jeder Änderung eines der Kraftstoffpreise für die Kraftstoffsorten Super E5, Super E10 und Diesel den jeweils neuen Verkaufspreis der betreffenden Kraftstoffsorte zu übermitteln (Preisdaten). Die Preisänderungen sind der Markttransparenzstelle unter Angabe ihres Änderungszeitpunktes innerhalb von fünf Minuten nach der Änderung zu übermitteln. Der Änderungszeitpunkt ist der Zeitpunkt, zu dem die Änderung an der Zapfsäule wirksam wird.
+(2) Der Meldepflichtige hat der Markttransparenzstelle für jede der Tankstellen, bei denen er über die Preissetzungshoheit verfügt, bei jeder Änderung des Preises für eine Kraftstoffsorte nach § 47k Absatz 2 des Gesetzes gegen Wettbewerbsbeschränkungen den jeweils neuen Verkaufspreis der betreffenden Kraftstoffsorte zu übermitteln (Preisdaten). Die Preisänderungen sind der Markttransparenzstelle unter Angabe ihres Änderungszeitpunktes innerhalb von fünf Minuten nach der Änderung zu übermitteln. Der Änderungszeitpunkt ist der Zeitpunkt, zu dem die Änderung an der Zapfsäule wirksam wird.
 
 (3) Die Verpflichtungen nach den Absätzen 1 und 2 können durch einen Erfüllungsgehilfen des Meldepflichtigen (Preismelder) erfüllt werden, wenn der Meldepflichtige
 

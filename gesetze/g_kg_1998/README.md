@@ -4,9 +4,10 @@
 - **Ausfertigung:** 1998-06-22
 - **Fundstelle:** BGBl I 1998, 1485
 - **Stand:** Zuletzt geändert durch Art. 1 G v. 23.2.2026 I Nr. 47
+- **Hinweis:** Änderung durch Art. 23 Abs. 63 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/g_kg_1998/> (BJNR148510998.xml)
 
-> (+++ Textnachweis ab: 1.7.1998 +++)(+++ Zur Anwendung vgl. § 24 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 53/96 (CELEX Nr.: 31996L0053) vgl. G v. 26.11.2020 I 2575 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 23.2.2026 I Nr. 47 +++)
+> (+++ Textnachweis ab: 1.7.1998 +++) (+++ Zur Anwendung vgl. § 24 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EGRL 53/96 (CELEX Nr.: 31996L0053) vgl. G v. 26.11.2020 I 2575 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 23.2.2026 I Nr. 47 +++)
 
 Das G wurde als Artikel 1 d. G v. 22.6.1998 I 1485 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 9 Nr. 3 Satz 1 dieses G nach Maßgabe d. Art. 9 Nr. 1 und 2 mWv 1.7.1998 in Kraft getreten.
 

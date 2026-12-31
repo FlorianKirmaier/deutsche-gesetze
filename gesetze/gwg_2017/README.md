@@ -4,6 +4,8 @@
 - **Ausfertigung:** 2017-06-23
 - **Fundstelle:** BGBl I 2017, 1822
 - **Stand:** Zuletzt geändert durch Art. 6 G v. 8.12.2026 I Nr. 372
+- **Hinweis:** Änderung durch Art. 19 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 20 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** Änderung durch Art. 41 Nr. 1 G v. 2.12.2024 I Nr. 387 mWv 6.12.2024 ist nicht ausführbar, da § 50c nicht vorhanden ist
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten ist
 - **Sonst:** Ersetzt G 7613-2 v. 13.8.2008 I 1690 (GwG 2008)
@@ -327,9 +329,21 @@ Holdinggesellschaften, die ausschließlich Beteiligungen an Unternehmen außerha
 
 In diesem Fall hat es die Europäische Kommission zeitnah zu unterrichten.
 
-(3) Für Gerichte, die öffentliche Versteigerungen durchführen, gelten im Rahmen der Zwangsversteigerung von Grundstücken, von im Schiffsregister eingetragenen Schiffen, von Schiffsbauwerken, die im Schiffsbauregister eingetragen sind oder in dieses Register eingetragen werden können, und Luftfahrzeugen im Wege der Zwangsvollstreckung die in den Abschnitten 3, 5 und 6 genannten Identifizierungs- und Meldepflichten sowie die Pflicht zur Zusammenarbeit mit der Zentralstelle für Finanztransaktionsuntersuchungen entsprechend, soweit Transaktionen mit Barzahlungen über mindestens 10 000 Euro getätigt werden. Die Identifizierung des Erstehers soll unmittelbar nach Erteilung des Zuschlags erfolgen, spätestens jedoch bei Einzahlung des Bargebots; dabei ist bei natürlichen Personen die Erhebung des Geburtsorts und der Staatsangehörigkeit sowie bei rechtsfähigen Personengesellschaften und juristischen Personen die Erhebung der Namen sämtlicher Mitglieder des Vertretungsorgans oder sämtlicher gesetzlicher Vertreter nicht erforderlich.
+(3) Für Gerichte, die öffentliche Versteigerungen durchführen, gelten die Aufzeichnungs- und Aufbewahrungspflichten nach § 8, die in den Abschnitten 3, 5 und 6 genannten Sorgfalts- und Meldepflichten sowie die Pflicht zur Zusammenarbeit mit der Zentralstelle für Finanztransaktionsuntersuchungen entsprechend im Rahmen der Versteigerung im Wege der Zwangsvollstreckung von
 
-(4) Für Behörden sowie Körperschaften und Anstalten des öffentlichen Rechts, die öffentliche Versteigerungen durchführen, gelten die in den Abschnitten 3, 5 und 6 genannten Identifizierungs- und Meldepflichten sowie die Pflicht zur Zusammenarbeit mit der Zentralstelle für Finanztransaktionsuntersuchungen entsprechend, soweit Transaktionen mit Barzahlungen über mindestens 10 000 Euro getätigt werden. Satz 1 gilt nicht, soweit im Rahmen der Zwangsvollstreckung gepfändete Gegenstände verwertet werden. Die Identifizierung des Erstehers soll bei Zuschlag erfolgen, spätestens jedoch bei Einzahlung des Bargebots. Nach Satz 1 verpflichtete Behörden sowie Körperschaften und Anstalten des öffentlichen Rechts können bei der Erfüllung ihrer Pflichten nach Satz 1 auf Dritte zurückgreifen.
+- 1. Grundstücken,
+
+- 2. im Schiffsregister eingetragenen Schiffen,
+
+- 3. Schiffsbauwerken, die im Schiffsbauregister eingetragen sind oder in dieses Register eingetragen werden können, sowie
+
+- 4. Luftfahrzeugen.
+
+Abweichend von § 10 haben die Gerichte im Rahmen einer solchen Zwangsversteigerung die Sorgfaltspflichten gegenüber dem Meistbietenden und dem Ersteher spätestens im Verteilungstermin zu erfüllen, in den Fällen der §§ 143 und 144 des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung spätestens bis zum Nachweis der außergerichtlichen Einigung oder Befriedigung. Die Gerichte nach Satz 1 sind befugt, personenbezogene Daten zu verarbeiten, soweit dies zur Erfüllung ihrer Aufzeichnungs- und Aufbewahrungspflichten nach § 8, ihrer in den Abschnitten 3, 5 und 6 genannten Sorgfalts- und Meldepflichten sowie der Pflicht zur Zusammenarbeit mit der Zentralstelle für Finanztransaktionsuntersuchungen erforderlich ist. § 10 Absatz 9 Satz 1 und 2 ist nicht anzuwenden.
+
+(4) Für Behörden sowie Körperschaften und Anstalten des öffentlichen Rechts, die öffentliche Versteigerungen durchführen, gelten die in den Abschnitten 3, 5 und 6 genannten Identifizierungs- und Meldepflichten sowie die Pflicht zur Zusammenarbeit mit der Zentralstelle für Finanztransaktionsuntersuchungen entsprechend, soweit Transaktionen mit Barzahlungen über mindestens 10 000 Euro getätigt werden. Satz 1 gilt nicht, soweit im Rahmen der Zwangsvollstreckung gepfändete Gegenstände verwertet werden. Die Identifizierung des Erstehers soll bei Zuschlag erfolgen, spätestens jedoch bei Einzahlung des Bargebots. Nach Satz 1 verpflichtete Behörden sowie Körperschaften und Anstalten des öffentlichen Rechts können bei der Erfüllung ihrer Pflichten nach Satz 1 auf Dritte zurückgreifen. Die erhobenen Angaben und eingeholten Informationen sind nach § 8 aufzuzeichnen und aufzubewahren.
+
+(5) Die Vorgaben des Abschnitts 6 zur Meldung von Sachverhalten gelten entsprechend für Konsulate der Bundesrepublik Deutschland, soweit Tätigkeiten ihrer Bediensteten gemäß § 10 Absatz 2 des Konsulargesetzes den Tätigkeiten inländischer Notare nach Absatz 1 Nummer 10 entsprechen.
 
 ### § 3 Wirtschaftlich Berechtigter
 
@@ -381,7 +395,9 @@ Mittelbare Kontrolle liegt insbesondere vor, wenn entsprechende Anteile von eine
 
 (1) Die Verhinderung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung nach den Anforderungen dieses Gesetzes folgt einem risikobasierten Ansatz. Die spezielleren Regelungen der nachfolgenden Abschnitte dieses Gesetzes bleiben hiervon unberührt.
 
-(2) Die für die Verhinderung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung zuständigen Behörden des Bundes sowie die Länder wirken an der vom Bundesministerium der Finanzen koordinierten nationalen Risikoanalyse mit. Die Verpflichteten nach diesem Gesetz werden bei Erstellung der nationalen Risikoanalyse eingebunden und über die Ergebnisse unterrichtet. Die nationale Risikoanalyse berücksichtigt die Risikobewertung der Europäischen Kommission nach Artikel 6 der Richtlinie (EU) 2015/849 und wird regelmäßig aktualisiert. Nach Bedarf werden spezifische sektorale Risikoanalysen erstellt.
+(2) Die für die Verhinderung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung zuständigen Behörden des Bundes sowie die Länder, einschließlich der Aufsichtsbehörden, wirken an der vom Bundesministerium der Finanzen koordinierten nationalen Risikoanalyse mit. Die Verpflichteten nach diesem Gesetz werden bei Erstellung der nationalen Risikoanalyse eingebunden und über die Ergebnisse unterrichtet. Die nationale Risikoanalyse berücksichtigt die Risikobewertung der Europäischen Kommission nach Artikel 6 der Richtlinie (EU) 2015/849 und wird regelmäßig aktualisiert. Nach Bedarf werden spezifische sektorale Risikoanalysen erstellt.
+
+(3) Der Ressortübergreifende Steuerungskreis wirkt an der strategischen Ausrichtung des risikobasierten Ansatzes im Sinne des Absatzes 1 mit, einschließlich der Abstimmung zwischen den zuständigen Behörden des Bundes sowie der Länder bei der nationalen Risikoanalyse nach Absatz 2 Satz 1. Der Ressortübergreifende Steuerungskreis setzt sich aus den zuständigen Bundesressorts und zuständigen Bundesbehörden sowie aus Vertretern der Koordinierenden Stellen der Länder nach § 50a zusammen.
 
 ## Abschnitt 2 – Risikomanagement
 
@@ -521,7 +537,7 @@ Die Verpflichteten haben in ihrer Anzeige darzulegen, dass die Voraussetzungen f
 
 - 6. die Entscheidung eines Anbieters von Kryptowerte-Dienstleistungen über die Beendigung einer grenzüberschreitenden Korrespondenzbeziehung aus Gründen der Prävention von Geldwäsche oder von Terrorismusfinanzierung.
 
-Die Aufzeichnungen nach Satz 1 Nummer 1 Buchstabe a schließen Aufzeichnungen über die getroffenen Maßnahmen zur Ermittlung des wirtschaftlich Berechtigten sowie die Dokumentation der Eigentums- und Kontrollstruktur nach § 12 Absatz 4 Satz 1 ein. Bei Personen, die nach § 3 Absatz 2 Satz 5 als wirtschaftlich Berechtigte gelten, sind zudem die Maßnahmen zur Überprüfung der Identität nach § 11 Absatz 5 und etwaige Schwierigkeiten, die während des Überprüfungsvorgangs aufgetreten sind, aufzuzeichnen.
+Die Aufzeichnungen nach Satz 1 Nummer 1 Buchstabe a schließen Aufzeichnungen über die getroffenen Maßnahmen zur Ermittlung des wirtschaftlich Berechtigten sowie die Dokumentation der Eigentums- und Kontrollstruktur nach § 12 Absatz 4 Satz 1 ein. Bei Personen, die nach § 3 Absatz 2 Satz 5 als wirtschaftlich Berechtigte gelten, sind zudem die Maßnahmen zur Überprüfung der Identität nach § 11 Absatz 5 und etwaige Schwierigkeiten, die während des Überprüfungsvorgangs aufgetreten sind, aufzuzeichnen. Stehen überwiegende Sicherheitsinteressen der Bundesrepublik Deutschland der Aufzeichnung oder Aufbewahrung der Identität des Vertragspartners entgegen, so kann im Einzelfall die Aufzeichnung und Aufbewahrung auch pseudonymisiert erfolgen.
 
 (2) Zur Erfüllung der Pflicht nach Absatz 1 Satz 1 Nummer 1 Buchstabe a sind in den Fällen des § 12 Absatz 1 Satz 1 Nummer 1 auch die Art, die Nummer und die Behörde, die das zur Überprüfung der Identität vorgelegte Dokument ausgestellt hat, oder, wenn diese nicht erkennbar ist, der ausstellende Staat aufzuzeichnen. Soweit zur Überprüfung der Identität einer natürlichen Person Dokumente nach § 12 Absatz 1 Satz 1 Nummer 1, 4 oder 5 oder zur Überprüfung der Identität einer juristischen Person Unterlagen nach § 12 Absatz 2 vorgelegt werden oder soweit Dokumente, die aufgrund einer Rechtsverordnung nach § 12 Absatz 3 bestimmt sind, vorgelegt oder herangezogen werden, haben die Verpflichteten das Recht und die Pflicht, Kopien dieser Dokumente oder Unterlagen anzufertigen oder sie optisch digitalisiert zu erfassen oder, bei einem Vor-Ort-Auslesen nach § 18a des Personalausweisgesetzes, nach § 78 Absatz 5 Satz 2 des Aufenthaltsgesetzes oder nach § 13 des eID-Karte-Gesetzes, das dienste- und kartenspezifische Kennzeichen sowie die Tatsache aufzuzeichnen, dass die Daten im Wege des Vor-Ort-Auslesens übernommen wurden. Diese gelten als Aufzeichnung im Sinne des Satzes 1. Die Aufzeichnungs- und Aufbewahrungspflicht nach Absatz 1 Satz 1 Nummer 1 Buchstabe a umfasst auch die zur Erfüllung geldwäscherechtlicher Sorgfaltspflichten angefertigten Aufzeichnungen von Video- und Tonaufnahmen. Wird nach § 11 Absatz 3 Satz 1 von einer erneuten Identifizierung abgesehen, so sind der Name des zu Identifizierenden und der Umstand, dass er bei früherer Gelegenheit identifiziert worden ist, aufzuzeichnen. Im Fall des § 12 Absatz 1 Satz 1 Nummer 2 ist anstelle der Art, der Nummer und der Behörde, die das zur Überprüfung der Identität vorgelegte Dokument ausgestellt hat, das dienste- und kartenspezifische Kennzeichen und die Tatsache, dass die Prüfung anhand eines elektronischen Identitätsnachweises erfolgt ist, aufzuzeichnen. Bei der Überprüfung der Identität anhand einer qualifizierten Signatur nach § 12 Absatz 1 Satz 1 Nummer 3 ist auch deren Validierung aufzuzeichnen. Bei Einholung von Angaben und Informationen durch Einsichtnahme in elektronisch geführte Register oder Verzeichnisse gemäß § 12 Absatz 2 gilt die Anfertigung eines Ausdrucks als Aufzeichnung der darin enthaltenen Angaben oder Informationen. Bei der Überprüfung der Identität anhand einer Europäischen Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014 sind abweichend von Satz 1 die elektronischen Daten über die Durchführung des Verfahrens zur Authentifizierung und Validierung von Personenidentifizierungsdaten gemäß Artikel 5b Absatz 9 Satz 1 der Verordnung (EU) Nr. 910/2014 aufzuzeichnen; Satz 2 gilt für diese Aufzeichnung entsprechend.
 
@@ -1047,7 +1063,19 @@ Absatz 3 Satz 2 und 3 gilt entsprechend.
 
 (3) Ist eine Mitteilung nach § 20 unvollständig, unklar oder bestehen Zweifel, welcher Vereinigung nach § 20 Absatz 1 die in der Mitteilung enthaltenen Angaben zum wirtschaftlich Berechtigten zuzuordnen sind, kann die registerführende Stelle von der in der Mitteilung genannten Vereinigung verlangen, dass diese die für eine Eintragung in das Transparenzregister erforderlichen Informationen innerhalb einer angemessenen Frist übermittelt. Dies gilt entsprechend für Mitteilungen von Rechtsgestaltungen nach § 21.
 
-(3a) Die registerführende Stelle ist berechtigt, der Behörde nach § 56 Absatz 5 Satz 2 die Informationen und Unterlagen zu übermitteln, die für die Erfüllung der Aufgaben der Behörde nach § 56 Absatz 5 Satz 2 erforderlich sind.
+(3a) Bei begründeten Zweifeln an der Vertretungsberechtigung einer Person, die eine Mitteilung für eine Vereinigung oder eine Rechtsgestaltung nach § 20 oder § 21 macht, kann die registerführende Stelle verlangen, dass die Person ihre Vertretungsberechtigung nachweist.
+
+(3b) Die registerführende Stelle ist berechtigt, zur Überprüfung der in den Mitteilungen nach § 20 oder § 21 enthaltenen Angaben über den wirtschaftlich Berechtigten Auskünfte aus öffentlich zugänglichen Registern und Verzeichnissen einzuholen. Sie ist zu diesem Zweck auch berechtigt
+
+- 1. zum Datenabruf nach § 24c des Kreditwesengesetzes,
+
+- 2. zum Abruf von Daten aus dem Melderegister und
+
+- 3. zur Einsicht in die Stiftungsverzeichnisse der Länder.
+
+Die registerführende Stelle darf von den nach den Sätzen 1 und 2 eingeholten Daten nur die Angaben zur Vereinigung und zur Rechtsgestaltung sowie die Angaben zum wirtschaftlich Berechtigten nach § 19 Absatz 1 speichern. Die registerführende Stelle ist berechtigt, zur Überprüfung von Mitteilungen nach § 20 Absatz 1 sowie nach § 21 Absatz 1 und 2 Auskünfte nach den Sätzen 1 und 2 einzuholen. Die Daten sind zu löschen, sobald die Überprüfung abgeschlossen ist. Bei der Einholung von Auskünften, der Einsichtnahme in Register und dem Abruf von Daten nach den Sätzen 1 und 2 ist die registerführende Stelle von Gebühren befreit.
+
+(3c) Die registerführende Stelle ist berechtigt, der Behörde nach § 56 Absatz 5 Satz 2 die Informationen und Unterlagen zu übermitteln, die für die Erfüllung der Aufgaben der Behörde nach § 56 Absatz 5 Satz 2 erforderlich sind.
 
 (4) Die registerführende Stelle erstellt auf Antrag Ausdrucke von Daten, die im Transparenzregister gespeichert sind, und Bestätigungen, dass im Transparenzregister keine aktuelle Eintragung aufgrund einer Mitteilung nach § 20 Absatz 1 oder § 21 vorliegt. Sie beglaubigt auf Antrag, dass die übermittelten Daten mit dem Inhalt des Transparenzregisters übereinstimmen. Mit der Beglaubigung ist keine Gewähr für die Richtigkeit und Vollständigkeit der Angaben zum wirtschaftlich Berechtigten verbunden. Ein Antrag auf Ausdruck von Daten, die lediglich über das Transparenzregister gemäß § 22 Absatz 1 Satz 1 Nummer 4 bis 9 zugänglich gemacht werden, kann auch über das Transparenzregister an das Gericht vermittelt werden. Dies gilt entsprechend für die Vermittlung eines Antrags auf Ausdruck von Daten, die gemäß § 22 Absatz 1 Satz 1 Nummer 2 und 3 zugänglich gemacht werden, an den Betreiber des Unternehmensregisters.
 
@@ -1055,13 +1083,25 @@ Absatz 3 Satz 2 und 3 gilt entsprechend.
 
 (6) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die technischen Einzelheiten zu Einrichtung und Führung des Transparenzregisters einschließlich der Speicherung historischer Datensätze sowie die Einhaltung von Löschungsfristen für die im Transparenzregister gespeicherten Daten zu regeln.
 
+### § 18a Bestätigung von Vertretungsberechtigung
+
+(1) Die registerführende Stelle kann auf Antrag von Vereinigungen nach § 20 und von Rechtsgestaltungen nach § 21 bestätigen, dass diese gegenüber der registerführenden Stelle durch eine bestimmte natürliche Person vertreten werden. Hierfür hat der Antragsteller der registerführenden Stelle nachzuweisen, auf welcher Grundlage die Person zur Vertretung der Vereinigung oder der Rechtsgestaltung berechtigt ist. Die registerführende Stelle prüft die Identität der Person und ihre Vertretungsberechtigung anhand der vorgelegten Nachweise. Bestätigt die registerführende Stelle die Vertretungsberechtigung einer Person oder mehrerer Personen, so können für die Vereinigung oder die Rechtsgestaltung Mitteilungen nach den §§ 20 und 21 nur noch von diesen Personen gemacht werden. Die Vereinigungen nach § 20 und Rechtsgestaltungen nach § 21 haben der registerführenden Stelle unverzüglich die Tatsache mitzuteilen, dass die nach Satz 1 bestätigte Vertretungsberechtigung nicht mehr besteht.
+
+(2) Die Bestätigung der Vertretungsberechtigung einer Person ist nur möglich, wenn sich diese Person zuvor im Online-Verfahren bei der registerführenden Stelle registriert hat. Die Nachweise müssen elektronisch nach den Vorgaben der registerführenden Stelle vorgelegt werden. Die Identitätsprüfung wird elektronisch nach den Vorgaben der registerführenden Stelle durchgeführt.
+
+(3) Auf Registerauszügen ist zu vermerken, dass die Mitteilung über den wirtschaftlich Berechtigten durch eine Person erfolgt ist, deren Vertretungsberechtigung nach Absatz 1 bestätigt wurde.
+
+(4) Die vertretungsberechtigte Person kann Einsicht nach § 23 Absatz 1 Nummer 3 in die Eintragung über die von ihr vertretene Vereinigung oder Rechtsgestaltung nehmen. § 23 Absatz 1b Satz 1 und Absatz 2 ist nicht anzuwenden.
+
+(5) Wurde die Vertretungsberechtigung für eine oder mehrere Personen nach Absatz 1 bestätigt, so kommuniziert die registerführende Stelle bei Unstimmigkeitsmeldungen nach § 23b mit diesen Personen. Die Kommunikation kann elektronisch nach den Vorgaben der registerführenden Stelle über die Webseite des Transparenzregisters oder in Textform erfolgen.
+
 ### § 19 Angaben zum wirtschaftlich Berechtigten
 
 (1) Im Transparenzregister sind im Hinblick auf Vereinigungen nach § 20 Absatz 1 Satz 1 und Rechtsgestaltungen nach § 21 folgende Angaben zum wirtschaftlich Berechtigten nach Maßgabe des § 23 zugänglich:
 
 - 1. Vor- und Nachname,
 
-- 2. Geburtsdatum,
+- 2. Geburtsdatum und -ort,
 
 - 3. Wohnort,
 
@@ -1143,15 +1183,15 @@ Die Übermittlung erfolgt auf Basis bereits verfügbarer strukturierter Daten. S
 
 (2) Die Grundbuchämter übermitteln der registerführenden Stelle ab dem 1. Juli 2023 in einem automatisierten Verfahren Veränderungen der grundbuchmäßigen Bezeichnung des Grundstücks und die Eintragung eines Eigentümers. Die Übermittlung erfolgt in einem strukturierten Datenformat auf Basis bereits verfügbarer strukturierter Daten.
 
-(3) Die registerführende Stelle erfasst anhand der ihr aus den Grundbüchern übermittelten Informationen die Angaben nach § 19a in Bezug auf Immobilien, ordnet sie Vereinigungen nach § 20 Absatz 1 zu und speichert sie. Übermittelte Daten, die für diesen Zweck nicht erforderlich sind, sind von der registerführenden Stelle unverzüglich zu löschen.
+(3) Die registerführende Stelle erfasst anhand der ihr aus den Grundbüchern übermittelten Informationen die Angaben nach § 19a in Bezug auf Immobilien, ordnet sie Vereinigungen nach § 20 Absatz 1 zu und speichert sie. Übermittelte Daten, die für diesen Zweck nicht erforderlich sind, sind von der registerführenden Stelle unverzüglich zu löschen. Zur Vervollständigung unvollständiger oder zur Abklärung unplausibler oder fehlerhafter Informationen nach Absatz 1 Satz 1 ist die registerführende Stelle zur Einsicht in das Grundbuch berechtigt. Die Einrichtung eines automatisierten Verfahrens nach § 133 der Grundbuchordnung ist zulässig. Für die Grundbucheinsicht nach den Sätzen 3 und 4 ist die registerführende Stelle von Gebühren befreit.
 
 (4) Abweichend von den Absätzen 1 und 2 können die Länder eine Übermittlung der Daten durch die für die Führung der Liegenschaftskataster zuständigen Behörden vorsehen. Die Grundbuchämter und die für die Führung der Liegenschaftskataster zuständigen Behörden können mit der registerführenden Stelle Vereinbarungen über das zu verwendende Datenformat treffen.
 
 ### § 20 Transparenzpflichten im Hinblick auf bestimmte Vereinigungen
 
-(1) Juristische Personen des Privatrechts und eingetragene Personengesellschaften haben die in § 19 Absatz 1 aufgeführten Angaben zu den wirtschaftlich Berechtigten dieser Vereinigungen einzuholen, aufzubewahren, auf aktuellem Stand zu halten und der registerführenden Stelle unverzüglich zur Eintragung in das Transparenzregister mitzuteilen. Die Pflicht nach Satz 1 gilt auch für Vereinigungen mit Sitz im Ausland, wenn sie Eigentum an einer im Inland gelegenen Immobilie halten oder sich verpflichten, solches Eigentum zu erwerben, wenn Anteile im Sinne des § 1 Absatz 3 des Grunderwerbsteuergesetzes sich bei ihr vereinigen oder auf sie übergehen, oder wenn sie im Sinne des § 1 Absatz 3a des Grunderwerbsteuergesetzes aufgrund eines Rechtsvorgangs eine wirtschaftliche Beteiligung innehaben. Die Pflicht nach Satz 1 gilt nicht für in Satz 2 genannte Vereinigungen, wenn sie die Angaben nach Artikel 1 Nummer 15 Buchstabe c der Richtlinie (EU) 2018/843 und nach § 19 Absatz 1 bereits an ein anderes Register eines Mitgliedstaates der Europäischen Union übermittelt haben. Die Mitteilung hat elektronisch in einer Form zu erfolgen, die ihre elektronische Zugänglichmachung ermöglicht. Bei den Angaben zu Art und Umfang des wirtschaftlichen Interesses nach § 19 Absatz 1 Nummer 4 ist anzugeben, woraus nach § 19 Absatz 3 die Stellung als wirtschaftlich Berechtigter folgt.
+(1) Juristische Personen des Privatrechts und eingetragene Personengesellschaften haben die in § 19 Absatz 1 aufgeführten Angaben zu den wirtschaftlich Berechtigten dieser Vereinigungen einzuholen, aufzubewahren, auf aktuellem Stand zu halten und der registerführenden Stelle unverzüglich zur Eintragung in das Transparenzregister mitzuteilen. Die Pflicht nach Satz 1 gilt auch für Vereinigungen mit Sitz im Ausland, wenn sie Eigentum an einer im Inland gelegenen Immobilie halten oder sich verpflichten, solches Eigentum zu erwerben, wenn Anteile im Sinne des § 1 Absatz 3 des Grunderwerbsteuergesetzes sich bei ihr vereinigen oder auf sie übergehen, oder wenn sie im Sinne des § 1 Absatz 3a des Grunderwerbsteuergesetzes aufgrund eines Rechtsvorgangs eine wirtschaftliche Beteiligung innehaben. Die Pflicht nach Satz 1 gilt nicht für in Satz 2 genannte Vereinigungen, wenn sie die Angaben nach Artikel 1 Nummer 15 Buchstabe c der Richtlinie (EU) 2018/843 und nach § 19 Absatz 1 bereits an ein anderes Register eines Mitgliedstaates der Europäischen Union übermittelt haben. Die Mitteilung hat elektronisch in einer Form zu erfolgen, die ihre elektronische Zugänglichmachung ermöglicht. Bei den Angaben zu Art und Umfang des wirtschaftlichen Interesses nach § 19 Absatz 1 Nummer 4 ist anzugeben, woraus nach § 19 Absatz 3 die Stellung als wirtschaftlich Berechtigter folgt. Bei der elektronischen Übermittlung von Angaben zum wirtschaftlich Berechtigten können der registerführenden Stelle nach deren Vorgaben auch Eigentums- und Kontrollstrukturübersichten übermittelt werden.
 
-(2) Eine juristische Person des Privatrechts oder eine eingetragene Personengesellschaft, die nach Absatz 1 Satz 1 mitteilungspflichtig ist und die nicht im Handelsregister, Genossenschaftsregister, Gesellschaftsregister, Partnerschaftsregister oder Vereinsregister eingetragen ist, hat der registerführenden Stelle unverzüglich mitzuteilen, wenn
+(2) Eine juristische Person des Privatrechts oder eine eingetragene Personengesellschaft, die nach Absatz 1 mitteilungspflichtig ist und die nicht im Handelsregister, Genossenschaftsregister, Gesellschaftsregister, Partnerschaftsregister oder Vereinsregister eingetragen ist, hat der registerführenden Stelle unverzüglich mitzuteilen, wenn
 
 - 1. sich ihre Bezeichnung oder ihr Sitz geändert hat,
 
@@ -1202,6 +1242,8 @@ Eine Eintragung durch die registerführende Stelle nach Absatz 1 wird nicht vorg
 - 1. der Trustee in diesem Mitgliedstaat der Europäischen Union ebenfalls einen Wohnsitz oder Sitz unterhält oder
 
 - 2. einer der Vertragspartner, zu dem ein Trust mit Wohnsitz oder Sitz außerhalb der Europäischen Union ebenfalls eine Geschäftsbeziehung unterhält, in diesem Mitgliedstaat seinen Sitz hat.
+
+Bei der elektronischen Übermittlung von Angaben zum wirtschaftlich Berechtigten können der registerführenden Stelle nach deren Vorgaben auch Eigentums- und Kontrollstrukturübersichten übermittelt werden.
 
 (1a) Die Mitteilung hat elektronisch in einer Form zu erfolgen, die ihre elektronische Zugänglichmachung ermöglicht. Der Trust ist in der Mitteilung eindeutig zu bezeichnen. Bei den Angaben zu Art und Umfang des wirtschaftlichen Interesses nach § 19 Absatz 1 Nummer 4 ist anzugeben, woraus nach § 19 Absatz 3 Nummer 2 die Stellung als wirtschaftlich Berechtigter folgt.
 
@@ -1255,15 +1297,29 @@ Zugänglich in dem nach den besonderen registerrechtlichen Vorschriften für die
 
 ### § 23 Einsichtnahme in das Transparenzregister, Verordnungsermächtigung
 
-(1) Bei Vereinigungen nach § 20 Absatz 1 Satz 1 und Rechtsgestaltungen nach § 21 ist die Einsichtnahme gestattet:
+(1) Die Einsichtnahme ist auf Antrag gestattet:
 
-- 1. den Behörden, Gerichten sowie den in § 2 Absatz 4 genannten Stellen, soweit die Einsichtnahme zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist,
+- 1. den folgenden Behörden sowie Gerichten und den Stellen nach § 2 Absatz 4, soweit die Einsichtnahme zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist:
+
+  - a) den Behörden nach § 26a Absatz 1,
+
+  - b) der Behörde nach § 25 Absatz 6 und § 56 Absatz 5 Satz 2,
+
+  - c) der Behörde zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung nach der Verordnung (EU) 2024/1620,
+
+  - d) der Europäischen Staatsanwaltschaft,
+
+  - e) dem Europäischen Amt für Betrugsbekämpfung,
+
+  - f) Europol und Eurojust,
 
 - 2. den Verpflichteten, sofern sie der registerführenden Stelle darlegen, dass die Einsichtnahme zur Erfüllung ihrer Sorgfaltspflichten in einem der in § 10 Absatz 3 und 3a genannten Fälle erfolgt, und
 
-- 3. jedem, der der registerführenden Stelle ein berechtigtes Interesse nachweisen kann.
+- 3. jedem, der der registerführenden Stelle ein berechtigtes Interesse an der Einsichtnahme gemäß § 23a nachweisen kann.
 
-In diesen Fällen ist die registerführende Stelle befugt, die zugänglichen Daten an den Einsichtnehmenden zu übermitteln. In den Fällen des Satzes 1 Nummer 1 und 2 übermittelt die registerführende Stelle neben den Angaben nach § 19 Absatz 1 auch die Eigentums- und Kontrollstrukturübersichten nach § 23a Absatz 3a, soweit diese zu den übermittelten Angaben nach § 19 Absatz 1 aufgrund einer abgeschlossenen Unstimmigkeitsmeldung vorhanden sind. Im Fall des Satzes 1 Nummer 3 sind neben den Angaben nach § 19 Absatz 1 Nummer 1 und 4 nur Monat und Jahr der Geburt des wirtschaftlich Berechtigten, sein Wohnsitzland und alle Staatsangehörigkeiten der Einsichtnahme zugänglich und dürfen übermittelt werden. Gegenüber den Behörden, Gerichten, den in § 2 Absatz 4 genannten Stellen und gegenüber Verpflichteten nach § 2 Absatz 1 Nummer 1 bis 3 und 7 sowie gegenüber Notaren sind zusätzlich die Angaben nach § 19a zu allen im Transparenzregister erfassten Immobilien der Einsichtnahme zugänglich und dürfen übermittelt werden.
+(1a) In den Fällen des Absatzes 1 Nummer 1 und 2 wird Einsichtnahme in die Angaben nach § 19 Absatz 1 gewährt und dürfen die Angaben an den Einsichtnehmenden übermittelt werden. Zu diesen Angaben gehören auch die zeitlich vorangegangenen Angaben sowie die vorhandenen Eigentums- und Kontrollstrukturübersichten nach § 20 Absatz 1 Satz 6, § 21 Absatz 1 Satz 4 und § 23b Absatz 3a. Gegenüber den in Absatz 1 Nummer 1 genannten Behörden, Gerichten und den Stellen nach § 2 Absatz 4, Verpflichteten nach § 2 Absatz 1 Nummer 1, 2, 3 und 7 sowie Notaren sind zusätzlich die Angaben nach § 19a zu allen im Transparenzregister erfassten Immobilien der Einsichtnahme zugänglich zu machen und dürfen übermittelt werden. Die Übermittlung erfolgt in den Fällen des Absatzes 1 Nummer 1 sofort, in den Fällen des Absatzes 1 Nummer 2 zeitnah.
+
+(1b) In den Fällen des Absatzes 1 Nummer 3 wird die Einsichtnahme in die Angaben nach § 19 Absatz 1 Nummer 1, 4 und 5 und in die Angaben über Monat und Jahr der Geburt des wirtschaftlich Berechtigten und über sein Wohnsitzland gewährt. Diese Angaben dürfen dem Einsichtnehmenden übermittelt werden. Im Fall von Rechtsgestaltungen nach § 21 sind die Angaben nach § 19 Absatz 1 Nummer 4 auf die Art des wirtschaftlichen Interesses begrenzt. Nur in den Fällen des Absatzes 1 Nummer 3 in Verbindung mit § 23a Absatz 2 Satz 1 Nummer 1, 2, 5 und 10 umfassen der Zugang und die Übermittlung nach Satz 1 auch zeitlich vorangegangene Angaben zum wirtschaftlich Berechtigten von Vereinigungen nach § 20 und Rechtsgestaltungen nach § 21, die in den vergangenen fünf Jahren aufgelöst wurden oder aufgehört haben zu bestehen, sowie die vorhandenen Eigentums- und Kontrollstrukturübersichten nach § 20 Absatz 1 Satz 6, § 21 Absatz 1 Satz 4 und § 23b Absatz 3a.
 
 (2) Auf Antrag des wirtschaftlich Berechtigten beschränkt die registerführende Stelle die Einsichtnahme in das Transparenzregister und die Übermittlung der Daten nach § 19 Absatz 1 vollständig oder teilweise, wenn ihr der wirtschaftlich Berechtigte darlegt, dass der Einsichtnahme und der Übermittlung unter Berücksichtigung aller Umstände des Einzelfalls überwiegende schutzwürdige Interessen des wirtschaftlich Berechtigten entgegenstehen. Schutzwürdige Interessen liegen vor, wenn
 
@@ -1281,15 +1337,17 @@ In diesen Fällen ist die registerführende Stelle befugt, die zugänglichen Dat
 
   - f) einer Nötigung (§ 240 des Strafgesetzbuchs),
 
-  - g) einer Bedrohung (§ 241 des Strafgesetzbuchs) oder
+  - g) einer Bedrohung (§ 241 des Strafgesetzbuchs),
+
+  - h) einer Nachstellung unter den in § 238 Absatz 2 des Strafgesetzbuchs genannten Voraussetzungen oder nach § 238 Absatz 3 des Strafgesetzbuchs oder
 
 - 2. der wirtschaftlich Berechtigte minderjährig oder geschäftsunfähig ist.
 
-Schutzwürdige Interessen des wirtschaftlich Berechtigten liegen nicht vor, wenn sich die Daten bereits aus den in § 22 Absatz 1 genannten Registern ergeben. Die Beschränkung der Einsichtnahme und Übermittlung nach Satz 1 ist nicht möglich gegenüber Behörden, Gerichten und den in § 2 Absatz 4 genannten Stellen, gegenüber Verpflichteten nach § 2 Absatz 1 Nummer 1 bis 3 und 7 sowie gegenüber Notaren. Die registerführende Stelle hat jährlich eine Statistik über die Anzahl der bewilligten Beschränkungen und darüber, ob die Beschränkungen nach Satz 2 Nummer 1 oder 2 erfolgt sind, zu erstellen, auf ihrer Internetseite zu veröffentlichen und an die Europäische Kommission zu übermitteln.
+Schutzwürdige Interessen des wirtschaftlich Berechtigten liegen nicht vor, wenn sich die Daten bereits aus den in § 22 Absatz 1 genannten Registern ergeben. Bei minderjährigen wirtschaftlich Berechtigten erfolgt die Beschränkung der Einsichtnahme in das Transparenzregister und der Übermittlung der Daten von Amts wegen vollständig bis zur Vollendung des 18. Lebensjahres. Die Beschränkung der Einsichtnahme und Übermittlung nach Satz 1 und 4 ist nicht möglich gegenüber den in Absatz 1 Nummer 1 genannten Behörden, Gerichten und Stellen nach § 2 Absatz 4 sowie gegenüber Notaren. Die registerführende Stelle hat jährlich eine Statistik über die Anzahl der bewilligten Beschränkungen und darüber, ob die Beschränkungen nach Satz 2 Nummer 1 oder 2 erfolgt sind, zu erstellen, auf ihrer Internetseite zu veröffentlichen und an die Europäische Kommission zu übermitteln.
 
-(3) Behörden, Gerichte und die in § 2 Absatz 4 genannte Stellen sowie diejenigen in § 23 Absatz 1 Satz 1 Nummer 2 genannten Verpflichteten, gegenüber denen die Beschränkung der Einsichtnahme und Übermittlung nach § 23 Absatz 2 Satz 4 nicht möglich ist, können die Einsichtnahme mittels eines durch die registerführende Stelle geschaffenen und nach ihren Vorgaben ausgestalteten automatisierten Einsichtnahmeverfahrens durchführen. Die registerführende Stelle ist befugt, den in Satz 1 genannten Stellen die nach Maßgabe des Absatzes 1 zugänglichen Daten im automatisierten Verfahren zu übermitteln. Bestehen Zweifel daran, dass die Einsichtnahme zur Erfüllung der gesetzlichen Aufgaben einer Behörde, eines Gerichts oder einer in § 2 Absatz 4 genannten Stelle erforderlich ist oder zur Erfüllung der Sorgfaltspflicht eines Verpflichteten nach Satz 1 erfolgt, ist die registerführende Stelle berechtigt, die Verfahren nach den Sätzen 1 und 2 zu sperren. Sie kann die Behörde nach Satz 1 zur Bestätigung, dass die Einsichtnahme zur Erfüllung der gesetzlichen Aufgaben erforderlich ist, auffordern und den Verpflichteten nach Satz 1 dauerhaft auf das für alle Verpflichteten geltende Verfahren nach Absatz 1 verweisen. Die Bestätigung nach Satz 4 hat durch den Dienstvorgesetzten zu erfolgen. Die beteiligten Stellen haben zu gewährleisten, dass für Einsichtnahmen und Datenübermittlungen im automatisierten Verfahren die erforderlichen technischen und organisatorischen Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG zur Sicherstellung von Datenschutz und Datensicherheit getroffen werden, die insbesondere die Vertraulichkeit und Unversehrtheit der Daten gewährleisten.
+(3) Behörden nach Absatz 1 Nummer 1 sowie nach § 23a Absatz 2 Satz 1 Nummer 6 bis 10, Gerichte, die Stellen nach § 2 Absatz 4 sowie Verpflichtete nach Absatz 1 Nummer 2 können mittels eines durch die registerführende Stelle geschaffenen und nach ihren Vorgaben ausgestalteten automatisierten Einsichtnahmeverfahrens Einsicht nehmen. Behörden nach Absatz 1 Nummer 1, Gerichten und den Stellen nach § 2 Absatz 4 ist der Zugriff ungefiltert, direkt und gebührenfrei zu gewähren. Die registerführende Stelle ist befugt, den in Satz 1 genannten Stellen die nach Maßgabe des Absatzes 1 zugänglichen Daten im automatisierten Verfahren zu übermitteln. Bestehen Zweifel daran, dass die Einsichtnahme zur Erfüllung der gesetzlichen Aufgaben einer Behörde, eines Gerichts oder einer in § 2 Absatz 4 genannten Stelle erforderlich ist oder zur Erfüllung der Sorgfaltspflicht eines Verpflichteten nach Satz 1 erfolgt, ist die registerführende Stelle berechtigt, die Verfahren nach den Sätzen 1 und 2 zu sperren. Sie kann die Behörde nach Satz 1 zur Bestätigung, dass die Einsichtnahme zur Erfüllung der gesetzlichen Aufgaben erforderlich ist, auffordern und den Verpflichteten nach Satz 1 dauerhaft auf das für alle Verpflichteten geltende Verfahren nach Absatz 1 verweisen. Die Bestätigung nach Satz 4 hat durch den Dienstvorgesetzten zu erfolgen. Die beteiligten Stellen haben zu gewährleisten, dass für Einsichtnahmen und Datenübermittlungen im automatisierten Verfahren die erforderlichen technischen und organisatorischen Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG zur Sicherstellung von Datenschutz und Datensicherheit getroffen werden, die insbesondere die Vertraulichkeit und Unversehrtheit der Daten gewährleisten.
 
-(4) Die Einsichtnahme ist nur nach vorheriger Online-Registrierung des Nutzers möglich und kann zum Zweck der Kontrolle, wer Einsicht genommen hat, protokolliert werden. Die registerführende Stelle ist nicht befugt, gegenüber Vereinigungen nach § 20 und Rechtsgestaltungen nach § 21 offenzulegen, wer Einsicht in die Angaben genommen hat, die die Vereinigungen und Rechtsgestaltungen zu ihren wirtschaftlich Berechtigten gemacht haben.
+(4) Die Einsichtnahme ist nur nach vorheriger Online-Registrierung des Nutzers möglich und kann zum Zweck der Kontrolle, wer Einsicht genommen hat, protokolliert werden. Einsichtnehmenden nach Absatz 1 Nummer 3, die nicht zur Nutzung des elektronischen Einsichtnahmeverfahrens nach Satz 1 in der Lage sind, kann nach den Vorgaben der registerführenden Stelle in deren Räumlichkeiten Einsicht gewährt werden. Die registerführende Stelle ist nicht befugt, gegenüber Vereinigungen nach § 20 und Rechtsgestaltungen nach § 21 offenzulegen, wer Einsicht in die Angaben genommen hat, die die Vereinigungen und Rechtsgestaltungen zu ihren wirtschaftlich Berechtigten gemacht haben.
 
 (5) Das Transparenzregister erlaubt die Suche nach Vereinigungen nach § 20 Absatz 1 Satz 1 und Rechtsgestaltungen nach § 21 über alle eingestellten Daten sowie über sämtliche Indexdaten.
 
@@ -1297,29 +1355,87 @@ Schutzwürdige Interessen des wirtschaftlich Berechtigten liegen nicht vor, wenn
 
 (7) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Einzelheiten der Einsichtnahme, Datenübermittlung und Beschränkung, insbesondere der Online-Registrierung und der Protokollierung wie die zu protokollierenden Daten und die Löschungsfrist für die protokollierten Daten nach Absatz 3, der Darlegungsanforderungen für die Einsichtnahme und Übermittlung nach Absatz 1 Satz 1 Nummer 2 und 3 und der Darlegungsanforderungen für die Beschränkung der Einsichtnahme und Übermittlung nach Absatz 2 zu bestimmen.
 
-(8) Auf Antrag ist dem wirtschaftlich Berechtigten durch die registerführende Stelle Auskunft über die nach § 23 Absatz 1 Satz 1 Nummer 3 erfolgten Einsichtnahmen zu erteilen. Der wirtschaftlich Berechtigte hat bei Antragstellung die Vereinigung nach § 20 oder die Rechtsgestaltung nach § 21 anzugeben, für die eine Auskunft beantragt wird. Die Auskunft beinhaltet folgende Informationen:
+(8) Bei Anträgen nach Artikel 15 Absatz 1 Buchstabe c der Verordnung (EU) 2016/679 darf bei Personen oder Organisationen nach § 23a Absatz 2 Satz 1 Nummer 1 und 2 nur über die Funktion oder den Beruf der Person, die Einsicht genommen hat, Auskunft gewährt werden. Die Auskunft darf nicht die Identifikation der Personen ermöglichen, die Einsicht genommen haben.
 
-- 1. die beauskunfteten personenbezogenen Daten des wirtschaftlich Berechtigten,
+(9) Bei Anträgen nach Artikel 15 Absatz 1 Buchstabe c der Verordnung (EU) 2016/679 sieht die registerführende Stelle davon ab, den wirtschaftlich Berechtigten die Identität einer ausländischen Behörde eines Drittstaats, die einer Behörde nach Artikel 2 Absatz 1 Nummer 44 Buchstabe a oder c der Verordnung (EU) 2024/1624 entspricht, offenzulegen, solange dies notwendig ist, um die Analysen und laufenden Ermittlungen dieser ausländischen Behörde nicht zu gefährden. Zu diesem Zweck hat die ausländische Behörde bei der Beantragung ihres Zugangs zu Angaben über den wirtschaftlich Berechtigten Folgendes anzugeben:
 
-- 2. die monatsweise dargestellte Anzahl der seit der letzten Antragstellung erfolgten Einsichtnahmen,
+- 1. den Zeitraum der Offenlegungsbeschränkung, der fünf Jahre nicht überschreiten darf,
 
-- 3. der Zeitpunkt der jeweiligen Einsichtnahmen,
+- 2. die Gründe für diese Beschränkung und
 
-- 4. eine anonymisierte Auflistung der natürlichen Personen, die Einsicht genommen haben und
+- 3. inwieweit die Bereitstellung der Angaben den Zweck der Analysen und Untersuchungen der ausländischen Behörde gefährden würde.
 
-- 5. bei Einsichtnahme durch juristische Personen deren Bezeichnung.
-
-Die beantragte Auskunft ist mindestens einmal im Kalenderjahr, höchstens jedoch einmal im Quartal zu erteilen. Der wirtschaftlich Berechtigte belegt im Rahmen der Antragstellung nach Satz 1 seine Identität und seine Stellung als wirtschaftlich Berechtigter der im Antrag in Bezug genommenen Vereinigung nach § 20 oder Rechtsgestaltung nach § 21 anhand geeigneter Nachweise. Geeignete Nachweise sind solche nach § 12. Die Antragstellung und Auskunftserteilung nach diesem Absatz ist ausschließlich über die Internetseite des Transparenzregisters nach den Vorgaben der registerführenden Stelle möglich.
+Auf den begründeten Antrag der ausländischen Behörde hin können Verlängerungen der Offenlegungsbeschränkung für die Dauer von jeweils einem Jahr gewährt werden.
 
 (+++ § 23 Abs. 1 bis 3: Zur Anwendung vgl. § 26 Abs. 1 u. § 59 Abs. 3 +++)
 
-### § 23a Meldung von Unstimmigkeiten an die registerführende Stelle
+### § 23a Einsichtnahme und Verfahren bei berechtigtem Interesse
 
-(1) Verpflichtete nach § 23 Absatz 1 Satz 1 Nummer 2 haben der registerführenden Stelle Unstimmigkeiten unverzüglich zu melden, die sie zwischen den Angaben über die wirtschaftlich Berechtigten, die im Transparenzregister zugänglich sind, und den ihnen zur Verfügung stehenden Angaben und Erkenntnissen über die wirtschaftlich Berechtigten feststellen. § 43 Absatz 2 gilt entsprechend. Die Aufsichtsbehörden, die Behörde nach § 25 Absatz 6 und nach § 56 Absatz 5 Satz 2 sowie die Zentralstelle für Finanztransaktionsuntersuchungen trifft die Pflicht nach Satz 1, sofern dadurch die Aufgabenwahrnehmung der Behörden nicht beeinträchtigt wird. Eine Unstimmigkeit nach Satz 1 besteht, wenn Eintragungen nach § 20 Absatz 1 sowie nach § 21 Absatz 1 und 2 fehlen, einzelne Angaben zu den wirtschaftlich Berechtigten nach § 19 Absatz 1 abweichen oder wenn abweichende wirtschaftlich Berechtigte ermittelt wurden. Die der Unstimmigkeitsmeldung zugrunde liegende Ermittlung der wirtschaftlich Berechtigten hat nach den Vorgaben des § 3 zu erfolgen.
+(1) In den Fällen des § 23 Absatz 1 Nummer 3 prüft die registerführende Stelle anhand der vom Antragsteller übermittelten Unterlagen, Informationen und Daten, ob der Antragsteller ein berechtigtes Interesse an der Einsichtnahme in das Transparenzregister hat. Sie berücksichtigt dabei
+
+- 1. die Funktion oder den Beruf des Antragstellers sowie
+
+- 2. seine Verbindung zur Vereinigung nach § 20 oder zur Rechtsgestaltung nach § 21, hinsichtlich derer eine Einsichtnahme beantragt wird.
+
+(2) Ein berechtigtes Interesse nach Absatz 1 liegt insbesondere vor bei
+
+- 1. Personen, die zum Zweck des Journalismus, der Berichterstattung oder einer anderen Form der Meinungsäußerung in den Medien tätig sind, die mit der Verhinderung oder Bekämpfung von Geldwäsche, damit zusammenhängenden Vortaten oder Terrorismusfinanzierung in Verbindung stehen,
+
+- 2. Organisationen der Zivilgesellschaft, einschließlich Nichtregierungsorganisationen, und Wissenschaftlern, die mit der Prävention oder Bekämpfung von Geldwäsche, damit zusammenhängenden Vortaten oder Terrorismusfinanzierung in Verbindung stehen,
+
+- 3. natürlichen oder juristischen Personen, die voraussichtlich eine Transaktion mit einer juristischen Person oder Rechtsvereinbarung durchführen und jegliche Verbindung zwischen einer solchen Transaktion und Geldwäsche, damit zusammenhängenden Vortaten oder Terrorismusfinanzierung verhindern wollen,
+
+- 4. Unternehmen, die in Drittstaaten Anforderungen zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung unterliegen, sofern sie nachweisen können, dass sie auf die im Transparenzregister gespeicherten Daten zu einer Vereinigung nach § 20 oder zu einer Rechtsgestaltung nach § 21 zugreifen müssen, um in Bezug auf einen Kunden oder einen potenziellen Kunden Sorgfaltspflichten gegenüber Kunden gemäß den Anforderungen zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung in diesen Drittstaaten zu erfüllen,
+
+- 5. Behörden aus Drittstaaten, die den für die Bekämpfung von Geldwäsche und Terrorismusfinanzierung zuständigen Behörden eines Mitgliedstaats der Europäischen Union entsprechen, sofern sie nachweisen können, dass sie im Zusammenhang mit einem bestimmten Fall Zugang zu den im Transparenzregister gespeicherten Daten zu einer Vereinigung nach § 20 oder zu einer Rechtsgestaltung nach § 21 benötigen, um ihre gesetzlichen Aufgaben zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung wahrzunehmen,
+
+- 6. den für die Umsetzung von Titel I Kapitel II und III der Richtlinie (EU) 2017/1132 zuständigen Behörden der Mitgliedstaaten der Europäischen Union, insbesondere den Behörden, die für die Registrierung von Unternehmen in dem Register gemäß Artikel 16 der Richtlinie (EU) 2017/1132 zuständig sind, und den Behörden der Mitgliedstaaten, die gemäß Titel II der Richtlinie (EU) 2017/1132 für die Prüfung der Rechtmäßigkeit von Umwandlungen, Verschmelzungen und Spaltungen von Gesellschaften mit beschränkter Haftung zuständig sind,
+
+- 7. den von den Mitgliedstaaten der Europäischen Union gemäß Artikel 71 der Verordnung (EU) 2021/1060 angegebenen Programmbehörden für Begünstigte von Unionsmitteln,
+
+- 8. Behörden, die die Aufbau- und Resilienzfazilität gemäß der Verordnung (EU) 2021/241 durchführen, in Bezug auf Begünstigte im Rahmen der Fazilität,
+
+- 9. Behörden der Mitgliedstaaten der Europäischen Union im Zusammenhang mit Vergabeverfahren, in Bezug auf die Bieter und Wirtschaftsteilnehmer, die den Zuschlag im Rahmen des Vergabeverfahrens erhalten sollen,
+
+- 10. nationalen Behörden, soweit sie nicht bereits von den Nummern 6 bis 9 sowie von § 23 Absatz 1 Nummer 1 erfasst sind und soweit die Einsichtnahme zur Erfüllung ihrer gesetzlichen Aufgabe erforderlich ist,
+
+- 11. Anbietern von Produkten zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung, soweit die Produkte, die auf der Grundlage der in § 23 Absatz 1a genannten Angaben entwickelt wurden oder die diese Angaben enthalten, nur Kunden zur Verfügung gestellt werden, bei denen es sich um Verpflichtete oder für die Verhinderung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung zuständige Behörden handelt, sofern diese Anbieter nachweisen können, dass sie im Rahmen eines Vertrags mit einem Verpflichteten oder einer zuständigen Behörde Zugang zu den in § 23 Absatz 1a genannten Angaben benötigen,
+
+- 12. Vereinigungen nach § 20 und Rechtsgestaltungen nach § 21, die die über sie gespeicherten Angaben nach § 19 Absatz 1 zu überprüfen beabsichtigen.
+
+Zusätzlich zu den in Satz 1 genannten Kategorien des berechtigten Interesses kann die registerführende Stelle anderen Personen, die ein berechtigtes Interesse in Bezug auf die Verhütung und Bekämpfung von Geldwäsche, damit zusammenhängenden Vortaten und Terrorismusfinanzierung nachweisen, im Einzelfall Zugang zu Angaben zum wirtschaftlich Berechtigten gewähren. In den Fällen des Satzes 1 Nummer 1 und 2 gilt Absatz 1 Satz 2 Nummer 2 nicht. Absatz 1 Satz 2 Nummer 1 gilt als erfüllt, wenn der Antragsteller der registerführenden Stelle einen dem Absatz 5 Satz 1 entsprechenden Nachweis einer registerführenden Stelle eines anderen Mitgliedstaats der Europäischen Union darüber vorlegt, dass von dieser ein berechtigtes Interesse nach Satz 1 Nummer 1 bis 9 festgestellt wurde. Die registerführende Stelle kann Satz 4 auf die von anderen Mitgliedstaaten etwaig ermittelten zusätzlichen Kategorien eines berechtigten Interesses anwenden.
+
+(3) Die registerführende Stelle prüft bei jedem Zugriff nach § 23 Absatz 1 Nummer 3 die Identität der Antragsteller.
+
+(4) Die registerführende Stelle lehnt einen Antrag nach § 23 Absatz 1 Nummer 3 ab, wenn
+
+- 1. der Antragsteller die für den Nachweis des berechtigten Interesses erforderlichen Unterlagen oder Informationen nach Absatz 1 nicht vorgelegt hat,
+
+- 2. ein berechtigtes Interesse am Zugang zu Angaben zum wirtschaftlich Berechtigten nach Absatz 1 nicht nachgewiesen wurde,
+
+- 3. die registerführende Stelle aufgrund der ihr vorliegenden Informationen begründete Zweifel daran hat, dass die Angaben für die Zwecke verwendet werden, für die sie angefordert wurden, oder dass die Angaben für Zwecke verwendet werden, die nicht mit der Verhinderung von Geldwäsche, von damit zusammenhängenden Vortaten oder von Terrorismusfinanzierung in Zusammenhang stehen,
+
+- 4. der wirtschaftlich Berechtigte einen Antrag auf Beschränkung der Einsichtnahme gemäß § 23 Absatz 2 gestellt hat, dem stattgegeben wurde oder der noch nicht bestandskräftig abgelehnt worden ist,
+
+- 5. das festgestellte berechtigte Interesse sich nicht auf die Zwecke der in den in Absatz 2 Satz 4 genannten Fälle erstreckt, für die die Angaben angefordert werden,
+
+- 6. der Antragsteller sich in einem Drittstaat befindet und die Einsichtnahme gegen die Bestimmungen des Kapitels V der Verordnung (EU) 2016/679 verstößt.
+
+Die registerführende Stelle prüft die Anforderung zusätzlicher Unterlagen oder Dokumente, bevor sie einen Antrag auf Zugang aus einem der in Satz 1 Nummer 1 bis 3 und 5 genannten Gründe ablehnt. Die registerführende Stelle dokumentiert die Schritte, die unternommen wurden, um den Antrag zu prüfen und weitere Informationen zu erhalten.
+
+(5) Stellt die registerführende Stelle gemäß Absatz 1 ein berechtigtes Interesse am Zugang fest, so stellt sie darüber einen Nachweis unter Angabe der Kategorie des berechtigten Interesses aus. Die Gültigkeit des Nachweises ist auf drei Jahre zu befristen. Das Fortbestehen der Funktion oder des Berufes im Sinne von Absatz 1 Satz 2 Nummer 1 wird durch die registerführende Stelle risikobasiert frühestens zwölf Monate nach Erstellung des Nachweises überprüft. Antragsteller haben der registerführenden Stelle Änderungen ihrer Funktion oder ihres Berufes sowie sonstige Änderungen zu melden, die zum Wegfall ihres berechtigten Interesses führen können. Die registerführende Stelle widerruft den Nachweis nach Satz 1, wenn ein Versagungsgrund nach Absatz 4 entsteht oder der registerführenden Stelle nachträglich bekannt wird. Satz 5 gilt entsprechend, wenn der Nachweis eines Registers eines Mitgliedstaats der Europäischen Union durch dieses ausstellende Register widerrufen wird.
+
+(6) Über Anträge nach § 23 Absatz 1 Nummer 3 soll die registerführende Stelle innerhalb von zwölf Werktagen gegenüber dem Antragsteller entscheiden. Im Fall eines erhöhten Aufkommens von Anträgen nach § 23 Absatz 1 Nummer 3 kann die Frist zweimal um jeweils zwölf Werktage verlängert werden. Die registerführende Stelle teilt der Europäischen Kommission rechtzeitig jede Verlängerung mit. Bei erneuten Anträgen durch denselben Antragsteller und Vorliegen eines Nachweises nach Absatz 5 Satz 1 beträgt die Frist zur Entscheidung sieben Werktage. Fordert die registerführende Stelle im Rahmen der Bearbeitung eines Antrags nach § 23 Absatz 1 Nummer 3 weitere Informationen an, verlängert sich die Frist zur Entscheidung je Anforderung um sieben Werktage. Für die Berechnung der Fristen gilt der Samstag nicht als Werktag.
+
+(7) Nähere Bestimmungen zu technischen Spezifikationen und zum Verfahren der Durchführung des Zugangs zum Transparenzregister aufgrund eines berechtigten Interesses regelt die nach Artikel 14 Absatz 1 der Richtlinie (EU) 2024/1640 von der Europäischen Kommission erlassene Durchführungsverordnung.
+
+### § 23b Meldung von Unstimmigkeiten und Unstimmigkeitsprüfung durch die registerführende Stelle
+
+(1) Verpflichtete nach § 23 Absatz 1 Satz 1 Nummer 2 haben der registerführenden Stelle Unstimmigkeiten unverzüglich zu melden, die sie zwischen den Angaben über die wirtschaftlich Berechtigten, die im Transparenzregister zugänglich sind, und den ihnen zur Verfügung stehenden Angaben und Erkenntnissen über die wirtschaftlich Berechtigten feststellen. § 43 Absatz 2 gilt entsprechend. Die Aufsichtsbehörden, die Behörde nach § 25 Absatz 6 und nach § 56 Absatz 5 Satz 2, die Zentralstelle für Finanztransaktionsuntersuchungen, die Strafverfolgungsbehörden sowie die Generalzolldirektion, soweit sie Aufgaben nach dem Sanktionsdurchsetzungsgesetz wahrnimmt, trifft die Pflicht nach Satz 1, sofern dadurch die Aufgabenwahrnehmung der Behörden nicht beeinträchtigt wird. Eine Unstimmigkeit nach Satz 1 besteht, wenn Eintragungen nach § 20 Absatz 1 sowie nach § 21 Absatz 1 und 2 fehlen, einzelne Angaben zu den wirtschaftlich Berechtigten nach § 19 Absatz 1 abweichen oder wenn abweichende wirtschaftlich Berechtigte ermittelt wurden. Die der Unstimmigkeitsmeldung zugrunde liegende Ermittlung der wirtschaftlich Berechtigten hat nach den Vorgaben des § 3 zu erfolgen.
 
 (2) Die registerführende Stelle hat auf der Internetseite des Transparenzregisters deutlich sichtbar eine Vorkehrung einzurichten, über die Unstimmigkeitsmeldungen nach Absatz 1 abzugeben sind.
 
-(3) Die registerführende Stelle hat die Unstimmigkeitsmeldung nach Absatz 1 unverzüglich zu prüfen. Hierzu kann sie von dem Erstatter der Unstimmigkeitsmeldung, der betroffenen Vereinigung nach § 20 oder der Rechtsgestaltung nach § 21 die zur Aufklärung erforderlichen Informationen und Unterlagen verlangen.
+(3) Die registerführende Stelle hat die Unstimmigkeitsmeldung nach Absatz 1 unverzüglich auch anhand eigener Informationen und Unterlagen zu prüfen. Hierzu kann sie von dem Erstatter der Unstimmigkeitsmeldung, der betroffenen Vereinigung nach § 20 oder der Rechtsgestaltung nach § 21 die zur Aufklärung erforderlichen Informationen und Unterlagen verlangen. Der Erstattende der Unstimmigkeitsmeldung, die betroffene Vereinigung nach § 20 oder die Rechtsgestaltung nach § 21 ist verpflichtet, diesem Verlangen zu entsprechen, wobei sich die Pflicht des Erstattenden der Unstimmigkeitsmeldung auf bei ihm vorhandene Informationen und Unterlagen beschränkt.
 
 (3a) Im Rahmen der Prüfung der Unstimmigkeitsmeldung erstellt die registerführende Stelle auf Basis der in den anderen Registern vorhandenen Informationen sowie der aufgrund von Nachfragen nach Absatz 3 erhaltenen Informationen und Unterlagen Eigentums- und Kontrollstrukturübersichten der betroffenen Vereinigung nach § 20 oder der Rechtsgestaltung nach § 21, soweit dies im Einzelfall zur Prüfung der Unstimmigkeitsmeldung erforderlich ist. Sie hat diese Übersichten bis zum Ablauf von zwei Jahren nach der Auflösung der Vereinigung nach § 20 und der Rechtsgestaltung nach § 21 aufzubewahren und danach zu löschen. Die Eigentums- und Kontrollstrukturübersicht wird nicht Teil der Eintragung im Transparenzregister. Die Eigentums- und Kontrollstrukturübersichten sollen den Stand wiedergeben, der zum Abschluss der Prüfung der Unstimmigkeitsmeldung vorgelegen hat.
 
@@ -1329,13 +1445,21 @@ Die beantragte Auskunft ist mindestens einmal im Kalenderjahr, höchstens jedoch
 
 - 2. sie die Prüfung der Unstimmigkeitsmeldung aufgrund unklarer Sachlage nicht abschließen konnte.
 
-(5) Die registerführende Stelle hat dem Erstatter der Unstimmigkeitsmeldung die von ihr ermittelten Angaben zum wirtschaftlich Berechtigten im Sinne des § 19 Absatz 1 nach Abschluss der Prüfung unverzüglich zu übermitteln. Dabei werden auch die Eigentums- und Kontrollstrukturübersichten nach Absatz 3a an den Erstatter der Meldung übermittelt. Die Eigentums- und Kontrollstrukturübersichten dürfen durch den Erstatter ausschließlich im Rahmen der Erfüllung eigener Sorgfaltspflichten verwendet und nicht weitergegeben werden. Das Verfahren zur Prüfung der Unstimmigkeitsmeldung gilt als abgeschlossen, wenn die registerführende Stelle oder die Behörde nach § 56 Absatz 5 Satz 2 aufgrund der nach Absatz 3 erlangten Erkenntnisse oder aufgrund einer neuen oder berichtigenden Mitteilung der Vereinigung nach § 20 oder der Rechtsgestaltung nach § 21, die Gegenstand der Unstimmigkeitsmeldung ist, zu dem Ergebnis gekommen ist, dass die Unstimmigkeit ausgeräumt ist.
+(5) Die registerführende Stelle hat dem Erstatter der Unstimmigkeitsmeldung die von ihr ermittelten Angaben zum wirtschaftlich Berechtigten im Sinne des § 19 Absatz 1 nach Abschluss der Prüfung unverzüglich zu übermitteln. Dabei werden auch die Eigentums- und Kontrollstrukturübersichten nach Absatz 3a an den Erstatter der Meldung übermittelt. Die Eigentums- und Kontrollstrukturübersichten dürfen durch den Erstatter ausschließlich im Rahmen der Erfüllung eigener Sorgfaltspflichten verwendet und nicht weitergegeben werden. Das Verfahren zur Prüfung der Unstimmigkeitsmeldung gilt als abgeschlossen, wenn die registerführende Stelle oder die Behörde nach § 56 Absatz 5 Satz 2 aufgrund der nach Absatz 3 erlangten Erkenntnisse oder aufgrund einer neuen oder berichtigenden Mitteilung der Vereinigung nach § 20 oder der Rechtsgestaltung nach § 21, die Gegenstand der Unstimmigkeitsmeldung ist, zu dem Ergebnis gekommen ist, dass die Unstimmigkeit zum aktuellen Zeitpunkt ausgeräumt ist.
 
-(6) Nach Eingang der Unstimmigkeitsmeldung nach Absatz 1 hat die registerführende Stelle auf dem Registerauszug sichtbar zu vermerken, dass die Angaben zu den wirtschaftlich Berechtigten der Vereinigung nach § 20 oder der Rechtsgestaltung nach § 21 der Prüfung unterliegen. Der Abschluss des Verfahrens zur Prüfung der Unstimmigkeitsmeldung ist auf dem Registerauszug zu vermerken.
+(6) Nach Eingang der Unstimmigkeitsmeldung nach Absatz 1 hat die registerführende Stelle auf dem Registerauszug sichtbar zu vermerken, dass die Angaben zu den wirtschaftlich Berechtigten der Vereinigung nach § 20 oder der Rechtsgestaltung nach § 21 der Prüfung unterliegen. Der Abschluss des Verfahrens zur Prüfung der Unstimmigkeitsmeldung ist auf dem Registerauszug zu vermerken. Kann die Prüfung der Unstimmigkeitsmeldung durch die Behörde nach § 56 Absatz 5 Satz 2 oder durch die registerführende Stelle nicht abgeschlossen oder durchgeführt werden, weil die betroffene Vereinigung nach § 20 oder die Rechtsgestaltung nach § 21 die zur Aufklärung erforderlichen Informationen oder Unterlagen trotz Aufforderung nicht fristgerecht vorlegt, so wird dies bis zur Aufklärung der Unstimmigkeit auf dem Registerauszug vermerkt. Dasselbe gilt, wenn die Aufforderung zur Vorlage von Informationen und Unterlagen der Vereinigung nicht zugestellt werden kann.
 
-### § 23b Meldung von Unstimmigkeiten bei der Zuordnung von Immobilien
+(7) Die registerführende Stelle kann abweichend von Absatz 3 Satz 1 ein Verfahren zur Prüfung einer Unstimmigkeit nach dieser Vorschrift einleiten, wenn
 
-(1) Die in § 23 Absatz 1 Satz 1 Nummer 1 aufgeführten Behörden, Verpflichtete nach § 2 Absatz 1 Nummer 1 bis 3 und 7 sowie Notare haben der registerführenden Stelle Abweichungen unverzüglich zu melden, die sie zwischen den Angaben über die Immobilien, die im Transparenzregister zugänglich sind, und den ihnen zur Verfügung stehenden Angaben und Erkenntnissen über Immobilien feststellen. § 43 Absatz 2 gilt entsprechend.
+- 1. Hinweise auf Unstimmigkeiten von anderen als den in Absatz 1 genannten Stellen eingehen und die hinweisgebende Person ein berechtigtes Interesse an der Aufklärung der Unstimmigkeit geltend macht oder
+
+- 2. die registerführende Stelle eigene Erkenntnisse über mögliche Unstimmigkeiten hat.
+
+Absatz 5 Satz 1 bis 3 ist in diesen Fällen nicht anzuwenden.
+
+### § 23c Meldung von Unstimmigkeiten bei der Zuordnung von Immobilien
+
+(1) Die in § 23 Absatz 1 Nummer 1 aufgeführten Behörden, Verpflichtete nach § 2 Absatz 1 Nummer 1 bis 3 und 7 sowie Notare haben der registerführenden Stelle Abweichungen unverzüglich zu melden, die sie zwischen den Angaben über die Immobilien, die im Transparenzregister zugänglich sind, und den ihnen zur Verfügung stehenden Angaben und Erkenntnissen über Immobilien feststellen. § 43 Absatz 2 gilt entsprechend.
 
 (2) Die registerführende Stelle hat auf der Internetseite des Transparenzregisters deutlich sichtbar eine Vorkehrung einzurichten, über die Meldungen nach Absatz 1 abzugeben sind.
 
@@ -1347,9 +1471,9 @@ Die beantragte Auskunft ist mindestens einmal im Kalenderjahr, höchstens jedoch
 
 (1) Für die Führung des Transparenzregisters erhebt die registerführende Stelle von Vereinigungen nach § 20 und von Rechtsgestaltungen nach § 21 Gebühren. Dies gilt auf Antrag nicht für Vereinigungen nach § 20, die einen steuerbegünstigten Zweck im Sinne der §§ 52 bis 54 der Abgabenordnung verfolgen und dies mittels einer Bescheinigung des zuständigen Finanzamtes gegenüber der registerführenden Stelle nachweisen. Ein Nachweis nach Satz 2 ist nicht erforderlich, wenn im Antrag die Verfolgung der nach den §§ 52 bis 54 der Abgabenordnung steuerbegünstigten Zwecke versichert und das Einverständnis darüber erklärt werden, dass die registerführende Stelle beim zuständigen Finanzamt eine Bestätigung der Verfolgung dieser steuerbegünstigten Zwecke einholen darf. Die registerführende Stelle erhebt keine Gebühren von Vereinigungen nach § 20, wenn sich die Verfolgung der nach den §§ 52 bis 54 der Abgabenordnung steuerbegünstigten Zwecke unmittelbar aus dem Zuwendungsempfängerregister nach § 60b der Abgabenordnung ergibt. Die durch die Gebührenbefreiung entstehenden Mindereinnahmen werden der registerführenden Stelle durch den Bund erstattet.
 
-(2) Für die Einsichtnahme in die dem Transparenzregister nach § 20 Absatz 1 und § 21 mitgeteilten Daten und deren Übermittlung erhebt die registerführende Stelle zur Deckung des Verwaltungsaufwands Gebühren und Auslagen. Dasselbe gilt für die Erstellung von Ausdrucken, Bestätigungen und Beglaubigungen nach § 18 Absatz 4. Behörden, Gerichte und die in § 2 Absatz 4 genannte Stellen haben keine Gebühren und Auslagen nach den Sätzen 1 und 2 zu entrichten. § 8 Absatz 2 Satz 1 des Bundesgebührengesetzes ist nicht anzuwenden.
+(2) Für die Einsichtnahme in die dem Transparenzregister nach § 20 Absatz 1 und § 21 mitgeteilten Daten und deren Übermittlung erhebt die registerführende Stelle zur Deckung des Verwaltungsaufwands Gebühren und Auslagen. Dasselbe gilt für die Erstellung von Ausdrucken, Bestätigungen und Beglaubigungen nach § 18 Absatz 4. Behörden nach § 23 Absatz 1 Nummer 1 und nach § 23a Absatz 2 Satz 1 Nummer 6 bis 10, Gerichte und die Stellen nach § 2 Absatz 4 haben keine Gebühren und Auslagen nach den Sätzen 1 und 2 zu entrichten. § 8 Absatz 2 Satz 1 des Bundesgebührengesetzes ist nicht anzuwenden. Die Gebühren nach den Sätzen 1 und 2 sind so zu bemessen, dass der wirksame Zugang zu den im Transparenzregister gespeicherten Angaben nicht beeinträchtigt wird.
 
-(2a) Für die Registrierung und Identifizierung von wirtschaftlich Berechtigten im Zusammenhang mit einem Antrag nach § 23 Absatz 6 erhebt die registerführende Stelle zur Deckung des Verwaltungsaufwands Gebühren und Auslagen von den Antragstellern nach § 23 Absatz 6.
+(2a) (weggefallen)
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Einzelheiten zu Folgendem näher zu regeln:
 
@@ -1362,6 +1486,8 @@ Die beantragte Auskunft ist mindestens einmal im Kalenderjahr, höchstens jedoch
 - 4. die Auslagenerstattung und
 
 - 5. das Verfahren für eine Gebührenbefreiung nach Absatz 1 Satz 2.
+
+(4) Für die Entscheidung über Widersprüche gegen Gebührenbescheide ist die registerführende Stelle zuständig.
 
 ### § 25 Übertragung der Führung des Transparenzregisters, Verordnungsermächtigung
 
@@ -1389,7 +1515,7 @@ Die beantragte Auskunft ist mindestens einmal im Kalenderjahr, höchstens jedoch
 
 ### § 26 Europäisches System der Registervernetzung, Verordnungsermächtigung
 
-(1) Die in § 22 Absatz 1 Satz 1 Nummer 1 aufgeführten Daten sind, sofern sie Vereinigungen nach § 20 sowie Rechtsgestaltungen nach § 21 betreffen, über die durch Artikel 22 Absatz 1 der Richtlinie (EU) 2017/1132 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über bestimmte Aspekte des Gesellschaftsrechts geschaffene zentrale Europäische Plattform zugänglich. § 23 Absatz 1 bis 3 gilt entsprechend. Zur Zugänglichmachung über die zentrale Europäische Plattform übermittelt die registerführende Stelle die dem Transparenzregister nach § 20 Absatz 1 und § 21 mitgeteilten Daten sowie die nach Maßgabe der von der Europäischen Kommission gemäß Artikel 31a der Richtlinie (EU) 2018/843 erlassenen Durchführungsakte erforderlichen Daten sowie die Indexdaten nach § 22 Absatz 2 an die zentrale Europäische Plattform nach Artikel 22 Absatz 1 der Richtlinie (EU) 2017/1132 und Artikel 4a Absatz 1 der Richtlinie 2009/101/EG des Europäischen Parlaments und des Rates vom 16. September 2009 zur Koordinierung der Schutzbestimmungen, die in den Mitgliedstaaten den Gesellschaften im Sinne des Artikels 48 Absatz 2 des Vertrags im Interesse der Gesellschafter sowie Dritter vorgeschrieben sind, um diese Bestimmungen gleichwertig zu gestalten (ABl. L 258 vom 1.10.2009, S. 11), die zuletzt durch die Richtlinie 2013/24/EU (ABl. L 158 vom 10.6.2013, S. 365) geändert worden ist, sofern die Übermittlung für die Eröffnung eines Zugangs zu den Originaldaten über den Suchdienst auf der Internetseite der zentralen Europäischen Plattform erforderlich ist.
+(1) Die in § 22 Absatz 1 Satz 1 Nummer 1 aufgeführten Daten sind, sofern sie Vereinigungen nach § 20 sowie Rechtsgestaltungen nach § 21 betreffen, über die durch Artikel 22 Absatz 1 der Richtlinie (EU) 2017/1132 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über bestimmte Aspekte des Gesellschaftsrechts geschaffene zentrale Europäische Plattform zugänglich. § 23 Absatz 1, 2 und 4 gilt entsprechend. Zur Zugänglichmachung über die zentrale Europäische Plattform übermittelt die registerführende Stelle die dem Transparenzregister nach § 20 Absatz 1 und § 21 mitgeteilten Daten sowie die nach Maßgabe der von der Europäischen Kommission gemäß Artikel 31a der Richtlinie (EU) 2018/843 erlassenen Durchführungsakte erforderlichen Daten sowie die Indexdaten nach § 22 Absatz 2 an die zentrale Europäische Plattform nach Artikel 22 Absatz 1 der Richtlinie (EU) 2017/1132 und Artikel 4a Absatz 1 der Richtlinie 2009/101/EG des Europäischen Parlaments und des Rates vom 16. September 2009 zur Koordinierung der Schutzbestimmungen, die in den Mitgliedstaaten den Gesellschaften im Sinne des Artikels 48 Absatz 2 des Vertrags im Interesse der Gesellschafter sowie Dritter vorgeschrieben sind, um diese Bestimmungen gleichwertig zu gestalten (ABl. L 258 vom 1.10.2009, S. 11), die zuletzt durch die Richtlinie 2013/24/EU (ABl. L 158 vom 10.6.2013, S. 365) geändert worden ist, sofern die Übermittlung für die Eröffnung eines Zugangs zu den Originaldaten über den Suchdienst auf der Internetseite der zentralen Europäischen Plattform erforderlich ist.
 
 (2) Das Transparenzregister ist mit den Registern anderer Mitgliedstaaten der Europäischen Union im Sinne von Artikel 22 Absatz 2 der Richtlinie (EU) 2017/1132 über die durch Artikel 22 Absatz 1 der Richtlinie (EU) 2017/1132 geschaffene zentrale Europäische Plattform zu vernetzen. Die Vernetzung der Register der Mitgliedstaaten über die Plattform erfolgt nach Maßgabe der technischen Spezifikationen und Verfahren, die durch von der Europäischen Kommission gemäß Artikel 24 der Richtlinie (EU) 2017/1132 und Artikel 1 Nummer 17 der Richtlinie (EU) 2018/843 erlassene Durchführungsrechtsakte festgelegt werden.
 
@@ -1415,23 +1541,31 @@ Die beantragte Auskunft ist mindestens einmal im Kalenderjahr, höchstens jedoch
 
 - 7. die nach § 13 des Außenwirtschaftsgesetzes zuständigen Behörden, soweit dies im Einzelfall zur Erfüllung ihrer Aufgaben erforderlich ist,
 
-- 8. den Bundesnachrichtendienst, soweit dies erforderlich ist
-
-  - a) zur politischen Unterrichtung der Bundesregierung, wenn durch die Auskunft Informationen über das Ausland gewonnen werden können, die von außen- und sicherheitspolitischer Bedeutung für die Bundesrepublik Deutschland sind und zu deren Aufklärung das Bundeskanzleramt den Bundesnachrichtendienst beauftragt hat, oder
-
-  - b) zur Früherkennung von aus dem Ausland drohenden Gefahren von internationaler Bedeutung, wenn durch die Auskunft Erkenntnisse gewonnen werden können mit Bezug zu den in § 4 Absatz 3 Nummer 1 des BND-Gesetzes genannten Gefahrenbereichen oder zum Schutz der in § 4 Absatz 3 Nummer 2 und 3 des BND-Gesetzes genannten Rechtsgüter,
+- 8. den Bundesnachrichtendienst, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 2 Absatz 1 des BND-Gesetzes erforderlich ist,
 
 - 9. die Zentralstelle für Sanktionsdurchsetzung, soweit dies im Einzelfall zur Erfüllung ihrer Aufgaben erforderlich ist.
 
 (2) Die Übermittlung erfolgt im Wege des automatisierten Abrufs. Die registerführende Stelle richtet für Abfragen nach Absatz 1 einen nach den Vorgaben der registerführenden Stelle ausgestalteten automatisierten Zugriff auf die im Transparenzregister gespeicherten Daten ein, der auch die Suche nach
 
-- 1. wirtschaftlich Berechtigten einer Vereinigung nach § 20 oder einer Rechtsgestaltung nach § 21 über die Angaben „Name“ und „Vorname“ sowie zusätzlich „Geburtsdatum“, „Wohnort“ oder „Staatsangehörigkeit“ des wirtschaftlich Berechtigten oder
+- 1. wirtschaftlich Berechtigten einer Vereinigung nach § 20 oder einer Rechtsgestaltung nach § 21 über die Angaben „Name“ und „Vorname“ sowie zusätzlich „Geburtsdatum“, „Geburtsort“, „Wohnort“ oder „Staatsangehörigkeit“ des wirtschaftlich Berechtigten oder
 
 - 2. Immobilien über alle Angaben nach § 19a
 
 erlaubt. § 23 bleibt unberührt.
 
 (3) Die beteiligten Stellen haben zu gewährleisten, dass für Abfragen nach Absatz 1 dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit getroffen werden, die insbesondere die Vertraulichkeit und Unversehrtheit der Daten gewährleisten.
+
+### § 26b Informationspflichten gegenüber der Europäischen Kommission
+
+(1) Die registerführende Stelle erstellt und übermittelt dem Bundesministerium der Finanzen eine Liste der zuständigen Behörden nach § 23 Absatz 1 Nummer 1 und der Kategorien der Verpflichteten nach § 23 Absatz 1 Nummer 2, denen Zugang zum Transparenzregister gewährt wurde, einschließlich Angaben zu Art und Umfang der den Verpflichteten zur Verfügung stehenden Informationen. Die registerführende Stelle aktualisiert die Liste nach Satz 1 bei Änderungen oder Ergänzungen und übermittelt diese unverzüglich an das Bundesministerium der Finanzen. Das Bundesministerium der Finanzen übermittelt die Liste nach Satz 1 und die Aktualisierungen nach Satz 2 unverzüglich, in jedem Fall aber innerhalb eines Monats nach Eintreten der Änderung oder Ergänzung, an die Europäische Kommission.
+
+(2) Die registerführende Stelle unterrichtet das Bundesministerium der Finanzen über die im Zusammenhang mit Einsichtnahmen nach § 23 Absatz 1 Nummer 3 in Verbindung mit § 23a durchgeführten Maßnahmen und erstellt für die hierfür erforderlichen Statistiken und Auswertungen
+
+- 1. eine Liste der Behörden, die berechtigt sind, Angaben zum wirtschaftlich Berechtigten gemäß § 23a Absatz 2 Satz 1 Nummer 6, 7 und 8 einzusehen, und der Behörden oder der Kategorien von Behörden, die berechtigt sind, Angaben zum wirtschaftlich Berechtigten gemäß § 23a Absatz 2 Satz 1 Nummer 9 einzusehen,
+
+- 2. eine statistische Erfassung über die Feststellung weiterer Kategorien von Einsichtnehmenden, die über die Kategorien des Artikels 12 Absatz 2 der Richtlinie (EU) 2024/1640 hinausgehen und bei denen nach Maßgabe des § 23 Absatz 1 Nummer 3 ein berechtigtes Interesse am Zugang zu den Angaben zum wirtschaftlich Berechtigten bejaht wurde.
+
+Die registerführende Stelle teilt dem Bundesministerium der Finanzen jede Änderung oder Ergänzung der vorgenannten Kategorien unverzüglich, in jedem Fall aber innerhalb eines Monats, mit. Das Bundesministerium der Finanzen übermittelt die Maßnahmen, Statistiken und Auswertungen nach Satz 1 sowie die Änderungen und Ergänzungen nach Satz 2 unverzüglich an die Europäische Kommission.
 
 ## Abschnitt 5 – Zentralstelle für Finanztransaktionsuntersuchungen
 
@@ -1447,9 +1581,9 @@ erlaubt. § 23 bleibt unberührt.
 
 - 1. die Entgegennahme und Sammlung von Meldungen nach diesem Gesetz,
 
-- 2. die Durchführung von operativen Analysen einschließlich der Bewertung von Meldungen und sonstigen Informationen,
+- 2. die Durchführung von operativen Analysen einschließlich der Bewertung von Meldungen und sonstigen Informationen, einschließlich solcher aus allgemein zugänglichen Quellen,
 
-- 3. der Informationsaustausch und die Koordinierung mit inländischen Aufsichtsbehörden,
+- 3. der Informationsaustausch und die Koordinierung mit inländischen Aufsichtsbehörden und den Koordinierenden Stellen der Länder,
 
 - 4. die Zusammenarbeit und der Informationsaustausch mit zentralen Meldestellen anderer Staaten,
 
@@ -1467,11 +1601,19 @@ erlaubt. § 23 bleibt unberührt.
 
 - 11. die Veröffentlichung eines Jahresberichts über die erfolgten operativen Analysen,
 
-- 12. die Teilnahme an Treffen nationaler und internationaler Arbeitsgruppen und
+- 12. die Teilnahme an Treffen nationaler und internationaler Arbeitsgruppen,
 
-- 13. die Wahrnehmung der Aufgaben, die ihr darüber hinaus nach anderen Bestimmungen übertragen worden sind.
+- 13. die Unterstützung der für die Verhinderung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung zuständigen Behörden des Bundes und der Länder, einschließlich der Aufsichtsbehörden, durch koordinierende Erarbeitung von Aus- und Fortbildungsinhalten und die Förderung wissenschaftlicher Forschung für die wirksame Verhinderung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung und
 
-(1a) Bei Erfüllung der ihr nach Absatz 1 Satz 1 übertragenen Aufgabe wirkt die Zentralstelle für Finanztransaktionsuntersuchungen auch an der Feststellung von Geldern und wirtschaftlichen Ressourcen bestimmter Personen oder Personengesellschaften mit, die aufgrund eines im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsaktes der Europäischen Gemeinschaften oder der Europäischen Union, die der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, einer Verfügungsbeschränkung unterliegen. Absatz 1 Satz 2 gilt entsprechend.
+- 14. die Wahrnehmung der Aufgaben, die ihr darüber hinaus nach anderen Bestimmungen übertragen worden sind.
+
+(1a) Bei der Erfüllung der ihr nach Absatz 1 Satz 1 übertragenen Aufgabe wirkt die Zentralstelle für Finanztransaktionsuntersuchungen auch mit an der Feststellung von
+
+- 1. Geldern und wirtschaftlichen Ressourcen bestimmter Personen oder rechtsfähiger Personengesellschaften, die aufgrund eines im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsaktes der Europäischen Gemeinschaften oder der Europäischen Union, die der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, einer Verfügungsbeschränkung unterliegen, und
+
+- 2. Transaktionen, die im Zusammenhang mit der rechtswidrigen Verbreitung von Massenvernichtungs- und Kriegswaffen stehen.
+
+Absatz 1 Satz 2 gilt entsprechend.
 
 (2) Die Zentralstelle für Finanztransaktionsuntersuchungen untersteht der Aufsicht des Bundesministeriums der Finanzen. Bei der Wahrnehmung der Aufsicht ist die fachliche Unabhängigkeit der Zentralstelle für Finanztransaktionsuntersuchungen nach § 27 Absatz 2 zu berücksichtigen. In den Fällen des Absatzes 1 Satz 3 Nummer 1, 2, 5 und 6 ist die Aufsicht auf die Rechtsaufsicht beschränkt.
 
@@ -1537,7 +1679,7 @@ Folgende Datenarten dürfen mittels einer automatisierten Anwendung zur Datenana
 
 - 3. Informationen, die ihr übermittelt werden
 
-  - a) nach Artikel 5 Absatz 1 der Verordnung (EG) Nr. 1889/2005 des Europäischen Parlaments und des Rates vom 26. Oktober 2005 über die Überwachung von Barmitteln, die in die Gemeinschaft oder aus der Gemeinschaft verbracht werden (ABl. L 309 vom 25.11.2005, S. 9), und
+  - a) nach Artikel 9 Absatz 1 der Verordnung (EU) 2018/1672 und
 
   - b) nach § 12a des Zollverwaltungsgesetzes, und
 
@@ -1547,7 +1689,7 @@ Folgende Datenarten dürfen mittels einer automatisierten Anwendung zur Datenana
 
 (2a) Die Zentralstelle für Finanztransaktionsuntersuchungen ist befugt, unabhängig vom Vorliegen einer Meldung nach den §§ 43 und 44 Analysen durchzuführen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 
-(3) Die Zentralstelle für Finanztransaktionsuntersuchungen kann unabhängig vom Vorliegen einer Meldung Informationen von Verpflichteten einholen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist. Zur Beantwortung ihres Auskunftsverlangens gewährt sie dem Verpflichteten eine angemessene Frist. Verpflichtete nach § 2 Absatz 1 Nummer 10 und 12 können die Auskunft verweigern, soweit sich das Auskunftsverlangen auf Informationen bezieht, die sie im Rahmen der Rechtsberatung oder der Prozessvertretung des Vertragspartners erhalten haben. Die Auskunftspflicht bleibt jedoch bestehen, wenn der Verpflichtete weiß, dass der Vertragspartner die Rechtsberatung für den Zweck der Geldwäsche oder der Terrorismusfinanzierung in Anspruch genommen hat oder nimmt.
+(3) Die Zentralstelle für Finanztransaktionsuntersuchungen kann unabhängig vom Vorliegen einer Meldung Informationen von Verpflichteten oder sonstige Informationen, einschließlich solcher aus allgemein zugänglichen Quellen, einholen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist. Zur Beantwortung ihres Auskunftsverlangens gewährt sie dem Verpflichteten eine angemessene Frist. Verpflichtete nach § 2 Absatz 1 Nummer 10 und 12 können die Auskunft verweigern, soweit sich das Auskunftsverlangen auf Informationen bezieht, die sie im Rahmen der Rechtsberatung oder der Prozessvertretung des Vertragspartners erhalten haben. Die Auskunftspflicht bleibt jedoch bestehen, wenn der Verpflichtete weiß, dass der Vertragspartner die Rechtsberatung für den Zweck der Geldwäsche oder der Terrorismusfinanzierung in Anspruch genommen hat oder nimmt.
 
 (+++ § 30 Abs. 2 Satz 9: Zur Geltung vgl. § 43 Abs. 5 Satz 3 u. § 46 Abs. 1 Satz 5 +++)
 
@@ -1581,7 +1723,7 @@ Bei Abrufen nach Satz 2 sind hinsichtlich natürlicher Personen der Vorname, der
 
 (5a) (weggefallen)
 
-(6) Verpflichtete nach § 2 Absatz 1 Nummer 1 haben das nach § 24c Absatz 1 des Kreditwesengesetzes zu führende Dateisystem auch für Abrufe der Zentralstelle für Finanztransaktionsuntersuchungen zu führen. Entsprechendes gilt für Verpflichtete nach § 2 Absatz 1 Nummer 3 in Bezug auf das nach § 27 des Zahlungsdiensteaufsichtsgesetzes zu führende Dateisystem sowie für Verpflichtete nach § 2 Absatz 1 Nummer 9 in Bezug auf das nach § 28 des Kapitalanlagegesetzbuchs zu führende Dateisystem. Die Zentralstelle für Finanztransaktionen darf zur Erfüllung ihrer Aufgaben Daten aus diesen Dateisystemen im automatisierten Verfahren abrufen. § 24c Absatz 4 bis 8 des Kreditwesengesetzes gilt entsprechend.
+(6) Verpflichtete nach § 2 Absatz 1 Nummer 1 haben das nach § 24c Absatz 1 des Kreditwesengesetzes zu führende Dateisystem auch für Abrufe der Zentralstelle für Finanztransaktionsuntersuchungen zu führen. Entsprechendes gilt für Verpflichtete nach § 2 Absatz 1 Nummer 3 in Bezug auf das nach § 27 des Zahlungsdiensteaufsichtsgesetzes zu führende Dateisystem sowie für Verpflichtete nach § 2 Absatz 1 Nummer 9 in Bezug auf das nach § 28 des Kapitalanlagegesetzbuchs zu führende Dateisystem. Die Zentralstelle für Finanztransaktionsuntersuchungen darf zur Erfüllung ihrer Aufgaben Daten aus diesen Dateisystemen im automatisierten Verfahren abrufen. § 24c Absatz 4 bis 8 des Kreditwesengesetzes gilt entsprechend.
 
 (7) Soweit zur Überprüfung der Personalien des Betroffenen erforderlich, darf die Zentralstelle für Finanztransaktionsuntersuchungen im automatisierten Abrufverfahren nach den §§ 34a und 38 des Bundesmeldegesetzes über die in § 34 Absatz 1 Satz 1 des Bundesmeldegesetzes aufgeführten Daten hinaus folgende Daten abrufen:
 
@@ -1599,21 +1741,21 @@ Entsprechendes gilt, soweit konkrete Anhaltspunkte dafür bestehen, dass dies zu
 
 (2) Stellt die Zentralstelle für Finanztransaktionsuntersuchungen bei der operativen Analyse fest, dass ein Vermögensgegenstand mit Geldwäsche, mit Terrorismusfinanzierung oder mit einer sonstigen Straftat im Zusammenhang steht, übermittelt sie das Ergebnis ihrer Analyse sowie alle sachdienlichen Informationen unverzüglich an die zuständigen Strafverfolgungsbehörden. Die in Satz 1 genannten Informationen sind außerdem an den Bundesnachrichtendienst zu übermitteln, soweit tatsächliche Anhaltspunkte vorliegen, dass diese Übermittlung für die Erfüllung der Aufgaben des Bundesnachrichtendienstes erforderlich ist. Im Fall von Absatz 1 übermittelt die Zentralstelle für Finanztransaktionsuntersuchungen außerdem dem Bundesamt für Verfassungsschutz zu der zuvor übermittelten Meldung auch das entsprechende Ergebnis ihrer operativen Analyse sowie alle sachdienlichen Informationen. Anstelle der Übermittlung an die zuständigen Strafverfolgungsbehörden nach Satz 1 kann die Zentralstelle für Finanztransaktionsuntersuchungen die Informationen zu sonstigen Straftaten zum automatisierten Datenabruf nach Absatz 4 bereitstellen.
 
-(3) Die Zentralstelle für Finanztransaktionsuntersuchungen übermittelt von Amts wegen oder auf Ersuchen Daten aus Finanzinformationen und Finanzanalysen, auch soweit sie personenbezogene Daten enthalten, an die Strafverfolgungsbehörden, das Bundesamt für Verfassungsschutz, den Bundesnachrichtendienst oder den Militärischen Abschirmdienst des Bundesministeriums der Verteidigung, soweit dies erforderlich ist für
+(3) Die Zentralstelle für Finanztransaktionsuntersuchungen übermittelt von Amts wegen oder auf Ersuchen unverzüglich Daten aus Finanzinformationen und Finanzanalysen, auch soweit sie personenbezogene Daten enthalten, an die Strafverfolgungsbehörden, das Bundesamt für Verfassungsschutz, den Bundesnachrichtendienst oder den Militärischen Abschirmdienst des Bundesministeriums der Verteidigung, soweit dies erforderlich ist für
 
 - 1. die Aufklärung von Geldwäsche und Terrorismusfinanzierung oder die Durchführung von diesbezüglichen Strafverfahren oder
 
 - 2. die Aufklärung sonstiger Gefahren und die Durchführung von anderen, nicht von Nummer 1 erfassten Strafverfahren.
 
-Die Zentralstelle für Finanztransaktionsuntersuchungen übermittelt von Amts wegen oder auf Ersuchen Daten aus Finanzinformationen und Finanzanalysen, auch soweit sie personenbezogene Daten enthalten, an andere als in Satz 1 benannte, zuständige inländische öffentliche Stellen, soweit dies erforderlich ist für
+Die Zentralstelle für Finanztransaktionsuntersuchungen übermittelt von Amts wegen oder auf Ersuchen unverzüglich Daten aus Finanzinformationen und Finanzanalysen, auch soweit sie personenbezogene Daten enthalten, an andere als in Satz 1 benannte, zuständige inländische öffentliche Stellen, soweit dies erforderlich ist für
 
 - 1. Besteuerungsverfahren,
 
 - 2. Verfahren zum Schutz der sozialen Sicherungssysteme oder
 
-- 3. die Aufgabenwahrnehmung der Aufsichtsbehörden.
+- 3. die Aufgabenwahrnehmung der Aufsichtsbehörden und der Koordinierenden Stellen der Länder.
 
-(3a) Die Zentralstelle für Finanztransaktionsuntersuchungen übermittelt auf Ersuchen unverzüglich Daten aus Finanzinformationen und Finanzanalysen, auch soweit sie personenbezogene Daten enthalten, an die inländische benannte Behörde im Sinne des Artikel 3 Absatz 2 der Richtlinie (EU) 2019/1153, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben bei der Verhinderung oder Verfolgung und Ahndung schwerer Straftaten im Sinne des Anhangs I der VO (EU) 2016/794 erforderlich ist.
+(3a) Die Zentralstelle für Finanztransaktionsuntersuchungen übermittelt von Amts wegen oder auf Ersuchen unverzüglich Daten aus Finanzinformationen und Finanzanalysen, auch soweit sie personenbezogene Daten enthalten, an die inländische benannte Behörde im Sinne des Artikel 3 Absatz 2 der Richtlinie (EU) 2019/1153, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben bei der Verhinderung oder Verfolgung und Ahndung schwerer Straftaten im Sinne des Anhangs I der VO (EU) 2016/794 erforderlich ist.
 
 (3b) Die Zentralstelle für Finanztransaktionsuntersuchungen übermittelt darüber hinaus von Amts wegen oder auf Ersuchen unverzüglich Daten aus Finanzinformationen und Finanzanalysen, auch soweit sie personenbezogene Daten enthalten, an die zuständigen inländischen öffentlichen Stellen, soweit dies für die Überwachung der Einhaltung von durch den Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahmen erforderlich ist.
 
@@ -1643,7 +1785,7 @@ In den Fällen des Absatzes 3a begründet die Zentralstelle für Finanztransakti
 
 (1) Die Zentralstelle für Finanztransaktionsuntersuchungen ist befugt, auf ordnungsgemäß begründete Ersuchen von Europol Finanzinformationen und Finanzanalysen, auch soweit sie personenbezogene Daten enthalten, zu übermitteln, soweit dies in einem Einzelfall im Rahmen der Zuständigkeiten von Europol und zur Erfüllung der Aufgaben von Europol gemäß Artikel 4 der Verordnung (EU) 2016/794 erforderlich und nach Artikel 18 der Verordnung (EU) 2016/794 zulässig ist. Sie übermittelt diese Informationen zeitnah über das Bundeskriminalamt in seiner Aufgabe als nationale Stelle nach § 1 Nummer 1 des Europol-Gesetzes.
 
-(2) Die Übermittlung kann verweigert werden, soweit
+(2) Die Übermittlung unterbleibt, soweit
 
 - 1. sich die Bereitstellung der Daten negativ auf den Erfolg laufender Ermittlungen oder Analysen der zuständigen inländischen öffentlichen Stellen auswirken könnte oder
 
@@ -1659,7 +1801,7 @@ Sie unterbleibt darüber hinaus in den in Artikel 7 Absatz 7 der Verordnung (EU)
 
 ### § 33 Datenaustausch mit Mitgliedstaaten der Europäischen Union
 
-(1) Der Datenaustausch mit den für die Verhinderung, Aufdeckung und Bekämpfung von Geldwäsche und von Terrorismusfinanzierung zuständigen zentralen Meldestellen anderer Mitgliedstaaten der Europäischen Union ist unabhängig von der Art der Vortat der Geldwäsche und auch dann, wenn die Art der Vortat nicht feststeht, zu gewährleisten. Insbesondere steht eine im Einzelfall abweichende Definition der Steuerstraftaten, die nach nationalem Recht eine taugliche Vortat zur Geldwäsche sein können, einem Informationsaustausch mit zentralen Meldestellen anderer Mitgliedstaaten der Europäischen Union nicht entgegen. Geht bei der Zentralstelle für Finanztransaktionsuntersuchungen eine Meldung nach § 43 Absatz 1 ein, die die Zuständigkeit eines anderen Mitgliedstaates betrifft, so leitet sie diese Meldung umgehend an die zentrale Meldestelle des betreffenden Mitgliedstaates weiter. Hierzu kann die Zentralstelle für Finanztransaktionsuntersuchungen mit den Zentralstellen anderer Mitgliedstaaten ein System zur verschlüsselten automatisierten Weiterleitung einrichten und betreiben.
+(1) Der Datenaustausch mit den zentralen Meldestellen anderer Mitgliedstaaten der Europäischen Union, die mit der Verhinderung, Aufdeckung und Bekämpfung von Geldwäsche, damit zusammenhängenden Vortaten, von Terrorismusfinanzierung, der Finanzierung der rechtswidrigen Verbreitung von Massenvernichtungs- und Kriegswaffen und von Verstößen gegen eine durch den Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossene wirtschaftliche Sanktionsmaßnahme befasst sind, ist unabhängig von der Art der Vortat der Geldwäsche und auch dann, wenn die Art der Vortat nicht feststeht, zu gewährleisten. Insbesondere steht eine im Einzelfall abweichende Definition der Steuerstraftaten, die nach nationalem Recht eine taugliche Vortat zur Geldwäsche sein können, einem Informationsaustausch mit zentralen Meldestellen anderer Mitgliedstaaten der Europäischen Union nicht entgegen. Geht bei der Zentralstelle für Finanztransaktionsuntersuchungen eine Meldung nach § 43 Absatz 1 ein, die die Zuständigkeit eines anderen Mitgliedstaates betrifft, so leitet sie diese Meldung umgehend an die zentrale Meldestelle des betreffenden Mitgliedstaates weiter. Hierzu kann die Zentralstelle für Finanztransaktionsuntersuchungen mit den Zentralstellen anderer Mitgliedstaaten ein System zur verschlüsselten automatisierten Weiterleitung einrichten und betreiben.
 
 (2) Für die Übermittlung der Daten gelten die Vorschriften über die Datenübermittlung im internationalen Bereich nach § 35 Absatz 2 bis 6 entsprechend. § 35 Absatz 2 gilt mit der Maßgabe, dass die Zentralstelle für Finanztransaktionsuntersuchungen bei der Beantwortung eines Auskunftsersuchens die ihr nach diesem Gesetz zur Erhebung und Weiterleitung von Informationen zustehenden Befugnisse zu nutzen hat. § 35 Absatz 2 Satz 4 gilt mit der Maßgabe, dass die Zentralstelle für Finanztransaktionsuntersuchungen die Anfrage zeitnah zu beantworten hat; richtet sich die Anfrage auf Finanzinformationen oder Finanzanalysen, die im Zusammenhang mit Terrorismus oder mit organisierter Kriminalität mit Bezug zu Terrorismus von Belang sein können, so hat sich die Zentralstelle für Finanztransaktionsuntersuchungen um eine umgehende Beantwortung zu bemühen. Die Verantwortung für die Zulässigkeit der Datenübermittlung trägt die Zentralstelle für Finanztransaktionsuntersuchungen. Für den Datenaustausch mit zentralen Meldestellen anderer Mitgliedstaaten nutzt die Zentralstelle für Finanztransaktionsuntersuchungen gesicherte Kommunikationskanäle.
 
@@ -1683,7 +1825,7 @@ Die Gründe für die Ablehnung des Informationsersuchens legt die Zentralstelle 
 
 ### § 34 Informationsersuchen im Rahmen der internationalen Zusammenarbeit
 
-(1) Die Zentralstelle für Finanztransaktionsuntersuchungen kann die zentralen Meldestellen anderer Staaten, die mit der Verhinderung, Aufdeckung und Bekämpfung von Geldwäsche, von Vortaten der Geldwäsche sowie von Terrorismusfinanzierung befasst sind, um die Erteilung von Auskünften einschließlich der personenbezogenen Daten oder der Übermittlung von Unterlagen ersuchen, wenn diese Informationen und Unterlagen erforderlich sind zur Erfüllung ihrer Aufgaben.
+(1) Die Zentralstelle für Finanztransaktionsuntersuchungen kann die zentralen Meldestellen anderer Staaten, die mit der Verhinderung, Aufdeckung und Bekämpfung von Geldwäsche, damit zusammenhängenden Vortaten, von Terrorismusfinanzierung, der Finanzierung der rechtswidrigen Verbreitung von Massenvernichtungs- und Kriegswaffen und von Verstößen gegen eine durch den Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossene wirtschaftliche Sanktionsmaßnahme befasst sind, um die Erteilung von Auskünften einschließlich der Übermittlung von personenbezogenen Daten oder der Übermittlung von Unterlagen ersuchen, wenn diese Informationen und Unterlagen im Einzelfall erforderlich sind zur Erfüllung ihrer Aufgaben nach § 28 Absatz 1 Satz 1 und 3 sowie Absatz 1a.
 
 (2) Für ein Ersuchen kann die Zentralstelle für Finanztransaktionsuntersuchungen personenbezogene Daten übermitteln, soweit dies erforderlich ist, um ein berechtigtes Interesse an der begehrten Information glaubhaft zu machen und wenn überwiegende berechtigte Interessen des Betroffenen nicht entgegenstehen.
 
@@ -1709,7 +1851,7 @@ Sollen die übermittelten Daten nachträglich an eine andere öffentliche Stelle
 
   - b) im Zusammenhang steht mit einem Sachverhalt, der der zentralen Meldestelle des anderen Staates vorliegt, oder
 
-- 3. zur Erfüllung der Aufgaben einer anderen ausländischen öffentlichen Stelle, die der Verhinderung, Aufdeckung und Bekämpfung von Geldwäsche oder von Vortaten der Geldwäsche oder von Terrorismusfinanzierung dient.
+- 3. zur Erfüllung der Aufgaben einer anderen ausländischen öffentlichen Stelle, die der Verhinderung, Aufdeckung und Bekämpfung von Geldwäsche, damit zusammenhängenden Vortaten, von Terrorismusfinanzierung, der Finanzierung der rechtswidrigen Verbreitung von Massenvernichtungs- und Kriegswaffen oder von Verstößen gegen eine durch den Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossene wirtschaftliche Sanktionsmaßnahme dient.
 
 Sie kann hierbei auf ihr vorliegende Informationen zurückgreifen. Enthalten diese Informationen auch Daten, die von anderen in- oder ausländischen Behörden erhoben oder von diesen übermittelt wurden, so ist eine Weitergabe dieser Daten nur mit Zustimmung dieser Behörden zulässig, es sei denn, die Informationen stammen aus öffentlich zugänglichen Quellen. Die Ersuchen einer zentralen Meldestelle eines anderen Staates sind in angemessener Zeit zu beantworten. Die Zentralstelle für Finanztransaktionsuntersuchungen kann nach Maßgabe der §§ 28, 30 und 31 andere inländische öffentliche Stellen um Auskunft ersuchen oder von Verpflichteten Auskunft verlangen.
 
@@ -1725,7 +1867,7 @@ Sie kann hierbei auf ihr vorliegende Informationen zurückgreifen. Enthalten die
 
 - 5. die Angabe, inwieweit der Sachverhalt mit Geldwäsche oder mit Terrorismusfinanzierung im Zusammenhang steht.
 
-(4) Die Zentralstelle für Finanztransaktionsuntersuchungen kann auch ohne Ersuchen personenbezogene Daten an eine zentrale Meldestelle eines anderen Staates übermitteln, wenn Tatsachen darauf hindeuten, dass natürliche oder juristische Personen auf dem Hoheitsgebiet dieses Staates Handlungen, die wegen Geldwäsche oder Terrorismusfinanzierung strafbar sind, begangen haben. Dies gilt unabhängig von der Art der Vortat der Geldwäsche und auch, wenn die Art der Vortat nicht feststeht.
+(4) Die Zentralstelle für Finanztransaktionsuntersuchungen kann auch ohne Ersuchen personenbezogene Daten an eine zentrale Meldestelle eines anderen Staates übermitteln, wenn Tatsachen darauf hindeuten, dass natürliche oder juristische Personen auf dem Hoheitsgebiet dieses Staates Handlungen begangen haben oder begehen werden, die wegen Geldwäsche, Terrorismusfinanzierung, Finanzierung der rechtswidrigen Verbreitung von Massenvernichtungs- und Kriegswaffen oder wegen Verstößen gegen eine durch den Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossene wirtschaftliche Sanktionsmaßnahme strafbar sind. Dies gilt unabhängig von der Art der Vortat der Geldwäsche und auch, wenn die Art der Vortat nicht feststeht.
 
 (5) Die Verantwortung für die Zulässigkeit der Übermittlung trägt die Zentralstelle für Finanztransaktionsuntersuchungen. Sie kann bei der Übermittlung von Daten an eine ausländische zentrale Meldestelle Einschränkungen und Auflagen für die Verwendung der übermittelten Daten festlegen.
 
@@ -1761,7 +1903,7 @@ Die Zentralstelle für Finanztransaktionsuntersuchungen kann im Verbund mit zent
 
 (1) Die Zentralstelle für Finanztransaktionsuntersuchungen berichtigt unrichtig gespeicherte personenbezogene Daten, die sie automatisiert verarbeitet.
 
-(2) Die Zentralstelle für Finanztransaktionsuntersuchungen löscht gespeicherte personenbezogene Daten, wenn die Speicherung dieser Daten unzulässig ist oder die Kenntnis dieser Daten für die Aufgabenerfüllung nicht mehr erforderlich ist.
+(2) Die Zentralstelle für Finanztransaktionsuntersuchungen löscht gespeicherte personenbezogene Daten, wenn die Speicherung dieser Daten unzulässig ist oder die Kenntnis dieser Daten für die Aufgabenerfüllung nicht mehr erforderlich ist. Wenn die Zentralstelle für Finanztransaktionsuntersuchungen feststellt, dass es sich bei einem gemeldeten Sachverhalt um eine gemäß § 43 Absatz 5 Satz 2 typisierte Transaktion handelt, wird die betreffende Meldung oder Information unverzüglich gelöscht.
 
 (3) An die Stelle einer Löschung tritt eine Einschränkung der Verarbeitung der gespeicherten personenbezogenen Daten, wenn
 
@@ -1773,9 +1915,9 @@ Die Zentralstelle für Finanztransaktionsuntersuchungen kann im Verbund mit zent
 
 Der eingeschränkten Verarbeitung unterliegende Daten dürfen nur für den Zweck verarbeitet werden, für den die Löschung unterblieben ist. Sie dürfen auch verarbeitet werden, soweit dies zur Durchführung eines laufenden Strafverfahrens unerlässlich ist oder der Betroffene einer Verarbeitung zustimmt.
 
-(4) Die Zentralstelle für Finanztransaktionsuntersuchungen prüft bei der Einzelfallbearbeitung und nach festgesetzten Fristen, ob gespeicherte personenbezogene Daten zu berichtigen, zu löschen oder in der Verarbeitung einzuschränken sind.
+(4) Die Zentralstelle für Finanztransaktionsuntersuchungen prüft spätestens nach fünf Jahren, ob gespeicherte personenbezogene Daten zu berichtigen, zu löschen oder in der Verarbeitung einzuschränken sind. Die Überprüfung erfolgt spätestens nach sieben Jahren für personenbezogene Daten, die die Zentralstelle für Finanztransaktionsuntersuchungen gemäß § 32 Absatz 1 bis 3d übermittelt hat. Nach dem Ablauf der jeweiligen Fristen ist davon auszugehen, dass die weitere Speicherung nicht erforderlich ist, wenn nicht Anhaltspunkte dafür vorliegen, dass die Daten für die Zentralstelle für Finanztransaktionsuntersuchungen zur Erfüllung ihrer Aufgaben benötigt werden. Unbeschadet der Sätze 1 und 2 beträgt die Höchstspeicherfrist von durch die Zentralstelle für Finanztransaktionsuntersuchungen entgegengenommenen und verarbeiteten personenbezogenen Daten zehn Jahre. Die Beachtung der Fristen ist durch geeignete technische Maßnahmen einschließlich einer zufälligen Stichprobenkontrolle zu gewährleisten.
 
-(5) Die Fristen beginnen mit dem Tag, an dem die Zentralstelle für Finanztransaktionsuntersuchungen die operative Analyse nach § 30 abgeschlossen hat.
+(5) Die Fristen beginnen mit dem Tag, an dem die Information mit den betreffenden personenbezogenen Daten bei der Zentralstelle für Finanztransaktionsuntersuchungen eingegangen ist.
 
 (6) Die Zentralstelle für Finanztransaktionsuntersuchungen ergreift angemessene Maßnahmen, um zu gewährleisten, dass personenbezogene Daten, die unrichtig, unvollständig oder in der Verarbeitung eingeschränkt sind, nicht übermittelt werden. Zu diesem Zweck überprüft sie, soweit durchführbar, die Qualität der Daten vor ihrer Übermittlung. Bei jeder Übermittlung von personenbezogenen Daten fügt sie nach Möglichkeit Informationen bei, die es dem Empfänger gestatten, die Richtigkeit, die Vollständigkeit und die Zuverlässigkeit der personenbezogenen Daten zu beurteilen.
 
@@ -1861,7 +2003,7 @@ In diesen Fällen schränkt die Zentralstelle für Finanztransaktionsuntersuchun
 
 ### § 40 Sofortmaßnahmen
 
-(1) Liegen der Zentralstelle für Finanztransaktionsuntersuchungen Anhaltspunkte dafür vor, dass eine Transaktion im Zusammenhang mit Geldwäsche oder einer Straftat nach § 18 Absatz 1 des Außenwirtschaftsgesetzes steht oder der Terrorismusfinanzierung dient, so kann sie die Durchführung der Transaktion untersagen, um diesen Anhaltspunkten nachzugehen und die Transaktion zu analysieren. Außerdem kann sie unter den Voraussetzungen des Satzes 1
+(1) Liegen der Zentralstelle für Finanztransaktionsuntersuchungen Anhaltspunkte dafür vor, dass eine Transaktion im Zusammenhang mit Geldwäsche oder einer Straftat nach § 17 Absatz 1 oder § 18 Absatz 1 des Außenwirtschaftsgesetzes, nach § 80 der Außenwirtschaftsverordnung oder nach dem Gesetz über die Kontrolle von Kriegswaffen steht oder der Terrorismusfinanzierung dient, so kann sie die Durchführung der Transaktion untersagen, um diesen Anhaltspunkten nachzugehen und die Transaktion zu analysieren. Außerdem kann sie unter den Voraussetzungen des Satzes 1
 
 - 1. einem Verpflichteten nach § 2 Absatz 1 Nummer 1 bis 3 untersagen,
 
@@ -1905,9 +2047,19 @@ In diesen Fällen schränkt die Zentralstelle für Finanztransaktionsuntersuchun
 
 ### § 42 Benachrichtigung von inländischen öffentlichen Stellen an die Zentralstelle für Finanztransaktionsuntersuchungen
 
-(1) In Strafverfahren, in denen die Zentralstelle für Finanztransaktionsuntersuchungen Informationen weitergeleitet hat, teilt die zuständige Staatsanwaltschaft der Zentralstelle für Finanztransaktionsuntersuchungen die Erhebung der öffentlichen Klage und den Ausgang des Verfahrens einschließlich aller Einstellungsentscheidungen mit. Die Mitteilung erfolgt durch Übersendung einer Kopie der Anklageschrift, der begründeten Einstellungsentscheidung oder des Urteils.
+(1) In Strafverfahren, in denen die Zentralstelle für Finanztransaktionsuntersuchungen Informationen weitergeleitet hat, weil sie festgestellt hat, dass ein Vermögensgegenstand mit Geldwäsche, einer damit zusammenhängenden Vortat oder Terrorismusfinanzierung im Zusammenhang steht, übermitteln die zuständigen Staatsanwaltschaften dieser unverzüglich nach Abschluss der Ermittlungen in strukturierter Form Daten zu
 
-(2) Leitet die Zentralstelle für Finanztransaktionsuntersuchungen Informationen an sonstige inländische öffentliche Stellen weiter, so benachrichtigt die empfangende Stelle die Zentralstelle für Finanztransaktionsuntersuchungen über die abschließende Verwendung der bereitgestellten Informationen und über die Ergebnisse der auf Grundlage der bereitgestellten Informationen durchgeführten Maßnahmen, soweit andere Rechtsvorschriften der Benachrichtigung nicht entgegenstehen. § 30 Absatz 1 der *Abgabenordung* steht dem nicht entgegen.
+- 1. der Zweckmäßigkeit der übermittelten Informationen im Hinblick auf die Erhärtung des Tatverdachts wegen Geldwäsche, damit zusammenhängender Vortaten oder von Terrorismusfinanzierung,
+
+- 2. den im Zusammenhang mit den übermittelten Informationen ergriffenen vermögenssichernden Maßnahmen,
+
+- 3. einem Auslandsbezug der durchgeführten Ermittlungen und
+
+- 4. der Erhebung der öffentlichen Klage, der Einstellung des Ermittlungsverfahrens oder der Beantragung der selbständigen Einziehung nach § 76a Absatz 4 des Strafgesetzbuches.
+
+(2) Die Rückmeldungen haben elektronisch auf sicherem Übermittlungsweg zu erfolgen. Ist eine elektronische Übermittlung aus technischen Gründen nicht möglich, so ist die Übermittlung auf dem Postweg zulässig.
+
+(3) Leitet die Zentralstelle für Finanztransaktionsuntersuchungen Informationen an sonstige inländische öffentliche Stellen weiter, so benachrichtigt die empfangende Stelle die Zentralstelle für Finanztransaktionsuntersuchungen über die abschließende Verwendung der bereitgestellten Informationen und über die Ergebnisse der auf Grundlage der bereitgestellten Informationen durchgeführten Maßnahmen, soweit andere Rechtsvorschriften der Benachrichtigung nicht entgegenstehen. § 30 Absatz 1 der *Abgabenordung* steht dem nicht entgegen.
 
 § 42 Abs. 2 Satz 2: Eingef. durch Art. 1 Nr. 32 G v. 12.12.2019 I 2602 mWv 1.1.2020 (Kursivdruck: Müsste richtig "Abgabenordnung" lauten)
 
@@ -2101,9 +2253,9 @@ Zuständige Aufsichtsbehörde für die Durchführung dieses Gesetzes ist
 
 - 5. für Notare nach § 2 Absatz 1 Nummer 10
 
-  - a) der jeweilige Präsident des Landgerichts, in dessen Bezirk der Notar seinen Sitz hat (§ 92 Absatz 1 Nummer 1 der Bundesnotarordnung),
+  - a) der jeweilige Präsident des Oberlandesgerichts, in dessen Bezirk der Notar seinen Sitz hat (§ 92 Absatz 1 Nummer 2 der Bundesnotarordnung), wobei die Landesregierungen ermächtigt werden, durch Rechtsverordnung zu bestimmen, dass der Präsident des Landgerichts, in dessen Bezirk der Notar seinen Sitz hat (§ 92 Absatz 1 Nummer 1 der Bundesnotarordnung), oder der Präsident eines anderen Landgerichts desselben Oberlandesgerichtsbezirks die Befugnisse nach § 51 Absatz 2 und 3 nach Maßgabe des zuständigen Präsidenten des Oberlandesgerichts wahrnimmt,
 
-  - b) im Fall des § 92 Absatz 3 der Bundesnotarordnung der jeweilige Präsident des Landgerichts, dem die Zuständigkeit zugewiesen wurde,
+  - b) in Fällen, in denen in einem Oberlandesgerichtsbezirk nur ein Landgericht besteht oder in denen die Notaraufsicht nach § 92 Absatz 3 der Bundesnotarordnung für den gesamten Bezirk eines Oberlandesgerichts nur einem Präsidenten eines Landgerichts obliegt, abweichend von Buchstabe a der jeweilige Präsident des Landgerichts,
 
 - 5a. für Verpflichtete nach § 2 Absatz 1 Nummer 11 das Bundesamt für Justiz,
 
@@ -2111,11 +2263,25 @@ Zuständige Aufsichtsbehörde für die Durchführung dieses Gesetzes ist
 
 - 7. für Steuerberater und Steuerbevollmächtigte nach § 2 Absatz 1 Nummer 12 die jeweils örtlich zuständige Steuerberaterkammer (§ 76 des Steuerberatungsgesetzes),
 
-- 7a. für Lohnsteuerhilfevereine die für die Aufsicht nach § 27 des Steuerberatungsgesetzes zuständige Behörde,
+- 7a. für Vereine nach § 4 Nummer 11 des Steuerberatergesetzes die für die Aufsicht nach § 27 des Steuerberatungsgesetzes zuständige Behörde, soweit das Landesrecht nicht anderes bestimmt,
 
 - 8. für die Veranstalter und Vermittler von Glücksspielen nach § 2 Absatz 1 Nummer 15, soweit das Landesrecht nichts anderes bestimmt, die für die glücksspielrechtliche Aufsicht zuständige Behörde und
 
 - 9. im Übrigen die jeweils nach Bundes- oder Landesrecht zuständige Stelle.
+
+### § 50a Koordinierende Stellen von Bund und Ländern
+
+(1) Die Länder unterhalten eine zentrale Stelle zur Koordinierung der strategischen und risikobasierten Ausrichtung der Verhinderung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung der zuständigen Stellen des jeweiligen Landes (Koordinierende Stelle).
+
+(2) Die Koordinierenden Stellen der Länder haben insbesondere folgende Aufgaben:
+
+- 1. Sicherstellung eines laufenden Informationsaustauschs auf Landesebene zwischen den betroffenen Ressorts aus den Bereichen Strafverfolgung, Finanzverwaltung und Aufsicht zur Verhinderung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung,
+
+- 2. Zusammenarbeit mit den für die Verhinderung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung zuständigen Behörden und Gremien,
+
+- 3. Unterstützung der jeweils zuständigen Stellen nach § 50 Nummer 9 bei der Bestimmung der Verpflichteten nach § 2 Absatz 1 Nummer 13, 14 und 16 durch Datenabrufe nach § 55 Absatz 3b und Übermittlung dieser Daten zur Aufsichtswahrnehmung nach § 51.
+
+(3) Das Bundesministerium der Finanzen unterhält eine Koordinierende Stelle Bund, die die Koordinierenden Stellen der Länder bei der Aufgabenwahrnehmung nach den Absätzen 1 und 2 unterstützt.
 
 ### § 51 Aufsicht, Verordnungsermächtigung
 
@@ -2157,7 +2323,7 @@ Hat ein Mitglied der Führungsebene oder ein anderer Beschäftigter eines Verpfl
 
 - 1. Daten zur Aufsichtstätigkeit pro Kalenderjahr, insbesondere:
 
-  - a) die Anzahl der in der Aufsichtsbehörde beschäftigten Personen, gemessen in Vollzeitäquivalenten, die mit der Aufsicht über die Verpflichteten nach § 2 Absatz 1 betraut sind;
+  - a) die Anzahl der Personen, gemessen in Vollzeitäquivalenten, die mit der Aufsicht über die Verpflichteten nach § 2 Absatz 1 betraut sind;
 
   - b) die Anzahl der durchgeführten Vor-Ort-Prüfungen und der sonstigen ergriffenen Prüfungsmaßnahmen, differenziert nach den betroffenen Verpflichteten nach § 2 Absatz 1;
 
@@ -2199,9 +2365,9 @@ Die Allgemeinverfügung kann nähere Bestimmungen über Art, Umfang, Zeitpunkt, 
 
 Absatz 11 Satz 2 gilt entsprechend. Das Bundesministerium der Finanzen kann die Ermächtigung nach Satz 1 durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, auf die Bundesanstalt für Finanzdienstleistungsaufsicht übertragen.
 
-### § 51a Verarbeitung personenbezogener Daten durch Aufsichtsbehörden
+### § 51a Verarbeitung personenbezogener Daten
 
-(1) Die nach diesem Gesetz zuständigen Aufsichtsbehörden sind befugt, personenbezogene Daten zu verarbeiten, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
+(1) Die nach diesem Gesetz zuständigen Aufsichtsbehörden, die Koordinierende Stelle Bund und die Koordinierenden Stellen der Länder sowie im Fall einer Befugnisübertragung nach § 50 Nummer 5 Buchstabe a die Landgerichte sind befugt, personenbezogene Daten zu verarbeiten, soweit dies zur Erfüllung ihrer Aufgaben nach den §§ 50a und 51 erforderlich ist.
 
 (2) Verarbeiten die nach diesem Gesetz zuständigen Aufsichtsbehörden im Zuge einer aufsichtsrechtlichen Maßnahme nach diesem Gesetz oder auf Grundlage der nach diesem Gesetz ergangenen Rechtsverordnungen personenbezogene Daten, stehen den betroffenen Personen die Rechte aus den Artikeln 15 bis 18 und 20 bis 22 der Verordnung (EU) 2016/679 nicht zu, soweit die Erfüllung der Rechte der betroffenen Personen Folgendes gefährden würde:
 
@@ -2341,7 +2507,7 @@ Dem entgegenstehende Vereinbarungen sind unwirksam.
 
 (8) Die zuständigen Aufsichtsbehörden gemäß § 50 Nummer 1 und 2 können mit den zuständigen Behörden von Drittstaaten, die diesen zuständigen Aufsichtsbehörden entsprechen, Kooperationsvereinbarungen zur Zusammenarbeit und zum Austausch von Tatsachen im Sinne von § 54 Absatz 1 schließen. Solche Kooperationsvereinbarungen werden auf Basis der Gegenseitigkeit und nur dann geschlossen, wenn gewährleistet ist, dass die übermittelten Tatsachen zumindest den in § 54 Absatz 1 enthaltenen Anforderungen unterliegen. Die gemäß diesen Kooperationsvereinbarungen weitergegebenen Tatsachen müssen der Erfüllung der aufsichtsrechtlichen Aufgaben dieser Behörden dienen. § 54 Absatz 4 gilt entsprechend.
 
-### § 56 Bußgeldvorschriften
+### § 56 Bußgeldvorschriften; Verordnungsermächtigung
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder leichtfertig
 
@@ -2371,7 +2537,7 @@ Dem entgegenstehende Vereinbarungen sind unwirksam.
 
 - 13. entgegen § 9 Absatz 5 Satz 1 die in Absatz 1 Satz 2 Nummer 1, 3 und 4 genannten Maßnahmen nicht umsetzt,
 
-- 14. entgegen § 9 Absatz 5 Satz 2 die in Absatz 1 Satz 2 Nummer 3 und 4 genannten Maßnahmen nicht umsetzt.
+- 14. entgegen § 9 Absatz 5 Satz 2 die in Absatz 1 Satz 2 Nummer 3 und 4 genannten Maßnahmen nicht umsetzt,
 
 - 15. entgegen § 10 Absatz 1 Nummer 1 eine Identifizierung des Vertragspartners oder einer für den Vertragspartner auftretenden Person nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise vornimmt oder nicht prüft, ob die für den Vertragspartner auftretende Person hierzu berechtigt ist,
 
@@ -2403,7 +2569,7 @@ Dem entgegenstehende Vereinbarungen sind unwirksam.
 
 - 29. entgegen § 11 Absatz 4 Nummer 1 oder 2 die Angaben nicht oder nicht vollständig erhebt,
 
-- 30. entgegen § 11 Absatz 5 Satz 1 zur Feststellung der Identität des wirtschaftlich Berechtigten dessen Namen nicht erhebt,
+- 30. entgegen § 11 Absatz 5 Satz 1 zur Feststellung der Identität des wirtschaftlich Berechtigten dessen Vor- und Nachnamen nicht erhebt,
 
 - 31. entgegen § 14 Absatz 2 Satz 2 nicht die Überprüfung von Transaktionen und die Überwachung von Geschäftsbeziehungen in einem Umfang sicherstellt, der es ermöglicht, ungewöhnliche oder verdächtige Transaktionen zu erkennen und zu melden,
 
@@ -2489,11 +2655,11 @@ Dem entgegenstehende Vereinbarungen sind unwirksam.
 
 - 63. eine unrichtige Mitteilung nach § 20 Absatz 1 oder § 21 Absatz 1 nicht berichtigt,
 
-- 64. die Einsichtnahme in das Transparenzregister entgegen § 23 Absatz 1 Satz 1 Nummer 2 unter Vorspiegelung falscher Tatsachen erschleicht oder sich auf sonstige Weise widerrechtlich Zugriff auf das Transparenzregister verschafft,
+- 64. die Einsichtnahme in das Transparenzregister entgegen § 23 Absatz 1 Nummer 2 oder Nummer 3 unter Vorspiegelung falscher Tatsachen erschleicht oder sich auf sonstige Weise widerrechtlich Zugriff auf das Transparenzregister verschafft,
 
-- 65. entgegen § 23a Absatz 1 Satz 1 seine Mitteilungspflicht nicht erfüllt,
+- 65. entgegen § 23b Absatz 1 Satz 1 seine Mitteilungspflicht nicht erfüllt,
 
-- 66. als Verpflichteter entgegen § 23a Absatz 3 Informationen oder Dokumente nicht oder nicht rechtzeitig zur Verfügung stellt,
+- 66. entgegen § 23b Absatz 3 Satz 3 Informationen oder Unterlagen nicht oder nicht rechtzeitig zur Verfügung stellt,
 
 - 67. entgegen § 30 Absatz 3 einem Auskunftsverlangen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig nachkommt,
 
@@ -2527,7 +2693,7 @@ Die Ordnungswidrigkeit kann bei vorsätzlicher Begehung mit einer Geldbuße bis 
 
 - 3. einer vollziehbaren Anordnung nach § 7 Absatz 3 nicht oder nicht rechtzeitig nachkommt,
 
-- 4. entgegen § 9 Absatz 1 Satz 2, auch in Verbindung mit Absatz 4, keinen Gruppengeldwäschebeauftragten bestellt,
+- 4. entgegen § 9 Absatz 1 Satz 2 Nummer 2, auch in Verbindung mit Absatz 4, keinen Gruppengeldwäschebeauftragten bestellt,
 
 - 5. entgegen § 15 Absatz 9 in Verbindung mit § 15 Absatz 3 Nummer 2 die Geschäftsbeziehung begründet, fortsetzt, sie nicht kündigt oder nicht auf andere Weise beendet oder die Transaktion durchführt,
 
@@ -2577,9 +2743,9 @@ Gegenüber Verpflichteten gemäß § 2 Absatz 1 Nummer 1 bis 3 und 6 bis 9, die 
 
 Handelt es sich bei der juristischen Person oder Personenvereinigung um ein Mutterunternehmen oder um ein Tochterunternehmen, so ist anstelle des Gesamtumsatzes der juristischen Person oder Personenvereinigung der jeweilige Gesamtbetrag in demjenigen Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird. Wird der Konzernabschluss für den größten Kreis von Unternehmen nicht nach den in Satz 1 genannten Vorschriften aufgestellt, ist der Gesamtumsatz nach Maßgabe der den in Satz 1 Nummer 1 bis 3 vergleichbaren Posten des Konzernabschlusses zu ermitteln. Ist ein Jahresabschluss oder Konzernabschluss für das maßgebliche Geschäftsjahr nicht verfügbar, so ist der Jahresabschluss oder Konzernabschluss für das unmittelbar vorausgehende Geschäftsjahr maßgeblich. Ist auch der Jahresabschluss oder Konzernabschluss für das unmittelbar vorausgehende Geschäftsjahr nicht verfügbar, so kann der Gesamtumsatz geschätzt werden.
 
-(5) Die jeweils nach § 50 Nummer 1, 5a und 7a bis 9 zuständige Aufsichtsbehörde ist auch Verwaltungsbehörde nach § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten. Für Ordnungswidrigkeiten nach Absatz 1 Satz 1 Nummer 54 bis 66 ist Verwaltungsbehörde nach § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten das Bundesverwaltungsamt.
+(5) Die jeweils nach § 50 Nummer 1, 5, 5a und 7a bis 9 zuständige Aufsichtsbehörde ist auch Verwaltungsbehörde nach § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten. Für Ordnungswidrigkeiten nach Absatz 1 Satz 1 Nummer 54 bis 66 ist Verwaltungsbehörde nach § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten das Bundesverwaltungsamt.
 
-(5a) Soweit nach Absatz 5 Satz 1 die Finanzbehörde Verwaltungsbehörde ist, gelten § 387 Absatz 2, § 410 Absatz 1 Nummer 2, 6 bis 11, Absatz 2 und § 412 der Abgabenordnung sinngemäß.
+(5a) Ist die nach Absatz 5 Satz 1 zuständige Verwaltungsbehörde eine Finanzbehörde, so werden die Landesregierungen ermächtigt, durch Rechtsverordnung diese Zuständigkeit auf eine andere Landesfinanzbehörde zu übertragen. Die Landesregierungen können die Ermächtigung nach Satz 1 durch Rechtsverordnung auf die jeweils für die Finanzverwaltung zuständige oberste Landesbehörde übertragen. Im Übrigen gelten § 387 Absatz 2, § 410 Absatz 1 Nummer 2, 6 bis 11 und Absatz 2 sowie § 412 der Abgabenordnung sinngemäß.
 
 (6) Die zuständige Verwaltungsbehörde übermittelt, sofern sie nicht zugleich zuständige Aufsichtsbehörde ist, auf Ersuchen sämtliche Informationen einschließlich personenbezogener Daten an die zuständige Aufsichtsbehörde, soweit die Informationen für die Erfüllung der Aufgaben der Aufsichtsbehörde, insbesondere für die Vorhaltung der Statistik nach § 51 Absatz 9, erforderlich sind.
 
@@ -2625,7 +2791,7 @@ Anstelle einer Aufschiebung kann die Bekanntmachung auf anonymisierter Basis erf
 
 (5) Ist am 25. Juni 2015 ein Gerichtsverfahren betreffend die Verhinderung, Aufdeckung, Ermittlung oder Verfolgung von mutmaßlicher Geldwäsche oder Terrorismusfinanzierung anhängig gewesen und besitzt ein Verpflichteter Informationen oder Unterlagen im Zusammenhang mit diesem anhängigen Verfahren, so darf der Verpflichtete diese Informationen oder Unterlagen bis zum 25. Juni 2020 aufbewahren.
 
-(6) Die Pflicht zur Registrierung nach § 45 Absatz 1 Satz 2 besteht mit Inbetriebnahme des neuen Informationsverbundes der Zentralstelle für Finanztransaktionsuntersuchungen, spätestens jedoch ab dem 1. Januar 2024. Das Bundesministerium der Finanzen gibt den Tag der Inbetriebnahme des neuen Informationsverbundes der Zentralstelle für Finanztransaktionsuntersuchungen im Bundesgesetzblatt bekannt. Für Güterhändler, die nicht mit Kunst, Schmuck, Uhren, Edelmetall, Edelsteinen, Kraftfahrzeugen, Schiffen, Motorbooten oder Luftfahrzeugen handeln, besteht die Pflicht zur Registrierung spätestens ab dem 1. Januar 2027. Die Registrierungspflicht gilt nicht für Annahmestellen, die nach Maßgabe des § 29 Absatz 6 des Glücksspielstaatsvertrages 2021 Sportwetten vermitteln.
+(6) Die Pflicht zur Registrierung nach § 45 Absatz 1 Satz 2 besteht mit Inbetriebnahme des neuen Informationsverbundes der Zentralstelle für Finanztransaktionsuntersuchungen, spätestens jedoch ab dem 1. Januar 2024. Das Bundesministerium der Finanzen gibt den Tag der Inbetriebnahme des neuen Informationsverbundes der Zentralstelle für Finanztransaktionsuntersuchungen im Bundesgesetzblatt bekannt. Für Güterhändler, die nicht mit Kunst, Schmuck, Uhren, Edelmetall, Edelsteinen, Kraftfahrzeugen, Schiffen, Motorbooten oder Luftfahrzeugen handeln, besteht die Pflicht zur Registrierung spätestens ab dem 10. Juli 2027.
 
 (7) Bis zur technischen Umsetzung des Verfahrens nach § 31 Absatz 6, längstens jedoch bis zum 31. Dezember 2027, darf die Zentralstelle für Finanztransaktionsuntersuchungen das Bundeszentralamt für Steuern ersuchen, bei den Kreditinstituten die in § 93b Absatz 1 und 1a der Abgabenordnung bezeichneten Daten, ausgenommen die Identifikationsnummer nach § 139b der Abgabenordnung, abzurufen (§ 93 Absatz 8 der Abgabenordnung). Bei einem Ersuchen nach Satz 1 gilt § 93 Absatz 8a bis 10 der Abgabenordnung entsprechend. Das Bundeszentralamt übermittelt der Zentralstelle für Finanztransaktionsuntersuchungen in Beantwortung des Ersuchens nur solche Daten, die die Zentralstelle nach § 31 Absatz 6 abrufen darf.
 
@@ -2655,9 +2821,13 @@ der registerführenden Stelle zur Eintragung in das Transparenzregister mitzutei
 
 (13) Soweit Vereinigungen mit Sitz im Ausland von der Pflicht des § 20 Absatz 1 Satz 2 erfasst sind, weil sie seit einem Zeitpunkt vor dem 1. Januar 2020 Eigentum an einer im Inland gelegenen Immobilie halten oder weil sich seit einem Zeitpunkt vor dem 1. August 2021 Anteile im Sinne des § 1 Absatz 3 des Grunderwerbsteuergesetzes bei ihr vereinigen oder sie seit einem Zeitpunkt vor dem 1. August 2021 im Sinne des § 1 Absatz 3a des Grunderwerbsteuergesetzes aufgrund eines Rechtsvorgangs eine wirtschaftliche Beteiligung innehaben, sind die in § 19 Absatz 1 aufgeführten Angaben bis zum 30. Juni 2023 der registerführenden Stelle zur Eintragung in das Transparenzregister mitzuteilen.
 
-(14) § 23 Absatz 1 Satz 3 und § 23a Absatz 5 Satz 2 findet nur auf solche Eigentums- und Kontrollstrukturübersichten Anwendung, bei denen die Prüfung der Unstimmigkeitsmeldung nach dem 30. Juni 2023 abgeschlossen wurde. Die Übermittlung von Eigentums- und Kontrollübersichten aufgrund von Einzelanfragen einer Behörde außerhalb des Einsichtnahmeverfahrens bleibt unberührt.
+(14) § 23b Absatz 5 Satz 2 findet nur auf solche Eigentums- und Kontrollstrukturübersichten Anwendung, bei denen die Prüfung der Unstimmigkeitsmeldung nach dem 30. Juni 2023 abgeschlossen wurde. Die Übermittlung von Eigentums- und Kontrollübersichten aufgrund von Einzelanfragen einer Behörde außerhalb des Einsichtnahmeverfahrens bleibt unberührt.
 
 (15) Informationen können erstmalig nach § 32 Absatz 2 Satz 4 zum automatisierten Datenabruf bereitgestellt werden, sobald das Verfahren zum automatisierten Datenabruf es ermöglicht, dass die Zentralstelle für Finanztransaktionsuntersuchungen Informationen spezifisch für den Abruf durch eine oder mehrere Strafverfolgungsbehörden kennzeichnet. Ab diesem Zeitpunkt werden für die Dauer von zwei Jahren die Informationen für Strafverfolgungsbehörden, die am automatisierten Abruf nach § 32 Absatz 4 teilnehmen, anstelle einer Übermittlung nur automatisiert bereitgestellt. Nach Ablauf dieser Frist kann die Zentralstelle für Finanztransaktionsuntersuchungen gegenüber allen Strafverfolgungsbehörden von einer Übermittlung absehen, wenn eine Evaluierung des Bundesministeriums der Finanzen im Einvernehmen mit dem Bundesministerium des Innern und für Heimat und dem Bundesministerium der Justiz ergibt, dass sich eine Bereitstellung zum automatisierten Abruf anstelle der Übermittlung in der Praxis bewährt hat.
+
+(16) Die Pflicht zur Mitteilung des Geburtsorts nach § 19 Absatz 1 Nummer 2 gilt ab dem 10. Juli 2027 mit der Maßgabe, dass bis zu diesem Zeitpunkt die Mitteilung des Geburtsorts freiwillig erfolgen kann.
+
+(17) Die Übermittlung von Eigentums- und Kontrollstrukturübersichten nach § 20 Absatz 1 Satz 6 und § 21 Absatz 1 Satz 4 ist durch die registerführende Stelle spätestens ab dem 3. Januar 2027 zu ermöglichen.
 
 ### Anlage 1 (zu den §§ 5, 10, 14, 15)Faktoren für ein potenziell geringeres Risiko
 

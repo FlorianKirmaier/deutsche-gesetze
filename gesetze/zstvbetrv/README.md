@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2005-09-23
 - **Fundstelle:** BGBl I 2005, 2885
 - **Stand:** Zuletzt geändert durch Art. 6 G v. 11.1.2026 I Nr. 6
+- **Hinweis:** Änderung durch Art. 24 Abs. 5 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/zstvbetrv/> (BJNR288500005.xml)
 
 > (+++ Textnachweis ab: 1.6.2006 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2016/680 (CELEX Nr: 32016L0680) vgl. Art. 13 G v. 20.11.2019 I 1724 +++)

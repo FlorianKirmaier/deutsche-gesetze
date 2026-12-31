@@ -4,6 +4,8 @@
 - **Ausfertigung:** 1992-12-21
 - **Fundstelle:** BGBl I 1992, 2125; 1993, 2493
 - **Stand:** Zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 318
+- **Hinweis:** Änderung durch Art. 17 G v. 22.12.2026 I Nr. 429 mWv 31.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/zollvg/> (BJNR121250992.xml)
 
 > (+++ Textnachweis ab: 1.1.1994 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 341 u. G v. 10.2.2026 I Nr. 39 +++)

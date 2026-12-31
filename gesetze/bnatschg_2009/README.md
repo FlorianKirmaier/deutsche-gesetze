@@ -4,6 +4,8 @@
 - **Ausfertigung:** 2009-07-29
 - **Fundstelle:** BGBl I 2009, 2542
 - **Stand:** Zuletzt geändert durch Art. 2 G v. 30.9.2026 I Nr. 286
+- **Hinweis:** Änderung durch Art. 23 Abs. 44 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 11 G v. 21.12.2026 I Nr. 436 ist berücksichtigt
 - **Sonst:** Das G tritt gem. Art. 27 Satz 1 G v. 29.7.2009 I 2542 am 1.3.2010 in Kraft
 - **Quelle:** <https://www.gesetze-im-internet.de/bnatschg_2009/> (BJNR254210009.xml)
 

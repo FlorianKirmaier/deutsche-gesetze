@@ -3,7 +3,7 @@
 - **Abkürzung:** PflSchG 2012
 - **Ausfertigung:** 2012-02-06
 - **Fundstelle:** BGBl I 2012, 148 (1281)
-- **Stand:** Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 350
+- **Stand:** Zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 433
 - **Sonst:** Die §§ 42 bis 44 treten gem. § 74 Abs. 9 zukünftig außer Kraft. Das Bundesministerium für Ernährung und Landwirtschaft gibt den Tag des Außerkrafttretens im Bundesgesetzblatt bekannt.
 - **Quelle:** <https://www.gesetze-im-internet.de/pflschg_2012/> (BJNR014810012.xml)
 
@@ -265,7 +265,7 @@ wenn sie über einen von der zuständigen Behörde ausgestellten Sachkundenachwe
 
 (3) Die zuständige Behörde soll den Sachkundenachweis widerrufen, wenn Tatsachen die Annahme rechtfertigen, dass der Inhaber des Nachweises die in Absatz 2 genannten Voraussetzungen nicht erfüllt oder der Inhaber des Nachweises wiederholt gegen die Bestimmungen dieses Gesetzes oder der auf diesem Gesetz beruhenden Verordnungen verstoßen hat.
 
-(4) Sachkundige Personen im Sinne des Absatzes 1 sind verpflichtet, jeweils innerhalb eines Zeitraums von drei Jahren ab der erstmaligen Ausstellung eines Sachkundenachweises eine von der zuständigen Behörde anerkannte Fort- oder Weiterbildungsmaßnahme wahrzunehmen. Die Fort- oder Weiterbildung ist der zuständigen Behörde auf Verlangen nachzuweisen. Kann der Sachkundige den Nachweis nach Satz 2 nicht erbringen, soll die zuständige Behörde eine Frist für die Wahrnehmung einer Fort- oder Weiterbildungsmaßnahme setzen. Erfolgt auch innerhalb dieser Frist keine Fort- oder Weiterbildung, soll die zuständige Behörde den Sachkundenachweis widerrufen.
+(4) Sachkundige Personen nach Absatz 1 sind verpflichtet, spätestens sechs Jahre ab der erstmaligen Ausstellung eines Sachkundenachweises oder der letzten nachgewiesenen Fort- oder Weiterbildung eine von der zuständigen Behörde anerkannte Fort- oder Weiterbildungsmaßnahme wahrzunehmen.“ Die Fort- oder Weiterbildung ist der zuständigen Behörde auf Verlangen nachzuweisen. Kann der Sachkundige den Nachweis nach Satz 2 nicht erbringen, soll die zuständige Behörde eine Frist für die Wahrnehmung einer Fort- oder Weiterbildungsmaßnahme setzen. Erfolgt auch innerhalb dieser Frist keine Fort- oder Weiterbildung, soll die zuständige Behörde den Sachkundenachweis widerrufen.
 
 (5) Abweichend von Absatz 1 Satz 1 Nummer 1 ist kein Sachkundenachweis erforderlich für die
 

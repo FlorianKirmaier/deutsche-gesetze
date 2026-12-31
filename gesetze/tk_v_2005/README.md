@@ -5,11 +5,13 @@
 - **Fundstelle:** BGBl I 2005, 3136
 - **Neuf:** Neugefasst durch Bek. v. 11.7.2017 I 2316;
 - **Stand:** Zuletzt geändert durch Art. 9 G v. 22.10.2026 I Nr. 318
+- **Hinweis:** Änderung durch Art. 21 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 23 Abs. 51 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/tk_v_2005/> (BJNR313600005.xml)
 
 Notifiziert gemäß der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 241 vom 17.9.2015, S. 1).
 
-> (+++ Textnachweis ab: 9.11.2005 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Notifizierung gem. der EURL 2015/1535 (CELEX Nr: 32015L1535) +++)
+> (+++ Textnachweis ab: 9.11.2005 +++) (+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Notifizierung gem. der EURL 2015/1535 (CELEX Nr: 32015L1535) +++)
 
 ## Teil 1 – Allgemeine Vorschriften
 
@@ -21,15 +23,17 @@ Diese Verordnung regelt
 
   - a) in § 100a Absatz 1 Satz 1 der Strafprozessordnung,
 
-  - b) in den §§ 3, 5 und 8 des Artikel 10-Gesetzes,
+  - b) in § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes,
 
   - c) in § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes,
 
   - d) in § 51 des Bundeskriminalamtgesetzes,
 
-  - e) in § 40 Absatz 1 des Bundespolizeigesetzes
+  - e) in den §§ 32, 35, 37 und 38 des BND-Gesetzes,
 
-  - f) in den §§ 19, 24 und 26 des BND-Gesetzes sowie
+  - f) im Landesrecht sowie
+
+  - g) in § 18 Absatz 1 des MAD-Gesetzes
 
   - g) im Landesrecht
 
@@ -39,7 +43,7 @@ Diese Verordnung regelt
 
 - 3. das Verfahren für den Nachweis nach § 170 Absatz 1 Satz 1 Nummer 4 und 5 des Telekommunikationsgesetzes,
 
-- 4. die Ausgestaltung der Verpflichtungen zur Duldung der Aufstellung von technischen Einrichtungen für Maßnahmen der strategischen Kontrolle nach § 5 oder § 8 des Artikel 10-Gesetzes oder nach den §§ 19, 24 oder 26 des BND-Gesetzes sowie des Zugangs zu diesen Einrichtungen,
+- 4. die Ausgestaltung der Verpflichtungen zur Duldung der Aufstellung von technischen Einrichtungen für Maßnahmen nach § 32 des BND-Gesetzes sowie des Zugangs zu diesen Einrichtungen,
 
 - 5. bei welchen Telekommunikationsanlagen dauerhaft oder vorübergehend keine technischen Einrichtungen zur Umsetzung von Anordnungen zur Überwachung der Telekommunikation vorgehalten oder keine organisatorischen Vorkehrungen getroffen werden müssen,
 
@@ -55,9 +59,9 @@ Im Sinne dieser Verordnung ist
 
 - 1. Anordnung
 
-  - a) im Sinne der Teile 2 und 3 die Anordnung zur Überwachung der Telekommunikation nach § 100e der Strafprozessordnung, § 10 des Artikel 10-Gesetzes, § 74 des Zollfahndungsdienstgesetzes, § 51 des Bundeskriminalamtgesetzes, § 40 des Bundespolizeigesetzes, § 25 Absatz 1 Satz 1 des BND-Gesetzes oder nach Landesrecht und
+  - a) im Sinne der Teile 2 und 3 die Anordnung zur Überwachung der Telekommunikation nach § 100e der Strafprozessordnung, § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 22 des MAD-Gesetzes, § 74 des Zollfahndungsdienstgesetzes, § 51 des Bundeskriminalamtgesetzes oder nach Landesrecht sowie die qualifizierten Ersuchen zur Überwachung der Telekommunikation nach § 13 des BND-Gesetzes gegenüber den in § 12 Absatz 2 Satz 1 Nummer 5 und 6 des BND-Gesetzes genannten Stellen und
 
-  - b) im Sinne des Teils 4 die Anordnung zur Erteilung von Auskünften über Verkehrsdaten nach § 100g in Verbindung mit § 101a Absatz 1 der Strafprozessordnung, § 20 Absatz 1 Satz 1 Nummer 5 des MAD-Gesetzes, § 8a Absatz 1 Satz 1 Nummer 4 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 3 des BND-Gesetzes, § 52 des Bundeskriminalamtgesetzes, § 25 des Bundespolizeigesetzes, § 77 des Zollfahndungsdienstgesetzes oder nach Landesrecht;
+  - b) im Sinne des Teils 4 die Anordnung zur Erteilung von Auskünften über Verkehrsdaten nach § 100g in Verbindung mit § 101a Absatz 1 der Strafprozessordnung, § 20 Absatz 1 Satz 1 Nummer 5 des MAD-Gesetzes, den §§ 11 und 13 des Bundesverfassungsschutzgesetzes, § 52 des Bundeskriminalamtgesetzes, § 77 des Zollfahndungsdienstgesetzes oder nach Landesrecht sowie die qualifizierten Ersuchen zur Auskunft über Verkehrsdaten nach § 13 des BND-Gesetzes gegenüber den in § 12 Absatz 2 Satz 1 Nummer 5 und 6 des BND-Gesetzes genannten Stellen;
 
 - 2. Aufzeichnungsanschluss
 
@@ -69,11 +73,11 @@ Im Sinne dieser Verordnung ist
 
 - 3. berechtigte Stelle
 
-  - a) im Sinne der Teile 2 und 3 die nach § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 1 Absatz 1 Nummer 1 des Artikel 10-Gesetzes, § 72 Absatz 1 des Zollfahndungsdienstgesetzes, § 51 Absatz 6 Satz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 5 Satz 1 des Bundespolizeigesetzes, den §§ 19, 24 oder 26 des BND-Gesetzes oder nach Landesrecht auf Grund der jeweiligen Anordnung zur Überwachung und Aufzeichnung der Telekommunikation berechtigte Stelle und
+  - a) im Sinne der Teile 2 und 3 die nach § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 72 Absatz 1 des Zollfahndungsdienstgesetzes, § 51 Absatz 6 Satz 1 des Bundeskriminalamtgesetzes, den §§ 32, 35, 37 oder 38 des BND-Gesetzes, § 18 des MAD-Gesetzes oder nach Landesrecht auf Grund der jeweiligen Anordnung zur Überwachung und Aufzeichnung der Telekommunikation berechtigte Stelle und
 
   - b) im Sinne des Teils 4 die Stelle,
 
-    - aa) die nach § 101a Absatz 1 in Verbindung mit § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 20 Absatz 1 Satz 1 Nummer 5 des MAD-Gesetzes, § 8a Absatz 1 Satz 1 Nummer 4 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 3 des BND-Gesetzes, § 52 des Bundeskriminalamtgesetzes, § 25 des Bundespolizeigesetzes, § 77 des Zollfahndungsdienstgesetzes oder nach Landesrecht auf Grund der jeweiligen Anordnung berechtigt ist, Auskunftsverlangen über nach den §§ 9 und 12 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes erhobene Verkehrsdaten zu stellen, oder
+    - aa) die nach § 101a Absatz 1 der Strafprozessordnung in Verbindung mit § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 20 Absatz 1 Satz 1 Nummer 5 des MAD-Gesetzes, § 13 des Bundesverfassungsschutzgesetzes, § 13 Absatz 1 des BND-Gesetzes, § 52 des Bundeskriminalamtgesetzes, § 77 des Zollfahndungsdienstgesetzes oder nach Landesrecht auf Grund der jeweiligen Anordnung berechtigt ist, Auskunftsverlangen über nach den §§ 9 und 12 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes erhobene Verkehrsdaten zu stellen, oder
 
     - bb) der nach § 177 Absatz 1 Nummer 1 oder 2 des Telekommunikationsgesetzes Auskünfte über nach § 176 des Telekommunikationsgesetzes gespeicherte Verkehrsdaten erteilt werden dürfen;
 
@@ -121,7 +125,7 @@ Im Sinne dieser Verordnung ist
 
 - 15. Überwachungsmaßnahme
 
-  eine Maßnahme zur Überwachung der Telekommunikation nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, den §§ 3, 5 oder 8 des Artikel 10-Gesetzes, § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 1 des Bundespolizeigesetzes, den §§ 19, 24 oder 26 des BND-Gesetzes oder nach Landesrecht;
+  eine Maßnahme zur Überwachung der Telekommunikation nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 18 des MAD-Gesetzes, § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, den §§ 32, 35, 37 und 38 des BND-Gesetzes oder nach Landesrecht;
 
 - 16. Verpflichteter
 
@@ -131,15 +135,15 @@ Im Sinne dieser Verordnung ist
 
   - a) das technische Merkmal, durch das die zu überwachende Telekommunikation in der Telekommunikationsanlage des Verpflichteten gekennzeichnet ist,
 
-  - b) im Falle von Übertragungswegen, die dem unmittelbaren nutzerbezogenen Zugang zum Internet dienen, oder im Falle des § 5 oder des § 8 des Artikel 10-Gesetzes die Bezeichnung des Übertragungswegs, oder
+  - b) im Falle von Übertragungswegen, die dem unmittelbaren nutzerbezogenen Zugang zum Internet dienen, die Bezeichnung des Übertragungswegs, oder
 
-  - c) im Falle der §§ 19, 24 oder 26 des BND-Gesetzes die Bezeichnung des Telekommunikationsnetzes einschließlich der für die Umsetzung der Anordnung erforderlichen, in der Technischen Richtlinie nach § 170 Absatz 6 des Telekommunikationsgesetzes festgelegten technischen Parameter;
+  - c) im Falle des § 32 des BND-Gesetzes die Bezeichnung des Telekommunikationsnetzes einschließlich der für die Umsetzung der Anordnung erforderlichen, in der Technischen Richtlinie nach § 170 Absatz 6 des Telekommunikationsgesetzes festgelegten technischen Parameter;
 
 - 18. Zuordnungsnummer
 
   das vom Verpflichteten zu vergebende eindeutige, auch nichtnumerische Zuordnungsmerkmal, auf Grund dessen Teile der Überwachungskopie und die zugehörigen Daten einander zweifelsfrei zugeordnet werden können.
 
-## Teil 2 – Maßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, § 3 des Artikel 10-Gesetzes, § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht
+## Teil 2 – Maßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 35 des BND-Gesetzes, § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht
 
 ## Abschnitt 1 – Kreis der Verpflichteten, Grundsätze
 
@@ -163,7 +167,7 @@ Im Sinne dieser Verordnung ist
 
 Satz 1 Nummer 1 und 5 gilt nicht für Netzknoten, die der Vermittlung eines öffentlich zugänglichen Sprachkommunikationsdienstes ins Ausland dienen. Satz 1 Nummer 1 und 2 gilt nicht im Hinblick auf Vorkehrungen zur Erfüllung der Verpflichtung aus § 170 Absatz 1 Satz 1 Nummer 2 des Telekommunikationsgesetzes.
 
-(3) § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 2 Absatz 1a Satz 1 Nummer 1 bis 3 des Artikel 10-Gesetzes, § 72 Absatz 7 des Zollfahndungsdienstgesetzes, § 51 Absatz 6 Satz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 5 Satz 1 des Bundespolizeigesetzes sowie die Vorschriften des Landesrechts über Maßnahmen zur Überwachung der Telekommunikation bleiben von den Absätzen 1 und 2 unberührt.
+(3) § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 13 Absatz 5 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 18a Absatz 2 des MAD-Gesetzes, § 72 Absatz 7 des Zollfahndungsdienstgesetzes, § 51 Absatz 6 Satz 1 des Bundeskriminalamtgesetzes, § 13 Absatz 5 des BND-Gesetzes sowie die Vorschriften des Landesrechts über Maßnahmen zur Überwachung der Telekommunikation bleiben von den Absätzen 1 und 2 unberührt.
 
 ### § 4 Grenzen des Anwendungsbereichs
 
@@ -185,7 +189,7 @@ Die technische Umsetzung derartiger Anordnungen ist vom Verpflichteten in Abstim
 
 ### § 5 Grundsätze
 
-(1) Die zu überwachende Telekommunikation umfasst bei Überwachungsmaßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, dem § 3 des Artikel 10-Gesetzes, dem § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht die Telekommunikation, die
+(1) Die zu überwachende Telekommunikation umfasst bei Überwachungsmaßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, dem § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, dem § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 35 des BND-Gesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht die Telekommunikation, die
 
 - 1. von der zu überwachenden Kennung ausgeht,
 
@@ -499,7 +503,7 @@ Für eine insbesondere zur Beseitigung von Fehlfunktionen von der Bundesnetzagen
 
 ### § 25 (weggefallen)
 
-## Teil 3 – Maßnahmen nach den §§ 5 und 8 des Artikel 10-Gesetzes und den §§ 19, 24 und 26 des BND-Gesetzes
+## Teil 3 – Maßnahmen nach § 32 des BND-Gesetzes
 
 ### § 26 Kreis der Verpflichteten
 
@@ -515,29 +519,23 @@ für öffentlich zugängliche Telekommunikationsdienste genutzt werden.
 
 ### § 27 Grundsätze, technische und organisatorische Umsetzung von Anordnungen, Verschwiegenheit
 
-(1) Die zu überwachende Telekommunikation umfasst bei Überwachungsmaßnahmen nach § 5 oder § 8 des Artikel 10-Gesetzes die Telekommunikation, die auf dem in der Anordnung bezeichneten Übertragungsweg übertragen wird, einschließlich der auf diesem Übertragungsweg übermittelten, für den Auf- oder Abbau von Telekommunikationsverbindungen notwendigen vermittlungstechnischen Steuerzeichen und bei Überwachungsmaßnahmen nach den §§ 19, 24 oder 26 des BND-Gesetzes die Telekommunikation, die in der Anordnung nach § 25 Absatz 1 Satz 1 des BND-Gesetzes bezeichnet wird, einschließlich der in dieser Telekommunikation übermittelten, für den Auf- oder Abbau von Telekommunikationsverbindungen notwendigen vermittlungstechnischen Steuerzeichen. § 5 gilt mit Ausnahme von seinem Absatz 1, 2 Satz 3 und Absatz 4 Satz 2 entsprechend.
+(1) Die zu überwachende Telekommunikation umfasst bei Überwachungsmaßnahmen nach § 32 des BND-Gesetzes die Telekommunikation, die in dem qualifizierten Ersuchen nach § 13 Absatz 1 des BND-Gesetzes bezeichnet wird, einschließlich der in dieser Telekommunikation übermittelten, für den Auf- oder Abbau von Telekommunikationsverbindungen notwendigen vermittlungstechnischen Steuerzeichen. § 5 gilt mit Ausnahme von seinem Absatz 1, 2 Satz 3 und Absatz 4 Satz 2 entsprechend.
 
 (2) Der Verpflichtete hat dem Bundesnachrichtendienst an einem Übergabepunkt im Inland eine vollständige Kopie der Telekommunikation bereitzustellen, die über die in der Anordnung bezeichneten Übertragungswege oder Telekommunikationsnetze übertragen wird.
 
 (3) Der Verpflichtete hat in seinen Räumen die Aufstellung und den Betrieb von Geräten des Bundesnachrichtendienstes zu dulden, die nur von hierzu besonders ermächtigten Bediensteten des Bundesnachrichtendienstes eingestellt und gewartet werden dürfen und die folgende Anforderungen erfüllen:
 
-- 1. die nach Absatz 2 bereitgestellte Kopie wird bei Überwachungsmaßnahmen nach den §§ 5 oder 8 des Artikel 10-Gesetzes in der Weise bearbeitet, dass die Festlegung nach § 10 Absatz 4 Satz 3 des Artikel 10-Gesetzes eingehalten und die danach verbleibende Kopie an den Bundesnachrichtendienst nur insoweit übermittelt wird, als sie Telekommunikation mit dem in der Anordnung nach § 10 Absatz 4 Satz 2 des Artikel 10-Gesetzes bezeichneten Gebiet enthält; im Übrigen wird die Kopie gelöscht;
+- 1. ein unbefugter Fernzugriff auf die Geräte ist ausgeschlossen;
 
-- 2. ein unbefugter Fernzugriff auf die Geräte ist ausgeschlossen;
+- 2. die Geräte verfügen über eine dem Stand der Technik entsprechende Zugriffskontrolle und über eine automatische lückenlose Protokollierung aller Zugriffe;
 
-- 3. die Geräte verfügen über eine dem Stand der Technik entsprechende Zugriffskontrolle und über eine automatische lückenlose Protokollierung aller Zugriffe;
-
-- 4. die Einhaltung der Anforderungen nach den Nummern 1 bis 3 ist durch das Bundesamt für Sicherheit in der Informationstechnik zertifiziert.
+- 3. die Einhaltung der Anforderungen nach den Nummern 1 bis 3 ist durch das Bundesamt für Sicherheit in der Informationstechnik zertifiziert.
 
 (4) Der Verpflichtete hat während seiner üblichen Geschäftszeiten folgenden Personen nach Anmeldung Zutritt zu den in Absatz 3 bezeichneten Geräten zu gewähren:
 
 - 1. den Bediensteten des Bundesnachrichtendienstes zur Einstellung und Wartung der Geräte,
 
-- 2. bei Überwachungsmaßnahmen nach den §§ 5
-
-  oder 8
-
-  des Artikel 10-Gesetzes zusätzlich den Mitgliedern und Mitarbeitern der G 10-Kommission (§ 1 Absatz 2 des Artikel 10-Gesetzes) zur Kontrolle der Geräte und ihrer Datenverarbeitungsprogramme sowie der Protokolle nach Absatz 3 Nummer 3.
+- 2. den Bediensteten des Unabhängigen Kontrollrats zur Kontrolle der Geräte und ihrer Datenverarbeitungsprogramme sowie der Protokolle nach Absatz 3 Nummer 2.
 
 Der Verpflichtete hat sicherzustellen, dass eine unbeaufsichtigte Tätigkeit der nach Satz 1 Zutrittsberechtigten auf die in Absatz 3 bezeichneten Geräte begrenzt bleibt.
 
@@ -547,11 +545,11 @@ Der Verpflichtete hat sicherzustellen, dass eine unbeaufsichtigte Tätigkeit der
 
 (7) Für die Gestaltung des Übergabepunktes gilt § 8 Absatz 2 Satz 1 Nummer 1 bis 4 entsprechend. Technische Einzelheiten zum Übergabepunkt können in der Technischen Richtlinie nach § 36 festgelegt werden, sie können jedoch auch in Abstimmung mit der Bundesnetzagentur und den betroffenen Interessenvertretern festgelegt werden.
 
-(8) Für die Entstörung und Störungsmeldung, für die Schutzanforderungen, für die Pflicht zur Verschwiegenheit, für die Entgegennahme der Information über das Vorliegen einer Anordnung und die Entgegennahme einer Anordnung sowie für Rückfragen gelten § 12 Absatz 1 Satz 5 und Absatz 3, §§ 13, 14 Absatz 1 und 3 sowie § 15 entsprechend mit der von § 12 Absatz 1 Satz 1 bis 3 und Absatz 3 Satz 1 abweichenden Maßgabe, dass der Verpflichtete innerhalb seiner üblichen Geschäftszeiten jederzeit über das Vorliegen einer Anordnung und die Dringlichkeit ihrer Umsetzung benachrichtigt werden kann, er eine Anordnung entgegennehmen und Rückfragen zu einzelnen noch nicht abgeschlossenen Überwachungsmaßnahmen entgegennehmen kann. Für Funktionsprüfungen der Aufzeichnungs- und Auswertungseinrichtungen des Bundesnachrichtendienstes gilt § 23 Absatz 1 Satz 1 Nummer 3 entsprechend; für derartige Funktionsprüfungen ist abweichend von § 23 Absatz 1 Satz 8 bis 13 für Maßnahmen nach den §§ 5 oder 8 des Artikel 10-Gesetzes eine Anordnung nach den §§ 5 oder 8 des Artikel 10-Gesetzes und für Maßnahmen nach den §§ 19, 24 oder 26 des BND-Gesetzes eine Anordnung nach § 25 Absatz 1 Satz 1 des BND-Gesetzes erforderlich.
+(8) Für die Entstörung und Störungsmeldung, für die Schutzanforderungen, für die Pflicht zur Verschwiegenheit, für die Entgegennahme der Information über das Vorliegen einer Anordnung und die Entgegennahme einer Anordnung sowie für Rückfragen gelten § 12 Absatz 1 Satz 5 und Absatz 3, §§ 13, 14 Absatz 1 und 3 sowie § 15 entsprechend mit der von § 12 Absatz 1 Satz 1 bis 3 und Absatz 3 Satz 1 abweichenden Maßgabe, dass der Verpflichtete innerhalb seiner üblichen Geschäftszeiten jederzeit über das Vorliegen einer Anordnung und die Dringlichkeit ihrer Umsetzung benachrichtigt werden kann, er eine Anordnung entgegennehmen und Rückfragen zu einzelnen noch nicht abgeschlossenen Überwachungsmaßnahmen entgegennehmen kann. Für Funktionsprüfungen der Aufzeichnungs- und Auswertungseinrichtungen des Bundesnachrichtendienstes gilt § 23 Absatz 1 Satz 1 Nummer 3 entsprechend; für derartige Funktionsprüfungen ist abweichend von § 23 Absatz 1 Satz 8 bis 13 für Maßnahmen nach § 32 des BND-Gesetzes eine Anordnung erforderlich.
 
 ### § 28 Verfahren
 
-(1) Sofern der Verpflichtete für die technische Umsetzung von Anordnungen nach § 5 oder § 8 des Artikel 10-Gesetzes oder Anordnungen für Maßnahmen nach den §§ 19, 24 oder 26 des BND-Gesetzes technische Einrichtungen oder Funktionen verwendet, die durch Eingaben in Steuerungssysteme bedient werden, die von diesen Einrichtungen abgesetzt sind, gelten die §§ 16 und 17 entsprechend.
+(1) Sofern der Verpflichtete für die technische Umsetzung von Anordnungen, die der Umsetzungen von Maßnahmen nach § 32 des BND-Gesetzes dienen, technische Einrichtungen oder Funktionen verwendet, die durch Eingaben in Steuerungssysteme bedient werden, die von diesen Einrichtungen abgesetzt sind, gelten die §§ 16 und 17 entsprechend.
 
 (2) (weggefallen)
 

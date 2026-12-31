@@ -118,7 +118,7 @@ das gilt auch, wenn sie nach Absatz 3 als effektiv verbrieft gelten.
 
 Zu den bilanziellen Adressenausfallrisikopositionen gehören
 
-- 1. Bilanzaktiva im Sinne von § 19 Absatz 1 Satz 2 Nummer 1 bis 8 des Kreditwesengesetzes mit Ausnahme der beim Pensionsnehmer oder Darlehensnehmer bilanzierten Wertpapiere oder Waren im Falle von sich darauf beziehenden Pensions- und Darlehensgeschäften,
+- 1. Bilanzaktiva im Sinne von Artikel 5 Nummer 1 der Verordnung (EU) Nr. 575/2013 mit Ausnahme der beim Pensionsnehmer oder Darlehensnehmer bilanzierten Wertpapiere oder Waren im Falle von sich darauf beziehenden Pensions- und Darlehensgeschäften,
 
 - 2. Sachanlagen und sonstige Vermögensgegenstände,
 
@@ -128,13 +128,41 @@ Zu den bilanziellen Adressenausfallrisikopositionen gehören
 
 ### § 9 Derivative Adressenausfallrisikopositionen
 
-Derivative Adressenausfallrisikopositionen sind Derivate nach § 19 Absatz 1a des Kreditwesengesetzes mit Ausnahme von Stillhalterverpflichtungen aus Optionen.
+Derivate im Sinne dieser Verordnung sind, mit Ausnahme von Stillhalterverpflichtungen aus Optionen, als Kauf, Tausch oder durch anderweitigen Bezug auf einen Basiswert ausgestaltete Festgeschäfte oder Optionsgeschäfte, deren Wert durch den Basiswert bestimmt wird und deren Wert sich infolge eines für wenigstens einen Vertragspartner zeitlich hinausgeschobenen Erfüllungszeitpunkts künftig ändern kann, einschließlich finanzieller Differenzgeschäfte. Basiswert im Sinne von Satz 1 kann auch ein Derivat sein.
 
 ### § 10 Außerbilanzielle Adressenausfallrisikopositionen
 
 (1) Zu den außerbilanziellen Adressenausfallrisikopositionen gehören
 
-- 1. außerbilanzielle Geschäfte im Sinne von § 19 Absatz 1 Satz 3 des Kreditwesengesetzes,
+- 1. außerbilanzielle Geschäfte in Form von
+
+  - a) den Kreditnehmern abgerechnete eigene Ziehungen im Umlauf,
+
+  - b) Indossamentsverbindlichkeiten aus weitergegebenen Wechseln,
+
+  - c) Bürgschaften und Garantien für Bilanzaktiva,
+
+  - d) Erfüllungsgarantien und andere als die in Buchstabe c genannten Garantien und Gewährleistungen, soweit sie sich nicht auf Derivate mit Ausnahme der Stillhalterverpflichtungen aus Kaufoptionen sowie die dafür übernommenen Gewährleistungen beziehen,
+
+  - e) Eröffnung und Bestätigung von Akkreditiven,
+
+  - f) Haftung aus der Bestellung von Sicherheiten für fremde Verbindlichkeiten,
+
+  - g) beim Pensionsgeber vom Bestand abgesetzte Bilanzaktiva, die dieser mit der Vereinbarung auf einen anderen übertragen hat, dass er sie auf Verlangen zurücknehmen muss,
+
+  - h) Verkäufe von Bilanzaktiva mit Rückgriff, bei denen das Kreditrisiko bei dem verkaufenden Institut verbleibt,
+
+  - i) Terminkäufe auf Bilanzaktiva, bei denen eine unbedingte Verpflichtung zur Abnahme des Liefergegenstandes besteht,
+
+  - j) Platzierung von Termineinlagen auf Termin,
+
+  - k) Ankaufs- und Refinanzierungszusagen,
+
+  - l) noch nicht in Anspruch genommene Kreditzusagen,
+
+  - m) Kreditderivate sowie
+
+  - n) andere außerbilanzielle Geschäfte, sofern sie einem Adressenausfallrisiko unterliegen und von den Buchstaben a bis m nicht erfasst sind,
 
 - 2. Credit Default Swaps, die eingebettet sind in Kreditderivate, die als Credit Linked Note ausgestaltet
 
@@ -628,7 +656,7 @@ Der laufzeitbewertete Wiedereindeckungsaufwand für eine derivative Adressenausf
 
   - b) sonst 50 Prozent,
 
-- 2. Geschäfte im Sinne von § 19 Absatz 1 Satz 3 Nummer 4 des Kreditwesengesetzes 50 Prozent,
+- 2. außerbilanzielle Geschäfte in der Form von Erfüllungsgarantien und anderen Bürgschaften und Garantien für Bilanzaktiva und Gewährleistungen, soweit sie sich nicht auf Derivate mit Ausnahme der Stillhalterverpflichtungen aus Kaufoptionen sowie die dafür übernommenen Gewährleistungen beziehen, 50 Prozent,
 
 - 3. unwiderrufliche Kreditsicherungsgarantien
 

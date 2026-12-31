@@ -5,6 +5,7 @@
 - **Fundstelle:** BGBl I 2021, 5126, 5143
 - **Stand:** Geändert durch Art. 5 G v. 1.6.2026 I Nr. 163
 - **Hinweis:** Änderung durch Art. 2 V v. 8.12.2026 I Nr. 370 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 24 Abs. 23 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** Ersetzt V 754-22-4 v. 30.9.2009 I 3182 (Biokraft-NachV)
 - **Quelle:** <https://www.gesetze-im-internet.de/biokraft-nachv_2021/> (BJNR514300021.xml)
 

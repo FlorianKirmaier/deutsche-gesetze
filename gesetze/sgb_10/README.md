@@ -6,6 +6,7 @@
 - **Neuf:** Neugefasst durch Bek. v. 18.1.2001 I 130;
 - **Stand:** zuletzt geändert durch Art. 2 G v. 15.10.2026 I Nr. 307
 - **Hinweis:** Änderung durch Art. 8 G v. 21.12.2026 I Nr. 411 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 19 G v. 22.12.2026 I Nr. 429 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_10/> (BJNR114690980.xml)
 
 > (+++ Textnachweis ab: 1.7.1983 +++) (+++ Maßgaben aufgrund EinigVtr nicht mehr anzuwenden gem. Art. 109 Nr. 3 Buchst. d DBuchst. bb G v. 8.12.2010 I 1864 mWv 15.12.2010 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 22.12.2025 I Nr. 355 +++)
@@ -1202,7 +1203,7 @@ Die in Absatz 1 Satz 3 zweite Alternative genannte andere öffentliche Stelle da
 
 (2) Über das Übermittlungsersuchen entscheidet der Leiter oder die Leiterin der ersuchten Stelle, dessen oder deren allgemeiner Stellvertreter oder allgemeine Stellvertreterin oder eine besonders bevollmächtigte bedienstete Person.
 
-(3) Eine Übermittlung der in Absatz 1 Satz 1 genannten Sozialdaten, von Angaben zur Staats- und Religionsangehörigkeit, früherer Anschriften der betroffenen Personen, von Namen und Anschriften früherer Arbeitgeber der betroffenen Personen sowie von Angaben über an betroffene Personen erbrachte oder demnächst zu erbringende Geldleistungen ist zulässig, soweit sie zur Durchführung einer nach Bundes- oder Landesrecht zulässigen Rasterfahndung erforderlich ist. Die Verantwortung für die Zulässigkeit der Übermittlung trägt abweichend von § 67d Absatz 1 Satz 1 der Dritte, an den die Daten übermittelt werden. Die übermittelnde Stelle prüft nur, ob das Übermittlungsersuchen im Rahmen der Aufgaben des Dritten liegt, an den die Daten übermittelt werden, es sei denn, dass besonderer Anlass zur Prüfung der Zulässigkeit der Übermittlung besteht.
+(3) Eine Übermittlung der in Absatz 1 Satz 1 genannten Sozialdaten, von Angaben zur Staatsangehörigkeit, früherer Anschriften der betroffenen Personen, von Namen und Anschriften früherer Arbeitgeber der betroffenen Personen sowie von Angaben über an betroffene Personen erbrachte oder demnächst zu erbringende Geldleistungen ist zulässig, soweit sie zur Durchführung einer nach Bundes- oder Landesrecht zulässigen Rasterfahndung erforderlich ist. Die Verantwortung für die Zulässigkeit der Übermittlung trägt abweichend von § 67d Absatz 1 Satz 1 der Dritte, an den die Daten übermittelt werden. Die übermittelnde Stelle prüft nur, ob das Übermittlungsersuchen im Rahmen der Aufgaben des Dritten liegt, an den die Daten übermittelt werden, es sei denn, dass besonderer Anlass zur Prüfung der Zulässigkeit der Übermittlung besteht.
 
 ### § 69 Übermittlung für die Erfüllung sozialer Aufgaben
 
@@ -1312,9 +1313,19 @@ Daten über die Gesundheit eines Ausländers dürfen nur übermittelt werden,
 
 ### § 72 Übermittlung für den Schutz der inneren und äußeren Sicherheit
 
-(1) Eine Übermittlung von Sozialdaten ist zulässig, soweit sie im Einzelfall für die rechtmäßige Erfüllung der in der Zuständigkeit der Behörden für Verfassungsschutz, des Bundesnachrichtendienstes, des Militärischen Abschirmdienstes und des Bundeskriminalamtes liegenden Aufgaben erforderlich ist. Die Übermittlung ist auf Angaben über Name und Vorname sowie früher geführte Namen, Geburtsdatum, Geburtsort, derzeitige und frühere Anschriften der betroffenen Person sowie Namen und Anschriften ihrer derzeitigen und früheren Arbeitgeber beschränkt.
+(1) Eine Übermittlung von Sozialdaten ist zulässig, soweit sie im Einzelfall für die rechtmäßige Erfüllung der in der Zuständigkeit der Behörden für Verfassungsschutz, des Bundesnachrichtendienstes, des Militärischen Abschirmdienstes und des Bundeskriminalamtes liegenden Aufgaben erforderlich ist. Die Übermittlung ist auf Angaben über Name und Vorname sowie früher geführte Namen, Geburtsdatum, Geburtsort, derzeitige und frühere Anschriften der betroffenen Person, Namen und Anschriften ihrer derzeitigen und früheren Arbeitgeber, derzeitige und frühere berufliche Tätigkeiten sowie schulische, akademische und berufliche Abschlüsse, Lichtbilder nach § 291a des Fünften Buches Sozialgesetzbuch sowie die Angabe, welche laufenden Geldleistungen die betreffende Person erhält, beschränkt. Über die Angaben nach Satz 2 hinaus sind auch Angaben zur Staatsangehörigkeit und Angaben über Geldleistungen, die an betroffene Personen erbracht worden oder zu erbringen sind, zulässig, wenn die Übermittlung erfolgt für die Erfüllung einer Aufgabe
+
+- 1. der Behörden für Verfassungsschutz zur Aufklärung von wenigstens erheblich beobachtungsbedürftigen Bedrohungen im Sinne der § 3 Absatz 7 und 8 des Bundesverfassungsschutzgesetzes,
+
+- 2. des Bundesnachrichtendienstes zur Aufklärung von wenigstens erheblichen Bedrohungen (§§ 3 und 4 des BND-Gesetzes),
+
+- 3. des Militärischen Abschirmdienstes zur Aufklärung nach § 8 Absatz 2 oder 3 des MAD-Gesetzes,
+
+- 4. des Bundeskriminalamtes nach den §§ 5 bis 8 des BKA-Gesetzes.
 
 (2) Über die Erforderlichkeit des Übermittlungsersuchens entscheidet eine von dem Leiter oder der Leiterin der ersuchenden Stelle bestimmte beauftragte Person, die die Befähigung zum Richteramt haben soll. Wenn eine oberste Bundes- oder Landesbehörde für die Aufsicht über die ersuchende Stelle zuständig ist, ist sie über die gestellten Übermittlungsersuchen zu unterrichten. Bei der ersuchten Stelle entscheidet über das Übermittlungsersuchen der Behördenleiter oder die Behördenleiterin oder dessen oder deren allgemeiner Stellvertreter oder allgemeine Stellvertreterin.
+
+(3) Die Verantwortung für die Zulässigkeit der Übermittlung trägt abweichend von § 67d Absatz 1 Satz 1 der Dritte, an den die Daten übermittelt werden. Die übermittelnde Stelle prüft nur, ob das Übermittlungsersuchen im Rahmen der Aufgaben des Dritten liegt, an den die Daten übermittelt werden, es sei denn, dass besonderer Anlass zur Prüfung der Zulässigkeit der Übermittlung besteht. Die ersuchende Stelle hat bei ihrem Ersuchen insbesondere anzugeben, für welche ihrer gesetzlichen Aufgaben die Übermittlung der Daten erforderlich ist.
 
 ### § 73 Übermittlung für die Durchführung eines Strafverfahrens
 

@@ -5,6 +5,7 @@
 - **Fundstelle:** RMBl 1935, 637
 - **Neuf:** Neugefasst durch Bek. v. 24.1.1995 I 114;
 - **Stand:** zuletzt geändert durch Art. 1 V v. 24.4.2025 I Nr. 122
+- **Hinweis:** Änderung durch Art. 7 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/gbvfg/> (BJNR706370935.xml)
 
 (+++ Textnachweis Geltung ab: 1.1.1978 +++)

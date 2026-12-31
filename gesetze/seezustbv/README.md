@@ -4,9 +4,10 @@
 - **Ausfertigung:** 1994-03-04
 - **Fundstelle:** BGBl I 1994, 442
 - **Stand:** Zuletzt geändert durch Art. 54 V v. 2.6.2016 I 1257
+- **Hinweis:** Änderung durch Art. 24 Abs. 35 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/seezustbv/> (BJNR044200994.xml)
 
-(+++ Textnachweis ab: 13.3.1994 +++)
+> (+++ Textnachweis ab: 13.3.1994 +++)
 
 ### Eingangsformel
 

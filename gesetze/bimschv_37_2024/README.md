@@ -4,7 +4,8 @@
 - **Ausfertigung:** 2024-04-17
 - **Fundstelle:** BGBl I 2024, Nr. 131
 - **Stand:** Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163
-- **Hinweis:** Änderung durch Art. 1 V v. 22.12.2026 I Nr. 401 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 1 V v. 17.12.2026 I Nr. 401 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 24 Abs. 27 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Sonst:** Ersetzt V 2129-8-37 v. 15.5.2017 I 1195 (BImSchV 37)
 - **Quelle:** <https://www.gesetze-im-internet.de/bimschv_37_2024/> (BJNR0830A0024.xml)
 

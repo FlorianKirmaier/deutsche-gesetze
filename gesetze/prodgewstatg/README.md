@@ -4,8 +4,7 @@
 - **Ausfertigung:** 1975-11-06
 - **Fundstelle:** BGBl I 1975, 2779
 - **Neuf:** Neugefasst durch Bek. v. 21.3.2002 I 1181;
-- **Stand:** Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 409
-- **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 409 mWv 1.1.2031 noch nicht berücksichtigt
+- **Stand:** Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 409
 - **Quelle:** <https://www.gesetze-im-internet.de/prodgewstatg/> (BJNR027790975.xml)
 
 > (+++ Textnachweis Geltung ab: 21.3.1980 +++)

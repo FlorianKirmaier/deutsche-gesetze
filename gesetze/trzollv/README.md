@@ -4,7 +4,7 @@
 - **Ausfertigung:** 2009-08-24
 - **Fundstelle:** BGBl I 2009, 2947
 - **Stand:** Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
-- **Hinweis:** Änderung durch Art. 2 V v. 21.12.2026 I Nr. 419 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 2 V v. 21.12.2026 I Nr. 419 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/trzollv/> (BJNR294700009.xml)
 
 > (+++ Textnachweis ab: 1.11.2009 +++)

@@ -5,12 +5,15 @@
 - **Fundstelle:** BGBl I 1976, 613 (1977 I 269)
 - **Neuf:** Neugefasst durch Bek. v. 23.1.2025 I Nr. 24;
 - **Stand:** zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 320
-- **Hinweis:** Änderung durch Art. 20 G v. 21.12.2026 I Nr. 408 mWv 23.12.2026 noch nicht berücksichtigt
-- **Hinweis:** Änderung durch Art. 21 G v. 21.12.2026 I Nr. 408 mWv 1.1.2027 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 20 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 21 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
 - **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027 noch nicht berücksichtigt
 - **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 412 mWv 1.1.2028 noch nicht berücksichtigt
 - **Hinweis:** Änderung durch Art. 4 G v. 21.12.2026 I Nr. 412 mWv 1.1.2029 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 16 G v. 22.12.2026 I Nr. 429 mWv 31.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 10 G v. 21.12.2026 I Nr. 432 mWv 30.12.2026 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 11 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/ao_1977/> (BJNR006130976.xml)
 
 > (+++ Textnachweis Geltung ab: 29.8.1980 +++)(+++ Zur Anwendung u. Geltung vgl. §§ 14b, 57, 80, 87c, 87e, 93a, 93c, 150, 155, 163, 181 u. 203a +++)(+++ Zur Anwendung u. Geltung vgl. Art. 97 EGAO +++)(+++ Zur Anwendung im beigetretenen Gebiet vgl. Art. 97a §§ 1 bis 3 EGAO +++)(+++ Zur Anwendung vgl. § 1 InvStG +++)(+++ Zur Anwendung d. §§ 30, 80 u. 87a, d. Dritten Teils Zweiter Abschn. u. d. Siebten Teils vgl. § 18h Abs. 6 UStG 1980 +++)(+++ Zur Anwendung d. § 240 vgl. § 18 Abs. 4e UStG 1980 +++)(+++ Zur Geltung d. § 150 vgl. § 13a Abs. 3 EStG +++)(+++ Zur Geltung d. § 150 Abs. 8 vgl. § 3 Abs. 5 Satz 2 VStDÜV +++)(+++ Zur Anwendung d. § 276 Abs. 4 vgl. § 9 Abs. 5 InfrAG +++)(+++ Zur Anwendung d. §§ 93, 97, 105 Abs. 1, 111 Abs. 5 u. 116 Abs. 1 vgl. § 4 Abs. 2 VermAnlG, § 9 Abs. 2 WpÜG, § 8 Abs. 2 WpHG u. § 27 Abs. 2 WpPG +++)(+++ Zur Anwendung d. §§ 194 bis 203 vgl. § 5 InvStG 2018 +++)(+++ Zur Anwendung d. § 200 vgl. § 74 Abs. 2 AlkStV +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 92/2014 (CELEX Nr: 32014L0092) vgl. G v 18.7.2016 I 1679 EURL 2018/822 (CELEX Nr: 32018L0822) vgl. G v 12.7.2022 I 1142 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 10.2.2026 I Nr. 39 u. G v. 22.10.2026 I Nr. 320 +++)
@@ -760,6 +763,7 @@ III. Vollstreckung in Forderungen und andere Vermögensrechte
 
 | § 309 | Pfändung einer Geldforderung |
 | --- | --- |
+| § 309a | Elektronische Pfändung bei einem Kreditinstitut |
 | § 310 | Pfändung einer durch Hypothek gesicherten Forderung |
 | § 311 | Pfändung einer durch Schiffshypothek oder Registerpfandrecht an einem Luftfahrzeug gesicherten Forderung |
 | § 312 | Pfändung einer Forderung aus indossablen Papieren |
@@ -1030,7 +1034,7 @@ Anlagen
 
 - 6. § 249 Absatz 2 Satz 2,
 
-- 7. die §§ 351 und 361 Absatz 1 Satz 2 und Absatz 3,
+- 7. die §§ 351 und 361 Absatz 1 Satz 2, Absatz 2 Satz 4 und Absatz 3,
 
 - 8. die Vorschriften des Achten Teils (Straf- und Bußgeldvorschriften, Straf- und Bußgeldverfahren).
 
@@ -1388,9 +1392,11 @@ Geht die örtliche Zuständigkeit durch eine Veränderung der sie begründenden 
 
 - 1. über einen Insolvenzantrag noch nicht entschieden wurde,
 
-- 2. ein eröffnetes Insolvenzverfahren noch nicht aufgehoben wurde oder
+- 2. ein eröffnetes Insolvenzverfahren noch nicht aufgehoben wurde,
 
-- 3. sich eine Personengesellschaft oder eine juristische Person in Liquidation befindet.
+- 3. sich eine rechtsfähige Personenvereinigung oder eine juristische Person in Liquidation befindet oder
+
+- 4. Anhaltspunkte dafür bestehen, dass sich eine rechtsfähige Personenvereinigung oder eine juristische Person in der wirtschaftlichen Abwicklung befindet (faktische Liquidation).
 
 ### § 27 Zuständigkeitsvereinbarung
 
@@ -1398,9 +1404,7 @@ Im Einvernehmen mit der Finanzbehörde, die nach den Vorschriften der Steuergese
 
 ### § 28 Zuständigkeitsstreit
 
-(1) Die gemeinsame fachlich zuständige Aufsichtsbehörde entscheidet über die örtliche Zuständigkeit, wenn sich mehrere Finanzbehörden für zuständig oder für unzuständig halten oder wenn die Zuständigkeit aus anderen Gründen zweifelhaft ist. § 25 Satz 2 gilt entsprechend.
-
-(2) § 5 Absatz 1 Nummer 7 des Gesetzes über die Finanzverwaltung bleibt unberührt.
+Die gemeinsame fachlich zuständige Aufsichtsbehörde entscheidet über die örtliche Zuständigkeit, wenn sich mehrere Finanzbehörden für zuständig oder für unzuständig halten oder wenn die Zuständigkeit aus anderen Gründen zweifelhaft ist. Bis zur abschließenden Entscheidung bleibt die bisher zuständige Finanzbehörde weiterhin zuständig. § 25 Satz 2 gilt entsprechend.
 
 ### § 29 Gefahr im Verzug
 
@@ -1430,13 +1434,17 @@ Die oberste Landesfinanzbehörde oder die von ihr beauftragte Landesfinanzbehör
 
 - 3. offensichtlich ist, dass die Weiterverarbeitung im Interesse der betroffenen Person liegt und kein Grund zu der Annahme besteht, dass sie in Kenntnis des anderen Zwecks ihre Einwilligung verweigern würde,
 
-- 4. sie für die Entwicklung, Überprüfung oder Änderung automatisierter Verfahren der Finanzbehörden erforderlich ist, weil
+- 4. sie für die Entwicklung, insbesondere zum Trainieren, Validieren und Testen sowie für die Überprüfung, die Änderung oder den fortlaufenden Betrieb automatisierter Verfahren der Finanzbehörden einschließlich KI-Systemen im Sinne des Artikels 3 Nummer 1 der Verordnung (EU) 2024/1689 erforderlich ist, weil
 
   - a) unveränderte Daten benötigt werden oder
 
-  - b) eine Anonymisierung oder Pseudonymisierung der Daten nicht oder nur mit unverhältnismäßigem Aufwand möglich ist.
+  - b) eine Anonymisierung oder Pseudonymisierung der Daten nicht oder nur mit unverhältnismäßigem Aufwand möglich ist oder
 
-  Die Nutzung personenbezogener Daten ist dabei insbesondere erforderlich, wenn personenbezogene Daten aus mehreren verschiedenen Dateisystemen eindeutig miteinander verknüpft werden sollen und die Schaffung geeigneter Testfälle nicht oder nur mit unverhältnismäßigem Aufwand möglich ist,
+  - c) personenbezogene Daten aus mehreren verschiedenen Dateisystemen eindeutig miteinander verknüpft werden sollen und die Schaffung geeigneter Testfälle nicht oder nur mit unverhältnismäßigem Aufwand möglich ist oder
+
+  - d) der fortlaufende Betrieb eines KI-Systems ohne die Nutzung solcher Daten in seiner Funktionsfähigkeit erheblich beeinträchtigt würde.
+
+  Bei KI-Systemen umfasst der fortlaufende Betrieb auch die Weiterverarbeitung unstrukturierter Inhalte sowie die Erzeugung und Verarbeitung technisch abgeleiteter Darstellungen und Zwischenprodukte, soweit es sich hierbei um personenbezogene Daten handelt,
 
 - 5. sie für die Gesetzesfolgenabschätzung erforderlich ist, weil
 
@@ -1448,7 +1456,7 @@ Die oberste Landesfinanzbehörde oder die von ihr beauftragte Landesfinanzbehör
 
 - 6. sie für die Wahrnehmung von Aufsichts-, Steuerungs- und Disziplinarbefugnissen der Finanzbehörde erforderlich ist. Das gilt auch für die Veränderung oder Nutzung personenbezogener Daten zu Ausbildungs- und Prüfungszwecken durch die Finanzbehörde, soweit nicht überwiegende schutzwürdige Interessen der betroffenen Person entgegenstehen.
 
-In den Fällen von Satz 1 Nummer 4 dürfen die Daten ausschließlich für Zwecke der Entwicklung, Überprüfung oder Änderung automatisierter Verfahren verarbeitet werden und müssen innerhalb eines Jahres nach Beendigung dieser Maßnahmen gelöscht werden. In den Fällen von Satz 1 Nummer 6 dürfen die Daten nur durch Personen verarbeitet werden, die nach § 30 zur Wahrung des Steuergeheimnisses verpflichtet sind.
+In den Fällen von Satz 1 Nummer 4 sind die personenbezogenen Daten innerhalb eines Jahres nach Wegfall des jeweiligen Verarbeitungszwecks zu löschen. In den Fällen von Satz 1 Nummer 6 dürfen die Daten nur durch Personen verarbeitet werden, die nach § 30 zur Wahrung des Steuergeheimnisses verpflichtet sind.
 
 (2) Die Weiterverarbeitung besonderer Kategorien personenbezogener Daten im Sinne des Artikels 9 Absatz 1 der Verordnung (EU) 2016/679 ist zulässig, wenn die Voraussetzungen des Absatzes 1 und ein Ausnahmetatbestand nach Artikel 9 Absatz 2 der Verordnung (EU) 2016/679 oder nach § 29b Absatz 2 vorliegen.
 
@@ -1492,6 +1500,8 @@ In den Fällen von Satz 1 Nummer 4 dürfen die Daten ausschließlich für Zwecke
 
 - 1b. sie der Durchführung eines Bußgeldverfahrens nach Artikel 83 der Verordnung (EU) 2016/679 im Anwendungsbereich dieses Gesetzes dient,
 
+- 1c. sie der Durchführung eines Rechnungsprüfungsverfahrens über Verfahren nach § 30 Absatz 2 Nummer 1 Buchstabe c dient,
+
 - 2. sie durch Bundesgesetz ausdrücklich zugelassen ist,
 
 - 2a. sie durch Recht der Europäischen Union vorgeschrieben oder zugelassen ist,
@@ -1502,7 +1512,7 @@ In den Fällen von Satz 1 Nummer 4 dürfen die Daten ausschließlich für Zwecke
 
 - 2d. sie der Sicherung, Nutzung und wissenschaftlichen Verwertung von Archivgut der Finanzbehörden durch das Bundesarchiv nach Maßgabe des Bundesarchivgesetzes oder durch das zuständige Landes- oder Kommunalarchiv nach Maßgabe des einschlägigen Landesgesetzes oder der einschlägigen kommunalen Satzung dient, sofern die Beachtung der Vorgaben der §§ 6 und 10 bis 14 des Bundesarchivgesetzes im Landesrecht oder in der kommunalen Satzung sichergestellt ist,
 
-- 3. die betroffene Person zustimmt,
+- 3. die betroffene Person zustimmt; die Finanzbehörden sind nicht verpflichtet, die betroffene Person um Zustimmung zu einer Offenbarung der sie betreffenden geschützten Daten gegenüber Dritten zu ersuchen,
 
 - 4. sie der Durchführung eines Strafverfahrens wegen einer Tat dient, die keine Steuerstraftat ist, und die Kenntnisse
 
@@ -1522,7 +1532,7 @@ In den Fällen von Satz 1 Nummer 4 dürfen die Daten ausschließlich für Zwecke
 
 (5) Vorsätzlich falsche Angaben der betroffenen Person dürfen den Strafverfolgungsbehörden gegenüber offenbart werden.
 
-(6) Der Abruf geschützter Daten, die für eines der in Absatz 2 Nummer 1 genannten Verfahren in einem automationsgestützten Dateisystem gespeichert sind, ist nur zulässig, soweit er der Durchführung eines Verfahrens im Sinne des Absatzes 2 Nummer 1 Buchstabe a und b oder der zulässigen Übermittlung geschützter Daten durch eine Finanzbehörde an die betroffene Person oder Dritte dient. Zur Wahrung des Steuergeheimnisses kann das Bundesministerium der Finanzen durch Rechtsverordnung mit Zustimmung des Bundesrates bestimmen, welche technischen und organisatorischen Maßnahmen gegen den unbefugten Abruf von Daten zu treffen sind. Insbesondere kann es nähere Regelungen treffen über die Art der Daten, deren Abruf zulässig ist, sowie über den Kreis der Amtsträger, die zum Abruf solcher Daten berechtigt sind. Die Rechtsverordnung bedarf nicht der Zustimmung des Bundesrates, soweit sie die Kraftfahrzeugsteuer, die Luftverkehrsteuer, die Versicherungsteuer sowie Einfuhr- und Ausfuhrabgaben und Verbrauchsteuern, mit Ausnahme der Biersteuer, betrifft.
+(6) Der Abruf geschützter Daten, die für eines der in Absatz 2 Nummer 1 genannten Verfahren in einem automationsgestützten Dateisystem gespeichert sind, ist nur zulässig, soweit er der Durchführung eines Verfahrens im Sinne des Absatzes 2 Nummer 1 Buchstabe a und b oder im Sinne des § 29c Absatz 1 Nummer 4 bis 6 oder der Abruf der zulässigen Übermittlung geschützter Daten durch eine Finanzbehörde an die betroffene Person oder Dritte dient. Im Rahmen einer zulässigen Offenbarung von geschützten Daten ist ein direkter Abruf der Daten durch Dritte zulässig, sofern dies durch Bundesgesetz ausdrücklich zugelassen oder durch Recht der Europäischen Union vorgeschrieben oder zugelassen ist. Zur Wahrung des Steuergeheimnisses kann das Bundesministerium der Finanzen durch Rechtsverordnung mit Zustimmung des Bundesrates bestimmen, welche technischen und organisatorischen Maßnahmen gegen den unbefugten Abruf von Daten zu treffen sind. Insbesondere kann es nähere Regelungen treffen über die Art der Daten, deren Abruf zulässig ist, sowie über den Kreis der Amtsträger, die zum Abruf solcher Daten berechtigt sind. Die Rechtsverordnung bedarf nicht der Zustimmung des Bundesrates, soweit sie die Kraftfahrzeugsteuer, die Luftverkehrsteuer, die Versicherungsteuer sowie Einfuhr- und Ausfuhrabgaben und Verbrauchsteuern, mit Ausnahme der Biersteuer, betrifft.
 
 (7) (weggefallen)
 
@@ -1596,9 +1606,9 @@ In den Fällen von Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe bb oder Nummer 2 
 
 - 2. die Vermögensgegenstände im Zusammenhang mit Terrorismusfinanzierung stehen.
 
-Mitteilungen an die Zentralstelle für Finanztransaktionsuntersuchungen sind durch elektronische Datenübermittlung zu erstatten; hierbei ist ein sicheres Verfahren zu verwenden, das die Vertraulichkeit und Integrität des Datensatzes gewährleistet. Im Fall einer Störung der Datenübertragung ist ausnahmsweise eine Mitteilung auf dem Postweg möglich. § 45 Absatz 3 und 4 des Geldwäschegesetzes gilt entsprechend.
+Mitteilungen an die Zentralstelle für Finanztransaktionsuntersuchungen sind durch elektronische Datenübermittlung zu erstatten; hierbei ist ein sicheres Verfahren zu verwenden, das die Vertraulichkeit und Integrität des Datensatzes gewährleistet. Im Fall einer Störung der Datenübertragung ist ausnahmsweise eine Mitteilung auf dem Postweg möglich. § 45 Absatz 3 und 5 des Geldwäschegesetzes gilt entsprechend.
 
-(2a) Die Finanzbehörden übermitteln der Zentralstelle für Finanztransaktionsuntersuchungen folgende Daten nach Maßgabe des § 31 Absatz 5 des Geldwäschegesetzes im automatisierten Verfahren, soweit dies zur Wahrnehmung der Aufgaben der Zentralstelle für Finanztransaktionsuntersuchungen nach § 28 Absatz 1 Satz 2 Nummer 2 des Geldwäschegesetzes erforderlich ist:
+(2a) Die Finanzbehörden übermitteln der Zentralstelle für Finanztransaktionsuntersuchungen folgende Daten nach Maßgabe des § 31 Absatz 5 des Geldwäschegesetzes im automatisierten Verfahren, soweit dies zur Wahrnehmung der Aufgaben der Zentralstelle für Finanztransaktionsuntersuchungen nach § 28 Absatz 1 Satz 3 Nummer 2 des Geldwäschegesetzes erforderlich ist:
 
 - 1. beim Bundeszentralamt für Steuern die nach § 5 Absatz 1 Nummer 13 des Finanzverwaltungsgesetzes vorgehaltenen Daten,
 
@@ -2742,7 +2752,7 @@ untereinander abgerufen, im Wege des automatisierten Datenabgleichs überprüft,
 
 ### § 89a Vorabverständigungsverfahren
 
-(1) Bei Anwendbarkeit eines Abkommens zur Vermeidung der Doppelbesteuerung, welches ein Verständigungsverfahren zur Vermeidung der Doppelbesteuerung zwischen der Bundesrepublik Deutschland und einem anderen Staat oder Hoheitsgebiet (Vertragsstaat) vorsieht, kann die zuständige Behörde nach § 5 Absatz 1 Satz 1 Nummer 5 des Finanzverwaltungsgesetzes im Einvernehmen mit der zuständigen obersten Landesfinanzbehörde oder der von dieser beauftragten Behörde nach den Bestimmungen dieser Vorschrift auf Antrag eines Abkommensberechtigten (Antragsteller) ein zwischenstaatliches Verfahren über die steuerliche Beurteilung von genau bestimmten, im Zeitpunkt der Antragstellung noch nicht verwirklichten Sachverhalten für einen bestimmten Geltungszeitraum, der in der Regel fünf Jahre nicht überschreiten soll, mit der zuständigen Behörde des anderen Vertragsstaates einleiten (Vorabverständigungsverfahren). Satz 1 gilt nur, wenn
+(1) Bei Anwendbarkeit eines Abkommens zur Vermeidung der Doppelbesteuerung, welches ein Verständigungsverfahren zur Vermeidung der Doppelbesteuerung zwischen der Bundesrepublik Deutschland und einem anderen Staat oder Hoheitsgebiet (Vertragsstaat) vorsieht, kann die zuständige Behörde nach § 5 Absatz 1 Satz 1 Nummer 5 Buchstabe c des Finanzverwaltungsgesetzes im Einvernehmen mit der zuständigen obersten Landesfinanzbehörde oder der von dieser beauftragten Behörde nach den Bestimmungen dieser Vorschrift auf Antrag eines Abkommensberechtigten (Antragsteller) ein zwischenstaatliches Verfahren über die steuerliche Beurteilung von genau bestimmten, im Zeitpunkt der Antragstellung noch nicht verwirklichten Sachverhalten für einen bestimmten Geltungszeitraum, der in der Regel fünf Jahre nicht überschreiten soll, mit der zuständigen Behörde des anderen Vertragsstaates einleiten (Vorabverständigungsverfahren). Satz 1 gilt nur, wenn
 
 - 1. die Gefahr einer Doppelbesteuerung bezüglich des bestimmten Sachverhalts besteht und
 
@@ -2772,7 +2782,7 @@ Die Einleitung setzt eine nach Absatz 7 unanfechtbar gewordene Gebührenfestsetz
 
 Dem Antrag sind die erforderlichen Unterlagen beizufügen, insbesondere solche, die zur Würdigung des Sachverhalts erforderlich sind. Der Antrag ist bei der nach Absatz 1 Satz 1 zuständigen Behörde schriftlich oder elektronisch zu stellen.
 
-(3) Im Einvernehmen mit der zuständigen obersten Landesfinanzbehörde unterzeichnet die nach Absatz 1 Satz 1 zuständige Behörde die Vorabverständigungsvereinbarung mit dem anderen Vertragsstaat nur, wenn die Vereinbarung mindestens unter der Bedingung steht, dass der Antragsteller
+(3) Im Einvernehmen mit der zuständigen obersten Landesfinanzbehörde oder mit einer von dieser beauftragten Behörde unterzeichnet die nach Absatz 1 Satz 1 zuständige Behörde die Vorabverständigungsvereinbarung mit dem anderen Vertragsstaat nur, wenn die Vereinbarung mindestens unter der Bedingung steht, dass der Antragsteller
 
 - 1. dem Inhalt der Vorabverständigungsvereinbarung zustimmt und
 
@@ -2810,7 +2820,7 @@ Die Prüfung der Voraussetzungen nach Satz 1 obliegt der nach Absatz 1 Satz 1 zu
 
 - 2. zuzusichern, alle Mitwirkungspflichten einschließlich der Pflichten des jeweiligen internationalen Risikobewertungsverfahrens zu erfüllen,
 
-- 3. die Einwilligung in die Offenbarung und den Austausch personen- und unternehmensbezogener Daten im Rahmen des internationalen Risikobewertungsverfahrens entsprechend den jeweiligen internationalen und nationalen Verfahrensgrundsätzen sowie die Einwilligung nach § 87a Absatz 1 Satz 4 zweiter Halbsatz bezogen auf unternehmensbezogene Daten für alle betroffenen Unternehmen der Unternehmensgruppe zu erteilen und
+- 3. die Einwilligung in die Offenbarung und den Austausch personen- und unternehmensbezogener Daten im Rahmen des internationalen Risikobewertungsverfahrens entsprechend den jeweiligen internationalen und nationalen Verfahrensgrundsätzen sowie die Einwilligung nach § 87a Absatz 1a und Absatz 1 Satz 4 zweiter Halbsatz bezogen auf unternehmensbezogene Daten für alle betroffenen Unternehmen der Unternehmensgruppe zu erteilen und
 
 - 4. zuzusichern, die für das Verfahren notwendige technische Infrastruktur für alle beteiligten in- und ausländischen Finanzbehörden unter Einhaltung der gesetzlichen Regelungen zum Datenschutz und zur Informationssicherheit bei der Verarbeitung von personenbezogenen Daten zur Verfügung zu stellen, sofern nicht eine geeignete technische Infrastruktur von diesen Finanzbehörden bereitgestellt wird.
 
@@ -2828,7 +2838,7 @@ Bei durch einen anderen Staat oder ein anderes Hoheitsgebiet angeregten internat
 
 - 5. sich nicht genügend Staaten oder Hoheitsgebiete an einem internationalen Risikobewertungsverfahren beteiligen oder die wirtschaftliche Tätigkeit der inländischen Unternehmen in den Staaten, die sich beteiligen wollen, unbedeutend ist.
 
-An einem kooperativen Verhalten im Sinne des Satzes 1 Nummer 1 fehlt es insbesondere, wenn steuerliche Mitwirkungspflichten schuldhaft nicht, nicht hinreichend oder nicht fristgerecht erfüllt wurden. Das ist insbesondere dann der Fall, wenn innerhalb der letzten fünf Jahre
+An einem kooperativen Verhalten im Sinne des Satzes 2 Nummer 1 fehlt es insbesondere, wenn steuerliche Mitwirkungspflichten schuldhaft nicht, nicht hinreichend oder nicht fristgerecht erfüllt wurden. Das ist insbesondere dann der Fall, wenn innerhalb der letzten fünf Jahre
 
 - 1. Steuererklärungen, länderbezogene Berichte im Sinne des § 138a oder Stammdokumentationen im Sinne des § 90 Absatz 3 Satz 3 nicht oder nicht rechtzeitig abgegeben wurden,
 
@@ -3026,7 +3036,7 @@ Für andere Zwecke ist ein Abrufersuchen an das Bundeszentralamt für Steuern hi
 
   - d) Anhaltspunkte für Schwarzarbeit, unerlaubte Arbeitnehmerüberlassung oder unerlaubte Ausländerbeschäftigung,
 
-  - e) die Adressaten und die Höhe von im Verfahren nach § 335 des Handelsgesetzbuchs festgesetzten Ordnungsgeldern;
+  - e) die Höhe von in Verfahren nach § 335 des Handelsgesetzbuchs festgesetzten Ordnungsgeldern sowie die Daten zur Identifizierung des betroffenen publizitätsverpflichteten Unternehmens;
 
 - 2. den Empfänger im Sinne der Nummer 1 Buchstabe a über die Summe der jährlichen Leistungen sowie über die Auffassung der Finanzbehörden zu den daraus entstehenden Steuerpflichten zu unterrichten.
 
@@ -3040,13 +3050,15 @@ In der Rechtsverordnung kann auch bestimmt werden, inwieweit die Mitteilungen na
 
 - 1. des Empfängers der gewährten Leistung im Sinne des Absatzes 1 Satz 1 Nummer 1 Buchstabe a,
 
-- 2. des Inhaltsadressaten des Verwaltungsakts im Sinne des Absatzes 1 Satz 1 Nummer 1 Buchstabe b oder e,
+- 2. des Inhaltsadressaten des Verwaltungsakts im Sinne des Absatzes 1 Satz 1 Nummer 1 Buchstabe b,
 
-- 3. des Empfängers der vergebenen Subvention im Sinne des Absatzes 1 Satz 1 Nummer 1 Buchstabe c oder
+- 3. des Empfängers der vergebenen Subvention im Sinne des Absatzes 1 Satz 1 Nummer 1 Buchstabe c,
 
-- 4. der betroffenen Personen im Sinne des Absatzes 1 Satz 1 Nummer 1 Buchstabe d
+- 4. der betroffenen Personen im Sinne des Absatzes 1 Satz 1 Nummer 1 Buchstabe d oder
 
-anzugeben, haben die Mitwirkungspflichtigen (§ 90) nach den Nummern 1 bis 4 der mitteilungspflichtigen Stelle diese Daten zu übermitteln. Wird der Mitwirkungspflicht nach Satz 1 nicht innerhalb von zwei Wochen nach Aufforderung durch die mitteilungspflichtige Stelle entsprochen und weder die Identifikationsnummer noch ein anderes steuerliches Ordnungsmerkmal übermittelt, hat die mitteilungspflichtige Stelle die Möglichkeit, die Identifikationsnummer der betroffenen Mitwirkungspflichtigen nach Satz 1 Nummer 1 bis 4 nach amtlich vorgeschriebenem Datensatz beim Bundeszentralamt für Steuern abzufragen. Die Abfrage ist mindestens zwei Wochen vor dem Zeitpunkt zu stellen, zu dem die Mitteilung nach der Mitteilungsverordnung zu übermitteln ist. In der Abfrage dürfen nur die in § 139b Absatz 3 genannten Daten der betroffenen Mitwirkungspflichtigen nach Satz 1 Nummer 1 bis 4 angegeben werden. Das Bundeszentralamt für Steuern entspricht dem Ersuchen, wenn die übermittelten Daten den beim Bundeszentralamt für Steuern hinterlegten Daten entsprechen.
+- 5. der betroffenen publizitätsverpflichteten Unternehmen im Sinne des Absatzes 1 Satz 1 Nummer 1 Buchstabe e
+
+anzugeben, haben die Mitwirkungspflichtigen (§ 90) nach den Nummern 1 bis 5 der mitteilungspflichtigen Stelle diese Daten zu übermitteln; dies gilt auch für den Fall, dass noch nicht feststeht, ob eine in der Mitteilungsverordnung bestimmte Bagatellgrenze für die Übermittlung von Mitteilungen erreicht oder überschritten wird. Wird der Mitwirkungspflicht nach Satz 1 nicht innerhalb von zwei Wochen nach Aufforderung durch die mitteilungspflichtige Stelle entsprochen und weder die Identifikationsnummer noch ein anderes steuerliches Ordnungsmerkmal übermittelt, hat die mitteilungspflichtige Stelle die Möglichkeit, die Identifikationsnummer der betroffenen Mitwirkungspflichtigen nach Satz 1 Nummer 1 bis 4 nach amtlich vorgeschriebenem Datensatz beim Bundeszentralamt für Steuern abzufragen. Die Abfrage ist mindestens zwei Wochen vor dem Zeitpunkt zu stellen, zu dem die Mitteilung nach der Mitteilungsverordnung zu übermitteln ist. In der Abfrage dürfen nur die in § 139b Absatz 3 genannten Daten der betroffenen Mitwirkungspflichtigen nach Satz 1 Nummer 1 bis 4 angegeben werden. Das Bundeszentralamt für Steuern entspricht dem Ersuchen, wenn die übermittelten Daten den beim Bundeszentralamt für Steuern hinterlegten Daten entsprechen.
 
 (+++ § 93a: Zur Anwendung vgl. Art. 97 § 1 EGAO +++)
 
@@ -3390,7 +3402,7 @@ Kommen für die Amtshilfe mehrere Behörden in Betracht, so soll nach Möglichke
 
 Soweit die zwischenstaatliche Rechts- und Amtshilfe Steuern betrifft, die von den Landesfinanzbehörden verwaltet werden, entscheidet das Bundesministerium der Finanzen im Einvernehmen mit der zuständigen obersten Landesbehörde.
 
-(4) Bei der Durchführung der Rechts- und Amtshilfe richten sich die Befugnisse der Finanzbehörden sowie die Rechte und Pflichten der Beteiligten und anderer Personen nach den für Steuern im Sinne von § 1 Absatz 1 geltenden Vorschriften. § 114 findet entsprechende Anwendung. Bei der Übermittlung von Auskünften und Unterlagen gilt für inländische Beteiligte § 91 entsprechend; soweit die Rechts- und Amtshilfe Steuern betrifft, die von den Landesfinanzbehörden verwaltet werden, hat eine Anhörung des inländischen Beteiligten abweichend von § 91 Absatz 1 stets stattzufinden, es sei denn, die Umsatzsteuer ist betroffen, es findet ein Informationsaustausch auf Grund des EU-Amtshilfegesetzes statt oder es liegt eine Ausnahme nach § 91 Absatz 2 oder 3 vor.
+(4) Bei der Durchführung der Rechts- und Amtshilfe richten sich die Befugnisse der Finanzbehörden sowie die Rechte und Pflichten der Beteiligten und anderer Personen nach den für Steuern im Sinne von § 1 Absatz 1 geltenden Vorschriften. § 114 findet entsprechende Anwendung. Bei der Übermittlung von Auskünften und Unterlagen gilt für inländische Beteiligte § 91 entsprechend; soweit die Rechts- und Amtshilfe Steuern betrifft, die von den Landesfinanzbehörden verwaltet werden, hat eine Anhörung des inländischen Beteiligten abweichend von § 91 Absatz 1 stets stattzufinden, es sei denn, die Umsatzsteuer ist betroffen, es findet ein Informationsaustausch auf Grund des EU-Amtshilfegesetzes oder des EU-Beitreibungsgesetzes statt oder es liegt eine Ausnahme nach § 91 Absatz 2 oder 3 vor.
 
 (5) Das Bundesministerium der Finanzen wird ermächtigt, zur Förderung der zwischenstaatlichen Zusammenarbeit durch Rechtsverordnung mit Zustimmung des Bundesrates völkerrechtliche Vereinbarungen über die gegenseitige Rechts- und Amtshilfe auf dem Gebiete des Zollwesens in Kraft zu setzen, wenn sich die darin übernommenen Verpflichtungen im Rahmen der nach diesem Gesetz zulässigen zwischenstaatlichen Rechts- und Amtshilfe halten.
 
@@ -3652,7 +3664,7 @@ außer wenn er nicht oder zu einem späteren Zeitpunkt zugegangen ist; im Zweife
 
 (4) Die öffentliche Bekanntgabe eines Verwaltungsakts wird dadurch bewirkt, dass sein verfügender Teil ortsüblich bekannt gemacht wird. In der ortsüblichen Bekanntmachung ist anzugeben, wo der Verwaltungsakt und seine Begründung eingesehen werden können. Der Verwaltungsakt gilt zwei Wochen nach dem Tag der ortsüblichen Bekanntmachung als bekannt gegeben. In einer Allgemeinverfügung kann ein hiervon abweichender Tag, jedoch frühestens der auf die Bekanntmachung folgende Tag bestimmt werden.
 
-(5) Ein Verwaltungsakt wird zugestellt, wenn dies gesetzlich vorgeschrieben ist oder behördlich angeordnet wird. Die Zustellung richtet sich vorbehaltlich der Sätze 3 und 4 nach den Vorschriften des Verwaltungszustellungsgesetzes. Für die Zustellung an einen Bevollmächtigten gilt abweichend von § 7 Absatz 1 Satz 2 des Verwaltungszustellungsgesetzes Absatz 1 Satz 4 entsprechend. Erfolgt die öffentliche Zustellung durch Bekanntmachung einer Benachrichtigung auf der Internetseite oder in einem elektronischen Portal der Finanzbehörden, können die Anordnung und die Dokumentation nach § 10 Absatz 1 Satz 2 und Absatz 2 Satz 5 des Verwaltungszustellungsgesetzes elektronisch erfolgen.
+(5) Ein Verwaltungsakt wird zugestellt, wenn dies gesetzlich vorgeschrieben ist oder behördlich angeordnet wird. Die Zustellung richtet sich vorbehaltlich der Sätze 3 bis 5 nach den Vorschriften des Verwaltungszustellungsgesetzes. Für die Zustellung an einen Bevollmächtigten gilt abweichend von § 7 Absatz 1 Satz 2 des Verwaltungszustellungsgesetzes Absatz 1 Satz 4 entsprechend. Erfolgt die öffentliche Zustellung durch Bekanntmachung einer Benachrichtigung auf der Internetseite oder in einem elektronischen Portal der Finanzbehörden, können die Anordnung und die Dokumentation nach § 10 Absatz 1 Satz 2 und Absatz 2 Satz 5 des Verwaltungszustellungsgesetzes elektronisch erfolgen. Bei einer elektronischen Pfändung nach § 309a richtet sich abweichend von § 5 des Verwaltungszustellungsgesetzes die Zustellung der elektronischen Pfändungsverfügung nach § 309a Absatz 1 bis 4; § 5 Absatz 3 Satz 1 bis 3 des Verwaltungszustellungsgesetzes gilt entsprechend.
 
 (6) Die Bekanntgabe eines Verwaltungsakts an einen Beteiligten zugleich mit Wirkung für und gegen andere Beteiligte ist zulässig, soweit die Beteiligten einverstanden sind; diese Beteiligten können nachträglich eine Abschrift des Verwaltungsakts verlangen.
 
@@ -3662,7 +3674,15 @@ außer wenn er nicht oder zu einem späteren Zeitpunkt zugegangen ist; im Zweife
 
 - 2. Ehegatten mit ihren Kindern, Lebenspartner mit ihren Kindern oder Alleinstehende mit ihren Kindern,
 
-so reicht es für die Bekanntgabe an alle Beteiligten aus, wenn ihnen eine Ausfertigung unter ihrer gemeinsamen Anschrift übermittelt wird. Betreffen Verwaltungsakte Ehegatten oder Lebenspartner mit gemeinsamer Anschrift, so reicht es für die Bekanntgabe durch Bereitstellung zum Datenabruf nach § 122a an alle Beteiligten aus, wenn einem der Beteiligten eine Ausfertigung zum Datenabruf nach § 122a bereitgestellt wird und dieser Beteiligte nach § 122a Absatz 1 Satz 3 informiert wurde, sofern nicht einer der Beteiligten einen Antrag nach § 122a Absatz 2 gestellt hat. Die Verwaltungsakte sind den Beteiligten einzeln bekannt zu geben, soweit sie dies beantragt haben oder soweit der Finanzbehörde bekannt ist, dass zwischen ihnen ernstliche Meinungsverschiedenheiten bestehen.
+so reicht es für die Bekanntgabe an alle Beteiligten aus, wenn ihnen eine Ausfertigung unter ihrer gemeinsamen Anschrift übermittelt wird. Betreffen Verwaltungsakte Ehegatten oder Lebenspartner und haben diese eine gemeinsame Anschrift, so reicht es für die Bekanntgabe durch Bereitstellung zum Datenabruf nach § 122a an alle Beteiligten aus, wenn einem der Beteiligten eine Ausfertigung zum Datenabruf nach § 122a bereitgestellt wird, sofern nicht einer der Beteiligten einen Antrag nach § 122a Absatz 2 gestellt hat. Die Verwaltungsakte sind den Beteiligten einzeln bekannt zu geben, wenn
+
+- 1. sie keine gemeinsame Anschrift haben,
+
+- 2. sie dies beantragt haben oder
+
+- 3. der Finanzbehörde bekannt ist, dass zwischen ihnen ernstliche Meinungsverschiedenheiten bestehen.
+
+In den Fällen des Satzes 3 ist § 122a Absatz 1 nicht anzuwenden.
 
 (+++ § 122: Zur Anwendung vgl. Art. 97 §§ 1 u. 80 EGAO +++)
 
@@ -3917,6 +3937,8 @@ In den Fällen von Satz 1 Nummer 3 ist auch anzugeben, bei welcher Finanzbehörd
 (6) Die Übermittlung des länderbezogenen Berichts an das Bundeszentralamt für Steuern hat spätestens ein Jahr nach Ablauf des Wirtschaftsjahres zu erfolgen, für das der länderbezogene Bericht zu erstellen ist. Abweichend von Satz 1 gilt in den Fällen von Absatz 4 Satz 4 die dort genannte Frist für die Übermittlung des länderbezogenen Berichts. Die Übermittlung hat nach amtlich vorgeschriebenem Datensatz durch Datenfernübertragung zu erfolgen.
 
 (7) Das Bundeszentralamt für Steuern übermittelt alle ihm zugegangenen länderbezogenen Berichte an die jeweils zuständige Finanzbehörde. Enthält ein länderbezogener Bericht Angaben im Sinne von Absatz 2 für einen Vertragsstaat der völkerrechtlichen Vereinbarungen, übermittelt das Bundeszentralamt für Steuern auf Grundlage dieser völkerrechtlichen Vereinbarungen den ihm zugegangenen länderbezogenen Bericht an die zuständige Behörde des jeweiligen Vertragsstaates. Das Bundeszentralamt für Steuern nimmt die länderbezogenen Berichte entgegen, die ihm von den zuständigen Behörden der in Satz 2 genannten Vertragsstaaten übermittelt worden sind, und übermittelt diese an die jeweils zuständige Finanzbehörde. Das Bundeszentralamt für Steuern kann länderbezogene Berichte im Rahmen der ihm gesetzlich übertragenen Aufgaben auswerten. Das Bundeszentralamt für Steuern speichert die länderbezogenen Berichte und löscht sie mit Ablauf des 15. Jahres, das dem Jahr der Übermittlung folgt.
+
+(8) Erkennt ein Unternehmen nachträglich, dass ein abgegebener länderbezogener Bericht unrichtig oder unvollständig ist, so ist es verpflichtet, unverzüglich sowohl die Unrichtigkeit oder Unvollständigkeit anzuzeigen als auch die erforderliche Richtigstellung vorzunehmen.
 
 (+++ § 138a: Zur Anwendung vgl. Art. 97 §§ 1, 31 u. 37 EGAO +++)
 
@@ -4970,11 +4992,19 @@ abgegeben wurde.
 
 - 4. bei jährlich abzugebenden Lohnsteueranmeldungen, bei Anmeldungen von Umsatzsteuer-Sondervorauszahlungen nach § 48 Absatz 2 der Umsatzsteuer-Durchführungsverordnung, bei jährlich abzugebenden Versicherungsteuer- und Feuerschutzsteueranmeldungen sowie bei Erklärungen nach § 95 des Mindeststeuergesetzes.
 
-(4) Sind mehrere Personen zur Abgabe einer Steuererklärung verpflichtet, kann die Finanzbehörde nach ihrem Ermessen entscheiden, ob sie den Verspätungszuschlag gegen eine der erklärungspflichtigen Personen, gegen mehrere der erklärungspflichtigen Personen oder gegen alle erklärungspflichtigen Personen festsetzt. Wird der Verspätungszuschlag gegen mehrere oder gegen alle erklärungspflichtigen Personen festgesetzt, sind diese Personen Gesamtschuldner des Verspätungszuschlags. In Fällen des § 180 Absatz 1 Satz 1 Nummer 2 Buchstabe a ist der Verspätungszuschlag festzusetzen
+(4) Sind mehrere Personen zur Abgabe einer Steuererklärung verpflichtet, kann die Finanzbehörde nach ihrem Ermessen entscheiden, ob sie den Verspätungszuschlag gegen eine der erklärungspflichtigen Personen, gegen mehrere der erklärungspflichtigen Personen oder gegen alle erklärungspflichtigen Personen festsetzt. In diesen Fällen ist der Verspätungszuschlag vorrangig gegenüber der Person oder Personenvereinigung festzusetzen,
+
+- 1. gegen die die Steuer oder der Steuermessbetrag festgesetzt wird oder
+
+- 2. die die Steuer als Steuer- oder Entrichtungsschuldner anzumelden und zu entrichten hat;
+
+dies gilt bei Zerlegung eines Steuermessbetrags entsprechend. In den Fällen des § 180 Absatz 1 Satz 1 Nummer 2 Buchstabe a ist der Verspätungszuschlag festzusetzen
 
 - 1. bei rechtsfähigen Personenvereinigungen vorrangig gegen die Personenvereinigung und
 
 - 2. bei nicht rechtsfähigen Personenvereinigungen vorrangig gegen die nach § 181 Absatz 2 Satz 2 Nummer 4 erklärungspflichtigen Personen.
+
+In den Fällen der Zusammenveranlagung ist der Verspätungszuschlag gegen alle erklärungspflichtigen Personen festzusetzen. Wird der Verspätungszuschlag gegen mehrere oder gegen alle erklärungspflichtigen Personen festgesetzt, sind diese Personen Gesamtschuldner des Verspätungszuschlags.
 
 (5) Der Verspätungszuschlag beträgt vorbehaltlich des Satzes 2, der Absätze 8 und 13 Satz 2 für jeden angefangenen Monat der eingetretenen Verspätung 0,25 Prozent der festgesetzten Steuer, mindestens jedoch 10 Euro für jeden angefangenen Monat der eingetretenen Verspätung. Für Steuererklärungen, die sich auf ein Kalenderjahr oder auf einen gesetzlich bestimmten Zeitpunkt beziehen, beträgt der Verspätungszuschlag für jeden angefangenen Monat der eingetretenen Verspätung 0,25 Prozent der um die festgesetzten Vorauszahlungen und die anzurechnenden Steuerabzugsbeträge verminderten festgesetzten Steuer, mindestens jedoch 25 Euro für jeden angefangenen Monat der eingetretenen Verspätung. Wurde ein Erklärungspflichtiger von der Finanzbehörde erstmals nach Ablauf der gesetzlichen Erklärungsfrist zur Abgabe einer Steuererklärung innerhalb einer dort bezeichneten Frist aufgefordert und konnte er bis zum Zugang dieser Aufforderung davon ausgehen, keine Steuererklärung abgeben zu müssen, so ist der Verspätungszuschlag nur für die Monate zu berechnen, die nach dem Ablauf der in der Aufforderung bezeichneten Erklärungsfrist begonnen haben.
 
@@ -5048,9 +5078,9 @@ Für Verfügungsberechtigte sind § 11 Absatz 4 und 6, § 12 Absatz 1 und 2 und 
 
 Der Vertragspartner sowie gegebenenfalls für ihn handelnde Personen haben dem Kreditinstitut die nach Satz 1 zu erhebenden Daten mitzuteilen und sich im Laufe der Geschäftsbeziehung ergebende Änderungen unverzüglich anzuzeigen. Die Sätze 1 und 2 sind nicht anzuwenden bei Kreditkonten, wenn der Kredit ausschließlich der Finanzierung privater Konsumgüter dient und der Kreditrahmen einen Betrag von 12 000 Euro nicht übersteigt.
 
-(2b) Teilen der Vertragspartner oder gegebenenfalls für ihn handelnde Personen dem Kreditinstitut die nach Absatz 2a Satz 1 Nummer 1 zu erfassende Identifikationsnummer einer betroffenen Person bis zur Begründung der Geschäftsbeziehung nicht mit und hat das Kreditinstitut die Identifikationsnummer dieser Person auch nicht aus anderem Anlass rechtmäßig erfasst, hat es sie bis zum Ablauf des dritten Monats nach Begründung der Geschäftsbeziehung in einem maschinellen Verfahren beim Bundeszentralamt für Steuern zu erfragen. In der Anfrage dürfen nur die in § 139b Absatz 3 genannten Daten der betroffenen Person angegeben werden. Das Bundeszentralamt für Steuern teilt dem Kreditinstitut die Identifikationsnummer der betroffenen Person mit, sofern die übermittelten Daten mit den bei ihm nach § 139b Absatz 3 gespeicherten Daten übereinstimmen.
+(2b) Teilen der Vertragspartner oder gegebenenfalls für ihn handelnde Personen dem Kreditinstitut die nach Absatz 2a Satz 1 Nummer 1 zu erfassende Identifikationsnummer einer betroffenen Person bis zur Begründung der Geschäftsbeziehung nicht mit und hat das Kreditinstitut die Identifikationsnummer dieser Person auch nicht aus anderem Anlass rechtmäßig erfasst, hat es sie bis zum Ablauf des dritten Monats nach Begründung der Geschäftsbeziehung in einem maschinellen Verfahren beim Bundeszentralamt für Steuern zu erfragen. In der Anfrage dürfen nur die in § 139b Absatz 3 genannten Daten der betroffenen Person angegeben werden. Das Bundeszentralamt für Steuern teilt dem Kreditinstitut die Identifikationsnummer der betroffenen Person mit, sofern die übermittelten Daten mit den bei ihm nach § 139b Absatz 3 gespeicherten Daten übereinstimmen. Die Sätze 1 bis 3 gelten für Institute im Sinne des Zahlungsdiensteaufsichtsgesetzes entsprechend.
 
-(2c) Soweit das Kreditinstitut die nach Absatz 2a Satz 1 zu erhebenden Daten auf Grund unzureichender Mitwirkung des Vertragspartners und gegebenenfalls für ihn handelnder Personen nicht ermitteln kann, hat es dies auf dem Konto festzuhalten. In diesem Fall hat das Kreditinstitut dem Bundeszentralamt für Steuern die betroffenen Konten sowie die hierzu nach Absatz 2 erhobenen Daten mitzuteilen; diese Daten sind für alle in einem Kalenderjahr eröffneten Konten bis Ende Februar des Folgejahrs zu übermitteln.
+(2c) Soweit das Kreditinstitut die nach Absatz 2a Satz 1 zu erhebenden Daten auf Grund unzureichender Mitwirkung des Vertragspartners und gegebenenfalls für ihn handelnder Personen nicht ermitteln kann, hat es dies auf dem Konto festzuhalten.
 
 (2d) Die Finanzbehörden können für einzelne Fälle oder für bestimmte Fallgruppen Erleichterungen zulassen, wenn die Einhaltung der Pflichten nach den Absätzen 2 bis 2c unverhältnismäßige Härten mit sich bringt und die Besteuerung durch die Erleichterung nicht beeinträchtigt wird.
 
@@ -5344,7 +5374,7 @@ beginnt die Festsetzungsfrist frühestens mit Ablauf des Kalenderjahres, in dem 
 
   - d) soweit dies sonst gesetzlich zugelassen ist; die §§ 130 und 131 gelten nicht.
 
-Dies gilt auch dann, wenn der Steuerbescheid durch Einspruchsentscheidung bestätigt oder geändert worden ist. In den Fällen des Satzes 2 ist Satz 1 Nummer 2 Buchstabe a ebenfalls anzuwenden, wenn der Steuerpflichtige vor Ablauf der Klagefrist zugestimmt oder den Antrag gestellt hat; Erklärungen und Beweismittel, die nach § 364b Absatz 2 in der Einspruchsentscheidung nicht berücksichtigt wurden, dürfen hierbei nicht berücksichtigt werden.
+Dies gilt auch dann, wenn der Steuerbescheid durch Einspruchsentscheidung bestätigt oder geändert worden ist.
 
 (2) Absatz 1 gilt auch für einen Verwaltungsakt, durch den ein Antrag auf Erlass, Aufhebung oder Änderung eines Steuerbescheids ganz oder teilweise abgelehnt wird.
 
@@ -6296,7 +6326,13 @@ Ansprüche aus dem Steuerschuldverhältnis (§ 37) werden nur verzinst, soweit d
 
 (1) Die Zinsen betragen für jeden Monat einhalb Prozent. Sie sind von dem Tag an, an dem der Zinslauf beginnt, nur für volle Monate zu zahlen; angefangene Monate bleiben außer Ansatz. Erlischt der zu verzinsende Anspruch durch Aufrechnung, gilt der Tag, an dem die Schuld des Aufrechnenden fällig wird, als Tag der Zahlung.
 
-(1a) In den Fällen des § 233a betragen die Zinsen abweichend von Absatz 1 Satz 1 ab dem 1. Januar 2019 0,15 Prozent für jeden Monat, das heißt 1,8 Prozent für jedes Jahr.
+(1a) In den Fällen des § 233a betragen die Zinsen abweichend von Absatz 1 Satz 1 für jeden Monat
+
+- 1. bis zum 31. Dezember 2018 0,5 Prozent,
+
+- 2. ab dem 1. Januar 2019 bis zum 31. Dezember 2026 0,15 Prozent,
+
+- 3. ab dem 1. Januar 2027 0,3 Prozent.
 
 (1b) Sind für einen Zinslauf unterschiedliche Zinssätze maßgeblich, ist der Zinslauf in Teilverzinsungszeiträume aufzuteilen. Die Zinsen für die Teilverzinsungszeiträume sind jeweils tageweise zu berechnen. Hierbei wird jeder Kalendermonat unabhängig von der tatsächlichen Anzahl der Kalendertage mit 30 Zinstagen und jedes Kalenderjahr mit 360 Tagen gerechnet.
 
@@ -6922,6 +6958,26 @@ Auf Antrag des Vollstreckungsschuldners oder aus besonderen Zweckmäßigkeitsgr�
 
 (3) Bei Pfändung des Guthabens eines Kontos des Vollstreckungsschuldners bei einem Kreditinstitut gelten die §§ 833a und 907 der Zivilprozessordnung entsprechend.
 
+### § 309a Elektronische Pfändung bei einem Kreditinstitut
+
+(1) Abweichend von § 309 Absatz 1 können bei einem Kreditinstitut Forderungen, Ansprüche und andere Vermögensrechte aus den bestehenden bankmäßigen Geschäftsbeziehungen elektronisch nach amtlich vorgeschriebenem Datensatz über ein sicheres Verfahren nach § 87a Absatz 7 Satz 1 oder Absatz 8 Satz 1 gepfändet werden. Sichere Verfahren nach Satz 1 sind auch die Verfahren gemäß § 130a Absatz 4 der Zivilprozessordnung, wobei die Finanzbehörde an die Stelle des Gerichts tritt. Die Sätze 1 und 2 gelten auch für das Gebot an den Vollstreckungsschuldner nach § 309 Absatz 1 Satz 1.
+
+(2) Kreditinstitute haben für die Zustellung der elektronischen Pfändungsverfügung eines der folgenden Postfächer nach Maßgabe der genannten Bestimmungen zu eröffnen:
+
+- 1. ein besonderes elektronisches Bürger- und Organisationenpostfach nach § 10 der Elektronischer-Rechtsverkehr-Verordnung,
+
+- 2. ein besonderes elektronisches Behördenpostfach nach § 6 der Elektronischer-Rechtsverkehr-Verordnung oder
+
+- 3. ein Postfach in einem Organisationskonto nach § 2 Absatz 5 Satz 4 des Onlinezugangsgesetzes.
+
+(3) Bei der Zustellung an elektronische Postfächer nach Absatz 2 Nummer 1 und 2 dient als Nachweis der Zustellung der elektronischen Pfändungsverfügung die automatisierte Eingangsbestätigung. Der Zeitpunkt der Zustellung ist der in der automatisierten Eingangsbestätigung ausgewiesene Zeitpunkt des Eingangs der elektronischen Pfändungsverfügung in dem vom Kreditinstitut eröffneten elektronischen Postfach.
+
+(4) Bei der Zustellung an ein elektronisches Postfach nach Absatz 2 Nummer 3 gilt als Nachweis der Zustellung der elektronischen Pfändungsverfügung die automatisierte Bestätigung über die Bereitstellung zum Datenabruf. Der Zeitpunkt der Zustellung ist der in der automatisierten Bestätigung ausgewiesene Zeitpunkt der Bereitstellung der elektronischen Pfändungsverfügung in dem vom Kreditinstitut eröffneten elektronischen Postfach. Das Kreditinstitut ist am Tag der Bereitstellung elektronisch über die Abrufmöglichkeit und den Zeitpunkt der Zustellung zu benachrichtigen.
+
+(5) In den Fällen des Absatzes 1 hat die Übermittlung der Erklärung nach § 316 durch das Kreditinstitut und die weitere Abwicklung des Pfändungsverfahrens grundsätzlich elektronisch über die sicheren Verfahren im Sinne des Absatzes 1 zu erfolgen. Der elektronische Austausch gemäß Satz 1 erfolgt nach amtlich vorgeschriebenem Datensatz.
+
+(6) Das Bundesministerium der Finanzen bestimmt im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und den obersten Finanzbehörden der Länder die Datensätze nach den Absätzen 1 und 5 und macht die Datensätze durch ein im Bundessteuerblatt zu veröffentlichendes Schreiben bekannt.
+
 ### § 310 Pfändung einer durch Hypothek gesicherten Forderung
 
 (1) Zur Pfändung einer Forderung, für die eine Hypothek besteht, ist außer der Pfändungsverfügung die Aushändigung des Hypothekenbriefs an die Vollstreckungsbehörde erforderlich. Die Übergabe gilt als erfolgt, wenn der Vollziehungsbeamte den Brief wegnimmt. Ist die Erteilung des Hypothekenbriefs ausgeschlossen, so muss die Pfändung in das Grundbuch eingetragen werden; die Eintragung erfolgt auf Grund der Pfändungsverfügung auf Ersuchen der Vollstreckungsbehörde.
@@ -6956,7 +7012,7 @@ Forderungen aus Wechseln und anderen Papieren, die durch Indossament übertragen
 
 ### § 314 Einziehungsverfügung
 
-(1) Die Vollstreckungsbehörde ordnet die Einziehung der gepfändeten Forderung an. § 309 Absatz 2 gilt entsprechend.
+(1) Die Vollstreckungsbehörde ordnet die Einziehung der gepfändeten Forderung an. § 309 Absatz 2 und § 309a gelten entsprechend.
 
 (2) Die Einziehungsverfügung kann mit der Pfändungsverfügung verbunden werden.
 
@@ -7306,21 +7362,21 @@ Befugt, Einspruch einzulegen, ist nur, wer geltend macht, durch einen Verwaltung
 
 ### § 352 Einspruchsbefugnis bei der gesonderten und einheitlichen Feststellung
 
-(1) Gegen Bescheide über die gesonderte und einheitliche Feststellung von Besteuerungsgrundlagen können Einspruch einlegen:
+(1) Gegen alle Verwaltungsakte, die nach diesem Gesetz und den Steuergesetzen mit der gesonderten und einheitlichen Feststellung zusammenhängen, können Einspruch einlegen:
 
 - 1. bei rechtsfähigen Personenvereinigungen:
 
   - a) die Personenvereinigung,
 
-  - b) wenn die rechtsfähige Personenvereinigung nicht mehr besteht, jeder Gesellschafter oder Gemeinschafter, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+  - b) wenn die rechtsfähige Personenvereinigung nicht mehr besteht, jeder Gesellschafter oder Gemeinschafter, gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte;
 
 - 2. bei nicht rechtsfähigen Personenvereinigungen und in sonstigen Fällen:
 
-  - a) der Einspruchsbefugte im Sinne des Absatzes 2,
+  - a) der Einspruchsbefugte nach Absatz 2,
 
-  - b) wenn Personen nach Buchstabe a nicht vorhanden sind, jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+  - b) wenn Personen nach Buchstabe a nicht vorhanden sind, jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte;
 
-- 3. in den Fällen des § 183 Absatz 2 Satz 1 Nummer 2 oder des § 183a Absatz 2 Satz 1 Nummer 2 jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+- 3. in den Fällen des § 183 Absatz 2 Satz 1 Nummer 2 oder des § 183a Absatz 2 Satz 1 Nummer 2 jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte;
 
 - 4. soweit es sich darum handelt, wer an dem festgestellten Betrag beteiligt ist und wie dieser sich auf die einzelnen Beteiligten verteilt, jeder, der durch die Feststellungen hierzu berührt wird;
 
@@ -7472,11 +7528,13 @@ Die Einspruchsentscheidung ist zu begründen, mit einer Rechtsbehelfsbelehrung z
 
 (1) Über den Einspruch entscheidet die Finanzbehörde, die den Verwaltungsakt erlassen hat, durch Einspruchsentscheidung. Ist für den Steuerfall nachträglich eine andere Finanzbehörde zuständig geworden, so entscheidet diese Finanzbehörde; § 26 Satz 2 bleibt unberührt.
 
-(2) Die Finanzbehörde, die über den Einspruch entscheidet, hat die Sache in vollem Umfang erneut zu prüfen. Der Verwaltungsakt kann auch zum Nachteil des Einspruchsführers geändert werden, wenn dieser auf die Möglichkeit einer verbösernden Entscheidung unter Angabe von Gründen hingewiesen und ihm Gelegenheit gegeben worden ist, sich hierzu zu äußern. Einer Einspruchsentscheidung bedarf es nur insoweit, als die Finanzbehörde dem Einspruch nicht abhilft.
+(2) Die Finanzbehörde, die über den Einspruch entscheidet, ist berechtigt, die Sache in vollem Umfang erneut zu prüfen. Der Verwaltungsakt kann auch zum Nachteil des Einspruchsführers geändert werden, wenn dieser auf die Möglichkeit einer verbösernden Entscheidung unter Angabe von Gründen hingewiesen und ihm Gelegenheit gegeben worden ist, sich hierzu zu äußern. Einer Einspruchsentscheidung bedarf es nur insoweit, als die Finanzbehörde dem Einspruch nicht abhilft.
 
 (2a) Die Finanzbehörde kann vorab über Teile des Einspruchs entscheiden, wenn dies sachdienlich ist. Sie hat in dieser Entscheidung zu bestimmen, hinsichtlich welcher Teile Bestandskraft nicht eintreten soll.
 
 (2b) Anhängige Einsprüche, die eine vom Gerichtshof der Europäischen Union, vom Bundesverfassungsgericht oder vom Bundesfinanzhof entschiedene Rechtsfrage betreffen und denen nach dem Ausgang des Verfahrens vor diesen Gerichten nicht abgeholfen werden kann, können durch Allgemeinverfügung insoweit zurückgewiesen werden. Sachlich zuständig für den Erlass der Allgemeinverfügung ist die oberste Finanzbehörde. Die Allgemeinverfügung ist im Bundessteuerblatt und auf den Internetseiten des Bundesministeriums der Finanzen zu veröffentlichen. Sie gilt am Tag nach der Herausgabe des Bundessteuerblattes, in dem sie veröffentlicht wird, als bekannt gegeben. Abweichend von § 47 Absatz 1 der Finanzgerichtsordnung endet die Klagefrist mit Ablauf eines Jahres nach dem Tag der Bekanntgabe. § 63 Absatz 1 Nummer 1 der Finanzgerichtsordnung gilt auch, soweit ein Einspruch durch eine Allgemeinverfügung nach Satz 1 zurückgewiesen wurde.
+
+(2c) Anhängige Einsprüche, die ausschließlich vom Gerichtshof der Europäischen Union, vom Bundesverfassungsgericht oder vom Bundesfinanzhof entschiedene Rechtsfragen betreffen und denen nach dem Ausgang der Verfahren vor diesen Gerichten nicht abgeholfen werden kann, können durch Allgemeinverfügung vollumfänglich zurückgewiesen werden. Absatz 2b Satz 2 bis 6 gilt entsprechend.
 
 (3) Richtet sich der Einspruch gegen einen Verwaltungsakt, den eine Behörde auf Grund gesetzlicher Vorschrift für die zuständige Finanzbehörde erlassen hat, so entscheidet die zuständige Finanzbehörde über den Einspruch. Auch die für die zuständige Finanzbehörde handelnde Behörde ist berechtigt, dem Einspruch abzuhelfen.
 
@@ -7678,7 +7736,7 @@ und dadurch ermöglicht, Steuern zu verkürzen oder nicht gerechtfertigte Steuer
 
 - 1b. (weggefallen)
 
-- 1c. entgegen § 138a Absatz 1, 3 oder 4 eine Übermittlung des länderbezogenen Berichts oder entgegen § 138a Absatz 4 Satz 3 eine Mitteilung nicht, nicht vollständig oder nicht rechtzeitig (§ 138a Absatz 6) macht,
+- 1c. entgegen § 138a Absatz 1, 3 oder 4 den länderbezogenen Bericht nicht, nicht rechtzeitig, unrichtig oder unvollständig übermittelt, entgegen § 138a Absatz 4 Satz 3 eine Mitteilung nicht, nicht rechtzeitig, unrichtig oder unvollständig macht oder die Anzeige oder die Richtigstellung nach § 138a Absatz 8 nicht unverzüglich vornimmt,
 
 - 1d. der Mitteilungspflicht nach § 138b Absatz 1 bis 3 nicht, nicht vollständig oder nicht rechtzeitig nachkommt,
 

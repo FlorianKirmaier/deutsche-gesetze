@@ -3,6 +3,7 @@
 - **Abkürzung:** BMDVBeihÜbertrAnO
 - **Ausfertigung:** 2025-03-26
 - **Fundstelle:** BGBl. I 2025, Nr. 97
+- **Stand:** Geändert durch Art. 1 AnO v. 22.12.2026 I Nr. 435
 - **Quelle:** <https://www.gesetze-im-internet.de/bmdvbeih_bertrano/> (BJNR0610A0025.xml)
 
 > (+++ Textnachweis ab: 1.4.2025 +++)

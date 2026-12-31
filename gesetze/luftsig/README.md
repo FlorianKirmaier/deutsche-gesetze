@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2005-01-11
 - **Fundstelle:** BGBl I 2005, 78
 - **Stand:** Zuletzt geändert durch Art. 12 Abs. 16 G v. 22.10.2026 I Nr. 318
+- **Hinweis:** Änderung durch Art. 23 Abs. 14 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/luftsig/> (BJNR007810005.xml)
 
 > (+++ Textnachweis ab: 15.1.2005 +++) (+++ Zur Anwendung vgl. §§ 9a u. 22 +++) (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 11.3.2026 I Nr. 68 +++)

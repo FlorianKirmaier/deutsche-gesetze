@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2013-05-03
 - **Fundstelle:** BGBl I 2013, 1084
 - **Stand:** Zuletzt geändert durch Art. 10 G v. 22.7.2026 I Nr. 222
+- **Hinweis:** Änderung durch Art. 23 Abs. 21 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bmg/> (BJNR108410013.xml)
 
 > (+++ Textnachweis ab: 1.11.2015 +++)

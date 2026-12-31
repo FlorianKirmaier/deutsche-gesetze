@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2002-08-29
 - **Fundstelle:** BGBl I 2002, 3478
 - **Stand:** Zuletzt geändert durch Art. 1 V v. 11.5.2026 I Nr. 133
+- **Hinweis:** Änderung durch Art. 13 G v. 21.12.2026 I Nr. 436 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Quelle:** <https://www.gesetze-im-internet.de/bimschv_32/> (BJNR347810002.xml)
 
 > (+++ Textnachweis ab: 6.9.2002 +++)(+++ Amtlicher Hinweis des Normgebers auf EG-Recht: Umsetzung der EURL 2024/2839 (CELEX Nr: 32024L2839) EURL 2024/2749 (CELEX Nr: 32024L2749) +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 22.10.2025 I Nr. 249 +++)(+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 11.5.2026 I Nr. 133 +++)
@@ -154,7 +155,7 @@ Das Datum nach Satz 2 Nummer 1 darf nicht nach dem letzten Tag des Zeitraums lie
 
 ### § 7 Betrieb in Wohngebieten
 
-(1) In reinen, allgemeinen und besonderen Wohngebieten, Kleinsiedlungsgebieten, Sondergebieten, die der Erholung dienen, Kur- und Klinikgebieten und Gebieten für die Fremdenbeherbergung nach den §§ 2, 3, 4, 4a, 10 und 11 Abs. 2 der Baunutzungsverordnung sowie auf dem Gelände von Krankenhäusern und Pflegeanstalten dürfen im Freien
+(1) In reinen, allgemeinen und besonderen Wohngebieten, Kleinsiedlungsgebieten, Sondergebieten, die der Erholung dienen, Kur- und Klinikgebieten und Gebieten für die Fremdenbeherbergung nach den §§ 2, 3, 4, 4a, 10 und 11 Abs. 2 der jeweils anwendbaren Fassung der Baunutzungsverordnung sowie auf dem Gelände von Krankenhäusern und Pflegeanstalten dürfen im Freien
 
 - 1. Geräte und Maschinen nach dem Anhang an Sonn- und Feiertagen ganztägig sowie an Werktagen in der Zeit von 20.00 Uhr bis 07.00 Uhr nicht betrieben werden,
 

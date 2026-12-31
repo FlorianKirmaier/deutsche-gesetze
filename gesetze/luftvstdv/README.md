@@ -4,6 +4,7 @@
 - **Ausfertigung:** 2012-08-22
 - **Fundstelle:** BGBl I 2012, 1812
 - **Stand:** Zuletzt geändert durch Art. 8 V v. 14.8.2020 I 1960
+- **Hinweis:** Änderung durch Art. 24 Abs. 11 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt
 - **Sonst:** Mittelbare Änderung durch Art. 154a Nr. 2 u. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 - **Quelle:** <https://www.gesetze-im-internet.de/luftvstdv/> (BJNR181200012.xml)
 

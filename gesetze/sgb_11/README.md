@@ -4,6 +4,10 @@
 - **Ausfertigung:** 1994-05-26
 - **Fundstelle:** BGBl I 1994, 1014, 1015
 - **Stand:** Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383
+- **Hinweis:** Änderung durch Art. 8 G v. 21.12.2026 I Nr. 433 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 1 G v. 22.12.2026 I Nr. 438 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 2 G v. 22.12.2026 I Nr. 438 mWv 1.7.2027 u. 1.1.2028 noch nicht berücksichtigt
+- **Hinweis:** Änderung durch Art. 3 G v. 22.12.2026 I Nr. 438 mWv 1.1.2029 noch nicht berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/sgb_11/> (BJNR101500994.xml)
 
 > (+++ Textnachweis ab: 1.6.1994 +++)
@@ -2437,7 +2441,7 @@ Die Mittel der Pflegekasse umfassen die Betriebsmittel und die Rücklage.
 
 (4) Die dem Bundesamt für Soziale Sicherung bei der Verwaltung des Ausgleichsfonds entstehenden Kosten werden durch die Mittel des Ausgleichsfonds gedeckt. Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Arbeit und Soziales durch Rechtsverordnung ohne Zustimmung des Bundesrates Vorschriften zu erlassen, die Näheres zu der Erstattung der Verwaltungskosten regeln.
 
-(5) Für das Haushalts- und Rechnungswesen des Ausgleichsfonds gelten die §§ 76 und 77 Absatz 1 Satz 1 und Absatz 1a Satz 1 bis 3 entsprechend; für die Anlage der Mittel gelten die §§ 80, 83 Absatz 1 und 2 bis 4, die §§ 84 und 86 des Vierten Buches entsprechend. Die Mittel des Ausgleichsfonds können abweichend von § 83 Absatz 1 Nummer 2 Buchstabe b und c sowie Nummer 4 Buchstabe c des Vierten Buches angelegt werden bei Kreditinstituten, die die geltenden Vorschriften über das Eigenkapital und die Liquidität einhalten. Die Einhaltung der Vorschriften über das Eigenkapital und die Liquidität ist regelmäßig, mindestens jährlich, zu überprüfen.
+(5) Für das Haushalts- und Rechnungswesen des Ausgleichsfonds gelten die §§ 76 und 77 Absatz 1 Satz 1 und Absatz 1a Satz 1 bis 3 entsprechend; für die Anlage der Mittel gelten die §§ 80, 83 Absatz 1 und 2 bis 4 sowie § 86 des Vierten Buches entsprechend. Die Mittel des Ausgleichsfonds können abweichend von § 83 Absatz 1 Nummer 2 Buchstabe b und c sowie Nummer 4 Buchstabe c des Vierten Buches angelegt werden bei Kreditinstituten, die die geltenden Vorschriften über das Eigenkapital und die Liquidität einhalten. Die Einhaltung der Vorschriften über das Eigenkapital und die Liquidität ist regelmäßig, mindestens jährlich, zu überprüfen.
 
 ### § 66 Finanzausgleich
 

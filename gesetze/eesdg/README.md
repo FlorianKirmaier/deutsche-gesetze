@@ -3,7 +3,7 @@
 - **Abkürzung:** EESDG
 - **Ausfertigung:** 2023-04-20
 - **Fundstelle:** BGBl I 2023, Nr. 106 (2025 I Nr. 202)
-- **Stand:** Geändert durch Art. 4 G v. 27.10.2025 I Nr. 256
+- **Stand:** Zuletzt geändert durch Art. 23 Abs. 12 G v. 21.12.2026 I Nr. 432
 - **Sonst:** Das G ist gem. Bek. v. 3.9.2025 I Nr. 202 am 12.10.2025 in Kraft getreten
 - **Quelle:** <https://www.gesetze-im-internet.de/eesdg/> (BJNR06A0B0023.xml)
 
