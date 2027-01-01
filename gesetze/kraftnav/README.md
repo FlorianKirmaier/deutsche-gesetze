@@ -203,7 +203,7 @@ verfügt.
 
 (2) Vorbehaltlich des Satzes 3 hat der Anschlussnehmer Kosten, die im Zuge einer erforderlichen Ertüchtigung des Netzanschlusspunktes anfallen, insoweit zu tragen, als sie durch ausschließlich vom Anschlussnehmer genutzte Betriebsmittel verursacht sind. Satz 1 gilt für Kosten von Maßnahmen zum Ausbau des Netzes bis zum nächsten Netzknoten im Sinne von § 6 Abs. 1 Satz 1 entsprechend. Anschaffungs- und Herstellungskosten von Betriebsmitteln, die in das Eigentum des Netzbetreibers oder von Dritten übergehen, hat der Anschlussnehmer nicht zu tragen.
 
-(3) Kosten zur Verstärkung des Netzes sowie einen Baukostenzuschuss hat der Anschlussnehmer nicht zu tragen.
+(3) Kosten zur Verstärkung des Netzes hat der Anschlussnehmener nicht zu tragen. Regelungen zu Baukostenzuschüssen bleiben hiervon unbe- rührt.
 
 (+++ § 8: Zur Anwendung vgl. § 3 Abs. 1 Satz 3 KWKG 2016 +++)
 

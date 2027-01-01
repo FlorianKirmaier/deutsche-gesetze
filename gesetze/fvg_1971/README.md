@@ -196,6 +196,8 @@ Bundesfinanzbehörden sind
 
   Das Bundeszentralamt für Steuern bedient sich zur Durchführung dieser Aufgaben der Deutschen Rentenversicherung Bund, soweit diese zentrale Stelle im Sinne des § 81 des Einkommensteuergesetzes ist, im Wege der Organleihe. Die Deutsche Rentenversicherung Bund unterliegt insoweit der Fachaufsicht des Bundeszentralamtes für Steuern. Das Nähere, insbesondere die Höhe der Verwaltungskostenerstattung, wird durch Verwaltungsvereinbarung geregelt;
 
+- 18a. die Gewährung der Frühstartrente nach dem Frühstartrentengesetz. Nummer 18 Satz 2 bis 4 gilt entsprechend;
+
 - 19. die zentrale Sammlung der von den Finanzbehörden übermittelten Angaben über erteilte Freistellungsbescheinigungen nach § 48b des Einkommensteuergesetzes und die Erteilung von Auskünften im Wege einer elektronischen Abfrage an den Leistungsempfänger im Sinne des § 48 Abs. 1 Satz 1 des Einkommensteuergesetzes über die übermittelten Freistellungsbescheinigungen;
 
 - 20. den Einzug der einheitlichen Pauschsteuer nach § 40a Abs. 2 des Einkommensteuergesetzes. Das Bundeszentralamt für Steuern bedient sich zur Durchführung dieser Aufgabe der Deutschen Rentenversicherung Knappschaft-Bahn-See als Träger der knappschaftlichen Rentenversicherung im Wege der Organleihe. Das Nähere, insbesondere die Höhe der Verwaltungskostenerstattung, wird durch Verwaltungsvereinbarung geregelt. Die Deutsche Rentenversicherung Knappschaft-Bahn-See als Träger der knappschaftlichen Rentenversicherung gilt für die Durchführung dieser Aufgabe als Bundesfinanzbehörde und unterliegt insoweit der Fachaufsicht des Bundeszentralamtes für Steuern.

@@ -1927,7 +1927,7 @@ Stimmt der Zivilsenat der Verfahrensführung in englischer Sprache zu, so gilt �
 
 (3) Der Beschuldigte kann auf eine schriftliche Übersetzung nur wirksam verzichten, wenn er zuvor über sein Recht auf eine schriftliche Übersetzung nach den Absätzen 1 und 2 und über die Folgen eines Verzichts auf eine schriftliche Übersetzung belehrt worden ist. Die Belehrung nach Satz 1 und der Verzicht des Beschuldigten sind zu dokumentieren.
 
-(4) Absatz 1 gilt entsprechend für Personen, die nach § 395 der Strafprozessordnung berechtigt sind, sich der öffentlichen Klage mit der Nebenklage anzuschließen.
+(4) Absatz 1 gilt entsprechend für Personen, die nach § 395 der Strafprozessordnung berechtigt sind, sich der öffentlichen Klage mit der Nebenklage anzuschließen. Für eine Person, der nach § 406g Absatz 3 der Strafprozessordnung ein psychosozialer Prozessbegleiter beigeordnet worden ist, gilt Absatz 1 entsprechend mit der Maßgabe, dass das Gericht einen Dolmetscher heranzieht, sofern sich die Person und der psychosoziale Prozessbegleiter nicht in einer beiden verständlichen Sprache verständigen können. Satz 2 gilt auch für die Verständigung mit einer hör- oder sprachbehinderten Person.
 
 ### § 188
 

@@ -35,27 +35,25 @@ Das G wurde als Artikel 1 des G v. 20.4.2023 I Nr. 106 vom Bundestag beschlossen
 
 - 3. das Bundeskriminalamt und die Landeskriminalämter,
 
-- 4. die Zollfahndungsämter,
+- 4. die Behörden der Zollverwaltung, soweit sie Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz wahrnehmen,
 
-- 5. das Zollkriminalamt,
+- 5. die mit der Steuerfahndung betrauten Dienststellen der Landesfinanzbehörden,
 
-- 6. die mit der Steuerfahndung betrauten Dienststellen der Landesfinanzbehörden,
+- 6. die Verfassungsschutzbehörden des Bundes und der Länder,
 
-- 7. die Verfassungsschutzbehörden des Bundes und der Länder,
+- 7. der Bundesnachrichtendienst,
 
-- 8. der Bundesnachrichtendienst,
+- 8. der Militärische Abschirmdienst,
 
-- 9. der Militärische Abschirmdienst,
+- 9. der Generalbundesanwalt,
 
-- 10. der Generalbundesanwalt,
+- 10. die Generalstaatsanwaltschaften der Länder,
 
-- 11. die Generalstaatsanwaltschaften der Länder,
-
-- 12. die Staatsanwaltschaften der Länder,
+- 11. die Staatsanwaltschaften der Länder,
 
 - 13. die mit der Verhütung, Aufdeckung und Untersuchung terroristischer oder sonstiger schwerer Straftaten betrauten Dienststellen der Landespolizeibehörden, soweit sie nicht bereits von Nummer 3 erfasst sind.
 
-(2) Das Bundesministerium des Innern und für Heimat wird ermächtigt, weitere Behörden der Länder, die zum Einreise- /Ausreisesystem zum Zwecke der Verhütung, Aufdeckung und Untersuchung von terroristischen Straftaten oder sonstigen schweren Straftaten nach Kapitel IV der Verordnung (EU) 2017/2226 zugangsberechtigt sind, auf Ersuchen des jeweils zuständigen Landes durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, zu bestimmen.
+(2) Das Bundesministerium des Innern und für Heimat wird ermächtigt, weitere Behörden der Länder, die zum Einreise-/Ausreisesystem zum Zwecke der Verhütung, Aufdeckung und Untersuchung von terroristischen Straftaten oder sonstigen schweren Straftaten nach Kapitel IV der Verordnung (EU) 2017/2226 zugangsberechtigt sind, auf Ersuchen des jeweils zuständigen Landes durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, zu bestimmen.
 
 (3) Zentrale Zugangsstellen können beim Bund und bei den Ländern eingerichtet werden.
 
@@ -65,7 +63,7 @@ Das G wurde als Artikel 1 des G v. 20.4.2023 I Nr. 106 vom Bundestag beschlossen
 
 - 2. eine Liste der zugangsberechtigten Polizeibehörden, Strafverfolgungsbehörden und Nachrichtendienste sowie
 
-- 3. eine Liste der Organisationseinheiten, die innerhalb der zugangsberechtigten Behörden zum Zugang zum Einreise- /Ausreisesystem ermächtigt sind.
+- 3. eine Liste der Organisationseinheiten, die innerhalb der zugangsberechtigten Behörden zum Zugang zum Einreise-/Ausreisesystem ermächtigt sind.
 
 Die Länder teilen die erforderlichen Angaben sowie jede nachträgliche Änderung dem Bundesministerium des Innern und für Heimat mit. Das Bundesministerium des Innern und für Heimat übermittelt die Listen der zugangsberechtigten Behörden und der zentralen Zugangsstellen sowie jede nachträgliche Änderung an die Europäische Agentur für das Betriebsmanagement von IT-Großsystemen im Raum der Freiheit, der Sicherheit und des Rechts (eu-LISA) und an die Europäische Kommission.
 

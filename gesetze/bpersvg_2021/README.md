@@ -889,7 +889,7 @@ In Dienststellen mit mehr als 10 000 Beschäftigten ist für je angefangene weit
 
 ### § 56 Besonderer Schutz der Auszubildenden
 
-(1) Beabsichtigt der Arbeitgeber, eine Beschäftigte oder einen Beschäftigten, die oder der in einem Berufsausbildungsverhältnis nach dem Berufsbildungsgesetz, dem Krankenpflegegesetz, dem Pflegeberufegesetz oder dem Hebammengesetz steht und die oder der Mitglied des Personalrats ist, nach erfolgreicher Beendigung des Berufsausbildungsverhältnisses nicht in ein Arbeitsverhältnis auf unbestimmte Zeit zu übernehmen, so hat er dies drei Monate vor Beendigung des Berufsausbildungsverhältnisses der betroffenen Person schriftlich mitzuteilen.
+(1) Beabsichtigt der Arbeitgeber, eine Beschäftigte oder einen Beschäftigten, die oder der in einem Berufsausbildungsverhältnis nach dem Berufsbildungsgesetz, dem Krankenpflegegesetz, dem Pflegeberufegesetz, dem Pflegefachassistenzgesetz oder dem Hebammengesetz steht und die oder der Mitglied des Personalrats ist, nach erfolgreicher Beendigung des Berufsausbildungsverhältnisses nicht in ein Arbeitsverhältnis auf unbestimmte Zeit zu übernehmen, so hat er dies drei Monate vor Beendigung des Berufsausbildungsverhältnisses der betroffenen Person schriftlich mitzuteilen.
 
 (2) Verlangt eine Auszubildende oder ein Auszubildender im Sinne des Absatzes 1, die oder der Mitglied des Personalrats ist, innerhalb der letzten drei Monate vor Beendigung des Berufsausbildungsverhältnisses schriftlich die Weiterbeschäftigung, so gilt im Anschluss an das erfolgreiche Berufsausbildungsverhältnis ein Arbeitsverhältnis auf unbestimmte Zeit als begründet.
 

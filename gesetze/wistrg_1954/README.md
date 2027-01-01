@@ -65,7 +65,7 @@ begeht, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraf
 
 - 1. Preise, Preisspannen, Zuschläge oder Abschläge,
 
-- 2. Preisangaben,
+- 2. (weggefallen)
 
 - 3. Zahlungs- oder Lieferungsbedingungen oder
 

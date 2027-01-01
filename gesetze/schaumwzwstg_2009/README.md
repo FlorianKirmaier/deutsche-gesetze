@@ -853,9 +853,9 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne
 
 ### § 30 Steuertarif
 
-(1) Die Steuer beträgt für Zwischenerzeugnisse vorbehaltlich der Absätze 2 und 3 153 Euro/hl.
+(1) Die Steuer beträgt für Zwischenerzeugnisse vorbehaltlich der Absätze 2 und 3 184 Euro/hl.
 
-(2) Die Steuer beträgt für Zwischenerzeugnisse mit einem vorhandenen Alkoholgehalt von nicht mehr als 15 Volumenprozent in anderer Aufmachung als in Absatz 3 102 Euro/hl.
+(2) Die Steuer beträgt für Zwischenerzeugnisse mit einem vorhandenen Alkoholgehalt von nicht mehr als 15 Volumenprozent in anderer Aufmachung als in Absatz 3 122 Euro/hl.
 
 (3) Die Steuer beträgt für Zwischenerzeugnisse mit einem vorhandenen Alkoholgehalt von nicht mehr als 15 Volumenprozent
 

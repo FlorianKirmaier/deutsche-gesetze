@@ -548,7 +548,7 @@ verwendet werden.
 
 Auf Verlangen des Hauptzollamts hat der Anmeldepflichtige weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Angaben nach Satz 2 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
-(2) Der Hersteller ist verpflichtet, über den hergestellten Schaumwein Aufzeichnungen zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Es kann weitere Aufzeichnungen verlangen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen.
+(2) Der Hersteller ist verpflichtet, über den hergestellten Schaumwein Aufzeichnungen zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Sie kann weitere Aufzeichnungen verlangen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen.
 
 (3) Der Anmeldepflichtige hat dem Hauptzollamt unverzüglich schriftlich anzuzeigen:
 

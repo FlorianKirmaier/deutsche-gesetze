@@ -263,7 +263,7 @@ Weitergehende Informationen über eine Disqualifikation der betroffenen Person w
 
 ### § 12 Anmeldungen zur Eintragung und Einreichungen
 
-(1) Anmeldungen zur Eintragung in das Handelsregister sind elektronisch in öffentlich beglaubigter Form einzureichen. Die öffentliche Beglaubigung mittels Videokommunikation gemäß § 40a des Beurkundungsgesetzes ist zulässig. Die gleiche Form ist für eine Vollmacht zur Anmeldung erforderlich. Anstelle der Vollmacht kann die Bescheinigung eines Notars nach § 21 Absatz 3 der Bundesnotarordnung eingereicht werden. Rechtsnachfolger eines Beteiligten haben die Rechtsnachfolge soweit tunlich durch öffentliche Urkunden nachzuweisen.
+(1) Anmeldungen zur Eintragung in das Handelsregister sind elektronisch in öffentlich beglaubigter Form einzureichen. Die öffentliche Beglaubigung mittels Videokommunikation gemäß § 40a des Beurkundungsgesetzes ist zulässig. Die in Satz 1 vorgeschriebene Form ist auch für eine Vollmacht zur Anmeldung erforderlich. Die notarielle Errichtung der Vollmacht kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen; dabei dürfen Vollmachten für Erklärungen gegenüber Behörden und Gerichten, welche nicht der notariellen Form bedürfen, in die elektronische Niederschrift aufgenommen werden. Anstelle der Vollmacht kann auch die Bescheinigung eines Notars nach § 21 Absatz 3 der Bundesnotarordnung eingereicht werden. Rechtsnachfolger eines Beteiligten haben die Rechtsnachfolge, soweit tunlich, durch öffentliche Urkunden nachzuweisen.
 
 (2) Dokumente sind elektronisch in einem maschinenlesbaren und durchsuchbaren Datenformat einzureichen. Ist eine Urschrift oder eine einfache Abschrift einzureichen oder ist für das Dokument die Schriftform bestimmt, genügt die Übermittlung einer elektronischen Aufzeichnung; ist ein notariell beurkundetes Dokument oder eine öffentlich beglaubigte Abschrift einzureichen, so ist ein mit einem einfachen elektronischen Zeugnis (§ 39a des Beurkundungsgesetzes) versehenes Dokument zu übermitteln.
 
@@ -1885,9 +1885,9 @@ Auf fremde Währung lautende Vermögensgegenstände und Verbindlichkeiten sind z
 
 (2) Handelsbriefe sind nur Schriftstücke, die ein Handelsgeschäft betreffen.
 
-(3) Mit Ausnahme der Eröffnungsbilanzen und Abschlüsse können die in Absatz 1 aufgeführten Unterlagen auch als Wiedergabe auf einem Bildträger oder auf anderen Datenträgern aufbewahrt werden, wenn dies den Grundsätzen ordnungsmäßiger Buchführung entspricht und sichergestellt ist, daß die Wiedergabe oder die Daten
+(3) Die in Absatz 1 aufgeführten Unterlagen können auch als Wiedergabe auf einem Bildträger oder auf anderen Datenträgern aufbewahrt werden, wenn dies den Grundsätzen ordnungsmäßiger Buchführung entspricht und sichergestellt ist, dass die Wiedergabe oder die Daten
 
-- 1. mit den empfangenen Handelsbriefen und den Buchungsbelegen bildlich und mit den anderen Unterlagen inhaltlich übereinstimmen, wenn sie lesbar gemacht werden,
+- 1. mit den Abschlüssen, den Eröffnungsbilanzen, den empfangenen Handelsbriefen und den Buchungsbelegen bildlich und mit den anderen Unterlagen inhaltlich übereinstimmen, wenn sie lesbar gemacht werden, und
 
 - 2. während der Dauer der Aufbewahrungsfrist verfügbar sind und jederzeit innerhalb angemessener Frist lesbar gemacht werden können.
 

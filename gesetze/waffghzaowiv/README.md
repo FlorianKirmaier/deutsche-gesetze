@@ -16,7 +16,7 @@ Auf Grund des § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten in der Fassun
 
 ### § 1
 
-Die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 53 Abs. 1 Nr. 15 des Waffengesetzes und nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes vom 13. September 1976 (BGBl. I S. 2737) wird auf die Hauptzollämter übertragen, soweit § 33 Abs. 1 des Waffengesetzes und § 15 Abs. 3 des Sprengstoffgesetzes durch Behörden der Zollverwaltung ausgeführt werden.
+Die Zuständigkeit zur Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 53 Abs. 1 Nr. 15 des Waffengesetzes und nach § 41 Abs. 1 Nr. 5 des Sprengstoffgesetzes vom 13. September 1976 (BGBl. I S. 2737) wird auf die Zolldirektionen übertragen, soweit § 33 Abs. 1 des Waffengesetzes und § 15 Abs. 3 des Sprengstoffgesetzes durch Behörden der Zollverwaltung ausgeführt werden.
 
 ### § 2
 

@@ -436,8 +436,6 @@ Sechster Teil
 
 Erhaltungssatzung sowie städtebauliche Konzepte und Gebote
 
-und städtebauliche Gebote
-
 Erster Abschnitt
 
 Erhaltungssatzung
@@ -552,6 +550,8 @@ Verwaltungsverfahren
 | § 212 | Vorverfahren |
 | § 212a | Entfall der aufschiebenden Wirkung |
 | § 213 | Bußgeldvorschriften |
+| § 213a | Elektronische Übermittlung bei Beteiligung von Notaren |
+| § 213b | Verordnungsermächtigung zur elektronischen Übermittlung |
 
 Vierter Abschnitt
 
@@ -4077,7 +4077,7 @@ Der Verkehrswert (Marktwert) wird durch den Preis bestimmt, der in dem Zeitpunkt
 
 Liegen den Mitteilungsverpflichteten keine exakten Angaben vor, so ist eine Schätzung ausreichend. Die Schätzung ist als solche zu kennzeichnen. Für die Mitteilung sind die vom Gutachterausschuss zur Verfügung gestellten Mitteilungsmöglichkeiten zu nutzen.
 
-(3) Der Gutachterausschuss muss die Mitteilungsverpflichteten bei der Aufforderung zur Mitteilung auf ihre sich aus Absatz 2 ergebenden Pflichten hinweisen und ihnen in geeigneter Weise Informationen zum Bedeutungsgehalt der angeforderten Daten zugänglich machen.
+(3) Der Gutachterausschuss muss die Mitteilungsverpflichteten bei der Aufforderung zur Mitteilung auf ihre sich aus Absatz 2 ergebenden Pflichten hinweisen und ihnen in geeigneter Weise Informationen zum Bedeutungsgehalt der angeforderten Daten zugänglich machen. Er setzt den Mitteilungsverpflichteten eine Frist von mindestens einem Monat ab Zugang der Aufforderung und muss ihnen ermöglichen, die Mitteilung nach Absatz 2 unmittelbar in einem elektronischen Formular über das Internet vorzunehmen.
 
 (4) Die Kaufpreissammlung darf nur dem zuständigen Finanzamt für Zwecke der Besteuerung übermittelt werden. Vorschriften, nach denen Urkunden oder Akten den Gerichten oder Staatsanwaltschaften vorzulegen sind, bleiben unberührt.
 
@@ -4306,6 +4306,52 @@ keine aufschiebende Wirkung. § 80 Absatz 4 und 5 der Verwaltungsgerichtsordnung
 - 3. entgegen § 172 Absatz 4 Satz 8 erster Halbsatz eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet.
 
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 4 und in den Fällen des Absatzes 2 Nummer 1 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 2 Nummer 2 und 3 mit einer Geldbuße bis zu dreißigtausend Euro, in den Fällen des Absatzes 1 Nummer 3 mit einer Geldbuße bis zu zehntausend Euro und in den übrigen Fällen des Absatzes 1 mit einer Geldbuße bis zu tausend Euro geahndet werden.
+
+### § 213a Elektronische Übermittlung bei Beteiligung von Notaren
+
+(1) Notare übermitteln nach Maßgabe der Rechtsverordnungen nach § 213b folgende Dokumente als elektronische Dokumente:
+
+- 1. den Antrag auf Erteilung einer nach § 22 Absatz 1 Satz 1, § 51 Absatz 1 Satz 1, § 109 Absatz 1, § 144 Absatz 1 oder 2, § 172 Absatz 1 Satz 4 oder § 250 Absatz 1 Satz 1 oder Absatz 6 Satz 1 erforderlichen Genehmigung sowie den Antrag auf Erteilung eines Zeugnisses nach § 22 Absatz 5 Satz 5, § 28 Absatz 1 Satz 3 oder § 145 Absatz 6 Satz 2;
+
+- 2. die Mitteilung über den Inhalt des Kaufvertrags nach § 28 Absatz 1 Satz 1;
+
+- 3. die Abschriften der Urkunden über den Vertrag, das Angebot und die Annahme nach § 195 Absatz 1 mit etwaigen dazugehörigen Anlagen.
+
+(2) Die elektronischen Dokumente nach Absatz 1 sind wie folgt zu übermitteln:
+
+- 1. Anträge nach Absatz 1 Nummer 1 an das besondere elektronische Behördenpostfach der für die Genehmigung oder das Zeugnis zuständigen Stelle oder ihres Rechtsträgers,
+
+- 2. Mitteilungen nach Absatz 1 Nummer 2 an das besondere elektronische Behördenpostfach der Gemeinde,
+
+- 3. Dokumente nach Absatz 1 Nummer 3 an das besondere elektronische Behördenpostfach des Gutachterausschusses.
+
+Die für die elektronische Übermittlung erforderlichen Empfängerbezeichnungen der Baugenehmigungsbehörden, Gemeinden, Umlegungsstellen, Enteignungsbehörden und nach § 250 Absatz 2 Satz 1 bestimmten Stellen einschließlich der eindeutigen technischen Postfachbezeichnungen sind in einer als solche zu benennenden „Liste für den elektronischen Notar-Verwaltungs-Austausch“ leicht auffindbar auf der Internetseite des jeweiligen Bauministeriums des Landes zu veröffentlichen.
+
+(3) Werden mit dem Antrag nach Absatz 1 Nummer 1 oder der Mitteilung nach Absatz 1 Nummer 2 weitere Dokumente übermittelt, so sind diese ebenfalls als elektronische Dokumente zu übermitteln. Für die Übermittlung gelten Absatz 2 Satz 1 Nummer 1 und 2 sowie die Bestimmungen in den nach § 213b Absatz 1 und 2 Nummer 1 und 4 erlassenen Rechtsverordnungen.
+
+(4) Die zuständigen Stellen übermitteln an den Notar nach Maßgabe der Rechtsverordnungen nach § 213b folgende Dokumente als elektronische Dokumente:
+
+- 1. die in § 22 Absatz 1 Satz 1, § 51 Absatz 1 Satz 1, § 109 Absatz 1, § 144 Absatz 1 und 2, § 172 Absatz 1 Satz 4 und § 250 Absatz 1 Satz 1 und Absatz 6 Satz 1 genannten Genehmigungen;
+
+- 2. die in § 22 Absatz 5 Satz 5, § 28 Absatz 1 Satz 3 und § 145 Absatz 6 Satz 2 genannten Zeugnisse.
+
+Genehmigungen und Zeugnisse nach Satz 1 sind an das besondere elektronische Notarpostfach zu übermitteln. Die elektronischen Dokumente müssen der Form des § 137 Absatz 2 der Grundbuchordnung genügen.
+
+(5) Ein Verstoß der zuständigen Stelle gegen die Verpflichtung, die Genehmigungen und Zeugnisse als elektronische Dokumente zu übermitteln, steht der Rechtswirksamkeit der Genehmigungen und Zeugnisse nicht entgegen.
+
+### § 213b Verordnungsermächtigung zur elektronischen Übermittlung
+
+(1) Die Landesregierungen können für Übermittlungen nach § 213a Absatz 2 Satz 1 und Absatz 4 Satz 2 durch Rechtsverordnung zusätzliche elektronische Übermittlungswege bestimmen. Die Landesregierungen können diese Ermächtigung durch Rechtsverordnung auf eine oberste Landesbehörde übertragen.
+
+(2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
+
+- 1. Einzelheiten der Datenübermittlung und der Datenspeicherung zu regeln sowie Dateiformate und Anforderungen an die Barrierefreiheit für die zu übermittelnden Dokumente festzulegen,
+
+- 2. zu bestimmen, dass Notare neben dem elektronischen Dokument oder, wenn dieses in strukturierter maschinenlesbarer Form übermittelt wird, in dem elektronischen Dokument bestimmte Angaben in strukturierter maschinenlesbarer Form übermitteln müssen,
+
+- 3. zu bestimmen, dass die zuständigen Stellen neben dem elektronischen Dokument oder, wenn dieses in strukturierter maschinenlesbarer Form übermittelt wird, in dem elektronischen Dokument bestimmte Angaben in strukturierter maschinenlesbarer Form übermitteln müssen, und
+
+- 4. Regelungen für den Fall des Auftretens technischer Störungen zu treffen.
 
 ## Vierter Abschnitt – Planerhaltung
 

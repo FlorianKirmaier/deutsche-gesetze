@@ -70,16 +70,16 @@ wenn die jeweilige Dauer der kostenpflichtigen Amtshandlungen oder des kostenpfl
 
 (2) Die Stundengebühr beträgt:
 
-| 1. für die Begleitung und die Bewachung im<br> Sinne des § 2 Absatz 1 Nummer 6 und 7 | 55 Euro, |
+| 1. für die Begleitung und die Bewachung im<br> Sinne des § 2 Absatz 1 Nummer 6 und 7 | 73 Euro, |
 | --- | --- |
-| 2. für andere Amtshandlungen im Sinne<br> des § 2 Absatz 1 | 68 Euro. |
+| 2. für andere Amtshandlungen im Sinne<br> des § 2 Absatz 1 | 86 Euro. |
 
 (3) Die Monatsgebühr beträgt:
 
-| 1. für Beamtinnen und für Beamte der Laufbahngruppe<br> des einfachen Dienstes | 7 646 Euro, |
+| 1. für Beamtinnen und für Beamte der Laufbahngruppe<br> des einfachen Dienstes | 9 967 Euro, |
 | --- | --- |
-| 2. für Beamtinnen und für Beamte der Laufbahngruppe<br> des mittleren Dienstes | 8 526 Euro, |
-| 3. für Beamtinnen und für Beamte der Laufbahngruppe<br> des gehobenen Dienstes | 10 249 Euro. |
+| 2. für Beamtinnen und für Beamte der Laufbahngruppe<br> des mittleren Dienstes | 10 938 Euro, |
+| 3. für Beamtinnen und für Beamte der Laufbahngruppe<br> des gehobenen Dienstes | 12 976 Euro. |
 
 ### § 4 Gebührenberechnung
 
@@ -87,7 +87,7 @@ wenn die jeweilige Dauer der kostenpflichtigen Amtshandlungen oder des kostenpfl
 
 (2) Zur Abgeltung der Kosten für die An- und Abfahrt zur kostenpflichtigen Amtshandlung und für sonstige Nebenkosten wird für jede Beamtin oder jeden Beamten, die oder der an einer kostenpflichtigen Amtshandlung außerhalb des Amtsplatzes oder der Amtsstelle beteiligt ist, neben der Stundengebühr eine Grundgebühr in Höhe der Stundengebühr für eine volle Arbeitsstunde erhoben. Mit Rücksicht auf örtliche Verhältnisse kann das örtlich zuständige Hauptzollamt zur Anpassung an den tatsächlichen Aufwand für bestimmte Bereiche die Grundgebühr bis zum dreifachen der Stundengebühr erhöhen oder bis auf eine halbe Stundengebühr ermäßigen. Die Grundgebühr entfällt, wenn für den Kostenschuldner unmittelbar vor oder nach der kostenpflichtigen Amtshandlung eine kostenfreie Amtshandlung vorgenommen wurde, die auch ohne die kostenpflichtige Amtshandlung stattfinden musste. Werden bei einer kostenpflichtigen Amtshandlung mehrere Beamtinnen oder mehrere Beamte nacheinander eingesetzt, so wird die Grundgebühr für jeden Zeitraum von acht Stunden nur einmal erhoben.
 
-(3) Für die Abfertigung von Massensendungen durch vereinfachte Zollanmeldungen oder durch Anschreibung in der Buchführung des Anmelders außerhalb der Öffnungszeiten der Grenzzollstellen wird an Stelle der Stundengebühr nach Absatz 1 eine ermäßigte Gebühr von 9 Euro erhoben.
+(3) Für die Abfertigung von Massensendungen durch vereinfachte Zollanmeldungen oder durch Anschreibung in der Buchführung des Anmelders außerhalb der Öffnungszeiten der Grenzzollstellen wird an Stelle der Stundengebühr nach Absatz 1 eine ermäßigte Gebühr von 12 Euro erhoben.
 
 (4) Sind für die Vornahmen der in § 2 Absatz 1 bezeichneten kostenpflichtigen Amtshandlungen Beamtinnen und Beamte ständig erforderlich, werden Monatsgebühren erhoben.
 
@@ -177,11 +177,11 @@ wenn die jeweilige Dauer der kostenpflichtigen Amtshandlungen oder des kostenpfl
 
 ### § 10 Verbundener Kostenbescheid
 
-Die Zollbehörde kann die in einem Monat für einen Kostenschuldner entstandenen Kosten zu einem Kostenbescheid verbinden, soweit der auf die einzelne kostenpflichtige Amtshandlung entfallende Betrag einen Wert von 5 Euro erreicht.
+Die Zollbehörde kann die in einem Monat für einen Kostenschuldner entstandenen Kosten zu einem Kostenbescheid verbinden, soweit der auf die einzelne kostenpflichtige Amtshandlung entfallende Betrag einen Wert von 10 Euro erreicht.
 
 ### § 11 Absehen von der Kostenerhebung
 
-Von der Erhebung der Kosten ist abzusehen, wenn diese im Einzelfall weniger als 5 Euro betragen.
+Von der Erhebung der Kosten ist abzusehen, wenn diese im Einzelfall weniger als 10 Euro betragen.
 
 ### § 12 Übergangsregelung
 
@@ -213,9 +213,9 @@ Inhalt
 
 (2) Sind für Untersuchungen Gebührensätze nicht festgelegt oder ist im Gebührentarif bestimmt, dass die Gebühr nach dem Zeitaufwand (nZ) zu bemessen ist, so ist als Stundensatz zugrunde zu legen:
 
-| a) für Beamtinnen und für Beamte des höheren Dienstes und vergleichbare Angestellte | 97 Euro, |
+| a) für Beamtinnen und für Beamte des höheren Dienstes und vergleichbare Angestellte | 118 Euro, |
 | --- | --- |
-| b) für sonstige Bedienstete | 64 Euro. |
+| b) für sonstige Bedienstete | 85 Euro. |
 
 Für jede angefangene Viertelstunde ist ein Viertel des Stundensatzes zu berechnen.
 
@@ -495,11 +495,8 @@ Für jede angefangene Viertelstunde ist ein Viertel des Stundensatzes zu berechn
 | F.11 | 96,00 | Walk-Konuspenetration nach ISO 2137\* |
 | F.12 | 72,00 | Konuspenetration nach ISO 2137\* |
 | F.13 |  | Bestimmung des Farb- und Markierstoffs im Zusammenhang mit der Heizölkennzeichnung |
-| F.13.1 | 83,00 | Spektralphotometrische Bestimmung des Markierstoff-2-Gehalts |
-| F.13.2 | 59,00 | Spektralphotometrische Bestimmung des Rotfarbstoffgehalts |
-| F.13.3 | nZ +<br> Grundgebühr<br> 40,00 | Bestimmung des Markierstoff-2- und Rotfarbstoffgehalts mittels Hochdruckflüssigkeitschromatographie; DIN 51430 |
-| F.13.4 | nZ +<br> Grundgebühr<br> 40,00 | Bestimmung des Markierstoff-2-Gehalts mittels Hochdruckflüssigkeitschromatographien (Anlage 3 EnergieStV) |
-| F.13.5 | nZ +<br> Grundgebühr<br> 40,00 | Bestimmung des Rotfarbstoffgehalts mittels Hochdruckflüssigkeitschromatographien (Anlage 2 EnergieStV) |
+| F.13.1 | nZ + Grundgebühr<br> 60,00 | Bestimmung von n-Butylphenylether mittels zweidimensionaler Gaschromatographie mit massenselektivem Detektor |
+| F.13.2 | nZ + Grundgebühr<br> 40,00 | Bestimmung des Farbstoffgehalts mittels Hochdruckflüssigkeitschromatographie |
 | F.14 | nZ | Mineralöluntersuchungen, anderweit nicht genannt |
 
 ### Anlage 2 (zu § 9 Absatz 1)Gebührentarif für Maßnahmen im Bereich des gewerblichen Rechtsschutzes

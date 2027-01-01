@@ -401,9 +401,9 @@ Sinkt die Zahl der Vereinsmitglieder unter drei herab, so hat das Amtsgericht au
 
 ### § 77 Anmeldepflichtige und Form der Anmeldungen
 
-(1) Die Anmeldungen zum Vereinsregister sind von Mitgliedern des Vorstands sowie von den Liquidatoren, die insoweit zur Vertretung des Vereins berechtigt sind, mittels öffentlich beglaubigter Erklärung abzugeben. Die Erklärung kann in Urschrift oder in öffentlich beglaubigter Abschrift beim Gericht eingereicht werden.
+(1) Die Anmeldungen zum Vereinsregister sind von den Mitgliedern des Vorstands oder von den Liquidatoren, die insoweit zur Vertretung des Vereins berechtigt sind, mittels öffentlich beglaubigter Erklärung abzugeben. Die gleiche Form ist auch für eine Vollmacht zur Anmeldung erforderlich. Die Anmeldung und die Vollmachtsurkunde zur Anmeldung können in Urschrift oder in beglaubigter Abschrift beim Gericht eingereicht werden. Anstelle der Urschrift oder der beglaubigten Abschrift der Vollmachtsurkunde kann auch die Bescheinigung eines Notars nach § 21 Absatz 3 der Bundesnotarordnung eingereicht werden.
 
-(2) Die öffentliche Beglaubigung mittels Videokommunikation gemäß § 40a des Beurkundungsgesetzes ist zulässig.
+(2) Die öffentliche Beglaubigung der Anmeldung mittels Videokommunikation gemäß § 40a des Beurkundungsgesetzes ist zulässig.
 
 ### § 78 Festsetzung von Zwangsgeld
 

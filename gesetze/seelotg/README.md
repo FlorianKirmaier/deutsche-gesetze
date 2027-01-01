@@ -31,7 +31,7 @@ InhaltsübersichtAbschnitt 1Allgemeine Bestimmungen § 1Regelungsgegenstand; Ste
 
 Im Sinne dieses Gesetzes ist oder sind:
 
-- 1. „Seelotsin oder Seelotse“, wer nach behördlicher Zulassung berufsmäßig auf Seeschifffahrtsstraßen außerhalb der Häfen oder über See Schiffe als orts- und schifffahrtskundige Beraterin oder orts- und schifffahrtskundiger Berater geleitet,
+- 1. „Seelotsin oder Seelotse“, wer nach behördlicher Zulassung und Bestallung berufsmäßig innerhalb eines Seelotsreviers, auf Seeschifffahrtsstraßen oder über See Schiffe als orts- und schifffahrtskundige Beraterin oder orts- und schifffahrtskundiger Berater geleitet,
 
 - 2. „Seelotsenanwärterin oder Seelotsenanwärter“, wer zur Ausbildung für den Beruf der Seelotsin oder des Seelotsen behördlich zugelassen, aber noch nicht bestallt worden ist,
 

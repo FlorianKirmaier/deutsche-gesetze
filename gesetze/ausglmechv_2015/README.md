@@ -37,31 +37,41 @@ Diese Verordnung trifft Regelungen
 
 (1) Die Übertragungsnetzbetreiber dürfen den nach § 19 Absatz 1 Nummer 2 des Erneuerbare-Energien-Gesetzes vergüteten oder nach § 13a Absatz 1a des Energiewirtschaftsgesetzes bilanziell ausgeglichenen Strom nur am Spotmarkt einer Strombörse vermarkten. Sie müssen zur bestmöglichen Vermarktung des Stroms die Sorgfalt eines ordentlichen und gewissenhaften Kaufmanns anwenden. Eine gemeinsame Vermarktung nach Satz 1 schließt die Möglichkeit ein, Vermarktungstätigkeiten auf einen anderen Übertragungsnetzbetreiber im Rahmen eines Dienstleistungsverhältnisses zu übertragen.
 
-(2) Die Übertragungsnetzbetreiber müssen am Day-Ahead-Markt einer Strombörse über eine marktgekoppelte Auktion für jede Viertelstunde des Folgetages die gemäß aktueller Prognose vorhergesagte viertelstündliche Einspeisung des nach § 19 Absatz 1 Nummer 2 des Erneuerbare-Energien-Gesetzes zu vergütenden oder nach § 13a Absatz 1a des Energiewirtschaftsgesetzes bilanziell auszugleichenden Stroms vorbehaltlich abweichender Vorgaben in § 5 vollständig veräußern.
+(2) Die Übertragungsnetzbetreiber müssen am Day-Ahead-Markt einer Strombörse über eine marktgekoppelte Auktion für jede Viertelstunde des Folgetages die gemäß aktueller Prognose vorhergesagte viertelstündliche Einspeisung des nach § 19 Absatz 1 Nummer 2 des Erneuerbare-Energien-Gesetzes zu vergütenden oder nach § 13a Absatz 1a des Energiewirtschaftsgesetzes bilanziell auszugleichenden Stroms vorbehaltlich abweichender Vorgaben in § 5 vollständig anbieten.
 
-(3) Differenzen zwischen der gemäß jeweils aktueller Prognose vorhergesagten viertelstündlichen Einspeisung und der nach Absatz 2 zu vermarktenden viertelstündlichen Einspeisung können am Intraday-Markt einer Strombörse für jede Viertelstunde des laufenden Tages oder des Folgetages über Auktionen mit viertelstündlichen Handelsprodukten erworben oder veräußert werden. Gebote nach Satz 1 können preislimitiert eingestellt werden.
+(3) Differenzen zwischen der nach aktualisierten Prognosen vorhergesagten viertelstündlichen Einspeisung und den bereits veräußerten und erworbenen Strommengen sowie den im Fall von preislimitierten Angeboten nach § 5 Absatz 1 nicht oder nicht vollständig veräußerten Strommengen können am Intraday-Markt einer Strombörse für jede Viertelstunde des laufenden Tages oder des Folgetages über Auktionen mit viertelstündlichen Handelsprodukten erworben oder veräußert werden. Gebote nach Satz 1 können preislimitiert eingestellt werden.
 
-(4) Differenzen zwischen der nach aktualisierten Prognosen vorhergesagten viertelstündlichen Einspeisung und den bereits veräußerten und erworbenen Strommengen sind über den untertägigen kontinuierlichen Handel am Intraday-Markt einer Strombörse zu erwerben oder zu veräußern. Gebote nach Satz 1 können preislimitiert eingestellt werden. Mit Abschluss der letzten Handelsmöglichkeiten nach Satz 1 müssen die Differenzen nach Satz 1 vollständig ausgeglichen sein.
+(4) Differenzen zwischen der nach aktualisierten Prognosen vorhergesagten viertelstündlichen Einspeisung und den bereits veräußerten und erworbenen Strommengen sowie den im Fall von preislimitierten Angeboten nach § 5 Absatz 1 nicht oder nicht vollständig veräußerten Strommengen sind über den untertägigen kontinuierlichen Handel am Intraday-Markt einer Strombörse zu erwerben oder zu veräußern. Gebote nach Satz 1 können preislimitiert eingestellt werden. Mit Abschluss der letzten Handelsmöglichkeiten nach Satz 1 müssen die Differenzen nach Satz 1 vollständig ausgeglichen sein.
 
 (5) Die Prognosen über den nach § 19 Absatz 1 Nummer 2 des Erneuerbare-Energien-Gesetzes zu vergütenden oder nach § 13a Absatz 1a des Energiewirtschaftsgesetzes bilanziell auszugleichenden Strom sind nach dem Stand von Wissenschaft und Technik zu erstellen.
 
 ### § 3 Transparenz der Vermarktungstätigkeiten
 
-Die Übertragungsnetzbetreiber sind verpflichtet, folgende Daten ergänzend zu den Daten nach der Anlage 1 Nummer 3 des Erneuerbare-Energien-Gesetzes auf einer gemeinsamen Internetseite in einheitlichem Format in nicht personenbezogener Form zu veröffentlichen:
+(1) Die Übertragungsnetzbetreiber sind verpflichtet, folgende Daten ergänzend zu den Daten nach der Anlage 1 Nummer 3 des Erneuerbare-Energien-Gesetzes auf einer gemeinsamen Internetseite in einheitlichem Format in nicht personenbezogener Form zu veröffentlichen:
 
-- 1. die nach § 2 Absatz 2 veräußerte Einspeisung aufgeschlüsselt nach den Technologiegruppen Windenergie, solare Strahlungsenergie und Sonstige in mindestens viertelstündlicher Auflösung; sie ist spätestens am Tag vor dem Liefertag bis 18 Uhr zu veröffentlichen,
+- 1. die nach § 2 Absatz 2 veräußerte Einspeisung aufgeschlüsselt nach den Technologiegruppen Windenergie, solare Strahlungsenergie und Sonstige in mindestens viertelstündlicher Auflösung, dabei ist sie spätestens am Tag vor dem Liefertag bis 18 Uhr zu veröffentlichen,
 
-- 2. die nach § 2 Absatz 2 veräußerte monatliche Einspeisung aufgeschlüsselt nach den Technologiegruppen Windenergie an Land, Windenergie auf See, solare Strahlungsenergie, Biomasse und Sonstige; sie ist für jeden Kalendermonat bis zum Ablauf des zehnten Werktags des Folgemonats zu veröffentlichen,
+- 2. die nach § 2 Absatz 2 veräußerte monatliche Einspeisung aufgeschlüsselt nach den Technologiegruppen Windenergie an Land, Windenergie auf See, solare Strahlungsenergie, Biomasse und Sonstige, dabei ist sie für jeden Kalendermonat bis zum Ablauf des zehnten Werktags des Folgemonats zu veröffentlichen,
 
-- 3. die nach § 2 Absatz 3 veräußerten und erworbenen Strommengen aufgeschlüsselt nach Handelsplätzen in viertelstündlicher Auflösung; sie sind spätestens am Liefertag bis 18 Uhr zu veröffentlichen,
+- 3. die nach § 2 Absatz 3 veräußerten und erworbenen Strommengen aufgeschlüsselt nach Handelsplätzen in viertelstündlicher Auflösung, dabei sind sie spätestens am Liefertag bis 18 Uhr zu veröffentlichen,
 
-- 4. die nach § 2 Absatz 4 veräußerten und erworbenen Strommengen in viertelstündlicher Auflösung; sie sind spätestens am Tag nach dem Liefertag bis 18 Uhr zu veröffentlichen,
+- 4. die nach § 2 Absatz 4 veräußerten und erworbenen Strommengen in viertelstündlicher Auflösung, dabei sind sie spätestens am Tag nach dem Liefertag bis 18 Uhr zu veröffentlichen,
 
-- 5. die Differenz zwischen den gemäß der jeweils aktuellsten vor Handelsschluss verfügbaren Prognose insgesamt zu veräußernden Strommengen und den hierfür insgesamt nach § 2 Absatz 2 bis 4 veräußerten und erworbenen Strommengen; sie ist in viertelstündlicher Auflösung spätestens am Tag nach dem Liefertag bis 18 Uhr zu veröffentlichen,
+- 5. die Differenz zwischen den gemäß der jeweils aktuellsten vor Handelsschluss verfügbaren Prognose insgesamt zu veräußernden Strommengen und den hierfür insgesamt nach § 2 Absatz 2 bis 4 veräußerten und erworbenen Strommengen, dabei ist sie in viertelstündlicher Auflösung spätestens am Tag nach dem Liefertag bis 18 Uhr zu veröffentlichen,
 
-- 6. die in Anspruch genommene Ausgleichsenergie zum Ausgleich des EEG-Bilanzkreises in viertelstündlicher Auflösung; sie ist unverzüglich nach Vorlage der Bilanzkreisabrechnung zu veröffentlichen, und
+- 6. die in Anspruch genommene Ausgleichsenergie zum Ausgleich des EEG-Bilanzkreises in viertelstündlicher Auflösung, dabei ist sie unverzüglich nach Vorlage der Bilanzkreisabrechnung zu veröffentlichen, und
 
-- 7. die Angaben nach § 50 Nummer 2 Buchstabe a des Energiefinanzierungsgesetzes; sie sind für jeden Kalendermonat bis zum Ablauf des zehnten Werktags des Folgemonats zu veröffentlichen.
+- 7. die Angaben nach § 72 Absatz 1 Nummer 2 des Erneuerbare-Energien-Gesetzes, dabei sind sie für jeden Kalendermonat bis zum Ablauf des zehnten Werktags des Folgemonats zu veröffentlichen.
+
+(2) Die Übertragungsnetzbetreiber sind nach Ende der Auktion am Day-Ahead-Markt einer Strombörse verpflichtet, spätestens zwei Werktage nach Ende der Auktion auf einer gemeinsamen Internetseite in einheitlichem Format in nicht personenbezogener Form Folgendes bekanntzugeben:
+
+- 1. die Höhe der Preislimits jeder Tranche, für die sie nach § 5 Absatz 2 preislimitierte Gebote am Day-Ahead-Markt abgegeben haben,
+
+- 2. die am Day-Ahead-Markt unverkauft gebliebenen Strommengen, je Tranche, aus fernsteuerbaren Anlagen, für die sie nach § 5 Absatz 2 preislimitierte Gebote am Day-Ahead-Markt abgegeben haben,
+
+- 3. die am Day-Ahead-Markt unverkauft gebliebenen Strommengen aus fernsteuerbaren Anlagen, für die sie nach § 5 Absatz 3 preislimitierte Gebote am Day-Ahead-Markt abgegeben haben, und
+
+- 4. die Viertelstunden und die Strommengen aus fernsteuerbaren Anlagen in der jeweiligen Viertelstunde, für die die Übertragungsnetzbetreiber nach § 5 Absatz 4 die Reduzierung der Einspeiseleistung veranlasst haben.
 
 ### § 4 Anreize zur bestmöglichen Vermarktung
 
@@ -166,17 +176,15 @@ Die Anforderung nach Satz 1 Nummer 2 muss durch vorherige Abrufe, die auch testw
 
 ### § 5 Preislimitierung
 
-(1) Der Übertragungsnetzbetreiber hat abweichend von § 2 Absatz 2 die nach aktueller Prognose vorhergesagte viertelstündliche Einspeisung von Strommengen aus fernsteuerbaren Anlagen über eine marktgekoppelte Auktion vollständig zu preislimitierten Geboten am Day-Ahead-Markt einer Strombörse nach Maßgabe des Absatzes 2 anzubieten.
+(1) Der Übertragungsnetzbetreiber hat abweichend von § 2 Absatz 2 die nach aktueller Prognose vorhergesagte viertelstündliche Einspeisung von Strommengen aus fernsteuerbaren Anlagen über eine marktgekoppelte Auktion vollständig zu preislimitierten Geboten am Day-Ahead-Markt einer Strombörse nach Maßgabe der Absätze 2 und 3 anzubieten.
 
-(2) Die nach Absatz 1 zu veräußernde Strommenge ist in 20 gleich große Tranchen aufzuteilen und jeweils mit einem eigenen Preislimit anzubieten. Die Preislimits müssen bei mindestens -200 Euro pro Megawattstunde und höchstens -100 Euro pro Megawattstunde liegen. Jeder Betrag in Schritten von einem Euro innerhalb dieses Rahmens wird zufallsgesteuert mit gleicher Wahrscheinlichkeit als Preislimit gesetzt. Die Preislimits müssen für jeden Fall des Absatzes 1 neu bestimmt werden. Die Preislimits sind bis zur Veröffentlichung nach Satz 6 vertraulich zu behandeln. Der Übertragungsnetzbetreiber ist verpflichtet, zwei Werktage nach Ende der Auktion auf seiner Internetseite Folgendes bekannt zu geben:
+(2) Für Viertelstunden bis zum Ablauf des 31. Dezembers 2028 ist die nach Absatz 1 zu veräußernde Strommenge in 20 gleich große Tranchen aufzuteilen und jeweils mit einem eigenen Preislimit anzubieten. Die Preislimits müssen bei mindestens –50 Euro pro Megawattstunde und höchstens –10 Euro pro Megawattstunde liegen. Jeder Betrag in Schritten von einem Euro innerhalb dieses Rahmens wird zufallsgesteuert mit gleicher Wahrscheinlichkeit als Preislimit gesetzt. Die Preislimits müssen für jeden Fall des Absatzes 1 neu bestimmt werden. Die Preislimits sind bis zur Veröffentlichung nach § 3 Absatz 2 vertraulich zu behandeln.
 
-- 1. Höhe der Preislimits jeder Tranche, für die er nach Absatz 1 preislimitierte Gebote am Day-Ahead-Markt abgegeben hat, und
+(3) Ab dem 1. Januar 2029 hat der Übertragungsnetzbetreiber die nach aktueller Prognose vorhergesagte viertelstündliche Einspeisung von Strommengen aus fernsteuerbaren Anlagen am Day-Ahead-Markt einer Strombörse über eine marktgekoppelte Auktion für jede Viertelstunde des Folgetages vollständig zu preislimitierten Geboten in Höhe von –10 Euro pro Megawattstunde anzubieten.
 
-- 2. am Day-Ahead-Markt unverkauft gebliebene Strommengen, je Tranche, für die er nach Absatz 1 preislimitierte Gebote am Day-Ahead-Markt abgegeben hat.
+(4) Wird im Fall von preislimitierten Angeboten nach Absatz 1 die nach § 2 Absatz 2 zu vermarktende Strommenge aus fernsteuerbaren Anlagen nicht oder nicht vollständig veräußert, veranlasst der Übertragungsnetzbetreiber die Reduzierung der Wirkleistungseinspeisung von fernsteuerbaren Anlagen in Höhe der nicht veräußerten Strommenge. Für die Reduzierung der Wirkleistungseinspeisung nach Satz 1 sind die §§ 13a und 14 Absatz 1c des Energiewirtschaftsgesetzes entsprechend anzuwenden mit der Maßgabe, dass weder ein bilanzieller Ausgleich noch ein bilanzieller Ersatz erfolgt und für Anlagen, die unter die Regelung des § 51 Absatz 2 Satz 1 Nummer 1 des Erneuerbare-Energien-Gesetzes fallen, auch kein finanzieller Ausgleich erfolgt.
 
-(3) Wird im Fall von preislimitierten Angeboten nach Absatz 1 die nach § 2 Absatz 2 zu vermarktende Strommenge aus fernsteuerbaren Anlagen nicht oder nicht vollständig veräußert, veranlasst der Übertragungsnetzbetreiber die Reduzierung der Wirkleistungseinspeisung von fernsteuerbaren Anlagen in Höhe der nicht veräußerten Strommenge. Für die Reduzierung der Wirkleistungseinspeisung nach Satz 1 sind die §§ 13a und 14 Absatz 1c des Energiewirtschaftsgesetzes entsprechend anzuwenden mit der Maßgabe, dass weder ein bilanzieller Ausgleich noch ein bilanzieller Ersatz erfolgt und für Anlagen, die unter die Regelung des § 51 Absatz 2 Satz 1 Nummer 1 des Erneuerbare-Energien-Gesetzes fallen, auch kein finanzieller Ausgleich erfolgt. Der Übertragungsnetzbetreiber ist verpflichtet, gleichzeitig mit der Bekanntgabe nach Absatz 2 Satz 6 auf seiner Internetseite bekannt zu geben, für welche Viertelstunden und für welche Strommengen in der jeweiligen Viertelstunde er die Reduzierung der Einspeiseleistung veranlasst hat.
-
-(4) Die durch die in Absatz 3 genannten Maßnahmen entstehenden Kosten gelten als Ausgaben im Sinn der Anlage 1 Nummer 5.2 zum Energiefinanzierungsgesetz. Sie können nur dann in den EEG-Finanzierungsbedarf einkalkuliert werden, wenn die in den vorstehenden Absätzen enthaltenen Vorschriften und Bestimmungen und die in Aufsichtsmaßnahmen der Bundesnetzagentur enthaltenen Maßgaben eingehalten wurden.
+(5) Die durch die in Absatz 4 genannten Maßnahmen entstehenden Kosten gelten als Ausgaben im Sinn der Anlage 1 Nummer 5.2 zum Energiefinanzierungsgesetz. Sie können nur dann in den EEG-Finanzierungsbedarf einkalkuliert werden, wenn die in den vorstehenden Absätzen enthaltenen Vorschriften und Bestimmungen und die in Aufsichtsmaßnahmen der Bundesnetzagentur enthaltenen Maßgaben eingehalten wurden.
 
 ### § 6 (weggefallen)
 
@@ -218,7 +226,7 @@ Die Anforderung nach Satz 1 Nummer 2 muss durch vorherige Abrufe, die auch testw
 
   - a) für die Anlage, in der der Strom erzeugt wurde, Investitionsbeihilfen geleistet wurden,
 
-  - b) für die Strommenge in sonstiger Weise eine Förderung im Sinne von Artikel 2 Buchstabe k der Richtlinie 2009/28/EG des Europäischen Parlaments und des Rates vom 23. April 2009 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und anschließenden Aufhebung der Richtlinien 2001/77/EG und 2003/30/EG (ABl. L 140 vom 5.6.2009, S. 16) gezahlt oder erbracht wurde.
+  - b) für die Strommenge in sonstiger Weise eine Förderung im Sinn von Artikel 2 Nummer 5 der Richtlinie (EU) 2018/2001 in der Fassung vom 13. Juni 2024 gezahlt oder erbracht wurde.
 
 (2) Ein Herkunftsnachweis für Strom aus erneuerbaren Energien, der in hocheffizienten KWK-Anlagen erzeugt worden ist, muss darüber hinaus folgende Angaben enthalten:
 
@@ -252,7 +260,7 @@ Die Anforderung nach Satz 1 Nummer 2 muss durch vorherige Abrufe, die auch testw
 
 - 11. thermischer Wirkungsgrad und
 
-- 12. Angaben dazu, ob, in welcher Art und in welchem Umfang für die Strommenge eine Förderung im Sinn von Artikel 2 Nummer 18 der Richtlinie 2012/27/EU des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und 2010/30/EU und zur Aufhebung der Richtlinien 2004/8/EG und 2006/32/EG (ABl. L 315 vom 14.11.2012, S. 1) gezahlt oder erbracht wurde.
+- 12. Angaben dazu, ob, in welcher Art und in welchem Umfang für die Strommenge eine Förderung im Sinn von Artikel 2 Nummer 23 der Richtlinie (EU) 2023/1791 in der Fassung vom 13. September 2023 gezahlt oder erbracht wurde.
 
 ### § 10 Mindestinhalt von Regionalnachweisen
 
@@ -288,11 +296,11 @@ Auf die Ausstellung, Übertragung und Entwertung von Regionalnachweisen ist § 1
 
 ### § 12a Verlängerter Zahlungsanspruch
 
-Für Strom aus Anlagen, in denen Biogas eingesetzt wird, verlängert sich der ursprüngliche Anspruch auf Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes einmalig um zehn Jahre (Anschlusszeitraum), wenn
+Für Strom aus Anlagen, in denen Biogas eingesetzt wird, verlängert sich der ursprüngliche Anspruch auf Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes einmalig um zwölf Jahre (Anschlusszeitraum), wenn
 
-- 1. der ursprüngliche Anspruch auf Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes vor dem 1. Januar 2025 beendet ist,
+- 1. der ursprüngliche Anspruch auf Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes vor dem 1. Januar 2032 beendet ist,
 
-- 2. die installierte Leistung der Anlage am Standort der Biogaserzeugungsanlage am 31. März 2021 150 Kilowatt nicht überschritten hat und
+- 2. die installierte Leistung der Anlage am Standort der Biogaserzeugungsanlage während des Anschlusszeitraums insgesamt höchstens 150 Kilowatt beträgt und
 
 - 3. der Anlagenbetreiber
 
@@ -306,11 +314,9 @@ Der ursprüngliche Anspruch auf Zahlung besteht in dem Anschlusszeitraum nach §
 
 - 1. der Strom am Standort der Biogaserzeugungsanlage erzeugt wird,
 
-- 2. die installierte Leistung der Anlage am Standort der Biogaserzeugungsanlage nach dem 31. März 2021 nicht erhöht worden ist,
+- 2. der Strom aus Biogas erzeugt wird, das durch anaerobe Vergärung von Biomasse im Sinn der Biomasseverordnung gewonnen worden ist, und zur Erzeugung des Biogases in dem jeweiligen Kalenderjahr durchschnittlich ein Anteil von Gülle mit Ausnahme von Geflügelmist und Geflügeltrockenkot von mindestens 80 Masseprozent eingesetzt wird und
 
-- 3. der Strom aus Biogas erzeugt wird, das durch anaerobe Vergärung von Biomasse im Sinn der Biomasseverordnung gewonnen worden ist, und zur Erzeugung des Biogases in dem jeweiligen Kalenderjahr durchschnittlich ein Anteil von Gülle mit Ausnahme von Geflügelmist und Geflügeltrockenkot von mindestens 80 Masseprozent eingesetzt wird und
-
-- 4. die übrigen Voraussetzungen für die Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes erfüllt sind.
+- 3. die übrigen Voraussetzungen für die Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes erfüllt sind.
 
 Wurde ein Anlagenbetreiber aufgrund einer Sperre im Sinn von § 6 Absatz 1 Nummer 18 des Tiergesundheitsgesetzes im Einsatz von Gülle beeinträchtigt und konnte deshalb den vorgesehenen Güllemindestanteil nicht einhalten, ist der Zeitraum der Sperre zuzüglich 30 Kalendertagen bei der Berechnung des durchschnittlichen Gülleanteils nach Satz 1 Nummer 3 nicht zu berücksichtigen. In diesem Fall entfällt der Vergütungsanspruch für den nicht berücksichtigten Zeitraum.
 
@@ -322,15 +328,15 @@ Wurde ein Anlagenbetreiber aufgrund einer Sperre im Sinn von § 6 Absatz 1 Numme
 
 - 2. auf höchstens
 
-  - a) 15,5 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 75 Kilowatt und
+  - a) 20,4 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 75 Kilowatt und
 
-  - b) 7,5 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 150 Kilowatt.
+  - b) 18,1 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 150 Kilowatt.
 
-(2) Die Höhe der Anspruchsbegrenzung nach Absatz 1 Nummer 2 verringert sich ab dem Jahr 2022 jeweils zum 1. Januar eines Kalenderjahres für Anlagen, deren Anschlusszeitraum nach § 12a vor diesem Zeitpunkt noch nicht begonnen hat, um 0,5 Prozent gegenüber der im jeweils vorangegangenen Kalenderjahr geltenden Anspruchsbegrenzung und wird auf zwei Stellen nach dem Komma gerundet. Für die Berechnung der Höhe der Anspruchsbegrenzung aufgrund einer erneuten Anpassung nach Satz 1 sind die ungerundeten Werte zugrunde zu legen.
+(2) Die Höhe der Anspruchsbegrenzung nach Absatz 1 Nummer 2 verringert sich ab dem Jahr 2028 jeweils zum 1. Januar eines Kalenderjahres für Anlagen, deren Anschlusszeitraum nach § 12a vor diesem Zeitpunkt noch nicht begonnen hat, um 1 Prozent gegenüber der im jeweils vorangegangenen Kalenderjahr geltenden Anspruchsbegrenzung und wird auf zwei Stellen nach dem Komma gerundet. Für die Berechnung der Höhe der Anspruchsbegrenzung aufgrund einer erneuten Anpassung nach Satz 1 sind die ungerundeten Werte zugrunde zu legen.
 
 ### § 12d Mitteilungspflichten
 
-Die Anlagenbetreiber müssen dem Netzbetreiber unter Angabe der Nummer, unter der die Anlage im Marktstammdatenregister registriert ist, bis spätestens drei Monate vor Beendigung des ursprünglichen Anspruchs auf Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes mitteilen, dass sie den nach § 12a verlängerten Zahlungsanspruch geltend machen werden. Abweichend von Satz 1 müssen Betreiber von Anlagen, deren ursprünglicher Anspruch auf Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes vor dem 1. Januar 2021 beendet war, die Geltendmachung des verlängerten Zahlungsanspruchs dem Netzbetreiber bis zum 30. September 2021 mitteilen.
+Die Anlagenbetreiber müssen dem Netzbetreiber unter Angabe der Nummer, unter der die Anlage im Marktstammdatenregister registriert ist, bis spätestens drei Monate vor Beendigung des ursprünglichen Anspruchs auf Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes mitteilen, dass sie den nach § 12a verlängerten Zahlungsanspruch geltend machen werden. Abweichend von Satz 1 müssen Betreiber von Anlagen, deren ursprünglicher Anspruch auf Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes vor dem 1. Januar 2027 beendet war, die Geltendmachung des verlängerten Zahlungsanspruchs dem Netzbetreiber bis zum Ablauf des 1. Juni 2027 mitteilen.
 
 ### § 12e Fälligkeit
 
@@ -348,11 +354,15 @@ Die Bundesnetzagentur kann für die Mitteilung nach Satz 1 Formatvorgaben machen
 
 Anlagen, deren Betreiber die Geltendmachung des verlängerten Zahlungsanspruchs dem Netzbetreiber nach Maßgabe des § 12d mitgeteilt haben, dürfen nicht an Ausschreibungen nach § 39g des Erneuerbare-Energien-Gesetzes teilnehmen.
 
-### § 12g Evaluierung
+### § 12g Übergangsbestimmung
 
-Die Bundesregierung evaluiert die Anschlussförderung nach diesem Abschnitt bis zum 31. Dezember 2023 auch mit Blick auf Anlagen, deren ursprünglicher Anspruch auf Zahlung nach dem 31. Dezember 2024 endet.
+Die Bestimmungen des Abschnitts 3a in der am 31. Dezember 2026 geltenden Fassung sind anzuwenden auf Anlagen, deren ursprünglicher Anspruch auf Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes vor dem 1. Januar 2027 beendet ist und für die der Anlagenbetreiber die Geltendmachung des verlängerten Zahlungsanspruchs dem Netzbetreiber nach Maßgabe des § 12d vor diesem Zeitpunkt mitgeteilt hat.
 
-### (XXXX) §§ 12h bis 12l (weggefallen)
+### § 12h Beihilfevorbehalt
+
+(1) Die Bestimmungen des Abschnitts 3a in der am 1. Januar 2027 geltenden Fassung dürfen erst nach der beihilferechtlichen Genehmigung durch die Europäische Kommission und nur nach Maßgabe dieser Genehmigung angewandt werden.
+
+(2) Die beihilferechtliche Genehmigung der Europäischen Kommission macht das Bundesministerium für Wirtschaft und Energie im Bundesanzeiger bekannt.
 
 ## Abschnitt 4 – Übertragung von Verordnungsermächtigungen
 

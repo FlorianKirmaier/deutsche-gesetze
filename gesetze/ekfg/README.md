@@ -24,7 +24,7 @@ Es wird zum 1. Januar 2011 ein Sondervermögen des Bundes mit der Bezeichnung �
 
 (2) Aus dem Sondervermögen können auch
 
-- 1. Zuschüsse an stromintensive Unternehmen gezahlt werden, um bei ihnen emissionshandelsbedingte Erhöhungen von Strompreisen auszugleichen auf der Grundlage des Artikels 10a Absatz 6 der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates (ABl. L 275 vom 25.10.2003, S. 32), die zuletzt durch die Delegierte Verordnung (EU) 2021/1416 (ABl. L 305 vom 31.8.2021, S. 1) geändert worden ist,
+- 1. Zuschüsse an stromintensive Unternehmen gezahlt werden, um bei ihnen emissionshandelsbedingte Erhöhungen von Strompreisen auszugleichen auf der Grundlage des Artikels 10a Absatz 6 der Richtlinie 2003/87/EG in der Fassung vom 29. Februar 2024,
 
 - 2. Ausgleichszahlungen an Betreiber geleistet werden, die eines oder mehrere der von ihnen betriebenen Kohlekraftwerke stilllegen, oder
 
@@ -56,21 +56,23 @@ Die dem Sondervermögen mit dem Zweiten Nachtragshaushaltsgesetz 2021 vom 18. Fe
 
 (1) Dem Sondervermögen fließen folgende Einnahmen zu:
 
-- 1. die Einnahmen aus der Versteigerung von Berechtigungen zur Emission von Treibhausgasen nach Maßgabe der im Treibhausgas-Emissionshandelsgesetz für die Versteigerung geltenden Regeln, soweit diese Einnahmen nicht zur Finanzierung der Deutschen Emissionshandelsstelle benötigt werden,
+- 1. die Einnahmen aus der Versteigerung von Berechtigungen zur Emission von Treibhausgasen nach Maßgabe der im Treibhausgas-Emissionshandelsgesetz für die Versteigerung geltenden Regeln, soweit diese Einnahmen im jeweiligen Haushaltsjahr den im Bundeshaushalt veranschlagten Anteil der Einnahmen übersteigen und soweit die verbleibenden Einnahmen nicht zur Finanzierung der Deutschen Emissionshandelsstelle benötigt werden,
 
-- 2. die Einnahmen aus einem nationalen Emissionshandelssystem zur CO
+- 2. die Einnahmen aus der Versteigerung von Emissionszertifikaten im europäischen Brennstoffemissionshandel nach Maßgabe der im Treibhausgas-Emissionshandelsgesetz für die Versteigerung geltenden Regeln, soweit diese Einnahmen nicht zur Finanzierung der Deutschen Emissionshandelsstelle benötigt werden,
+
+- 3. die Einnahmen aus einem nationalen Emissionshandelssystem zur CO
 
   2
 
   -Bepreisung, soweit diese nicht zur Finanzierung der Deutschen Emissionshandelsstelle benötigt werden,
 
-- 3. Einnahmen aus der Auszahlung der bei der Kreditanstalt für Wiederaufbau treuhänderisch verwalteten Mittel für etwaige Ausfälle im Zusammenhang mit Förderprogrammen, die aus Mitteln des Sondervermögens finanziert werden,
+- 4. Einnahmen aus der Auszahlung der bei der Kreditanstalt für Wiederaufbau treuhänderisch verwalteten Mittel für etwaige Ausfälle im Zusammenhang mit Förderprogrammen, die aus Mitteln des Sondervermögens finanziert werden,
 
-- 4. sonstige Einnahmen aus der Verzinsung von Mitteln des Sondervermögens und aus Rückflüssen aus den geförderten Maßnahmen,
+- 5. sonstige Einnahmen aus der Verzinsung von Mitteln des Sondervermögens und aus Rückflüssen aus den geförderten Maßnahmen,
 
-- 5. Zuführungen aus dem Bundeshaushalt nach Maßgabe der Absätze 3 und 4 sowie
+- 6. Zuführungen aus dem Bundeshaushalt nach Maßgabe der Absätze 3 und 4 sowie
 
-- 6. Zuführungen aus dem Sondervermögen nach Artikel 143h Absatz 1 Satz 5 des Grundgesetzes nach Maßgabe des Wirtschaftsplans dieses Sondervermögens.
+- 7. Zuführungen aus dem Sondervermögen nach Artikel 143h Absatz 1 Satz 5 des Grundgesetzes nach Maßgabe des Wirtschaftsplans dieses Sondervermögens.
 
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Einzelheiten zu den Einnahmen nach Absatz 1 Nummer 1 und 2 zu regeln.
 
@@ -100,7 +102,7 @@ Die Kosten für die Verwaltung des Sondervermögens trägt der Bund.
 
 ### § 10 Bekanntmachungserlaubnis
 
-Das Bundesministerium der Finanzen kann den Wortlaut des Klima- und Transformationsfondsgesetzes in der vom 1. Januar 2024 an geltenden Fassung im Bundesgesetzblatt bekannt machen.
+Das Bundesministerium der Finanzen kann den Wortlaut des Klima- und Transformationsfondsgesetzes in der vom 1. Januar 2027 an geltenden Fassung im Bundesgesetzblatt bekannt machen.
 
 ### § 11 Inkrafttreten
 

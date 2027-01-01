@@ -52,7 +52,7 @@ Die Länder bestimmen, welche Personen und Stellen für die psychosoziale Prozes
 
 ### § 5 Vergütung
 
-(1) Die Vergütung des nach § 406g Absatz 3 der Strafprozessordnung beigeordneten psychosozialen Prozessbegleiters richtet sich nach den §§ 6 bis 10.
+(1) Die Vergütung des nach § 406g Absatz 3 und 4 der Strafprozessordnung beigeordneten psychosozialen Prozessbegleiters richtet sich nach den §§ 6 bis 10.
 
 (2) Ist der psychosoziale Prozessbegleiter als Angehöriger oder Mitarbeiter einer nicht öffentlichen Stelle tätig, steht die Vergütung (§ 6) der Stelle zu.
 
@@ -64,23 +64,27 @@ Die Länder bestimmen, welche Personen und Stellen für die psychosoziale Prozes
 
 ### § 6 Höhe der Vergütung
 
-Der beigeordnete psychosoziale Prozessbegleiter erhält für die Wahrnehmung seiner Aufgaben aus der Staatskasse für eine psychosoziale Prozessbegleitung eine Vergütung
+(1) Der beigeordnete psychosoziale Prozessbegleiter erhält für die Wahrnehmung seiner Aufgaben aus der Staatskasse für eine psychosoziale Prozessbegleitung eine Vergütung
 
-- 1. im Vorverfahren in Höhe von 520 Euro,
+- 1. im Vorverfahren in Höhe von 623 Euro,
 
-- 2. im gerichtlichen Verfahren im ersten Rechtszug in Höhe von 370 Euro,
+- 2. im gerichtlichen Verfahren im ersten Rechtszug in Höhe von 444 Euro,
 
-- 3. nach Abschluss des erstinstanzlichen Verfahrens in Höhe von 210 Euro.
+- 3. im Berufungsverfahren in Höhe von 252 Euro,
 
-Mit der Vergütung nach Satz 1 sind auch Ansprüche auf Ersatz anlässlich der Ausübung der psychosozialen Prozessbegleitung entstandener Aufwendungen und Auslagen sowie Ansprüche auf Ersatz der auf die Vergütung entfallenden Umsatzsteuer abgegolten.
+- 4. nach Abschluss des gerichtlichen Verfahrens in Höhe von 150 Euro.
+
+Die Vergütung nach Satz 1 Nummer 2 und 3 erhöht sich auf das Doppelte, wenn der psychosoziale Prozessbegleiter im gerichtlichen Verfahren des jeweiligen Rechtszugs gemeinsam mit dem Verletzten mehr als drei Hauptverhandlungstermine wahrgenommen hat. Mit der Vergütung nach den Sätzen 1 und 2 sind auch die Ansprüche auf Ersatz der auf die Vergütung entfallenden Umsatzsteuer abgegolten.
+
+(2) Sind für die psychosoziale Prozessbegleitung Fahrten von insgesamt mehr als 50 Kilometer erforderlich, so können Ansprüche auf die Erstattung der Fahrtkosten für den Teil, der 50 Kilometer übersteigt, in entsprechender Anwendung der Nummern 7003 und 7004 des Vergütungsverzeichnisses zum Rechtsanwaltsvergütungsgesetz geltend gemacht werden.
 
 ### § 7 Entstehung des Anspruchs
 
-Der Anspruch auf Vergütung entsteht für jeden Verfahrensabschnitt nach § 6 Satz 1 gesondert. Das gerichtliche Verfahren beginnt, wenn das für die Hauptverhandlung zuständige Gericht die Eröffnung des Hauptverfahrens nach § 203 der Strafprozessordnung beschließt.
+Der Anspruch auf Vergütung entsteht für jeden Verfahrensabschnitt nach § 6 Absatz 1 Satz 1 gesondert. Das gerichtliche Verfahren beginnt, wenn das für die Hauptverhandlung zuständige Gericht die Eröffnung des Hauptverfahrens nach § 203 der Strafprozessordnung beschließt.
 
 ### § 8 Anwendung des Rechtsanwaltsvergütungsgesetzes
 
-Auf den Umfang und die Fälligkeit des Vergütungsanspruchs sowie auf die Festsetzung der Vergütungen und Vorschüsse einschließlich der Rechtsbehelfe sind § 8 Absatz 1, § 47 Absatz 1 Satz 1, § 48 Absatz 1, die §§ 54, 55 Absatz 1, § 56 Absatz 1 Satz 1 und Absatz 2 des Rechtsanwaltsvergütungsgesetzes entsprechend anzuwenden.
+Auf den Umfang und die Fälligkeit des Vergütungsanspruchs sowie auf die Festsetzung der Vergütungen und Vorschüsse einschließlich der Rechtsbehelfe sind § 8 Absatz 1, § 47 Absatz 1 Satz 1, § 48 Absatz 1 und 6, die §§ 54, 55 Absatz 1, § 56 Absatz 1 Satz 1 und Absatz 2 des Rechtsanwaltsvergütungsgesetzes entsprechend anzuwenden.
 
 ### § 9 Erlöschen des Anspruchs
 
@@ -92,6 +96,10 @@ Der Vergütungsanspruch erlischt, wenn er nicht binnen 15 Monaten nach Einstellu
 
 (2) Die Landesregierungen können die Ermächtigung nach Absatz 1 durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
 
-### § 11 Übergangsregelung
+### § 11 Angabe von Beiordnungen
 
-Die Länder können abweichend von den Voraussetzungen des § 3 Absatz 2 Satz 1 Nummer 2 bis zum 31. Juli 2017 bestimmen, dass Personen, die bereits eine von einem Land anerkannte Aus- oder Weiterbildung im Sinne dieses Gesetzes begonnen, aber noch nicht beendet haben, psychosoziale Prozessbegleitung vornehmen können.
+Der psychosoziale Prozessbegleiter hat gegenüber der Landesjustizverwaltung auf Anforderung folgende Angaben zu machen:
+
+- 1. die Anzahl der von ihm im Wege der Beiordnung ausgeübten psychosozialen Prozessbegleitungen pro Kalenderjahr,
+
+- 2. soweit ihm dies bekannt ist, die Zahl der abgelehnten Anträge auf psychosoziale Prozessbegleitung pro Kalenderjahr, die er auf Wunsch eines Verletzten hätte ausüben sollen.

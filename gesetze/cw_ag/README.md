@@ -493,13 +493,13 @@ eingezogen werden.
 
 ### § 20 Befugnisse der Zollbehörden
 
-(1) Die Staatsanwaltschaft und die Verwaltungsbehörde können bei Straftaten und Ordnungswidrigkeiten nach den §§ 15 bis 17 Ermittlungen (§ 161 Satz 1 der Strafprozeßordnung) auch durch die Hauptzollämter oder die Zollfahndungsämter vornehmen lassen.
+(1) Die Staatsanwaltschaft und die Verwaltungsbehörde können bei Straftaten und Ordnungswidrigkeiten nach den §§ 15 bis 17 Ermittlungen (§ 161 Satz 1 der Strafprozeßordnung) auch durch die Zolldirektionen vornehmen lassen.
 
-(2) Die Hauptzollämter und die Zollfahndungsämter sowie deren Beamte haben auch ohne Ersuchen der Staatsanwaltschaft oder der Verwaltungsbehörde Straftaten und Ordnungswidrigkeiten der in Absatz 1 bezeichneten Art zu erforschen und zu verfolgen, wenn diese das Verbringen von Sachen betreffen. Dasselbe gilt, soweit Gefahr im Verzug ist. § 163 der Strafprozeßordnung und § 53 des Gesetzes über Ordnungswidrigkeiten bleiben unberührt.
+(2) Die Zolldirektionen sowie deren Beamte haben auch ohne Ersuchen der Staatsanwaltschaft oder der Verwaltungsbehörde Straftaten und Ordnungswidrigkeiten der in Absatz 1 bezeichneten Art zu erforschen und zu verfolgen, wenn diese das Verbringen von Sachen betreffen. Dasselbe gilt, soweit Gefahr im Verzug ist. § 163 der Strafprozeßordnung und § 53 des Gesetzes über Ordnungswidrigkeiten bleiben unberührt.
 
-(3) In den Fällen der Absätze 1 und 2 haben die Beamten der Hauptzollämter und der Zollfahndungsämter die Rechte und Pflichten der Polizeibeamten nach den Bestimmungen der Strafprozeßordnung und des Gesetzes über Ordnungswidrigkeiten. Sie sind insoweit Ermittlungspersonen der Staatsanwaltschaft.
+(3) In den Fällen der Absätze 1 und 2 haben die Beamten der Zolldirektionen die Rechte und Pflichten der Polizeibeamten nach den Bestimmungen der Strafprozeßordnung und des Gesetzes über Ordnungswidrigkeiten. Sie sind insoweit Ermittlungspersonen der Staatsanwaltschaft.
 
-(4) In diesen Fällen können die Hauptzollämter und Zollfahndungsämter sowie deren Beamte im Bußgeldverfahren Beschlagnahmen, Durchsuchungen, Untersuchungen und sonstige Maßnahmen nach den für Ermittlungspersonen der Staatsanwaltschaft geltenden Vorschriften der Strafprozeßordnung vornehmen; unter den Voraussetzungen des § 111p Abs. 2 Satz 2 der Strafprozeßordnung können auch die Hauptzollämter die Notveräußerung anordnen.
+(4) In diesen Fällen können die Zolldirektionen sowie deren Beamte im Bußgeldverfahren Beschlagnahmen, Durchsuchungen, Untersuchungen und sonstige Maßnahmen nach den für Ermittlungspersonen der Staatsanwaltschaft geltenden Vorschriften der Strafprozessordnung vornehmen; unter den Voraussetzungen des § 111p Absatz 2 Satz 2 der Strafprozessordnung können auch die Zolldirektionen die Notveräußerung anordnen.
 
 ### § 20a Übergangsvorschrift
 

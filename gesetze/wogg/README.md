@@ -33,7 +33,7 @@ Wohnraum sind Räume, die vom Verfügungsberechtigten zum Wohnen bestimmt und hi
 
 - 2. die Person, die Wohnraum im eigenen Haus, das mehr als zwei Wohnungen hat, bewohnt, und
 
-- 3. die Person, die in einem Heim im Sinne des Heimgesetzes oder entsprechender Gesetze der Länder nicht nur vorübergehend aufgenommen ist.
+- 3. die Person, die in einem Heim im Sinne der Gesetze der Länder nicht nur vorübergehend aufgenommen ist.
 
 (2) Wohngeldberechtigte Person ist für den Lastenzuschuss jede natürliche Person, die Eigentum an selbst genutztem Wohnraum hat. Ihr gleichgestellt sind
 
@@ -105,7 +105,7 @@ und mit der wohngeldberechtigten Person den Wohnraum, für den Wohngeld beantrag
 
 (3) Ausländische Personen sind nur Haushaltsmitglieder nach Absatz 1 Satz 2, wenn sie die Voraussetzungen der Wohngeldberechtigung nach § 3 Abs. 5 erfüllen.
 
-(4) Betreuen nicht nur vorübergehend getrennt lebende Eltern ein Kind oder mehrere Kinder zu annähernd gleichen Teilen, ist jedes dieser Kinder bei beiden Elternteilen Haushaltsmitglied. Gleiches gilt bei einer Aufteilung der Betreuung bis zu einem Verhältnis von mindestens einem Drittel zu zwei Dritteln je Kind. Betreuen die Eltern mindestens zwei dieser Kinder nicht in einem Verhältnis nach Satz 1 oder 2, ist bei dem Elternteil mit dem geringeren Betreuungsanteil nur das jüngste dieser Kinder Haushaltsmitglied. Für Pflegekinder und Pflegeeltern gelten die Sätze 1 bis 3 entsprechend.
+(4) Betreuen nicht nur vorübergehend getrennt lebende Eltern ein Kind oder mehrere Kinder in einem Verhältnis von mindestens einem Drittel zu zwei Dritteln je Kind, ist jedes dieser Kinder bei beiden Elternteilen Haushaltsmitglied. Bei der Berechnung des Gesamteinkommens der Haushaltsmitglieder (§ 13) ist das Jahreseinkommen (§ 14) dieser Kinder, mit Ausnahme der Einkünfte nach § 14 Absatz 2 Nummer 13 und 15, jeweils zur Hälfte zu berücksichtigen. Für Pflegekinder und Pflegeeltern gelten die Sätze 1 und 2 entsprechend.
 
 ### § 6 Zu berücksichtigende Haushaltsmitglieder
 
@@ -113,11 +113,9 @@ und mit der wohngeldberechtigten Person den Wohnraum, für den Wohngeld beantrag
 
 (2) Stirbt ein zu berücksichtigendes Haushaltsmitglied, ist dies für die Dauer von zwölf Monaten nach dem Sterbemonat ohne Einfluss auf die bisher maßgebende Anzahl der zu berücksichtigenden Haushaltsmitglieder. Satz 1 ist nicht mehr anzuwenden, wenn nach dem Todesfall
 
-- 1. die Wohnung aufgegeben wird,
+- 1. die Wohnung aufgegeben wird oder
 
-- 2. die Zahl der zu berücksichtigenden Haushaltsmitglieder sich mindestens auf den Stand vor dem Todesfall erhöht oder
-
-- 3. der auf den Verstorbenen entfallende Anteil der Kosten der Unterkunft in einer Leistung nach § 7 Abs. 1 mindestens teilweise berücksichtigt wird.
+- 2. die Zahl der zu berücksichtigenden Haushaltsmitglieder sich mindestens auf den Stand vor dem Todesfall erhöht.
 
 ### § 7 Ausschluss vom Wohngeld
 
@@ -231,23 +229,23 @@ Der Ausschluss gilt für den Zeitraum als nicht erfolgt, für den
 
 Ergeben sich diese Beträge nicht aus dem Mietvertrag oder entsprechenden Unterlagen, sind Pauschbeträge abzusetzen.
 
-(3) Im Fall des § 3 Abs. 1 Satz 2 Nr. 2 ist als Miete der Mietwert des Wohnraums zu Grunde zu legen. Im Fall des § 3 Abs. 1 Satz 2 Nr. 3 ist als Miete die Summe aus dem Höchstbetrag nach § 12 Absatz 1 und der Klimakomponente nach § 12 Absatz 7 zu Grunde zu legen.
+(3) Im Fall des § 3 Absatz 1 Satz 2 Nummer 2 ist als Miete der Mietwert des Wohnraums zu Grunde zu legen. Im Fall des § 3 Absatz 1 Satz 2 Nummer 3 ist als Miete der Gesamtbetrag aus Höchstbetrag und Klimakomponente nach § 12 Absatz 1 zu Grunde zu legen.
 
 ### § 10 Belastung
 
 (1) Belastung sind die Kosten für den Kapitaldienst und die Bewirtschaftung von Wohnraum in vereinbarter oder festgesetzter Höhe.
 
-(2) Die Belastung ist von der Wohngeldbehörde (§ 24 Abs. 1 Satz 1) in einer Wohngeld-Lastenberechnung zu ermitteln. Von einer vollständigen Wohngeld-Lastenberechnung kann abgesehen werden, wenn die auf den Wohnraum entfallende Belastung aus Zinsen und Tilgungen die Summe aus dem Höchstbetrag nach § 12 Absatz 1 und der Klimakomponente nach § 12 Absatz 7 erreicht oder übersteigt.
+(2) Die Belastung ist von der Wohngeldbehörde (§ 24 Abs. 1 Satz 1) in einer Wohngeld-Lastenberechnung zu ermitteln. Von einer vollständigen Wohngeld-Lastenberechnung kann abgesehen werden, wenn die auf den Wohnraum entfallende Belastung aus Zinsen und Tilgungen den Gesamtbetrag aus Höchstbetrag und Klimakomponente nach § 12 Absatz 1 erreicht oder übersteigt.
 
 ### § 11 Zu berücksichtigende Miete und Belastung
 
 (1) Die bei der Berechnung des Wohngeldes zu berücksichtigende Miete oder Belastung ist die Summe aus
 
-- 1. der Miete oder Belastung, die sich nach § 9 oder § 10 ergibt, soweit sie nicht nach Absatz 2 oder Absatz 3 in dieser Berechnungsreihenfolge außer Betracht bleibt, jedoch nur bis zur Höhe der Summe, die sich aus dem Höchstbetrag nach § 12 Absatz 1 und der Klimakomponente nach § 12 Absatz 7 ergibt, und
+- 1. der Miete oder Belastung, die sich nach § 9 oder § 10 ergibt, soweit sie nicht nach Absatz 2 oder Absatz 3 in dieser Berechnungsreihenfolge außer Betracht bleibt, jedoch nur bis zur Höhe der Summe, die sich aus dem Höchstbetrag und der Klimakomponente nach § 12 Absatz 1 ergibt, und
 
 - 2. dem Gesamtbetrag zur Entlastung bei den Heizkosten nach § 12 Absatz 6.
 
-Im Fall des § 3 Absatz 1 Satz 2 Nummer 3 ist die Summe aus dem Höchstbetrag nach § 12 Absatz 1, dem Gesamtbetrag zur Entlastung bei den Heizkosten nach § 12 Absatz 6 und der Klimakomponente nach § 12 Absatz 7 zu berücksichtigen.
+Im Fall des § 3 Absatz 1 Satz 2 Nummer 3 ist die Summe aus dem Höchstbetrag nach § 12 Absatz 1, dem Gesamtbetrag zur Entlastung bei den Heizkosten nach § 12 Absatz 6 und der Klimakomponente nach § 12 Absatz 1 zu berücksichtigen.
 
 (2) Die Miete oder Belastung, die sich nach § 9 oder § 10 ergibt, bleibt in folgender Berechnungsreihenfolge und zu dem Anteil außer Betracht,
 
@@ -257,17 +255,17 @@ Im Fall des § 3 Absatz 1 Satz 2 Nummer 3 ist die Summe aus dem Höchstbetrag na
 
 - 3. der dem Anteil einer entgeltlich oder unentgeltlich mitbewohnenden Person, die kein Haushaltsmitglied ist, aber deren Mittelpunkt der Lebensbeziehungen der Wohnraum ist und die nicht selbst die Voraussetzungen des § 3 Abs. 1 oder Abs. 2 erfüllt, an der Gesamtzahl der Bewohner und Bewohnerinnen entspricht; übersteigt das Entgelt der mitbewohnenden Person die auf diese entfallende Miete oder Belastung, ist das Entgelt in voller Höhe abzuziehen;
 
-- 4. der durch Leistungen aus öffentlichen Haushalten oder Zweckvermögen, insbesondere Leistungen zur Wohnkostenentlastung nach dem Zweiten Wohnungsbaugesetz, dem Wohnraumförderungsgesetz oder entsprechenden Gesetzen der Länder, an den Mieter oder den selbst nutzenden Eigentümer zur Senkung der Miete oder Belastung gedeckt wird, soweit die Leistungen nicht von § 14 Abs. 2 Nr. 30 erfasst sind;
+- 4. der durch Leistungen aus öffentlichen Haushalten oder Zweckvermögen, insbesondere Leistungen zur Wohnkostenentlastung nach dem Zweiten Wohnungsbaugesetz, dem Wohnraumförderungsgesetz oder entsprechenden Gesetzen der Länder, an den Mieter oder den selbst nutzenden Eigentümer zur Senkung der Miete oder Belastung gedeckt wird, soweit die Leistungen nicht von § 14 Absatz 2 Nummer 22 erfasst sind;
 
 - 5. der durch Leistungen einer nach § 68 des Aufenthaltsgesetzes verpflichteten Person gedeckt wird, die ein zu berücksichtigendes Haushaltsmitglied zur Bezahlung der Miete oder Aufbringung der Belastung erhält.
 
-(3) Ist mindestens ein Haushaltsmitglied vom Wohngeld ausgeschlossen, ist nur der Anteil der Miete oder Belastung zu berücksichtigen, der dem Anteil der zu berücksichtigenden Haushaltsmitglieder an der Gesamtzahl der Haushaltsmitglieder entspricht. In diesem Fall sind nur der Anteil des Höchstbetrages nach § 12 Absatz 1, der Anteil des Gesamtbetrages zur Entlastung bei den Heizkosten nach § 12 Absatz 6 und der Anteil des Betrages der Klimakomponente nach § 12 Absatz 7 zu berücksichtigen, der jeweils dem Anteil der zu berücksichtigenden Haushaltsmitglieder an der Gesamtzahl der Haushaltsmitglieder entspricht. Für die Ermittlung des Höchstbetrages nach § 12 Absatz 1, des Gesamtbetrages zur Entlastung bei den Heizkosten nach § 12 Absatz 6 und des Betrages der Klimakomponente nach § 12 Absatz 7 ist jeweils die Gesamtzahl der Haushaltsmitglieder maßgebend.
+(3) Ist mindestens ein Haushaltsmitglied vom Wohngeld ausgeschlossen, ist nur der Anteil der Miete oder Belastung zu berücksichtigen, der dem Anteil der zu berücksichtigenden Haushaltsmitglieder an der Gesamtzahl der Haushaltsmitglieder entspricht. In diesem Fall sind nur der Anteil des Höchstbetrages nach § 12 Absatz 1, der Anteil des Gesamtbetrages zur Entlastung bei den Heizkosten nach § 12 Absatz 6 und der Anteil des Betrages der Klimakomponente nach § 12 Absatz 1 zu berücksichtigen, der jeweils dem Anteil der zu berücksichtigenden Haushaltsmitglieder an der Gesamtzahl der Haushaltsmitglieder entspricht. Für die Ermittlung des Höchstbetrages nach § 12 Absatz 1, des Gesamtbetrages zur Entlastung bei den Heizkosten nach § 12 Absatz 6 und des Betrages der Klimakomponente nach § 12 Absatz 1 ist jeweils die Gesamtzahl der Haushaltsmitglieder maßgebend.
 
 ### § 12 Höchstbeträge für Miete und Belastung sowie Entlastung bei den Heizkosten und die Klimakomponente
 
-(1) Die monatlichen Höchstbeträge für Miete und Belastung sind vorbehaltlich des § 11 Absatz 3 nach der Anzahl der zu berücksichtigenden Haushaltsmitglieder und nach der Mietenstufe zu berücksichtigen. Sie ergeben sich aus Anlage 1.
+(1) Die monatlichen Höchstbeträge für Miete und Belastung sind vorbehaltlich des § 11 Absatz 3 nach der Anzahl der zu berücksichtigenden Haushaltsmitglieder und nach der Mietenstufe zu berücksichtigen. Die monatliche Klimakomponente aus Anlage 1 wird nach der Anzahl der zu berücksichtigenden Haushaltsmitglieder berücksichtigt. Die Summe aus dem Höchstbetrag nach Satz 1 und der Klimakomponente nach Satz 2 bildet den Gesamtbetrag aus Höchstbetrag und Klimakomponente. Die monatlichen Höchstbeträge nach Satz 1 und die jeweilige monatliche Klimakomponente nach Satz 2 sowie die jeweiligen Gesamtbeträge aus Höchstbetrag und Klimakomponente ergeben sich aus Anlage 1.
 
-(2) Die Zugehörigkeit einer Gemeinde zu einer Mietenstufe richtet sich nach dem Mietenniveau von Wohnraum der Hauptmieter und Hauptmieterinnen sowie der gleichzustellenden zur mietähnlichen Nutzung berechtigten Personen, für den Mietzuschuss geleistet wird. Das Mietenniveau ist die durchschnittliche prozentuale Abweichung der Quadratmetermieten von Wohnraum in Gemeinden vom Durchschnitt der Quadratmetermieten des Wohnraums im Bundesgebiet. Zu berücksichtigen sind nur Quadratmetermieten von Wohnraum im Sinne des Satzes 1.
+(2) Die Zugehörigkeit einer Gemeinde zu einer Mietenstufe richtet sich nach dem Mietenniveau von Wohnraum der Hauptmieter und Hauptmieterinnen sowie der gleichzustellenden zur mietähnlichen Nutzung berechtigten Personen, für den Mietzuschuss geleistet wird (Mietenniveau der Wohngeldmiethaushalte). Das Mietenniveau der Wohngeldmiethaushalte ist die durchschnittliche prozentuale Abweichung der Quadratmetermieten von Wohnraum in Gemeinden vom Durchschnitt der Quadratmetermieten des Wohnraums im Bundesgebiet. Zu berücksichtigen sind nur Quadratmetermieten von Wohnraum im Sinne des Satzes 1.
 
 (3) Das Mietenniveau ist vom Statistischen Bundesamt festzustellen für Gemeinden mit
 
@@ -279,11 +277,11 @@ Maßgebend für die Zuordnung nach Satz 1 ist die Einwohnerzahl, die auf der Gru
 
 (4) Das Mietenniveau wird vom Statistischen Bundesamt bei einer Anpassung der Höchstbeträge nach Absatz 1 oder einer entsprechenden strukturellen Änderung der höchstens zu berücksichtigenden Miete oder Belastung auf der Grundlage von zwei aufeinanderfolgenden Ergebnissen der jährlichen Wohngeldstatistik für Dezember (§ 36 Absatz 1 Satz 2 Nummer 2) festgestellt. Es ist ein bundesweit einheitlicher Stichtag für die Ergebnisse der Bevölkerungsstatistik zu Grunde zu legen.
 
-(4a) Für die Gemeinden Baltrum, Borkum (Stadt), Juist, Langeoog, Norderney (Stadt), Spiekeroog, Wangerooge (Nordseebad), Nebel, Norddorf auf Amrum, Wittdün auf Amrum, Alkersum, Borgsum, Dunsum, Midlum, Nieblum, Oevenum, Oldsum, Süderende, Utersum, Witsum, Wrixum, Wyk auf Föhr (Stadt), Helgoland, Gröde, Hallig Hooge, Langeneß, Pellworm und Insel Hiddensee, die auf Inseln ohne Festlandanschluss liegen, wird ein gemeinsames Mietenniveau festgestellt. Sie erhalten eine eigene gemeinsame Mietenstufenzuordnung und für die Anlage zu § 1 Absatz 3 der Wohngeldverordnung die Bezeichnung Inseln ohne Festlandanschluss. Abweichend von Absatz 4 wird das Statistische Bundesamt nach den Absätzen 2 und 3 einmalig ausschließlich das gemeinsame Mietenniveau dieser Gemeinden und das jeweilige Mietenniveau der von dieser Änderung betroffenen Kreise vor der nächsten Anpassung der Höchstbeträge nach Absatz 1 feststellen. Diese Feststellung erfolgt auf der Grundlage der Ergebnisse der Wohngeldstatistiken für Dezember 2016 und Dezember 2017 (§ 36 Absatz 1 Satz 2 Nummer 2). Die Anlage zu § 1 Absatz 3 der Wohngeldverordnung kann vor der nächsten Anpassung der Höchstbeträge entsprechend angepasst werden.
+(4a) Für die Gemeinden Baltrum, Borkum (Stadt), Juist, Langeoog, Norderney (Stadt), Spiekeroog, Wangerooge (Nordseebad), Nebel, Norddorf auf Amrum, Wittdün auf Amrum, Alkersum, Borgsum, Dunsum, Midlum, Nieblum, Oevenum, Oldsum, Süderende, Utersum, Witsum, Wrixum, Wyk auf Föhr (Stadt), Helgoland, Gröde, Hallig Hooge, Langeneß, Pellworm und Insel Hiddensee, die auf Inseln ohne Festlandanschluss liegen, wird ein gemeinsames Mietenniveau der Wohngeldmiethaushalte festgestellt. Sie erhalten eine eigene gemeinsame Mietenstufenzuordnung und für die Anlage zu § 1 Absatz 3 der Wohngeldverordnung die Bezeichnung Inseln ohne Festlandanschluss.
 
-(5) Den Mietenstufen nach Absatz 1 sind folgende Mietenniveaus zugeordnet:
+(5) Den Mietenstufen nach Absatz 1 sind folgende Mietenniveaus der Wohngeldhaushalte zugeordnet:
 
-| Mietenstufe | Mietenniveau |
+| Mietenstufe | Mietenniveau der Wohngeldhaushalte |
 | --- | --- |
 | I | niedriger als minus 15 Prozent |
 | II | minus 15 Prozent bis<br> niedriger als minus 5 Prozent |
@@ -308,16 +306,7 @@ Maßgebend für die Zuordnung nach Satz 1 ist die Einwohnerzahl, die auf der Gru
 | 5 | 29,40 | 196 | 225,40 |
 | Mehrbetrag<br>für jedes weitere<br>zu berücksichtigende Haushaltsmitglied | 3,60 | 24 | 27,60 |
 
-(7) Der folgende monatliche Betrag ist vorbehaltlich des § 11 Absatz 3 nach der Anzahl der zu berücksichtigenden Haushaltsmitglieder als Klimakomponente zu berücksichtigen:
-
-| Anzahl der zu<br> berücksichtigenden<br> Haushaltsmitglieder | Als Klimakomponente<br> zu berücksichtigender Zuschlag zu den<br> Höchstbeträgen nach<br> § 12 Absatz 1 in Euro |
-| --- | --- |
-| 1 | 19,20 |
-| 2 | 24,80 |
-| 3 | 29,60 |
-| 4 | 34,40 |
-| 5 | 39,20 |
-| Mehrbetrag für jedes weitere zu berücksichtigende Haushaltsmitglied | 4,80 |
+(7) (weggefallen)
 
 ## Kapitel 4 – Einkommen
 
@@ -333,15 +322,15 @@ Maßgebend für die Zuordnung nach Satz 1 ist die Einwohnerzahl, die auf der Gru
 
 - 1. die nach § 37b des Einkommensteuergesetzes pauschal besteuerten Sachzuwendungen und
 
-- 2. der nach § 40a des Einkommensteuergesetzes pauschal besteuerte Arbeitslohn und das pauschal besteuerte Arbeitsentgelt, jeweils abzüglich der Aufwendungen zu dessen Erwerbung, Sicherung oder Erhaltung, höchstens jedoch bis zur Höhe dieser Einnahmen.
+- 2. der nach § 40a des Einkommensteuergesetzes pauschal besteuerte Arbeitslohn und das pauschal besteuerte Arbeitsentgelt.
 
-Ein Ausgleich mit negativen Einkünften aus anderen Einkunftsarten oder mit negativen Einkünften des zusammenveranlagten Ehegatten ist nicht zulässig.
+Ein Ausgleich mit negativen Einkünften aus anderen Einkunftsarten oder mit negativen Einkünften des zusammenveranlagten Ehegatten ist nicht zulässig. Abweichend von Satz 1 werden Werbungskosten bei den in § 9a des Einkommensteuergesetzes genannten Einnahmen nur in Höhe der dort aufgeführten Pauschbeträge abgezogen; höhere Werbungskosten werden nicht berücksichtigt.
 
 (2) Zum Jahreseinkommen gehören:
 
 - 1. der nach § 19 Abs. 2 und § 22 Nr. 4 Satz 4 Buchstabe b des Einkommensteuergesetzes steuerfreie Betrag von Versorgungsbezügen;
 
-- 2. die einkommensabhängigen, nach § 3 Nr. 6 des Einkommensteuergesetzes steuerfreien Bezüge, die auf Grund gesetzlicher Vorschriften aus öffentlichen Mitteln versorgungshalber an Wehrdienstbeschädigte, im freiwilligen Wehrdienst Beschädigte, Zivildienstbeschädigte und im Bundesfreiwilligendienst Beschädigte oder ihre Hinterbliebenen, Kriegsbeschädigte und Kriegshinterbliebene sowie ihnen gleichgestellte Personen gezahlt werden;
+- 2. die einkommensabhängigen, nach § 3 Nummer 6 des Einkommensteuergesetzes steuerfreien Bezüge, die auf Grund gesetzlicher Vorschriften aus öffentlichen Mitteln versorgungshalber an Wehrdienstbeschädigte, im Freiwilligen Wehrdienst Beschädigte, Zivildienstbeschädigte und im Bundesfreiwilligendienst Beschädigte oder ihre Hinterbliebenen, Kriegsbeschädigte und Kriegshinterbliebene sowie ihnen gleichgestellte Personen gezahlt werden, mit Ausnahme der Entschädigungszahlungen nach Kapitel 9 des Vierzehnten Buches Sozialgesetzbuch und der Einmalzahlungen nach § 102 Absatz 4 und 5 des Vierzehnten Buches Sozialgesetzbuch;
 
 - 3. die den Ertragsanteil oder den der Besteuerung unterliegenden Anteil nach § 22 Nr. 1 Satz 3 Buchstabe a des Einkommensteuergesetzes übersteigenden Teile von Leibrenten sowie der nach § 3 Nummer 14a des Einkommensteuergesetzes steuerfreie Anteil der Rente aus der gesetzlichen Rentenversicherung, der auf Grund des Zuschlags an Entgeltpunkten für langjährige Versicherung nach dem Sechsten Buch Sozialgesetzbuch geleistet wird;
 
@@ -369,39 +358,17 @@ Ein Ausgleich mit negativen Einkünften aus anderen Einkunftsarten oder mit nega
 
 - 7. die ausländischen Einkünfte nach § 32b Absatz 1 Satz 1 Nummer 2 bis 5 sowie Satz 2 und 3 des Einkommensteuergesetzes;
 
-- 8. die Hälfte der nach § 3 Nr. 7 des Einkommensteuergesetzes steuerfreien
+- 8. die nach § 3 Nummer 1 Buchstabe a des Einkommensteuergesetzes steuerfreien Krankentagegelder;
 
-  - a) Unterhaltshilfe nach den §§ 261 bis 278a des Lastenausgleichsgesetzes,
+- 9. die Hälfte der nach § 3 Nummer 68 des Einkommensteuergesetzes steuerfreien Renten nach § 3 Absatz 2 des Anti-D-Hilfegesetzes;
 
-  - b) Beihilfe zum Lebensunterhalt nach den §§ 301 bis 301b des Lastenausgleichsgesetzes,
+- 10. die nach § 3b des Einkommensteuergesetzes steuerfreien Zuschläge für Sonntags-, Feiertags- oder Nachtarbeit;
 
-  - c) Unterhaltshilfe nach § 44 und Unterhaltsbeihilfe nach § 45 des Reparationsschädengesetzes,
+- 11. die nach § 3 Nummer 21 des Einkommensteuergesetzes steuerfreien Einnahmen;
 
-  - d) Beihilfe zum Lebensunterhalt nach den §§ 10 bis 15 des Flüchtlingshilfegesetzes,
+- 12. die nach § 3 Nummer 60 des Einkommensteuergesetzes steuerfreien Leistungen aus öffentlichen Mitteln an Arbeitnehmer der Braunkohlekraftwerke und -tagebaue sowie Steinkohlekraftwerke, die aus Anlass einer Stilllegungsmaßnahme ihren Arbeitsplatz verloren haben;
 
-  mit Ausnahme der Pflegezulage nach § 269 Abs. 2 des Lastenausgleichsgesetzes;
-
-- 9. die nach § 3 Nr. 1 Buchstabe a des Einkommensteuergesetzes steuerfreien Krankentagegelder;
-
-- 10. die Hälfte der nach § 3 Nr. 68 des Einkommensteuergesetzes steuerfreien Renten nach § 3 Abs. 2 des Anti-D-Hilfegesetzes;
-
-- 11. die nach § 3b des Einkommensteuergesetzes steuerfreien Zuschläge für Sonntags-, Feiertags- oder Nachtarbeit;
-
-- 12. die nach § 3 Nummer 21 des Einkommensteuergesetzes steuerfreien Einnahmen;
-
-- 13. (weggefallen)
-
-- 14. die nach § 3 Nr. 56 des Einkommensteuergesetzes steuerfreien Zuwendungen des Arbeitgebers an eine Pensionskasse und die nach § 3 Nr. 63 des Einkommensteuergesetzes steuerfreien Beiträge des Arbeitgebers an einen Pensionsfonds, eine Pensionskasse oder für eine Direktversicherung zum Aufbau einer kapitalgedeckten betrieblichen Altersversorgung;
-
-- 15. der nach § 20 Abs. 9 des Einkommensteuergesetzes steuerfreie Betrag (Sparer-Pauschbetrag), soweit die Kapitalerträge 100 Euro übersteigen;
-
-- 16. die auf erhöhte Absetzungen entfallenden Beträge, soweit sie die höchstmöglichen Absetzungen für Abnutzung nach § 7 des Einkommensteuergesetzes übersteigen, und die auf Sonderabschreibungen entfallenden Beträge;
-
-- 17. der nach § 3 Nr. 27 des Einkommensteuergesetzes steuerfreie Grundbetrag der Produktionsaufgaberente und das Ausgleichsgeld nach dem Gesetz zur Förderung der Einstellung der landwirtschaftlichen Erwerbstätigkeit;
-
-- 18. die nach § 3 Nr. 60 des Einkommensteuergesetzes steuerfreien Leistungen aus öffentlichen Mitteln an Arbeitnehmer des Steinkohlen-, Pechkohlen- und Erzbergbaues, des Braunkohlentiefbaues und der Eisen- und Stahlindustrie aus Anlass von Stilllegungs-, Einschränkungs-, Umstellungs- oder Rationalisierungsmaßnahmen;
-
-- 19. die nach § 22 Nummer 1 Satz 2 des Einkommensteuergesetzes der Empfängerin oder dem Empfänger nicht zuzurechnenden Bezüge, die ihr oder ihm von einer natürlichen Person, die kein Haushaltsmitglied ist, oder von einer juristischen Person gewährt werden, mit Ausnahme der Bezüge
+- 13. die nach § 22 Nummer 1 Satz 2 des Einkommensteuergesetzes der Empfängerin oder dem Empfänger nicht zuzurechnenden Bezüge, die ihr oder ihm von einer natürlichen Person, die kein Haushaltsmitglied ist, oder von einer juristischen Person gewährt werden, mit Ausnahme der Bezüge
 
   - a) bis zu einer Höhe von 6 540 Euro jährlich, die für eine Pflegeperson oder Pflegekraft aufgewendet werden, die die Empfängerin oder den Empfänger wegen ihrer oder seiner Pflegebedürftigkeit im Sinne des § 14 des Elften Buches Sozialgesetzbuch pflegt, oder
 
@@ -409,47 +376,41 @@ Ein Ausgleich mit negativen Einkünften aus anderen Einkunftsarten oder mit nega
 
   dies gilt entsprechend, wenn anstelle von wiederkehrenden Unterhaltsleistungen Unterhaltsleistungen als Einmalbetrag gewährt werden;
 
-- 20. - a) die Unterhaltsleistungen des geschiedenen oder dauernd getrennt lebenden Ehegatten, mit Ausnahme der Unterhaltsleistungen bis zu einer Höhe von 6 540 Euro jährlich, die für eine Pflegeperson oder Pflegekraft geleistet werden, die den Empfänger oder die Empfängerin wegen eigener Pflegebedürftigkeit im Sinne des § 14 des Elften Buches Sozialgesetzbuch pflegt,
+- 14. folgende Leistungen, soweit sie nicht von § 22 Nummer 1a des Einkommensteuergesetzes erfasst sind:
 
-  - b) die Versorgungsleistungen, die Leistungen auf Grund eines schuldrechtlichen Versorgungsausgleichs und Ausgleichsleistungen zur Vermeidung eines Versorgungsausgleichs,
+  - a) die Unterhaltsleistungen des geschiedenen oder dauernd getrennt lebenden Ehegatten, mit Ausnahme der Unterhaltsleistungen bis zu einer Höhe von 6 540 Euro jährlich, die für eine Pflegeperson oder Pflegekraft geleistet werden, die den Empfänger oder die Empfängerin wegen eigener Pflegebedürftigkeit im Sinne des § 14 des Elften Buches Sozialgesetzbuch pflegt;
 
-  soweit diese Leistungen nicht von § 22 Nummer 1a des Einkommensteuergesetzes erfasst sind;
+  - b) die Versorgungsleistungen, die Leistungen auf Grund eines schuldrechtlichen Versorgungsausgleichs und Ausgleichsleistungen zur Vermeidung eines Versorgungsausgleichs;
 
-- 21. die Leistungen nach dem Unterhaltsvorschussgesetz;
+- 15. die Leistungen nach dem Unterhaltsvorschussgesetz;
 
-- 22. die Leistungen von natürlichen Personen, die keine Haushaltsmitglieder sind, zur Bezahlung der Miete oder Aufbringung der Belastung, soweit die Leistungen nicht von Absatz 1 Satz 1 oder Satz 3, von Nummer 19 oder Nummer 20 erfasst sind;
+- 16. die Leistungen von natürlichen Personen, die keine Haushaltsmitglieder sind, zur Bezahlung der Miete oder Aufbringung der Belastung, soweit die Leistungen nicht von Absatz 1 Satz 1 oder Satz 3, von Nummer 13 oder Nummer 14 erfasst sind;
 
-- 23. (weggefallen)
+- 17. als Einkommen des Kindes, Jugendlichen oder jungen Volljährigen: die Hälfte der Pauschale für die laufenden Leistungen für den notwendigen Unterhalt ohne die Kosten der Erziehung von Kindern, Jugendlichen oder jungen Volljährigen nach § 39 Absatz 1 in Verbindung mit § 33 oder mit § 35a Absatz 2 Nummer 3, auch in Verbindung mit § 41 Absatz 2 des Achten Buches Sozialgesetzbuch;
 
-- 24. die Hälfte der Pauschale für die laufenden Leistungen für den notwendigen Unterhalt ohne die Kosten der Erziehung von Kindern, Jugendlichen oder jungen Volljährigen nach § 39 Abs. 1 in Verbindung mit § 33 oder mit § 35a Abs. 2 Nr. 3, auch in Verbindung mit § 41 Abs. 2 des Achten Buches Sozialgesetzbuch, als Einkommen des Kindes, Jugendlichen oder jungen Volljährigen;
+- 18. als Einkommen der Pflegeperson: die Hälfte der Pauschale für die laufenden Leistungen für die Kosten der Erziehung von Kindern, Jugendlichen oder jungen Volljährigen nach § 39 Absatz 1 in Verbindung mit § 33 oder mit § 35a Absatz 2 Nummer 3, auch in Verbindung mit § 41 Absatz 2 des Achten Buches Sozialgesetzbuch;
 
-- 25. die Hälfte der Pauschale für die laufenden Leistungen für die Kosten der Erziehung von Kindern, Jugendlichen oder jungen Volljährigen nach § 39 Abs. 1 in Verbindung mit § 33 oder mit § 35a Abs. 2 Nr. 3, auch in Verbindung mit § 41 Abs. 2 des Achten Buches Sozialgesetzbuch, als Einkommen der Pflegeperson;
+- 19. bei der Haushaltsführung einer Person, die kein Haushaltsmitglied ist: die Hälfte der nach § 3 Nummer 36 des Einkommensteuergesetzes steuerfreien Einnahmen für Leistungen zu körperbezogenen Pflegemaßnahmen, pflegerischen Betreuungsmaßnahmen oder Hilfen;
 
-- 26. die Hälfte der nach § 3 Nr. 36 des Einkommensteuergesetzes steuerfreien Einnahmen für Leistungen zu körperbezogenen Pflegemaßnahmen, pflegerischen Betreuungsmaßnahmen oder Hilfen bei der Haushaltsführung einer Person, die kein Haushaltsmitglied ist;
+- 20. die Hälfte der als Zuschüsse erbrachten
 
-- 27. die Hälfte der als Zuschüsse erbrachten
+  - a) Leistungen zur Förderung der Ausbildung nach dem Bundesausbildungsförderungsgesetz, mit Ausnahme der Leistungen nach § 14a des Bundesausbildungsförderungsgesetzes in Verbindung mit den §§ 6 und 7 der Verordnung über Zusatzleistungen in Härtefällen nach dem Bundesausbildungsförderungsgesetz und mit Ausnahme des Kinderbetreuungszuschlages nach Maßgabe des § 14b des Bundesausbildungsförderungsgesetzes;
 
-  - a) Leistungen zur Förderung der Ausbildung nach dem Bundesausbildungsförderungsgesetz, mit Ausnahme der Leistungen nach § 14a des Bundesausbildungsförderungsgesetzes in Verbindung mit den §§ 6 und 7 der Verordnung über Zusatzleistungen in Härtefällen nach dem Bundesausbildungsförderungsgesetz und mit Ausnahme des Kinderbetreuungszuschlages nach Maßgabe des § 14b des Bundesausbildungsförderungsgesetzes,
+  - b) Leistungen der Begabtenförderungswerke, soweit sie nicht von Nummer 21 erfasst sind;
 
-  - b) Leistungen der Begabtenförderungswerke, soweit sie nicht von Nummer 28 erfasst sind,
+  - c) Stipendien, soweit sie nicht von Buchstabe b oder Nummer 21 erfasst sind;
 
-  - c) Stipendien, soweit sie nicht von Buchstabe b, Nummer 28 oder Nummer 29 erfasst sind,
+  - d) Berufsausbildungsbeihilfen und des Ausbildungsgeldes nach dem Dritten Buch Sozialgesetzbuch;
 
-  - d) Berufsausbildungsbeihilfen und des Ausbildungsgeldes nach dem Dritten Buch Sozialgesetzbuch,
+  - e) Beiträge zur Deckung des Unterhaltsbedarfs nach dem Aufstiegsfortbildungsförderungsgesetz;
 
-  - e) Beiträge zur Deckung des Unterhaltsbedarfs nach dem Aufstiegsfortbildungsförderungsgesetz,
+- 21. die als Zuschuss gewährte Graduiertenförderung;
 
-  - f) Leistungen zur Sicherung des Lebensunterhaltes während des ausbildungsbegleitenden Praktikums oder der betrieblichen Berufsausbildung bei Teilnahme am Sonderprogramm Förderung der beruflichen Mobilität von ausbildungsinteressierten Jugendlichen und arbeitslosen jungen Fachkräften aus Europa;
-
-- 28. die als Zuschuss gewährte Graduiertenförderung;
-
-- 29. die Hälfte der nach § 3 Nr. 42 des Einkommensteuergesetzes steuerfreien Zuwendungen, die auf Grund des Fulbright-Abkommens gezahlt werden;
-
-- 30. die wiederkehrenden Leistungen nach § 7 Absatz 1 Satz 1 Nummer 1 bis 9, auch wenn bei deren Berechnung die Kosten der Unterkunft nicht berücksichtigt worden sind, mit Ausnahme
+- 22. die wiederkehrenden Leistungen nach § 7 Absatz 1 Satz 1 Nummer 1 bis 9, auch wenn bei deren Berechnung die Kosten der Unterkunft nicht berücksichtigt worden sind, mit Ausnahme
 
   - a) der darin enthaltenen Kosten der Unterkunft, wenn diese nicht für den Wohnraum gewährt werden, für den Wohngeld beantragt wurde,
 
-  - b) der von Nummer 24 oder Nummer 25 erfassten Leistungen,
+  - b) der von Nummer 17 oder Nummer 18 erfassten Leistungen,
 
   - c) des Grundsicherungsgeldes nach § 19 Absatz 1 Satz 2 des Zweiten Buches Sozialgesetzbuch, das ein zu berücksichtigendes Kind als Mitglied der Bedarfsgemeinschaft im Haushalt des getrennt lebenden anderen Elternteils anteilig erhält,
 
@@ -457,7 +418,7 @@ Ein Ausgleich mit negativen Einkünften aus anderen Einkunftsarten oder mit nega
 
   - e) der Leistungen, die in den Fällen des § 7 Absatz 1 Satz 3 oder Absatz 2 Satz 2 erbracht werden, in denen kein Ausschluss vom Wohngeld besteht;
 
-- 31. der Mietwert des von den in § 3 Abs. 1 Satz 2 Nr. 2 genannten Personen selbst genutzten Wohnraums.
+- 23. der Mietwert des von den in § 3 Absatz 1 Satz 2 Nummer 2 genannten Personen selbst genutzten Wohnraums.
 
 (3) Zum Jahreseinkommen gehören nicht:
 
@@ -493,11 +454,11 @@ Satz 1 Nummer 2 und 3 gilt entsprechend, wenn keine Pflichtbeiträge, aber laufe
 
 Bei der Ermittlung des Gesamteinkommens sind die folgenden jährlichen Freibeträge abzuziehen:
 
-- 1. 1 800 Euro für jedes schwerbehinderte zu berücksichtigende Haushaltsmitglied mit einem Grad der Behinderung
+- 1. 1 800 Euro für jedes zu berücksichtigende Haushaltsmitglied mit
 
-  - a) von 100 oder
+  - a) einem Grad der Behinderung von 100 oder
 
-  - b) von unter 100 bei Pflegebedürftigkeit im Sinne des § 14 des Elften Buches Sozialgesetzbuch und gleichzeitiger häuslicher oder teilstationärer Pflege oder Kurzzeitpflege;
+  - b) mindestens einem Pflegegrad 3;
 
 - 2. 750 Euro für jedes zu berücksichtigende Haushaltsmitglied, das Opfer der nationalsozialistischen Verfolgung oder ihm im Sinne des Bundesentschädigungsgesetzes gleichgestellt ist;
 
@@ -554,33 +515,35 @@ Liegt in den Fällen des Satzes 1 eine notariell beurkundete Unterhaltsvereinbar
 
 (2) Die zur Berechnung des Wohngeldes erforderlichen Rechenschritte und Rundungen sind in der Reihenfolge auszuführen, die sich aus der Anlage 3 ergibt.
 
-(3) Sind mehr als zwölf Haushaltsmitglieder zu berücksichtigen, erhöht sich für das 13. und jedes weitere zu berücksichtigende Haushaltsmitglied das nach den Absätzen 1 und 2 berechnete monatliche Wohngeld um jeweils 65 Euro, höchstens jedoch bis zur Höhe der zu berücksichtigenden Miete oder Belastung.
+(3) Sind mehr als 12 Haushaltsmitglieder zu berücksichtigen, erhöht sich für das 13. und jedes weitere zu berücksichtigende Haushaltsmitglied das nach den Absätzen 1 und 2 für 12 zu berücksichtigende Haushaltsmitglieder berechnete monatliche Wohngeld um jeweils 65 Euro.
+
+(4) Das Wohngeld darf die zu berücksichtigende Miete oder Belastung nicht übersteigen.
 
 ## Teil 3 – Nichtbestehen des Wohngeldanspruchs
 
 ### § 20 Gesetzeskonkurrenz
 
-(1) (weggefallen)
+Es besteht kein Wohngeldanspruch, wenn allen Haushaltsmitgliedern eine der folgenden Leistungen dem Grunde nach zusteht oder im Fall ihres Antrages dem Grunde nach zustünde:
 
-(2) Es besteht kein Wohngeldanspruch, wenn allen Haushaltsmitgliedern eine der folgenden Leistungen dem Grunde nach zusteht oder im Fall ihres Antrages dem Grunde nach zustünde:
+- 1. Leistungen zur Förderung der Ausbildung nach dem Bundesausbildungsförderungsgesetz oder
 
-- 1. Leistungen zur Förderung der Ausbildung nach dem Bundesausbildungsförderungsgesetz,
+- 2. Leistungen nach den §§ 56, 116 Absatz 3 oder 4 oder § 122 des Dritten Buches Sozialgesetzbuch.
 
-- 2. Leistungen nach den §§ 56, 116 Absatz 3 oder 4 oder § 122 des Dritten Buches Sozialgesetzbuch oder
-
-- 3. Leistungen zur Sicherung des Lebensunterhaltes während des ausbildungsbegleitenden Praktikums oder der betrieblichen Berufsausbildung bei Teilnahme am Sonderprogramm Förderung der beruflichen Mobilität von ausbildungsinteressierten Jugendlichen und arbeitslosen jungen Fachkräften aus Europa.
-
-Satz 1 gilt auch, wenn dem Grunde nach Förderungsberechtigte der Höhe nach keinen Anspruch auf Förderung haben. Satz 1 gilt nicht, wenn die Leistungen ausschließlich als Darlehen gewährt werden. Ist Wohngeld für einen Zeitraum bewilligt, in den der Beginn der Ausbildung fällt, ist das Wohngeld bis zum Ablauf des Bewilligungszeitraums in gleicher Höhe weiterzuleisten; § 27 Abs. 2 und § 28 bleiben unberührt.
+Satz 1 gilt auch, wenn dem Grunde nach Förderungsberechtigte der Höhe nach keinen Anspruch auf Förderung haben. Satz 1 gilt nicht, wenn die Leistungen ausschließlich als Darlehen gewährt werden. Ist Wohngeld für einen Zeitraum bewilligt, in den der Beginn der Ausbildung fällt, ist das Wohngeld bis zum Ablauf des Bewilligungszeitraums in gleicher Höhe weiter zu leisten; § 27 Absatz 2 und § 28 bleiben unberührt.
 
 ### § 21 Sonstige Gründe
 
-Ein Wohngeldanspruch besteht nicht,
+(1) Es besteht kein Wohngeldanspruch,
 
-- 1. wenn das Wohngeld weniger als 10 Euro monatlich betragen würde,
+- 1. wenn das Wohngeld weniger als 15 Euro monatlich betragen würde,
 
-- 2. wenn alle Haushaltsmitglieder nach den §§ 7 und 8 Abs. 1 vom Wohngeld ausgeschlossen sind oder
+- 2. wenn alle Haushaltsmitglieder nach den §§ 7 und 8 Absatz 1 vom Wohngeld ausgeschlossen sind,
 
-- 3. soweit die Inanspruchnahme missbräuchlich wäre, insbesondere wegen erheblichen Vermögens.
+- 3. wenn erhebliches Vermögen vorhanden ist oder
+
+- 4. soweit das Wohngeld missbräuchlich in Anspruch genommen würde.
+
+(2) Erhebliches Vermögen ist in der Regel vorhanden, wenn die Summe des verwertbaren Vermögens der zu berücksichtigenden Haushaltsmitglieder 60 000 Euro für das erste zu berücksichtigende Haushaltsmitglied zuzüglich 30 000 Euro für jedes weitere zu berücksichtigende Haushaltsmitglied, höchstens jedoch 120 000 Euro für alle zu berücksichtigenden Haushaltsmitglieder, übersteigt.
 
 ## Teil 4 – Bewilligung, Zahlung und Änderung des Wohngeldes
 
@@ -604,7 +567,7 @@ Ein Wohngeldanspruch besteht nicht,
 
 - 2. die sonstigen Personen, die mit der wohngeldberechtigten Person den Wohnraum gemeinsam bewohnen, und
 
-- 3. bei einer Prüfung nach § 21 Nr. 3 zur Feststellung eines Unterhaltsanspruchs auch
+- 3. bei einer Prüfung nach § 21 Absatz 1 Nummer 4 zur Feststellung eines Unterhaltsanspruchs auch
 
   - a) der Ehegatte, der Lebenspartner oder die Lebenspartnerin,
 
@@ -630,11 +593,11 @@ Die Haushaltsmitglieder sind verpflichtet, ihr Geschlecht anzugeben (§ 33 Abs. 
 
 (1) Zuständig für die Durchführung dieses Gesetzes sind die nach Landesrecht zuständigen Stellen. Die Landesregierung kann diese Befugnis nach Satz 1 auf die für die Ausführung des Wohngeldgesetzes zuständige oberste Landesbehörde übertragen. Die nach Satz 1 bestimmte Stelle ist eine Wohngeldbehörde im Sinne dieses Gesetzes. § 69 des Ersten Buches Sozialgesetzbuch bleibt unberührt.
 
-(2) Die Entscheidung über den Wohngeldantrag ist durch die Wohngeldbehörde schriftlich zu erlassen. Der Entscheidung sind die Verhältnisse im Bewilligungszeitraum, die im Zeitpunkt der Antragstellung zu erwarten sind, zu Grunde zu legen. Treten nach dem Zeitpunkt der Antragstellung bis zur Bekanntgabe des Wohngeldbescheides Änderungen der Verhältnisse im Bewilligungszeitraum ein, sind sie grundsätzlich nicht zu berücksichtigen; Änderungen im Sinne des § 27 Absatz 1 und 2 oder § 28 Absatz 1 bis 3 sollen berücksichtigt werden. Satz 3 gilt für nach dem Zeitpunkt der Antragstellung bis zur Bekanntgabe des Wohngeldbescheides zu erwartende Änderungen entsprechend.
+(2) Die Entscheidung über den Wohngeldantrag ist durch die Wohngeldbehörde schriftlich oder elektronisch gemäß § 37 Absatz 2a des Zehnten Buches Sozialgesetzbuch zu erlassen. Der Entscheidung sind die Verhältnisse im Bewilligungszeitraum, die im Zeitpunkt der Antragstellung zu erwarten sind, zu Grunde zu legen. Treten nach dem Zeitpunkt der Antragstellung bis zur Bekanntgabe des Wohngeldbescheides Änderungen der Verhältnisse im Bewilligungszeitraum ein, sind sie grundsätzlich nicht zu berücksichtigen; Änderungen im Sinne des § 27 Absatz 1 und 2 oder § 28 Absatz 1 bis 3 sollen berücksichtigt werden. Satz 3 gilt für nach dem Zeitpunkt der Antragstellung bis zur Bekanntgabe des Wohngeldbescheides zu erwartende Änderungen entsprechend.
 
 (3) Der Bewilligungsbescheid muss die in § 27 Abs. 3 Satz 1 Nr. 2 und 3 genannten Beträge ausweisen und einen Hinweis über die Mitteilungspflichten nach § 27 Abs. 3 und 4 sowie § 28 Abs. 1 Satz 2 und Abs. 4 Satz 1 enthalten. Er soll einen Hinweis enthalten, dass der Wohngeldantrag für die Zeit nach Ablauf des Bewilligungszeitraums wiederholt werden kann und dass eine Neuentscheidung von Amts wegen mit der Folge des Wohngeldwegfalles oder eines verringerten Wohngeldes auch dann möglich ist, wenn keine Mitteilungspflicht besteht.
 
-(4) Erzielt mindestens eines der zu berücksichtigenden Haushaltsmitglieder Einkünfte aus selbständiger Arbeit, aus Gewerbebetrieb oder aus Land- und Forstwirtschaft, so kann der Wohngeldbewilligungsbescheid mit der Auflage verbunden werden, dass die Einkommensteuerbescheide, die den Zeitraum der Wohngeldbewilligung betreffen, unverzüglich der Wohngeldbehörde zur Prüfung, ob ein Fall des § 27 Absatz 2 Satz 1 Nummer 3 vorliegt, vorzulegen sind.
+(4) Erzielt mindestens eines der zu berücksichtigenden Haushaltsmitglieder Einkünfte aus selbständiger Arbeit, aus Gewerbebetrieb, aus Land- und Forstwirtschaft oder aus Vermietung und Verpachtung, so kann der Wohngeldbewilligungsbescheid mit der Auflage verbunden werden, dass die Einkommensteuerbescheide, die den Zeitraum der Wohngeldbewilligung betreffen, unverzüglich der Wohngeldbehörde zur Prüfung, ob ein Fall des § 27 Absatz 2 Satz 1 Nummer 3 vorliegt, vorzulegen sind.
 
 (5) Wenn infolge des Umzugs der wohngeldberechtigten Person eine andere Wohngeldbehörde zuständig wird, bleibt abweichend von § 44 Absatz 3 des Zehnten Buches Sozialgesetzbuch die Wohngeldbehörde, die den Wohngeldbescheid erlassen hat, zuständig für
 
@@ -666,7 +629,7 @@ Der Ablehnung einer Leistung nach § 7 Absatz 1 im Sinne des § 25 Absatz 4 Satz
 
 (1) Das Wohngeld ist an die wohngeldberechtigte Person zu zahlen. Es kann mit schriftlicher Einwilligung der wohngeldberechtigten Person oder, wenn dies im Einzelfall geboten ist, auch ohne deren Einwilligung, an ein anderes Haushaltsmitglied, an den Empfänger oder die Empfängerin der Miete oder in den Fällen des § 3 Abs. 1 Satz 2 Nr. 3 an den Leistungsträger im Sinne des § 12 des Ersten Buches Sozialgesetzbuch gezahlt werden. Wird das Wohngeld nach Satz 2 gezahlt, ist die wohngeldberechtigte Person hiervon zu unterrichten.
 
-(2) Das Wohngeld ist monatlich im Voraus auf ein Konto eines Haushaltsmitgliedes bei einem Geldinstitut, für das die Verordnung (EU) Nr. 260/2012 des Europäischen Parlaments und des Rates vom 14. März 2012 zur Festlegung der technischen Vorschriften und der Geschäftsanforderungen für Überweisungen und Lastschriften in Euro und zur Änderung der Verordnung (EG) Nr. 924/2009 (ABl. L 94 vom 30.3.2012, S. 22), die zuletzt durch die Verordnung (EU) 2024/886 (ABl. L, 2024/886, 19.3.2024) geändert worden ist, gilt (Geldinstitut), zu zahlen. Ist ein solches Konto nicht vorhanden, kann das Wohngeld an den Wohnsitz der wohngeldberechtigten Person übermittelt werden; die dadurch veranlassten Kosten sollen vom Wohngeld abgezogen werden.
+(2) Das Wohngeld ist monatlich im Voraus auf ein Konto eines Haushaltsmitgliedes bei einem Geldinstitut, für das die Verordnung (EU) Nr. 260/2012 in der Fassung vom 14. März 2012 gilt (Geldinstitut), zu überweisen. Abweichend von § 47 Absatz 1 des Ersten Buches Sozialgesetzbuch wird das Wohngeld ausschließlich auf das angegebene Konto kostenfrei überwiesen.
 
 ### § 26a Vorläufige Zahlung des Wohngeldes
 
@@ -674,9 +637,9 @@ Der Ablehnung einer Leistung nach § 7 Absatz 1 im Sinne des § 25 Absatz 4 Satz
 
 (2) Die Entscheidung über die vorläufige Zahlung des Wohngeldes steht unter dem Vorbehalt der endgültigen Entscheidung über Wohngeld. Der Bewilligungsbescheid muss den Hinweis enthalten, dass die Zahlung unter Vorbehalt der endgültigen Entscheidung über Wohngeld und der möglichen Rückforderung von zu viel gezahltem Wohngeld erfolgt.
 
-(3) Die endgültige Entscheidung über Wohngeld kann auch im Zusammenhang mit der Entscheidung über einen Weiterleistungsantrag erfolgen. Der Zeitpunkt der Antragstellung für die vorläufige Zahlung gilt auch als Zeitpunkt der Antragstellung für die endgültige Entscheidung über Wohngeld. Über den Wohngeldanspruch ist endgültig zu entscheiden, sofern die vorläufige Entscheidung nicht der endgültigen Entscheidung entspricht. Ergeht innerhalb eines Jahres nach Ablauf des Bewilligungszeitraums keine endgültige Entscheidung, gilt eine vorläufig bewilligte Zahlung als endgültig festgesetzt. Dies gilt nicht, wenn die wohngeldberechtigte Person innerhalb der Frist nach Satz 4 eine endgültige Entscheidung beantragt oder wenn die Wohngeldbehörde Kenntnis von Tatsachen erlangt, dass der Wohngeldanspruch nicht oder nur in geringerer Höhe als die vorläufige Zahlung besteht und sie über den Wohngeldanspruch innerhalb eines Jahres seit Kenntniserlangung von diesen Tatsachen, spätestens aber nach Ablauf von zehn Jahren nach der Bekanntgabe der vorläufigen Zahlung, endgültig entscheidet.
+(3) Die endgültige Entscheidung über Wohngeld kann auch im Zusammenhang mit der Entscheidung über einen Weiterleistungsantrag erfolgen. Der Zeitpunkt der Antragstellung für die vorläufige Zahlung gilt auch als Zeitpunkt der Antragstellung für die endgültige Entscheidung über Wohngeld. Über den Wohngeldanspruch ist endgültig zu entscheiden, sofern die vorläufige Entscheidung nicht der endgültigen Entscheidung entspricht; die §§ 27 und 28 bleiben unberührt. Ergeht innerhalb eines Jahres nach Ablauf des Bewilligungszeitraums keine endgültige Entscheidung, gilt eine vorläufig bewilligte Zahlung als endgültig festgesetzt. Dies gilt nicht, wenn die wohngeldberechtigte Person innerhalb der Frist nach Satz 4 eine endgültige Entscheidung beantragt oder wenn die Wohngeldbehörde Kenntnis von Tatsachen erlangt, dass der Wohngeldanspruch nicht oder nur in geringerer Höhe als die vorläufige Zahlung besteht und sie über den Wohngeldanspruch innerhalb eines Jahres seit Kenntniserlangung von diesen Tatsachen, spätestens aber nach Ablauf von zehn Jahren nach der Bekanntgabe der vorläufigen Zahlung, endgültig entscheidet.
 
-(4) Das vorläufig gezahlte Wohngeld ist auf das endgültig zu leistende Wohngeld anzurechnen. Übersteigt das vorläufig gezahlte das endgültig zu leistende Wohngeld, so ist der übersteigende Betrag zu erstatten. § 30a gilt entsprechend.
+(4) Das vorläufig gezahlte Wohngeld ist auf das endgültig zu leistende Wohngeld anzurechnen. Übersteigt das vorläufig gezahlte das endgültig zu leistende Wohngeld, so ist der übersteigende Betrag zu erstatten.
 
 ### § 27 Änderung des Wohngeldes
 
@@ -686,21 +649,21 @@ Der Ablehnung einer Leistung nach § 7 Absatz 1 im Sinne des § 25 Absatz 4 Satz
 
 - 2. die zu berücksichtigende Miete oder Belastung abzüglich des Gesamtbetrages zur Entlastung bei den Heizkosten um mehr als 10 Prozent erhöht oder
 
-- 3. das Gesamteinkommen um mehr als 10 Prozent verringert
+- 3. das monatliche Gesamteinkommen um mehr als 10 Prozent verringert
 
-und sich dadurch das Wohngeld erhöht. Im Fall des Satzes 1 Nr. 2 ist das Wohngeld auch rückwirkend zu bewilligen, frühestens jedoch ab Beginn des laufenden Bewilligungszeitraums, wenn sich die zu berücksichtigende Miete oder Belastung abzüglich des Gesamtbetrages zur Entlastung bei den Heizkosten rückwirkend um mehr als 10 Prozent erhöht hat. Satz 1 Nr. 3 ist auch anzuwenden, wenn sich das Gesamteinkommen um mehr als 10 Prozent verringert, weil sich die Anzahl der zu berücksichtigenden Haushaltsmitglieder verringert hat.
+und sich dadurch das Wohngeld erhöht. Im Fall des Satzes 1 Nr. 2 ist das Wohngeld auch rückwirkend zu bewilligen, frühestens jedoch ab Beginn des laufenden Bewilligungszeitraums, wenn sich die zu berücksichtigende Miete oder Belastung abzüglich des Gesamtbetrages zur Entlastung bei den Heizkosten rückwirkend um mehr als 10 Prozent erhöht hat. Satz 1 Nr. 3 ist auch anzuwenden, wenn sich das monatliche Gesamteinkommen um mehr als 10 Prozent verringert, weil sich die Anzahl der zu berücksichtigenden Haushaltsmitglieder verringert hat.
 
-(2) Über die Leistung des Wohngeldes ist von Amts wegen mit Wirkung ab dem Zeitpunkt der Änderung der Verhältnisse unter Aufhebung des Bewilligungsbescheides neu zu entscheiden, wenn sich im laufenden Bewilligungszeitraum nicht nur vorübergehend
+(2) Über die Leistung des Wohngeldes ist von Amts wegen mit Wirkung ab dem Zeitpunkt der Änderung der Verhältnisse unter Aufhebung des Bewilligungsbescheides neu zu entscheiden, wenn sich innerhalb des laufenden Bewilligungszeitraums für einen zusammenhängenden Zeitraum von mindestens drei Monaten
 
 - 1. die Anzahl der zu berücksichtigenden Haushaltsmitglieder auf mindestens ein zu berücksichtigendes Haushaltsmitglied verringert; § 6 Abs. 2 bleibt unberührt,
 
 - 2. die zu berücksichtigende Miete oder Belastung abzüglich des Gesamtbetrages zur Entlastung bei den Heizkosten um mehr als 15 Prozent verringert; § 6 Abs. 2 bleibt unberührt, oder
 
-- 3. das Gesamteinkommen um mehr als 15 Prozent erhöht
+- 3. das monatliche Gesamteinkommen um mehr als 15 Prozent erhöht
 
-und dadurch das Wohngeld wegfällt oder sich verringert. Als Zeitpunkt der Änderung der Verhältnisse gilt im Fall des Satzes 1 Nr. 1 der Tag nach dem Auszug, im Fall des Satzes 1 Nr. 2 der Beginn des Zeitraums, für den sich die zu berücksichtigende Miete oder Belastung abzüglich des Gesamtbetrages zur Entlastung bei den Heizkosten um mehr als 15 Prozent verringert, und im Fall des Satzes 1 Nr. 3 der Beginn des Zeitraums, für den das erhöhte Einkommen bezogen wird, das zu einer Erhöhung des Gesamteinkommens um mehr als 15 Prozent führt. Tritt die Änderung der Verhältnisse nicht zum Ersten eines Monats ein, ist mit Wirkung vom Ersten des nächsten Monats an zu entscheiden. Satz 1 Nr. 3 ist auch anzuwenden, wenn sich das Gesamteinkommen um mehr als 15 Prozent erhöht, weil sich die Anzahl der zu berücksichtigenden Haushaltsmitglieder erhöht hat. Als Zeitpunkt der Antragstellung im Sinne des § 24 Abs. 2 gilt der Zeitpunkt der Kenntnis der Wohngeldbehörde von den geänderten Verhältnissen. Eine Neuentscheidung von Amts wegen muss innerhalb eines Jahres, nachdem die Wohngeldbehörde von der Änderung der Verhältnisse Kenntnis erlangt hat, erfolgen. Die Neuentscheidung ist unabhängig vom Bestehen einer Mitteilungspflicht.
+und dadurch das Wohngeld wegfällt oder sich verringert. Als Zeitpunkt der Änderung der Verhältnisse gilt im Fall des Satzes 1 Nr. 1 der Tag nach dem Auszug, im Fall des Satzes 1 Nr. 2 der Beginn des Zeitraums, für den sich die zu berücksichtigende Miete oder Belastung abzüglich des Gesamtbetrages zur Entlastung bei den Heizkosten um mehr als 15 Prozent verringert, und im Fall des Satzes 1 Nr. 3 der Beginn des Zeitraums, für den das erhöhte Einkommen bezogen wird, das zu einer Erhöhung des monatlichen Gesamteinkommens um mehr als 15 Prozent führt. Tritt die Änderung der Verhältnisse nicht zum Ersten eines Monats ein, ist mit Wirkung vom Ersten des nächsten Monats an zu entscheiden. Der Monat, in dem die Änderung nicht zum Ersten des Monats eintritt, ist nicht bei der Berechnung des zusammenhängenden Zeitraums von mindestens drei Monaten zu berücksichtigen. Satz 1 Nr. 3 ist auch anzuwenden, wenn sich das monatliche Gesamteinkommen um mehr als 15 Prozent erhöht, weil sich die Anzahl der zu berücksichtigenden Haushaltsmitglieder erhöht hat. Als Zeitpunkt der Antragstellung im Sinne des § 24 Abs. 2 gilt der Zeitpunkt der Kenntnis der Wohngeldbehörde von den geänderten Verhältnissen. Eine Neuentscheidung von Amts wegen muss innerhalb eines Jahres, nachdem die Wohngeldbehörde von der Änderung der Verhältnisse Kenntnis erlangt hat, erfolgen. Die Neuentscheidung ist unabhängig vom Bestehen einer Mitteilungspflicht.
 
-(3) Die wohngeldberechtigte Person muss der Wohngeldbehörde unverzüglich mitteilen, wenn sich im laufenden Bewilligungszeitraum nicht nur vorübergehend
+(3) Die wohngeldberechtigte Person muss der Wohngeldbehörde unverzüglich mitteilen, wenn sich innerhalb des laufenden Bewilligungszeitraums für einen zusammenhängenden Zeitraum von mindestens drei Monaten
 
 - 1. die Anzahl der zu berücksichtigenden Haushaltsmitglieder (§ 6 Abs. 1) auf mindestens ein zu berücksichtigendes Haushaltsmitglied verringert oder die Anzahl der vom Wohngeld ausgeschlossenen Haushaltsmitglieder (§§ 7 und 8 Abs. 1) erhöht,
 
@@ -712,13 +675,15 @@ Die zu berücksichtigenden Haushaltsmitglieder sind verpflichtet, der wohngeldbe
 
 (4) Die Absätze 2 und 3 gelten entsprechend, wenn sich die Änderungen nach Absatz 2 Satz 1 und 4 und Absatz 3 Satz 1 auf einen abgelaufenen Bewilligungszeitraum beziehen. Werden die Änderungen erst nach Ablauf des Bewilligungszeitraums bekannt und wirken sie auf einen oder mehrere abgelaufene Bewilligungszeiträume zurück, so ist eine Entscheidung nach Absatz 2 längstens für die drei Jahre, bevor die wohngeldberechtigte Person oder die zu berücksichtigenden Haushaltsmitglieder von der Änderung der Verhältnisse Kenntnis erlangt haben, zulässig; der Kenntnis steht die Nichtkenntnis infolge grober Fahrlässigkeit gleich. Hat die wohngeldberechtigte Person eine Änderung nach Absatz 2 Satz 1 und 4 im laufenden Bewilligungszeitraum nicht mitgeteilt und erhält die Wohngeldbehörde daher erst nach Ablauf des Bewilligungszeitraums von der Änderung Kenntnis, so ist eine Entscheidung nach Absatz 2 längstens für zehn Jahre seit Änderung der Verhältnisse zulässig.
 
+(5) Wird Wohngeld nach den Maßgaben des § 25 Absatz 1 für bis zu sechs Monate bewilligt, sind die Absätze 2 und 3 nicht anzuwenden.
+
 ### § 28 Unwirksamkeit des Bewilligungsbescheides und Wegfall des Wohngeldanspruchs
 
-(1) Der Bewilligungsbescheid wird vom Ersten des Monats an unwirksam, in dem der Wohnraum, für den Wohngeld bewilligt ist, von keinem zu berücksichtigenden Haushaltsmitglied mehr genutzt wird; erfolgt die Nutzungsaufgabe nicht zum Ersten eines Monats, wird der Bewilligungsbescheid vom Ersten des nächsten Monats an unwirksam. Die wohngeldberechtigte Person muss der Wohngeldbehörde unverzüglich mitteilen, dass der Wohnraum nicht mehr genutzt wird. Der Wechsel des Wohnraums innerhalb desselben Heimes im Sinne des Heimgesetzes oder entsprechender Gesetze der Länder gilt nicht als Nutzungsaufgabe.
+(1) Der Bewilligungsbescheid wird vom Ersten des Monats an unwirksam, in dem der Wohnraum, für den Wohngeld bewilligt ist, von keinem zu berücksichtigenden Haushaltsmitglied mehr genutzt wird; erfolgt die Nutzungsaufgabe nicht zum Ersten eines Monats, wird der Bewilligungsbescheid vom Ersten des nächsten Monats an unwirksam. Die wohngeldberechtigte Person muss der Wohngeldbehörde unverzüglich mitteilen, dass der Wohnraum nicht mehr genutzt wird. Der Wechsel des Wohnraums innerhalb desselben Heimes im Sinne der Landesgesetze gilt nicht als Nutzungsaufgabe.
 
 (2) Der Wohngeldanspruch fällt für den Monat weg, in dem das Wohngeld vollständig oder überwiegend nicht zur Bezahlung der Miete oder zur Aufbringung der Belastung verwendet wird (zweckwidrige Verwendung). Der Bewilligungsbescheid ist mit Wirkung vom Ersten des Monats der zweckwidrigen Verwendung an aufzuheben, wenn seine Bekanntgabe nicht länger als zehn Jahre und die Kenntnis der Wohngeldbehörde von der zweckwidrigen Verwendung nicht länger als ein Jahr zurückliegt. Die Sätze 1 und 2 gelten nicht, soweit der Wohngeldanspruch Gegenstand einer Aufrechnung, Verrechnung oder Pfändung nach den §§ 51, 52 und 54 des Ersten Buches Sozialgesetzbuch ist oder auf einen Leistungsträger im Sinne des § 12 des Ersten Buches Sozialgesetzbuch übergegangen ist.
 
-(3) Der Bewilligungsbescheid wird von dem Zeitpunkt an unwirksam, ab dem ein zu berücksichtigendes Haushaltsmitglied nach den §§ 7 und 8 Abs. 1 vom Wohngeld ausgeschlossen ist. Im Fall des § 8 Abs. 1 Satz 3 bleibt der Bewilligungsbescheid unwirksam.
+(3) Der Bewilligungsbescheid wird von dem Zeitpunkt an unwirksam, ab dem ein zu berücksichtigendes Haushaltsmitglied nach den §§ 7 und 8 Absatz 1 vom Wohngeld ausgeschlossen ist; dies gilt auch im Falle einer rückwirkenden Gewährung einer Leistung nach den §§ 7 und 8 Absatz 1. Im Fall des § 8 Abs. 1 Satz 3 bleibt der Bewilligungsbescheid unwirksam.
 
 (4) Die wohngeldberechtigte Person muss der Wohngeldbehörde unverzüglich mitteilen, wenn für ein zu berücksichtigendes Haushaltsmitglied ein Verwaltungsverfahren zur Feststellung von Grund und Höhe einer Leistung nach § 7 Abs. 1 oder Abs. 2 begonnen hat oder ein zu berücksichtigendes Haushaltsmitglied eine Leistung nach § 7 Abs. 1 empfängt. Die zu berücksichtigenden Haushaltsmitglieder sind verpflichtet, der wohngeldberechtigten Person die in Satz 1 genannten Tatsachen mitzuteilen.
 
@@ -763,10 +728,6 @@ Das Geldinstitut darf den nach Satz 1 überwiesenen Betrag nicht zur Befriedigun
 Der Erstattungsanspruch ist durch Verwaltungsakt geltend zu machen. Ein Geldinstitut, das eine Rücküberweisung mit dem Hinweis abgelehnt hat, dass über den entsprechenden Betrag bereits anderweitig verfügt wurde, muss der überweisenden Behörde oder der Wohngeldbehörde auf Verlangen Name und Anschrift der in Satz 1 Nr. 2 und 3 genannten Personen und etwaiger neuer Kontoinhaber oder Kontoinhaberinnen benennen. Ein Anspruch nach § 50 des Zehnten Buches Sozialgesetzbuch bleibt unberührt.
 
 (3) Der Rücküberweisungs- und der Erstattungsanspruch verjähren in vier Jahren nach Ablauf des Kalenderjahres, in dem die Wohngeldbehörde Kenntnis von der Überzahlung erlangt hat.
-
-### § 30a Bagatellgrenze bei Rückforderungen
-
-Zur Erprobung einer Bagatellgrenze wird nach Aufhebung der Bewilligung oder Feststellung der Unwirksamkeit eines Wohngeldbescheides durch die Wohngeldbehörde bis zu einer Höhe von 50 Euro von einer Erstattung überzahlten Wohngeldes abgesehen. Dies gilt auch in Fällen einer Aufrechnung oder Verrechnung. Die Erprobung dauert bis zum 31. Dezember 2024.
 
 ### § 31 Rücknahme eines rechtswidrigen nicht begünstigenden Wohngeldbescheides
 
@@ -836,7 +797,7 @@ an die in Absatz 1 Satz 1 und Absatz 2 Satz 1 Nr. 2, 4, 6 und 7 genannten und di
 
 ### § 34 Zweck der Wohngeldstatistik, Auskunfts- und Hinweispflicht
 
-(1) Über die Anträge und Entscheidungen nach diesem Gesetz sowie über die persönlichen und sachlichen Verhältnisse der zu berücksichtigenden Haushaltsmitglieder, die für die Berechnung des regionalen Mietenniveaus (§ 12 Abs. 3 und 4), den Wohngeld- und Mietenbericht (§ 39), die Beurteilung der Auswirkungen dieses Gesetzes und dessen Fortentwicklung erforderlich sind, ist eine Bundesstatistik zu führen.
+(1) Über die Anträge und Entscheidungen nach diesem Gesetz sowie über die persönlichen und sachlichen Verhältnisse der zu berücksichtigenden Haushaltsmitglieder, die für die Berechnung des regionalen Mietenniveaus der Wohngeldmiethaushalte (§ 12 Abs. 3 und 4), den Wohngeld- und Mietenbericht (§ 39), die Beurteilung der Auswirkungen dieses Gesetzes und dessen Fortentwicklung erforderlich sind, ist eine Bundesstatistik zu führen.
 
 (2) Für die Erhebung sind die Wohngeldbehörden auskunftspflichtig. Die Angaben der in § 23 Abs. 1 bis 3 bezeichneten Personen dienen zur Ermittlung der statistischen Daten im Rahmen der Erhebungsmerkmale (§ 35).
 
@@ -864,7 +825,7 @@ an die in Absatz 1 Satz 1 und Absatz 2 Satz 1 Nr. 2, 4, 6 und 7 genannten und di
 
 - 6. der bei der Berechnung des Wohngeldes berücksichtigte Höchstbetrag für Miete und Belastung (§ 12 Abs. 1), im Fall des § 11 Abs. 3 der Anteil des Höchstbetrages, der dem Anteil der zu berücksichtigenden Haushaltsmitglieder an der Gesamtzahl der Haushaltsmitglieder entspricht;
 
-- 7. die Wohnverhältnisse der zu berücksichtigenden Haushaltsmitglieder nach Größe der Wohnung, nach Höhe der monatlichen Miete oder Belastung, im Fall des § 10 Abs. 2 Satz 2 die Belastung aus Zinsen und Tilgung, nach öffentlicher Förderung der Wohnung oder Förderung nach dem Wohnraumförderungsgesetz oder entsprechenden Gesetzen der Länder, der Grund der Wohngeldberechtigung (§ 3 Abs. 1 bis 3) sowie die Gemeinde und deren Mietenstufe (§ 12); ist mindestens ein Haushaltsmitglied vom Wohngeld ausgeschlossen, sind die Größe der Wohnung und die Höhe der monatlichen Miete oder Belastung kopfteilig zu erheben;
+- 7. die Wohnverhältnisse der zu berücksichtigenden Haushaltsmitglieder nach Größe des Wohnraums, nach Höhe der monatlichen Miete oder Belastung, im Fall des § 10 Absatz 2 Satz 2 die Belastung aus Zinsen und Tilgung, der Grund der Wohngeldberechtigung (§ 3 Absatz 1 bis 3) sowie die Gemeinde und deren Mietenstufe (§ 12); ist mindestens ein Haushaltsmitglied vom Wohngeld ausgeschlossen, sind die Größe des Wohnraums und die Höhe der monatlichen Miete oder Belastung kopfteilig zu erheben;
 
 - 8. - a) das monatliche Gesamteinkommen, die Freibeträge nach den §§ 17, 17a und die Abzugsbeträge für Unterhaltsleistungen nach § 18;
 
@@ -896,9 +857,9 @@ Die Wohngeldnummern sind zu löschen, sobald bei den statistischen Landesämtern
 
 - 2. jährlich die Angaben nach § 35 Abs. 1 Nr. 3 bis 9 für den Monat Dezember unter Berücksichtigung der rückwirkenden Entscheidungen aus dem folgenden Kalendervierteljahr.
 
-(2) Einzelangaben nach § 35 Abs. 1 aus einer Zufallsstichprobe mit einem Auswahlsatz von 25 Prozent der wohngeldberechtigten Personen sind dem Statistischen Bundesamt jährlich unverzüglich nach Ablauf des Erhebungszeitraums für Zusatzaufbereitungen zur Verfügung zu stellen. Zu diesem Zweck dürfen die Einzelangaben auch dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen oder, wenn die Aufgabe der Zusatzaufbereitung an das Bundesamt für Bauwesen und Raumordnung übertragen worden ist, an dieses übermittelt werden. Dabei sind mehr als fünf zu berücksichtigende Haushaltsmitglieder, die Wohnraum gemeinsam bewohnen, in einer Gruppe zusammenzufassen. Bei der empfangenden Stelle ist eine Organisationseinheit einzurichten, die räumlich, organisatorisch und personell von anderen Aufgabenbereichen zu trennen ist. Die in dieser Organisationseinheit tätigen Personen müssen Amtsträger oder für den öffentlichen Dienst besonders Verpflichtete sein. Sie dürfen aus ihrer Tätigkeit gewonnene Erkenntnisse nur für Zwecke des § 34 Abs. 1 verwenden. Die nach Satz 2 übermittelten Einzelangaben dürfen nicht mit anderen Daten zusammengeführt werden.
+(2) Einzelangaben nach § 35 Absatz 1 sind dem Statistischen Bundesamt jährlich unverzüglich nach Ablauf des Erhebungszeitraums für Zusatzaufbereitungen zur Verfügung zu stellen. Zu diesem Zweck dürfen die Einzelangaben auch dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen oder, wenn die Aufgabe der Zusatzaufbereitung an das Bundesamt für Bauwesen und Raumordnung übertragen worden ist, an dieses übermittelt werden. Dabei sind mehr als fünf zu berücksichtigende Haushaltsmitglieder, die Wohnraum gemeinsam bewohnen, in einer Gruppe zusammenzufassen. Bei der empfangenden Stelle ist eine Organisationseinheit einzurichten, die räumlich, organisatorisch und personell von anderen Aufgabenbereichen zu trennen ist. Die in dieser Organisationseinheit tätigen Personen müssen Amtsträger oder für den öffentlichen Dienst besonders Verpflichtete sein. Sie dürfen aus ihrer Tätigkeit gewonnene Erkenntnisse nur für Zwecke des § 34 Abs. 1 verwenden. Die nach Satz 2 übermittelten Einzelangaben dürfen nicht mit anderen Daten zusammengeführt werden.
 
-(3) (weggefallen)
+(3) Das Bundesamt für Bauwesen und Raumordnung darf einer wissenschaftlichen Einrichtung, die im Auftrag des Bundesministeriums für Wohnen, Stadtentwicklung und Bauwesen ein Forschungsvorhaben durchführt, das den Zwecken nach § 34 Absatz 1 dient, die zur Zusatzaufbereitung nach Absatz 2 übermittelten Einzelangaben übermitteln, soweit dies zur Durchführung des Forschungsvorhabens erforderlich ist und die Einzelangaben nur mit einem unverhältnismäßig großen Aufwand an Zeit, Kosten und Arbeitskraft zugeordnet werden können. Die Empfänger der Daten müssen Amtsträgerinnen oder Amtsträger, für den öffentlichen Dienst besonders Verpflichtete oder zur Geheimhaltung Verpflichtete sein. Für die Verpflichtung zur Geheimhaltung gilt § 1 Absatz 2, 3 und 4 Nummer 2 des Verpflichtungsgesetzes vom 2. März 1974 (BGBl. I S. 469, 547), das durch § 1 Nummer 4 des Gesetzes vom 15. August 1974 (BGBl. I S. 1942) geändert worden ist, entsprechend.
 
 ## Teil 7 – Schlussvorschriften
 
@@ -940,7 +901,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (2) Die Bundesregierung berichtet dem Deutschen Bundestag über die Lage und Entwicklung der Wohnungs- und Immobilienwirtschaft in Deutschland alle vier Jahre bis zum 30. Juni. Der nächste Bericht erfolgt bis zum 30. Juni 2017. Eine im gleichen Jahr vorzulegende Berichterstattung nach Absatz 1 ist jeweils zu integrieren.
 
-(3) Zum Zwecke der Evaluierung berichten die Länder nach Ablauf von zwei Jahren spätestens bis zum 31. März 2025 gegenüber dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen über die maßgeblichen Kennzahlen der Experimentierklausel des § 30a.
+(3) (weggefallen)
 
 ### § 40 Einkommen bei anderen Sozialleistungen
 
@@ -1046,19 +1007,21 @@ Die erste Fortschreibung der Werte für „M“ und „Y“ (Anlage 3) und des z
 
 (3) Für die Fortschreibung der Berechnungsgrößen maßgeblich ist die prozentuale Veränderung der Jahresdurchschnittswerte der in Absatz 1 genannten Indizes des zweiten Jahres vor Inkrafttreten der Fortschreibung des Wohngeldes gegenüber den jeweiligen Jahresdurchschnittswerten des vierten Jahres vor Inkrafttreten der Fortschreibung.
 
-(4) Die Höchstbeträge für Miete und Belastung (Anlage 1) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar um den Prozentsatz erhöht oder verringert, um den sich der vom Statistischen Bundesamt festgestellte Teilindex nach Absatz 1 Nummer 1 verändert hat. Für die Veränderung am 1. Januar 2025 ist die Erhöhung oder Verringerung des Jahresdurchschnitts des Teilindex nach Absatz 1 Nummer 1 maßgeblich, die im Jahr 2023 gegenüber dem Jahr 2021 eingetreten ist. Die sich danach ergebenden Beträge sind jeweils bis unter 0,50 Euro auf den nächsten vollen Euro-Betrag abzurunden sowie ab 0,50 Euro auf den nächsten vollen Euro-Betrag aufzurunden und ergeben die fortgeschriebenen Höchstbeträge für Miete und Belastung (Anlage 1).
+(4) Die Höchstbeträge für Miete und Belastung (Anlage 1) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar um den Prozentsatz erhöht oder verringert, um den sich der vom Statistischen Bundesamt festgestellte Teilindex nach Absatz 1 Nummer 1 verändert hat. Die sich danach ergebenden Beträge sind jeweils bis unter 0,50 Euro auf den nächsten vollen Euro-Betrag abzurunden sowie ab 0,50 Euro auf den nächsten vollen Euro-Betrag aufzurunden und ergeben die fortgeschriebenen Höchstbeträge für Miete und Belastung (Anlage 1).
 
-(5) Die Werte für „b“ (Anlage 2) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar mit einhundert multipliziert und anschließend durch die Summe aus einhundert und dem Prozentsatz dividiert, um den sich der vom Statistischen Bundesamt festgestellte Teilindex nach Absatz 1 Nummer 2 verändert hat. Für die prozentuale Veränderung am 1. Januar 2025 ist die Erhöhung oder Verringerung des Jahresdurchschnitts des Teilindex nach Absatz 1 Nummer 2 maßgeblich, die im Jahr 2023 gegenüber dem Jahr 2021 eingetreten ist. Die sich danach ergebenden Werte sind jeweils auf die siebte Nachkommastelle abzurunden und ergeben die fortgeschriebenen Werte für „b“ (Anlage 2).
+(5) Die Werte für „b“ (Anlage 2) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar mit einhundert multipliziert und anschließend durch die Summe aus einhundert und dem Prozentsatz dividiert, um den sich der vom Statistischen Bundesamt festgestellte Teilindex nach Absatz 1 Nummer 2 verändert hat. Die sich danach ergebenden Werte sind jeweils auf die siebte Nachkommastelle abzurunden und ergeben die fortgeschriebenen Werte für „b“ (Anlage 2).
 
-(6) Die Werte für „c“ (Anlage 2) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar mit einhundert multipliziert und anschließend durch die Summe aus einhundert und dem Prozentsatz dividiert, um den sich der vom Statistischen Bundesamt festgestellte Verbraucherpreisindex nach Absatz 1 Nummer 3 verändert hat. Für die prozentuale Veränderung am 1. Januar 2025 ist die Erhöhung oder Verringerung des Jahresdurchschnitts des Verbraucherpreisindex nach Absatz 1 Nummer 3 maßgeblich, die im Jahr 2023 gegenüber dem Jahr 2021 eingetreten ist. Die sich danach ergebenden Werte sind jeweils auf die siebte Nachkommastelle abzurunden und ergeben die fortgeschriebenen Werte für „c“ (Anlage 2).
+(6) Die Werte für „c“ (Anlage 2) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar mit einhundert multipliziert und anschließend durch die Summe aus einhundert und dem Prozentsatz dividiert, um den sich der vom Statistischen Bundesamt festgestellte Verbraucherpreisindex nach Absatz 1 Nummer 3 verändert hat. Die sich danach ergebenden Werte sind jeweils auf die siebte Nachkommastelle abzurunden und ergeben die fortgeschriebenen Werte für „c“ (Anlage 2).
 
-(7) Die Werte für „M“ (Anlage 3) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar um den Prozentsatz erhöht oder verringert, um den sich der vom Statistischen Bundesamt festgestellte Teilindex nach Absatz 1 Satz 1 Nummer 4 verändert hat. Für die Veränderung am 1. Januar 2025 ist die Erhöhung oder Verringerung des Jahresdurchschnitts des Teilindex nach Absatz 1 Satz 1 Nummer 4 maßgeblich, die im Jahr 2023 gegenüber dem Jahr 2021 eingetreten ist. Die sich danach ergebenden Beträge sind bei einem Nachkommawert unter 0,50 Euro auf den nächsten vollen Euro-Betrag abzurunden sowie bei einem Nachkommawert ab 0,50 Euro auf den nächsten vollen Euro-Betrag aufzurunden; die gerundeten Beträge ergeben die neuen Werte für „M“ (Anlage 3).
+(7) Die Werte für „M“ (Anlage 3) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar um den Prozentsatz erhöht oder verringert, um den sich der vom Statistischen Bundesamt festgestellte Teilindex nach Absatz 1 Satz 1 Nummer 4 verändert hat. Die sich danach ergebenden Beträge sind bei einem Nachkommawert unter 0,50 Euro auf den nächsten vollen Euro-Betrag abzurunden sowie bei einem Nachkommawert ab 0,50 Euro auf den nächsten vollen Euro-Betrag aufzurunden; die gerundeten Beträge ergeben die neuen Werte für „M“ (Anlage 3).
 
-(8) Die Werte für „Y“ (Anlage 3) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar um den Prozentsatz erhöht oder verringert, um den sich der vom Statistischen Bundesamt festgestellte Verbraucherpreisindex nach Absatz 1 Satz 1 Nummer 5 verändert hat. Für die Veränderung am 1. Januar 2025 ist die Erhöhung oder Verringerung des Jahresdurchschnitts des Verbraucherpreisindex nach Absatz 1 Satz 1 Nummer 5 maßgeblich, die im Jahr 2023 gegenüber dem Jahr 2021 eingetreten ist. Die sich danach ergebenden Beträge sind bei einem Nachkommawert bis unter 0,50 Euro auf den nächsten vollen Euro-Betrag abzurunden sowie bei einem Nachkommawert ab 0,50 Euro auf den nächsten vollen Euro-Betrag aufzurunden; die gerundeten Beträge ergeben die neuen Werte für „Y“ (Anlage 3).
+(8) Die Werte für „Y“ (Anlage 3) werden am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar um den Prozentsatz erhöht oder verringert, um den sich der vom Statistischen Bundesamt festgestellte Verbraucherpreisindex nach Absatz 1 Satz 1 Nummer 5 verändert hat. Die sich danach ergebenden Beträge sind bei einem Nachkommawert bis unter 0,50 Euro auf den nächsten vollen Euro-Betrag abzurunden sowie bei einem Nachkommawert ab 0,50 Euro auf den nächsten vollen Euro-Betrag aufzurunden; die gerundeten Beträge ergeben die neuen Werte für „Y“ (Anlage 3).
 
-(9) Der Wert für das zusätzliche Wohngeld für das 13. und jedes weitere zu berücksichtigende Haushaltsmitglied nach § 19 Absatz 3 wird am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar um den Prozentsatz erhöht oder verringert, um den sich der vom Statistischen Bundesamt festgestellte Verbraucherpreisindex nach Absatz 1 Satz 1 Nummer 6 verändert hat. Für die Veränderung am 1. Januar 2025 ist die Erhöhung oder Verringerung des Jahresdurchschnitts des Verbraucherpreisindex nach Absatz 1 Satz 1 Nummer 6 maßgeblich, die im Jahr 2023 gegenüber dem Jahr 2021 eingetreten ist. Die sich danach ergebenden Beträge sind bei einem Nachkommawert bis unter 0,50 Euro auf den nächsten vollen Euro-Betrag abzurunden sowie bei einem Nachkommawert ab 0,50 Euro auf den nächsten vollen Euro-Betrag aufzurunden; die gerundeten Beträge ergeben die neuen Werte für das zusätzliche Wohngeld für das 13. und jedes weitere zu berücksichtigende Haushaltsmitglied nach § 19 Absatz 3.
+(9) Der Wert für das zusätzliche Wohngeld für das 13. und jedes weitere zu berücksichtigende Haushaltsmitglied nach § 19 Absatz 3 wird am 1. Januar 2025 und dann alle zwei Jahre zum 1. Januar um den Prozentsatz erhöht oder verringert, um den sich der vom Statistischen Bundesamt festgestellte Verbraucherpreisindex nach Absatz 1 Satz 1 Nummer 6 verändert hat. Die sich danach ergebenden Beträge sind bei einem Nachkommawert bis unter 0,50 Euro auf den nächsten vollen Euro-Betrag abzurunden sowie bei einem Nachkommawert ab 0,50 Euro auf den nächsten vollen Euro-Betrag aufzurunden; die gerundeten Beträge ergeben die neuen Werte für das zusätzliche Wohngeld für das 13. und jedes weitere zu berücksichtigende Haushaltsmitglied nach § 19 Absatz 3.
 
 (10) Für die Fortschreibungen nach dem 1. Januar 2025 gelten die Absätze 4 bis 9 entsprechend.
+
+(11) Abweichend von Absatz 1 findet keine Fortschreibung zum 1. Januar 2027 statt.
 
 ### § 44 Übergangsregelung bei Fortschreibung des Wohngeldes
 
@@ -1086,54 +1049,58 @@ nach dem Bundesversorgungsgesetz in der am 31. Dezember 2023 geltenden Fassung o
 
 Ab dem in § 3 Absatz 1 des Postaufgabenüberleitungsgesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 345) genannten Zeitpunkt ist § 33 mit der Maßgabe anzuwenden, dass sich § 33 Absatz 2 Satz 1 Nummer 7 auch auf Leistungen der Renten- und Unfallversicherungen bezieht, die durch das Vorgängerunternehmen im Sinne des § 1 Absatz 1 des Postaufgabenüberleitungsgesetzes gezahlt worden sind. Das Nachfolgeunternehmen nach § 1 Absatz 1 des Postaufgabenüberleitungsgesetzes ist auch insoweit nach § 33 Absatz 3 bis 5 berechtigt und verpflichtet.
 
-### Anlage 1 (zu § 12 Absatz 1)
+### § 47 Übergangsregelung aus Anlass des Gesetzes zur Stabilisierung des Rentenniveaus und zur vollständigen Gleichstellung der Kindererziehungszeiten
 
-(Fundstelle: BGBl. 2024 I Nr. 314, S. 1 – 2)
+Der für den Zeitraum vom 1. Januar 2027 bis 31. Dezember 2027 gewährte Zuschlag nach § 307d Absatz 1 Satz 4, Absatz 1a Satz 3, Absatz 1b, 1c sowie 5 Satz 2 des Sechsten Buches Sozialgesetzbuch ist bei der Ermittlung des Jahreseinkommens nach § 14 Absatz 1 und 2 nicht zu berücksichtigen.
 
-| Anzahl<br> der zu berücksichtigenden<br> Haushaltsmitglieder | Mietenstufe | Höchstbetrag in Euro |
-| --- | --- | --- |
-| 1 | I | 361 |
-| II | 408 |  |
-| III | 456 |  |
-| IV | 511 |  |
-| V | 562 |  |
-| VI | 615 |  |
-| VII | 677 |  |
-| 2 | I | 437 |
-| II | 493 |  |
-| III | 551 |  |
-| IV | 619 |  |
-| V | 680 |  |
-| VI | 745 |  |
-| VII | 820 |  |
-| 3 | I | 521 |
-| II | 587 |  |
-| III | 657 |  |
-| IV | 737 |  |
-| V | 809 |  |
-| VI | 887 |  |
-| VII | 975 |  |
-| 4 | I | 608 |
-| II | 686 |  |
-| III | 766 |  |
-| IV | 858 |  |
-| V | 946 |  |
-| VI | 1 035 |  |
-| VII | 1 139 |  |
-| 5 | I | 694 |
-| II | 782 |  |
-| III | 875 |  |
-| IV | 982 |  |
-| V | 1 080 |  |
-| VI | 1 183 |  |
-| VII | 1 302 |  |
-| Mehrbetrag<br> für jedes weitere zu<br> berücksichtigende<br> Haushaltsmitglied | I | 82 |
-| II | 94 |  |
-| III | 106 |  |
-| IV | 119 |  |
-| V | 129 |  |
-| VI | 149 |  |
-| VII | 163 |  |
+### Anlage 1 (zu § 12 Absatz 1)Höchstbetrag, Klimakomponente und Gesamtbetrag
+
+(Fundstelle: BGBl. 2026 I Nr. 423, S. 6 - 7)
+
+| Anzahl der zu<br> berücksichtigenden<br> Haushaltsmitglieder | Mietenstufe | Höchstbetrag<br> in Euro | Klimakomponente<br> in Euro | Gesamtbetrag<br> aus Höchstbetrag und<br> Klimakomponente<br> in Euro |
+| --- | --- | --- | --- | --- |
+| 1 | I | 361 | 19,20 | 380,20 |
+| II | 408 | 19,20 | 427,20 |  |
+| III | 456 | 19,20 | 475,20 |  |
+| IV | 511 | 19,20 | 530,20 |  |
+| V | 562 | 19,20 | 581,20 |  |
+| VI | 615 | 19,20 | 634,20 |  |
+| VII | 677 | 19,20 | 696,20 |  |
+| 2 | I | 437 | 24,80 | 461,80 |
+| II | 493 | 24,80 | 517,80 |  |
+| III | 551 | 24,80 | 575,80 |  |
+| IV | 619 | 24,80 | 643,80 |  |
+| V | 680 | 24,80 | 704,80 |  |
+| VI | 745 | 24,80 | 769,80 |  |
+| VII | 820 | 24,80 | 844,80 |  |
+| 3 | I | 521 | 29,60 | 550,60 |
+| II | 587 | 29,60 | 616,60 |  |
+| III | 657 | 29,60 | 686,60 |  |
+| IV | 737 | 29,60 | 766,60 |  |
+| V | 809 | 29,60 | 838,60 |  |
+| VI | 887 | 29,60 | 916,60 |  |
+| VII | 975 | 29,60 | 1 004,60 |  |
+| 4 | I | 608 | 34,40 | 642,40 |
+| II | 686 | 34,40 | 720,40 |  |
+| III | 766 | 34,40 | 800,40 |  |
+| IV | 858 | 34,40 | 892,40 |  |
+| V | 946 | 34,40 | 980,40 |  |
+| VI | 1 035 | 34,40 | 1 069,40 |  |
+| VII | 1 139 | 34,40 | 1 173,40 |  |
+| 5 | I | 694 | 39,20 | 733,20 |
+| II | 782 | 39,20 | 821,20 |  |
+| III | 875 | 39,20 | 914,20 |  |
+| IV | 982 | 39,20 | 1 021,20 |  |
+| V | 1 080 | 39,20 | 1 119,20 |  |
+| VI | 1 183 | 39,20 | 1 222,20 |  |
+| VII | 1 302 | 39,20 | 1 341,20 |  |
+| Mehrbetrag<br>für jedes weitere zu berücksichtigende Haushaltsmitglied | I | 82 | 4,80 | 86,80 |
+| II | 94 | 4,80 | 98,80 |  |
+| III | 106 | 4,80 | 110,80 |  |
+| IV | 119 | 4,80 | 123,80 |  |
+| V | 129 | 4,80 | 133,80 |  |
+| VI | 149 | 4,80 | 153,80 |  |
+| VII | 163 | 4,80 | 167,80 |  |
 
 (+++ Hinweis: Höchstbeträge für Miete und Belastung für die Zeit ab 1.1.2022 vgl. § 23 WoGV idF d. Art. 1 Nr. 2 V v. 3.6.2021 I 1369 (1. WoGFV) +++)
 

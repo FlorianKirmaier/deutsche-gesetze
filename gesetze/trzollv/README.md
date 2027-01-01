@@ -25,7 +25,7 @@ Auf Grund des § 25 Absatz 1 und 2 des Truppenzollgesetzes vom 19. Mai 2009 (BGB
 
 (3) In nachfolgenden Fällen kann der Antrag auf Bewilligung auch mittels einer schriftlichen oder mit Mitteln der Datenverarbeitung im normalen Verfahren erstellten Zollanmeldung im Sinne der §§ 4 und 5 des Gesetzes gestellt werden:
 
-- 1. für Waren, die im Auftrag der ausländischen Streitkräfte oder der Hauptquartiere aus einem Drittland oder einem anderen Mitgliedstaat (§ 1 Nummer 15 des Gesetzes) eingeführt oder aus Freizonen (Artikel 166 des Zollkodex) oder aus einem Zollverfahren geliefert werden, zur unmittelbaren und vollständigen Belieferung der ausländischen Streitkräfte oder der Hauptquartiere;
+- 1. für Waren, die im Auftrag der ausländischen Streitkräfte oder der Hauptquartiere aus einem Drittland oder einem anderen Mitgliedstaat (§ 1 Nummer 15 des Gesetzes) eingeführt oder aus Freizonen (Artikel 243 des Zollkodex der Union) oder aus einem Zollverfahren geliefert werden, zur unmittelbaren und vollständigen Belieferung der ausländischen Streitkräfte oder der Hauptquartiere;
 
 - 2. für Waren, die lediglich im Einzelfall vollständig an die ausländischen Streitkräfte oder die Hauptquartiere geliefert werden sollen; in diesem Fall verlangt die Zollstelle, dass vom Anmelder erstellte Unterlagen mit mindestens folgenden Angaben beigefügt werden, es sei denn, diese Angaben werden als unnötig erachtet oder in der Zollanmeldung gemacht:
 
@@ -37,7 +37,7 @@ Auf Grund des § 25 Absatz 1 und 2 des Truppenzollgesetzes vom 19. Mai 2009 (BGB
 
 (4) Die Bewilligung ist zu erteilen, wenn
 
-- 1. der Antragsteller in der Gemeinschaft ansässig ist,
+- 1. der Antragsteller in der Union ansässig ist,
 
 - 2. der Antragsteller die erforderliche Gewähr für den ordnungsgemäßen Ablauf des Verfahrens bietet,
 
@@ -47,7 +47,7 @@ Auf Grund des § 25 Absatz 1 und 2 des Truppenzollgesetzes vom 19. Mai 2009 (BGB
 
 - 5. gewährleistet ist, dass die Überwachung und die zollamtliche Prüfung im Rahmen der Truppenverwendung nicht mit einem zum wirtschaftlichen Bedürfnis außer Verhältnis stehenden Verwaltungsaufwand verbunden sind, und
 
-- 6. die von der zuständigen Zollstelle im Einzelfall nach Artikel 190 des Zollkodex (§ 1 Nummer 8 des Gesetzes) festgelegte Sicherheitsleistung erbracht wird.
+- 6. die von der zuständigen Zollstelle im Einzelfall nach Artikel 90 des Zollkodex der Union (§ 1 Nummer 8 des Truppenzollgesetzes) festgelegte Sicherheitsleistung erbracht wird.
 
 Erachtet die zuständige Zollstelle die Angaben im Antrag als unzureichend, so kann sie weitere Auskünfte vom Antragsteller verlangen; insbesondere kann sie eine Ausfertigung des Vertrags mit den ausländischen Streitkräften oder den Hauptquartieren verlangen, der der Lieferung zugrunde liegt.
 
@@ -61,11 +61,11 @@ Erachtet die zuständige Zollstelle die Angaben im Antrag als unzureichend, so k
 
 - 4. die für die Überführung und die Beendigung des Verfahrens zuständigen Zollstellen sowie die Überwachungszollstelle. Die Überwachungszollstelle kann zulassen, dass die Zollanmeldung bei einer anderen als der in der Bewilligung angegebenen Zollstelle abgegeben wird. In diesem Fall legt die Überwachungszollstelle fest, in welcher Weise sie zu benachrichtigen ist;
 
-- 5. Mittel und Methoden der Nämlichkeitssicherung und der zollamtlichen Überwachung sowie, soweit im Einzelfall erforderlich, Regelungen über den Ort der Lagerung der Einfuhrwaren bis zur Übergabe an die ausländischen Streitkräfte oder die Hauptquartiere und der gemeinsamen Lagerung mit Gemeinschaftswaren. Eine gemeinsame Lagerung kann zugelassen werden, sofern die gemeinsam zu lagernden Waren zum selben achtstelligen KN-Code gehören, dieselbe Handelsqualität und dieselben technischen Merkmale besitzen und es nicht möglich ist, jederzeit den zollrechtlichen Status jeder Warenart festzustellen;
+- 5. Mittel und Methoden der Nämlichkeitssicherung und der zollamtlichen Überwachung sowie, soweit im Einzelfall erforderlich, Regelungen über den Ort der Lagerung der Einfuhrwaren bis zur Übergabe an die ausländischen Streitkräfte oder die Hauptquartiere und der gemeinsamen Lagerung mit Unionswaren. Eine gemeinsame Lagerung kann zugelassen werden, sofern die gemeinsam zu lagernden Waren zum selben achtstelligen KN-Code gehören, dieselbe Handelsqualität und dieselben technischen Merkmale besitzen und es nicht möglich ist, jederzeit den zollrechtlichen Status jeder Warenart festzustellen;
 
 - 6. Art und Form der Aufzeichnungen, die der Inhaber der Bewilligung über das Verfahren führen muss, deren Inhalt und der Ort, an dem die Verfahrensaufzeichnungen zu führen sind;
 
-- 7. Bestimmungen über die Beförderung von Waren in der Truppenverwendung, für die die Regelungen des Zollkodex und der Zollkodex-Durchführungsverordnung (§ 1 Nummer 8 und 9 des Gesetzes) über die Beförderung von Waren in Zollverfahren mit wirtschaftlicher Bedeutung sinngemäß gelten;
+- 7. Bestimmungen über die Beförderung von Waren in der Truppenverwendung, für die die Regelungen des Zollkodex der Union, der Delegierten Verordnung zum Zollkodex und der Durchführungsverordnung zum Zollkodex (§ 1 Nummer 8 bis 9a des Truppenzollgesetzes) über die Beförderung von Waren in Zollverfahren sinngemäß gelten;
 
 - 8. die gemäß § 6 des Gesetzes gegebenenfalls bewilligten vereinfachten Verfahren;
 
@@ -111,9 +111,9 @@ In den Fällen, in denen eine rückwirkende Bewilligung erteilt wurde, kann eine
 
 (1) Bei der Anmeldung zur Truppenverwendung nach § 4 Absatz 1 Nummer 8 des Gesetzes sind die Exemplare Nummer 6, 7 und 8 sowie ein zusätzliches Exemplar Nummer 6 des Einheitspapiers (§ 1 Nummer 20 des Gesetzes) zu verwenden.
 
-(2) Das Einheitspapier als Anmeldung zur Truppenverwendung ist unter Beachtung der Bestimmungen der Zollkodex-Durchführungsverordnung über die Verwendung des Einheitspapiers und der sonstigen Regelungen bezüglich des Warenverkehrs über die Grenze, insbesondere der Außenhandelsstatistik, auszufüllen. Die für die Überführung von Waren in den zollrechtlich freien Verkehr geltenden Bestimmungen der in Satz 1 genannten Regelungen sind sinngemäß anzuwenden. Für die Codierung der Anmeldung zur Truppenverwendung in Feld 37, erstes Unterfeld, des Einheitspapiers ist als Grundelement der Verfahrenscode 99 zu verwenden.
+(2) Das Einheitspapier als Anmeldung zur Truppenverwendung ist unter Beachtung der Artikel 143 ff. und der Artikel 15 und 16 der Delegierten Verordnung zum Zollkodex und der Übergangsverordnung zum Zollkodex über die Verwendung des Einheitspapiers und der sonstigen Regelungen bezüglich des Warenverkehrs über die Grenze, insbesondere der Außenhandelsstatistik, auszufüllen. Die für die Überführung von Waren in den zollrechtlich freien Verkehr geltenden Bestimmungen der in Satz 1 genannten Regelungen sind sinngemäß anzuwenden. Für die Codierung der Anmeldung zur Truppenverwendung in Feld 37, erstes Unterfeld, des Einheitspapiers ist als Grundelement der Verfahrenscode 99 zu verwenden.
 
-(3) Für die Verwendung des Einheitspapiers als Anmeldung zu einer neuen zollrechtlichen Bestimmung zur Beendigung der Truppenverwendung gelten die Vorschriften der Zollkodex-Durchführungsverordnung (Teil I Titel VII und IX). Für die Codierung der Truppenverwendung als vorangegangenes Zollverfahren in Feld 37, erstes Unterfeld, des Einheitspapiers ist als Grundelement der Verfahrenscode 99 zu verwenden.
+(3) Für die Verwendung des Einheitspapiers als Anmeldung zu einem neuen Zollverfahren zur Beendigung der Truppenverwendung gelten die Titel V und VII der Delegierten Verordnung zum Zollkodex, sowie die Bestimmungen des Anhangs B-01 der Delegierten Verordnung zum Zollkodex, des Titels V der Durchführungs-Verordnung zum Zollkodex und die Artikel 15 und 16 der Übergangsverordnung zum Zollkodex. Für die Codierung der Truppenverwendung als vorangegangenes Zollverfahren in Feld 37, erstes Unterfeld, des Einheitspapiers ist als Grundelement der Verfahrenscode 99 zu verwenden.
 
 ### § 5 Der Zollanmeldung beizufügende Unterlagen
 
@@ -121,7 +121,7 @@ In den Fällen, in denen eine rückwirkende Bewilligung erteilt wurde, kann eine
 
 - 1. die Rechnung, auf deren Grundlage der Zollwert der Waren angemeldet wird,
 
-- 2. die Anmeldung der Angaben über den Zollwert der angemeldeten Waren nach Maßgabe der Zollkodex-Durchführungsverordnung (Teil I Titel V Kapitel 8),
+- 2. die Anmeldung der Angaben über den Zollwert der angemeldeten Waren nach Maßgabe des Artikels 6 der Übergangsverordnung zum Zollkodex,
 
 - 3. außer in den Fällen des § 1 Absatz 3 die schriftliche Bewilligung für die Truppenverwendung, bei Anwendung des § 3 Absatz 1 eine Kopie des Bewilligungsantrags. Die Zollstelle kann zulassen, dass die Bewilligung oder die Kopie des Bewilligungsantrags nicht vorgelegt werden muss, sondern der Zollstelle zur Verfügung gehalten wird.
 
@@ -289,7 +289,7 @@ An Zivilpersonal, das bei einem Hauptquartier beschäftigt oder einem Hauptquart
 
 (2) Über die Zulassung ist eine Bescheinigung nach amtlichem Vordruck zu erteilen. Die Bescheinigung wird entsprechend der Zulassung nach Absatz 1 befristet.
 
-(3) Rücknahme und Widerruf der Zulassung richten sich nach den hierfür geltenden Bestimmungen des Zollkodex (Artikel 8 und 9). Darüber hinaus kann die Zulassung bei einem Verstoß gegen § 16 Absatz 3 widerrufen werden. Wird die Zulassung zurückgenommen oder widerrufen, ist die Bescheinigung nach Absatz 2 zurückzugeben.
+(3) Rücknahme und Widerruf der Zulassung richten sich nach den den Artikeln 27 und 28 des Zollkodex der Union. Darüber hinaus kann die Zulassung bei einem Verstoß gegen § 16 Absatz 3 widerrufen werden. Wird die Zulassung zurückgenommen oder widerrufen, ist die Bescheinigung nach Absatz 2 zurückzugeben.
 
 ## Abschnitt 2 – Abgabe durch die Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere
 
@@ -322,7 +322,7 @@ An Zivilpersonal, das bei einem Hauptquartier beschäftigt oder einem Hauptquart
 
 (2) Die Durchführung eines Flohmarkts ist anzeigepflichtig. Die Anzeige ist spätestens eine Woche vor Beginn des Flohmarkts bei der zuständigen Zollstelle abzugeben. In der Anzeige sind Ort und Zeit des Flohmarkts zu benennen.
 
-(3) Auf angezeigten Flohmärkten dürfen abweichend von dem in § 16 des Gesetzes und in § 18 dieser Verordnung geregelten Verfahren Einfuhrwaren unmittelbar an nichtberechtigte Personen abgegeben werden, sofern der Wert je einzelner Ware 25 Euro nicht übersteigt.
+(3) Auf angezeigten Flohmärkten dürfen abweichend von dem in § 16 des Gesetzes und in § 18 dieser Verordnung geregelten Verfahren Einfuhrwaren unmittelbar an nichtberechtigte Personen nur abgegeben werden, sofern der Wert je einzelner Ware 25 Euro nicht übersteigt.
 
 (4) Einfuhrwaren, die nach Absatz 3 abgegeben werden, gelten mit der Übergabe an die nichtberechtigte Person als gestellt und als zum zollrechtlich freien Verkehr angemeldet. Die Zollanmeldung gilt als angenommen und die Waren gelten als zum zollrechtlich freien Verkehr überlassen. Einfuhrabgaben für diese Waren werden nicht erhoben und damit auch nicht buchmäßig erfasst.
 
@@ -358,7 +358,7 @@ Abweichend von § 17 des Gesetzes dürfen Kraftfahrzeuge in der Truppenverwendun
 
 - 1. bezogen auf Waren in der Truppenverwendung der ausländischen Streitkräfte, der Hauptquartiere oder ihrer Mitglieder:
 
-  - a) die Abgabe von Einfuhrwaren unter Nichtbeachtung des in § 16 des Gesetzes geregelten Verfahrens, wenn die Person, die die Ware übernommen hat, diese unverzüglich gestellt und einer zollrechtlichen Bestimmung zuführt,
+  - a) die Abgabe von Einfuhrwaren unter Nichtbeachtung des in § 16 des Gesetzes geregelten Verfahrens, wenn die Person, die die Ware übernommen hat, diese unverzüglich gestellt und in ein Zollverfahren überführt,
 
   - b) die Abgabe von Einfuhrwaren unter Nichtbeachtung des in § 16 des Gesetzes geregelten Verfahrens, wenn die Person, die die Ware übernommen hat, diese nachweislich unmittelbar nach der Übernahme zerstört hat;
 
@@ -368,21 +368,21 @@ Abweichend von § 17 des Gesetzes dürfen Kraftfahrzeuge in der Truppenverwendun
 
   - b) der nicht bewilligte Ortswechsel, sofern die Einfuhrware der Zollstelle auf Verlangen vorgeführt werden kann,
 
-  - c) die Abgabe von Einfuhrwaren an eine nichtberechtigte Person, wenn die Person, die die Ware übernommen hat, diese Ware unverzüglich gestellt und einer zollrechtlichen Bestimmung zuführt und die Zustimmung zur Zuführung zu einer neuen zollrechtlichen Bestimmung bei rechtzeitiger Antragstellung erteilt worden wäre,
+  - c) die Abgabe von Einfuhrwaren an eine nichtberechtigte Person, wenn die Person, die die Ware übernommen hat, diese Ware unverzüglich gestellt und in ein Zollverfahren überführt und die Zustimmung zur Überführung in ein neues Zollverfahren bei rechtzeitiger Antragstellung erteilt worden wäre,
 
-  - d) die Abgabe von Einfuhrwaren an eine nichtberechtigte Person, wenn die Person, die die Ware übernommen hat, diese Ware nachweislich unmittelbar nach der Übernahme zerstört hat und die Zustimmung zur Zuführung zu einer neuen zollrechtlichen Bestimmung bei rechtzeitiger Antragstellung erteilt worden wäre.
+  - d) die Abgabe von Einfuhrwaren an eine nichtberechtigte Person, wenn die Person, die die Ware übernommen hat, diese Ware nachweislich unmittelbar nach der Übernahme zerstört hat und die Zustimmung zur Überführung in ein neues Zollverfahren bei rechtzeitiger Antragstellung erteilt worden wäre.
 
 (2) Absatz 1 gilt nicht, wenn grobe Fahrlässigkeit des Beteiligten vorliegt oder nicht alle notwendigen Förmlichkeiten nachträglich erfüllt werden, um die Situation der Ware zu bereinigen.
 
 ### § 26 Übersiedlungsgut
 
-Einfuhrwaren, die nach § 21 des Gesetzes als Übersiedlungsgut einfuhrabgabenfrei sind, gelten mit dem Verlust der Rechtsstellung als Mitglied der ausländischen Streitkräfte oder als Mitglied des Hauptquartiers als gestellt und als zum zollrechtlich freien Verkehr zur besonderen Verwendung angemeldet. Die Zollanmeldung gilt als angenommen und die Waren gelten als überlassen. Dies gilt nicht für Kraftfahrzeuge, Kraftfahrzeuganhänger, Wasserfahrzeuge und Luftfahrzeuge.
+Einfuhrwaren, die nach § 21 des Gesetzes als Übersiedlungsgut einfuhrabgabenfrei sind, gelten mit dem Verlust der Rechtsstellung als Mitglied der ausländischen Streitkräfte oder als Mitglied des Hauptquartiers als gestellt und als zur Endverwendung angemeldet. Die Zollanmeldung gilt als angenommen und die Waren gelten als überlassen. Dies gilt nicht für Kraftfahrzeuge, Kraftfahrzeuganhänger, Wasserfahrzeuge und Luftfahrzeuge.
 
 ## Kapitel 6 – Sonstige Bestimmungen
 
 ### § 27 Zuständige Zollstelle
 
-(1) Zuständige Zollstelle ist in den Fällen des § 16 Absatz 1 und 2 des Gesetzes die Zollstelle, in deren Bezirk die Einfuhrwaren eine andere zollrechtliche Bestimmung erhalten oder über die Rationsmenge hinaus bezogen werden. Bei Verlust der Berechtigung zur Inanspruchnahme der Begünstigungen nach § 3 Absatz 1 und § 11 des Gesetzes ist zuständige Zollstelle die Zollstelle, in deren Bezirk sich die Waren befinden.
+(1) Zuständige Zollstelle ist in den Fällen des § 16 Absatz 1 und 2 des Gesetzes die Zollstelle, in deren Bezirk die Einfuhrwaren in ein anderes Zollverfahren überführt oder über die Rationsmenge hinaus bezogen werden. Bei Verlust der Berechtigung zur Inanspruchnahme der Begünstigungen nach § 3 Absatz 1 und § 11 des Gesetzes ist zuständige Zollstelle die Zollstelle, in deren Bezirk sich die Waren befinden.
 
 (2) Zuständige Zollstelle in den Fällen des § 16 Absatz 5 des Gesetzes ist die in der Bewilligung für die Beendigung des Verfahrens bestimmte Zollstelle oder die von der Überwachungszollstelle abweichend von der Bewilligung zugelassene Zollstelle.
 
@@ -402,13 +402,13 @@ Einfuhrwaren, die nach § 21 des Gesetzes als Übersiedlungsgut einfuhrabgabenfr
 
 ### § 28 Ordnungswidrigkeiten
 
-Ordnungswidrig im Sinne des § 382 Absatz 1 Nummer 2 der Abgabenordnung handelt, wer vorsätzlich oder fahrlässig:
+Ordnungswidrig im Sinne des § 26 Absatz 1 Nummer 5 des Truppenzollgesetzes handelt, wer vorsätzlich oder fahrlässig
 
 - 1. entgegen § 16 Absatz 1 eine Ware einkauft,
 
 - 2. entgegen § 16 Absatz 3 Satz 1 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-- 3. entgegen § 17 Absatz 1 Satz 2 einer vollziehbaren Auflage oder Bedingung zuwiderhandelt,
+- 3. einer vollziehbaren Auflage nach § 17 Absatz 1 Satz 2 zuwiderhandelt oder
 
 - 4. entgegen § 20 Absatz 3 eine Einfuhrware abgibt.
 

@@ -266,7 +266,7 @@ Hilfsmerkmale sind:
 
 (2) Die Auskunftspflicht erstreckt sich bei erstmaliger Heranziehung bei den konjunkturstatistischen Erhebungen auch auf abgelaufene Berichtszeiträume des Kalenderjahres.
 
-(3) Für Erhebungseinheiten, deren Inhaber oder Inhaberinnen Existenzgründer oder Existenzgründerinnen sind, besteht im Kalenderjahr der Betriebseröffnung abweichend von Absatz 1 Satz 1 und 2 keine Auskunftspflicht. Zudem besteht in den beiden folgenden Kalenderjahren dann keine Auskunftspflicht, wenn die Erhebungseinheit im letzten abgeschlossenen Geschäftsjahr Umsätze in Höhe von weniger als 800 000 Euro erwirtschaftet hat. Gesellschaften können sich auf die Befreiung von der Auskunftspflicht berufen, wenn alle an der Gesellschaft Beteiligten Existenzgründer oder Existenzgründerinnen sind.
+(3) Für Erhebungseinheiten, deren Inhaber oder Inhaberinnen Existenzgründer oder Existenzgründerinnen sind, besteht im Kalenderjahr der Betriebseröffnung abweichend von Absatz 1 Satz 1 und 2 keine Auskunftspflicht. Zudem besteht in den drei folgenden Kalenderjahren dann keine Auskunftspflicht, wenn die Erhebungseinheit im letzten abgeschlossenen Geschäftsjahr Umsätze in Höhe von weniger als 1 000 000 Euro erwirtschaftet hat. Gesellschaften können sich auf die Befreiung von der Auskunftspflicht berufen, wenn alle an der Gesellschaft Beteiligten Existenzgründer oder Existenzgründerinnen sind.
 
 (4) Existenzgründer und Existenzgründerinnen im Sinne von Absatz 3 sind natürliche Personen, die aus abhängiger Beschäftigung oder aus der Nichtbeschäftigung heraus eine gewerbliche oder freiberufliche Tätigkeit aufnehmen in Form
 

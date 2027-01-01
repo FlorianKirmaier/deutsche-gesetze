@@ -48,7 +48,7 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-12-21 | [EnLAG](gesetze/enlag/) | Gesetz zum Ausbau von Energieleitungen | Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 399 |
 | 2026-12-21 | [EKFG](gesetze/ekfg/) | Gesetz zur Errichtung eines Sondervermögens „Klima- und Transformationsfonds“ | Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 393 |
 | 2026-12-21 | [EESDG](gesetze/eesdg/) | Gesetz zur Durchführung des Einreise-/Ausreisesystems nach der Verordnung (EU) 2017/2226 | Zuletzt geändert durch Art. 23 Abs. 12 G v. 21.12.2026 I Nr. 432 |
-| 2026-12-21 | [EEG 2014](gesetze/eeg_2014/) | Gesetz für den Ausbau erneuerbarer Energien | Zuletzt geändert durch 2 G v. 21.12.2026 I Nr. 425 |
+| 2026-12-21 | [EEG 2014](gesetze/eeg_2014/) | Gesetz für den Ausbau erneuerbarer Energien | Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 425 |
 | 2026-12-21 | [DüngG](gesetze/d_ngg/) | Düngegesetz | Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 433 |
 | 2026-12-21 | [BwFinSVermG](gesetze/bwfinsvermg/) | Gesetz zur Finanzierung der Bundeswehr und zur Errichtung eines „Sondervermögens Bundeswehr“ | Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393 |
 | 2026-12-21 | [BTÄO](gesetze/bt_o/) | Bundes-Tierärzteordnung | zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 433 |
@@ -61,7 +61,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-12-21 | [AsylbLG](gesetze/asylblg/) | Asylbewerberleistungsgesetz | zuletzt geändert durch Art. 11 G v. 21.12.2026 I Nr. 393 |
 | 2026-12-21 | [ASchulG](gesetze/aschulg/) | Gesetz über die Förderung Deutscher Auslandsschulen | Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393 |
 | 2026-12-21 | [AlkStG](gesetze/alkstg/) | Alkoholsteuergesetz | Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393 |
-| 2026-12-21 | [AlkopopStV](gesetze/alkopopstv/) | Verordnung über das Verfahren zur Berechnung des Netto-Mehraufkommens der nach dem Alkopopsteuergesetz erhobenen Alkopopsteuer | V aufgeh. durch § 3 idF d. Art. 12 G v. 21.12.2026 I Nr. 393 mWv 1.1.2027 |
 | 2026-12-21 | [AlkopopStG](gesetze/alkopopstg/) | Gesetz über die Erhebung einer Sondersteuer auf alkoholhaltige Süßgetränke (Alkopops) zum Schutz junger Menschen | Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 393 |
 | 2026-12-18 | [UnbilligkeitsV](gesetze/unbilligkeitsv/) | Verordnung zur Vermeidung unbilliger Härten durch Inanspruchnahme einer vorgezogenen Altersrente | Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 416 |
 | 2026-12-18 | [MedInfoFAngAusbV](gesetze/medinfofangausbv/) | Verordnung über die Berufsausbildung zum Fachangestellten für Medien- und Informationsdienste/zur Fachangestellten für Medien- und Informationsdienste | Zuletzt geändert durch Art. 2 V v. 18.12.2026 I Nr. 430a |
@@ -224,7 +223,6 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-09-16 | [ApoBetrO 1987](gesetze/apobetro_1987/) | Verordnung über den Betrieb von Apotheken | zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266 |
 | 2026-09-16 | [AMPreisV](gesetze/ampreisv/) | Arzneimittelpreisverordnung | Zuletzt geändert durch Art. 2 V v. 16.9.2026 I Nr. 266 |
 | 2026-09-10 | [WinterbeschV](gesetze/winterbeschv/) | Verordnung über ergänzende Leistungen zum Saison-Kurzarbeitergeld und die Aufbringung der erforderlichen Mittel zur Aufrechterhaltung der Beschäftigung in den Wintermonaten | Zuletzt geändert durch Art. 2 V v. 10.9.2026 I Nr. 263 |
-| 2026-09-10 | [KSAbg2025V](gesetze/ksabg2025v/) | Künstlersozialabgabe-Verordnung 2025 | Geändert durch Art. 2 V v. 10.9.2026 I Nr. 262 mWv 16.9.2026 |
 | 2026-09-09 | [GIGV 2024](gesetze/gigv_2024/) | Gesundheits-IT-Interoperabilitäts-Governance-Verordnung | Zuletzt geändert durch Art. 1 V v. 9.9.2026 I Nr. 259 |
 | 2026-09-07 | [See-BV](gesetze/see-bv/) | Verordnung über die Befähigungen der Seeleute in der Seeschifffahrt | Zuletzt geändert durch Art. 2 V v. 7.9.2026 I Nr. 257 |
 | 2026-09-07 | [See-BAV](gesetze/see-bav/) | Verordnung über die Berufsausbildung in der Seeschifffahrt | Zuletzt geändert durch Art. 7 V v. 7.9.2026 I Nr. 257 |
@@ -304,3 +302,5 @@ Sortiert nach dem Datum der letzten Änderungsvorschrift laut Stand-Angabe. Auto
 | 2026-07-21 | [BNetzABGebV](gesetze/bnetzabgebv/) | Besondere Gebührenverordnung des Bundesministeriums für Wirtschaft und Energie für individuell zurechenbare öffentliche Leistungen der Bundesnetzagentur | Zuletzt geändert durch Art. 2 G v. 21.7.2026 I Nr. 210a |
 | 2026-07-21 | [AsylVfG 1992](gesetze/asylvfg_1992/) | Asylgesetz | zuletzt geändert durch Art. 10 G v. 21.7.2026 I Nr. 221 |
 | 2026-07-20 | [InvKG](gesetze/invkg/) | Investitionsgesetz Kohleregionen | Zuletzt geändert durch Art. 5 G v. 20.7.2026 I Nr. 215 |
+| 2026-07-20 | [IHKG](gesetze/ihkg/) | Gesetz zur vorläufigen Regelung des Rechts der Industrie- und Handelskammern | Zuletzt geändert durch Art. 6 G v. 20.7.2026 I Nr. 215 |
+| 2026-07-20 | [HwO](gesetze/hwo/) | Gesetz zur Ordnung des Handwerks | Zuletzt geändert durch Art. 8 G v. 20.7.2026 I Nr. 215 |

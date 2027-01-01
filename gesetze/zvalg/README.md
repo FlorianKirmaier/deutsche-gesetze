@@ -84,7 +84,7 @@ Eine Ausgleichsleistung wird gewährt, wenn den landwirtschaftlichen Arbeitnehme
 
 - b) in den letzten 25 Jahren vor Beginn der Altersrente, der Erziehungsrente, der Rente wegen Erwerbsminderung oder der Rente wegen Erwerbsunfähigkeit mindestens 180 Kalendermonate eine Beschäftigung als landwirtschaftlicher Arbeitnehmer ausgeübt hat und
 
-- c) am 1. Juli 2010 das 50. Lebensjahr vollendet hatte.
+- c) am 31. Dezember 2015 das 50. Lebensjahr vollendet hatte.
 
 (2) Den Zeiten einer Beschäftigung als landwirtschaftlicher Arbeitnehmer nach Absatz 1 stehen gleich:
 

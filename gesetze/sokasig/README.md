@@ -19729,7 +19729,7 @@ Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbra
 
 Übermittlungspflicht
 
-Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
+Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Zolldirektionen diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
 § 31
 
@@ -20456,7 +20456,7 @@ Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbra
 
 Übermittlungspflicht
 
-Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
+Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Zolldirektionen diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
 § 31
 
@@ -21195,7 +21195,7 @@ Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbra
 
 Übermittlungspflicht
 
-Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
+Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Zolldirektionen diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
 § 31
 

@@ -298,7 +298,7 @@ Die Übertragungsnetzbetreiber dürfen in Abstimmung mit der Bundesnetzagentur d
 
 ### § 11 Bekanntmachung der Beschaffung
 
-(1) Die Übertragungsnetzbetreiber müssen die Beschaffung spätestens drei Monate vor dem Gebotstermin auf einer gemeinsamen Internetplattform bekannt machen.
+(1) Die Übertragungsnetzbetreiber müssen die Beschaffung spätestens zwei Monate vor dem Gebotstermin auf einer gemeinsamen Internetplattform bekannt machen.
 
 (2) Die Bekanntmachung muss folgende Angaben enthalten:
 

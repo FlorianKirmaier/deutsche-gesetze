@@ -250,13 +250,41 @@ kann durch Festsetzung von Zwangsgeld, auch wiederholt, angehalten werden, der A
 
 (2) Das einzelne Zwangsgeld darf den Betrag von fünfhundert Euro nicht übersteigen.
 
-### § 25
+### § 25 Elektronisches Verfahren
 
--
+(1) Notare übermitteln den Antrag auf Erteilung folgender Dokumente nach Maßgabe des § 26 als elektronisches Dokument:
 
-### § 26
+- 1. die in § 2 Absatz 1 Satz 1 genannte Genehmigung,
 
--
+- 2. das in § 5 Satz 1 und § 6 Absatz 3 genannte Zeugnis und
+
+- 3. die in § 11 Absatz 2 genannte Bescheinigung.
+
+(2) Die Genehmigungsbehörde übermittelt an den Notar nach Maßgabe des § 26 die in Absatz 1 genannten Dokumente als elektronische Dokumente. Die elektronischen Dokumente müssen der Form des § 137 Absatz 2 der Grundbuchordnung genügen.
+
+(3) Die Absätze 1 und 2 gelten nicht, sofern die Genehmigungen, Zeugnisse und Bescheinigungen nach den Vorschriften der Höfeordnung durch das Gericht erteilt werden.
+
+### § 26 Elektronische Übermittlung; Verordnungsermächtigungen
+
+(1) Anträge nach § 25 Absatz 1 sind an das besondere elektronische Behördenpostfach der Genehmigungsbehörde oder ihres Rechtsträgers zu übermitteln. Die für die elektronische Übermittlung erforderlichen Empfängerbezeichnungen der Genehmigungsbehörden oder ihrer Rechtsträger einschließlich der eindeutigen technischen Postfachbezeichnungen sind in einer als solche zu benennenden „Liste für den elektronischen Notar-Verwaltungs-Austausch“ leicht auffindbar auf der Internetseite des jeweiligen Bauministeriums des Landes zu veröffentlichen.
+
+(2) Die in § 25 Absatz 1 genannten Genehmigungen, Zeugnisse und Bescheinigungen sind an das besondere elektronische Notarpostfach zu übermitteln.
+
+(3) Die Landesregierungen können für Übermittlungen nach den Absätzen 1 und 2 durch Rechtsverordnung zusätzliche elektronische Übermittlungswege bestimmen. Die Landesregierungen können diese Ermächtigung durch Rechtsverordnung auf eine oberste Landesbehörde übertragen.
+
+(4) Ein Verstoß der Genehmigungsbehörde gegen die Verpflichtung, die in § 2 Absatz 1 Satz 1, § 5 Satz 1, § 6 Absatz 3 und § 11 Absatz 2 genannten Genehmigungen, Zeugnisse und Bescheinigungen als elektronisches Dokument zu übermitteln, steht der Rechtswirksamkeit der Genehmigungen, Zeugnisse und Bescheinigungen nicht entgegen.
+
+(5) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
+
+- 1. Einzelheiten der Datenübermittlung zu regeln sowie Dateiformate und Anforderungen an die Barrierefreiheit für die zu übermittelnden Dokumente festzulegen,
+
+- 2. zu bestimmen, dass Notare neben dem elektronischen Dokument oder, wenn dieses in strukturierter maschinenlesbarer Form übermittelt wird, in dem elektronischen Dokument bestimmte Angaben in strukturierter maschinenlesbarer Form übermitteln müssen,
+
+- 3. zu bestimmen, dass Genehmigungsbehörden neben dem elektronischen Dokument oder, wenn dieses in strukturierter maschinenlesbarer Form übermittelt wird, in dem elektronischen Dokument bestimmte Angaben in strukturierter maschinenlesbarer Form übermitteln müssen, und
+
+- 4. Regelungen für den Fall des Auftretens technischer Störungen zu treffen.
+
+(6) Die Abschrift der Urkunde über das genehmigungsbedürftige Rechtsgeschäft ist elektronisch zu übermitteln. Für die Übermittlung der Abschrift gelten Absatz 1 sowie die Bestimmungen in den nach den Absätzen 3 und 5 Nummer 1 und 4 erlassenen Rechtsverordnungen.
 
 ## VIERTER ABSCHNITT – Siedlungsrechtliche Vorschriften
 

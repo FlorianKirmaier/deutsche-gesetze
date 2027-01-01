@@ -619,7 +619,7 @@ Das Bundesamt darf diese Daten verwenden, soweit es für die in Satz 1 genannten
 
 - 1. an ausländische öffentliche Stellen, soweit dies für die Entscheidung über den Zugang zum Beruf des Güter- und Personenkraftverkehrsunternehmers erforderlich ist,
 
-- 1a. bei Verstößen gegen Vorschriften zur Verhinderung illegaler Beschäftigung und Vorschriften für die Sozialversicherung an die Bundesagentur für Arbeit, die Hauptzollämter, die Einzugsstellen und die Träger der Rentenversicherung sowie die Ausländerbehörden, soweit dies zur Vorbereitung und Durchführung weiterer Ermittlungen, insbesondere von Betriebskontrollen, erforderlich ist,
+- 1a. bei Verstößen gegen Vorschriften zur Verhinderung illegaler Beschäftigung und Vorschriften für die Sozialversicherung an die Bundesagentur für Arbeit, die Zolldirektionen, die Einzugsstellen und die Träger der Rentenversicherung sowie die Ausländerbehörden, soweit dies zur Vorbereitung und Durchführung weiterer Ermittlungen, insbesondere von Betriebskontrollen, erforderlich ist,
 
 - 2. auf Ersuchen an Gerichte und die Behörden, die hinsichtlich der in § 11 genannten Aufgaben Verwaltungsbehörde nach § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten sind, soweit dies zur Verfolgung und Ahndung von Ordnungswidrigkeiten erforderlich ist.
 

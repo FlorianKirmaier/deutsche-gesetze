@@ -27,7 +27,7 @@
 | § 5 | Wissenschaftliche und sonstige Hilfsmittel |
 | § 6 | Allgemeine Vorschriften über die Herstellung und Prüfung |
 | § 7 | Rezepturarzneimittel |
-| § 8 | Defekturarzneimittel |
+| § 8 | Defekturarzneimittel und Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf |
 | § 9 | Herstellung medizinischer Gase mithilfe industrieller Verfahren in Krankenhäusern |
 | § 10 | (weggefallen) |
 | § 11 | Ausgangsstoffe |
@@ -111,6 +111,8 @@
 (8) Rezepturarzneimittel ist ein Arzneimittel, das in der Apotheke im Einzelfall auf Grund einer Verschreibung oder auf sonstige Anforderung einer einzelnen Person und nicht im Voraus hergestellt wird.
 
 (9) Defekturarzneimittel ist ein Arzneimittel, das im Rahmen des üblichen Apothekenbetriebs im Voraus an einem Tag in bis zu hundert abgabefertigen Packungen oder in einer diesen entsprechenden Menge hergestellt wird.
+
+(9a) Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf im Sinne dieser Verordnung ist ein Arzneimittel, das im Rahmen des üblichen Apothekenbetriebs auf Grund ärztlicher oder zahnärztlicher Verschreibung für den Praxisbedarf der verschreibenden Person, auf Grund ärztlicher oder zahnärztlicher Anforderung oder Verschreibung für den Bedarf einer Station eines Krankenhauses oder auf Grund ärztlicher oder zahnärztlicher Anforderung oder Verschreibung für den Bedarf einer Einrichtung oder von Teileinheiten einer Einrichtung des Rettungsdienstes in einer Menge zur Behandlung von bis zu fünfhundert Patienten im Kalendermonat hergestellt wird.
 
 (10) Apothekenübliche Waren sind:
 
@@ -322,7 +324,7 @@ Satz 2 Nummer 1 Buchstabe a gilt nicht für die Herstellung von Arzneimitteln, f
 
 (2d) Der Lagerraum muss ausreichend groß sein und eine ordnungsgemäße Lagerung der in der Apotheke vorrätig gehaltenen oder vertriebenen Produkte ermöglichen. Es muss eine Lagerhaltung unterhalb einer Temperatur von 25 Grad Celsius möglich sein. Für Arzneimittel oder Ausgangsstoffe, die nach § 21 Absatz 4 Satz 2 abzusondern sind, und für Arzneimittel, die nach § 21 Absatz 5 Satz 1 gesichert aufzubewahren sind, ist ein separater und entsprechend gekennzeichneter Lagerbereich vorzusehen. Soweit Arzneimittel außerhalb der Öffnungszeiten der Apotheke angeliefert werden, muss die Einhaltung der erforderlichen Lagertemperaturen für die betreffenden Arzneimittel ständig gewährleistet sein; ein Zugriff Unbefugter muss ausgeschlossen werden. Apotheken, die Krankenhäuser mit Arzneimitteln versorgen, müssen für diese Arzneimittel separate Lagerräume oder mindestens separate und entsprechend gekennzeichnete Lagerbereiche vorhalten.
 
-(3) Eine Zweigapotheke muss mindestens aus einer Offizin und ausreichendem Lagerraum bestehen. Absatz 2 Satz 1 und 3 findet keine Anwendung. Weitere Räume sind vorzusehen, soweit in der Zweigapotheke Rezeptur- und Defekturarzneimittel hergestellt oder andere Tätigkeiten durchgeführt werden, die das Vorhandensein dieser Räume erfordern. Die Absätze 2b, 2c und 7 finden keine Anwendung, wenn die Zweigapotheke Rezeptur- und Defekturarzneimittel nicht selbst herstellt, sondern diese von einer anderen Apotheke, die von demselben Betreiber betrieben wird, bezieht.
+(3) Eine Zweigapotheke muss mindestens aus einer Offizin und ausreichendem Lagerraum bestehen. Absatz 2 Satz 1 und 3 findet keine Anwendung. Weitere Räume sind vorzusehen, soweit in der Zweigapotheke Rezepturarzneimittel, Defekturarzneimittel oder Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf hergestellt oder andere Tätigkeiten durchgeführt werden, die das Vorhandensein dieser Räume erfordern. Die Absätze 2b, 2c und 7 finden keine Anwendung, wenn die Zweigapotheke Rezepturarzneimittel, Defekturarzneimittel oder Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf nicht selbst herstellt, sondern diese von einer anderen Apotheke, die von demselben Betreiber betrieben wird, bezieht.
 
 (4) Absatz 1 Satz 2 Nummer 5 wird nicht angewendet auf
 
@@ -470,7 +472,7 @@ Anstelle des Namens des Patienten, Tierhalters oder Kunden nach Satz 1 Nummer 4,
 
 (2) Bei einem Rezepturarzneimittel kann von einer analytischen Prüfung abgesehen werden, sofern die Qualität des Arzneimittels durch das Herstellungsverfahren, die organoleptische Prüfung des fertig hergestellten Arzneimittels und, soweit vorgesehen, durch die Ergebnisse der Inprozesskontrollen gewährleistet ist.
 
-### § 8 Defekturarzneimittel
+### § 8 Defekturarzneimittel und Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf
 
 (1) Ein Defekturarzneimittel ist nach einer vorher erstellten schriftlichen Herstellungsanweisung herzustellen, die von einem Apotheker der Apotheke zu unterschreiben ist. Die Herstellungsanweisung muss insbesondere Festlegungen treffen:
 
@@ -513,6 +515,8 @@ Das Herstellungsprotokoll ist von einem Apotheker mit seiner Bestätigung zu erg
 - 3. das Namenszeichen des Prüfenden und, falls ein pharmazeutisch-technischer Assistent die Prüfung unter Beaufsichtigung durchgeführt hat, das Namenszeichen des Apothekers, der die Prüfung beaufsichtigt hat, sowie
 
 - 4. die Freigabe durch die Unterschrift eines Apothekers der Apotheke.
+
+(5) Auf Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf sind die Absätze 1 bis 4 und § 7 Absatz 1 Satz 1 bis 4 entsprechend anzuwenden. Die Freigabe muss vor der Abgabe an die Praxis der verschreibenden Person, an das Krankenhaus oder an den Rettungsdienst erfolgen.
 
 ### § 9 Herstellung medizinischer Gase mithilfe industrieller Verfahren in Krankenhäusern
 
@@ -584,7 +588,7 @@ Zur Herstellung von Arzneimitteln dürfen nur primäre Verpackungsmaterialien ve
 
 ### § 14 Kennzeichnung
 
-(1) Rezepturarzneimittel müssen auf den Behältnissen und, soweit verwendet, den äußeren Umhüllungen, mindestens folgende Angaben aufweisen:
+(1) Rezepturarzneimittel oder Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf müssen auf den Behältnissen und, soweit verwendet, den äußeren Umhüllungen, mindestens folgende Angaben aufweisen:
 
 - 1. Name und Anschrift der abgebenden Apotheke und, soweit unterschiedlich, des Herstellers,
 
@@ -600,11 +604,13 @@ Zur Herstellung von Arzneimitteln dürfen nur primäre Verpackungsmaterialien ve
 
 - 7. Verwendbarkeitsfrist mit dem Hinweis „verwendbar bis“ oder mit der Abkürzung „verw. bis“ unter Angabe von Tag, Monat und Jahr und, soweit erforderlich, Angabe der Haltbarkeit nach dem Öffnen des Behältnisses oder nach Herstellung der gebrauchsfertigen Zubereitung,
 
-- 8. soweit erforderlich, Hinweise auf besondere Vorsichtsmaßnahmen, für die Aufbewahrung oder für die Beseitigung von nicht verwendeten Arzneimitteln oder sonstige besondere Vorsichtsmaßnahmen, um Gefahren für die Umwelt zu vermeiden, und
+- 8. soweit erforderlich, Hinweise auf besondere Vorsichtsmaßnahmen, für die Aufbewahrung oder für die Beseitigung von nicht verwendeten Arzneimitteln oder sonstige besondere Vorsichtsmaßnahmen, um Gefahren für die Umwelt zu vermeiden,
 
-- 9. soweit das Rezepturarzneimittel auf Grund einer Verschreibung zur Anwendung bei Menschen hergestellt wurde, Name des Patienten.
+- 9. Name des Patienten, sofern ein Rezepturarzneimittel auf Grund einer Verschreibung zur Anwendung bei Menschen hergestellt wurde, und
 
-Die Angaben müssen in gut lesbarer Schrift und auf dauerhafte Weise angebracht und mit Ausnahme der Nummer 5 in deutscher Sprache verfasst sein. Soweit für das Rezepturarzneimittel ein Fertigarzneimittel als Ausgangsstoff eingesetzt wird, genügt anstelle der Angabe nach Satz 1 Nummer 5 die Angabe der Bezeichnung des Fertigarzneimittels. Die Angaben nach Nummer 8 können auch in einem Begleitdokument gemacht werden.
+- 10. Chargenbezeichnung, wenn ein Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf hergestellt wurde.
+
+Die Angaben müssen in gut lesbarer Schrift und auf dauerhafte Weise angebracht und mit Ausnahme der Nummer 5 in deutscher Sprache verfasst sein. Soweit für ein Rezepturarzneimittel oder ein Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf ein Fertigarzneimittel als Ausgangsstoff eingesetzt wird, genügt anstelle der Angabe nach Satz 1 Nummer 5 die Angabe der Bezeichnung des Fertigarzneimittels. Die Angaben nach Nummer 8 können auch in einem Begleitdokument gemacht werden.
 
 (1a) Soweit es sich bei den Arzneimitteln um aus Fertigarzneimitteln entnommene Teilmengen handelt, sind neben der vom Arzneimittelgesetz geforderten Kennzeichnung Name und Anschrift der Apotheke anzugeben.
 
@@ -740,7 +746,7 @@ Die Versendung darf nicht erfolgen, wenn zur sicheren Anwendung des Arzneimittel
 
 (4) Verschreibungen von Personen, die zur Ausübung der Heilkunde, Zahnheilkunde oder Tierheilkunde berechtigt sind, sind in einer der Verschreibung angemessenen Zeit auszuführen.
 
-(4a) Eine Zweigapotheke kann Rezeptur- und Defekturarzneimittel von einer anderen Apotheke, die von demselben Betreiber betrieben wird, beziehen anstelle sie selbst herzustellen. Abweichend von Absatz 4 hat die andere Apotheke die verschriebenen Arzneimittel unverzüglich herzustellen und an die Zweigapotheke oder an den Patienten per Botendienst der Zweigapotheke oder der herstellenden Apotheke zu liefern.
+(4a) Eine Zweigapotheke kann Rezepturarzneimittel, Defekturarzneimittel und Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf von einer anderen Apotheke, die von demselben Betreiber betrieben wird, beziehen, anstatt sie selbst herzustellen. Abweichend von Absatz 4 hat die andere Apotheke die verschriebenen Arzneimittel unverzüglich herzustellen und an die Zweigapotheke oder an den Patienten per Botendienst der Zweigapotheke oder der herstellenden Apotheke zu liefern.
 
 (5) Die abgegebenen Arzneimittel müssen den Verschreibungen und den damit verbundenen Vorschriften des Fünften Buches Sozialgesetzbuch zur Arzneimittelversorgung entsprechen. Verordnete Arzneimittel, die an Versicherte in der privaten Krankenversicherung, Beihilfeempfänger und Selbstzahler abgegeben werden, können durch ein wirkstoffgleiches Arzneimittel ersetzt werden, das mit dem verordneten Arzneimittel in Wirkstärke und Packungsgröße identisch ist, für ein gleiches Anwendungsgebiet zugelassen ist und die gleiche oder eine austauschbare Darreichungsform besitzt, sofern die verordnende Ärztin oder der verordnende Arzt dies nicht ausgeschlossen hat und die Person, für die das Arzneimittel bestimmt ist, einverstanden ist. Enthält eine Verschreibung einen für den Abgebenden erkennbaren Irrtum, ist sie nicht lesbar oder ergeben sich sonstige Bedenken, so darf das Arzneimittel nicht abgegeben werden, bevor die Unklarheit beseitigt ist. Der Apotheker hat jede Änderung auf der Verschreibung zu vermerken und zu unterschreiben oder im Falle der Verschreibung in elektronischer Form der elektronischen Verschreibung hinzuzufügen und das Gesamtdokument mit einer qualifizierten elektronischen Signatur zu versehen. Die Vorschriften der Betäubungsmittel-Verschreibungsverordnung bleiben unberührt.
 
@@ -958,25 +964,17 @@ Soweit nach § 4 Abs. 2 der Arzneimittelverschreibungsverordnung eine Verschreib
 
 ### § 23 Dienstbereitschaft
 
-(1) Apotheken sind zur ständigen Dienstbereitschaft verpflichtet. Die zuständige Behörde befreit einen Teil der Apotheken ganz oder teilweise zu folgenden Zeiten von der Pflicht zur Dienstbereitschaft:
+(1) Der Apothekenleiter hat die Apotheke in ständiger Dienstbereitschaft zu halten. Zur Sicherstellung der Arzneimittelversorgung teilt die zuständige Behörde die Apotheken im Wechsel zu Notdiensten, insbesondere während der Nacht, sonntags und an gesetzlichen Feiertagen ein. Apotheken, die zu einem Teilnotdienst nach § 20 Absatz 1 Nummer 2 des Apothekengesetzes eingeteilt sind, kann die zuständige Behörde für bis zu 16 Stunden im Zeitraum von Montag bis Samstag und für bis zu 18 Stunden an Sonntagen und gesetzlichen Feiertagen von der Verpflichtung zur Dienstbereitschaft befreien. Die zuständige Behörde befreit die übrigen Apotheken, die nicht zum Notdienst nach den Sätzen 2 und 3 eingeteilt und keine Zweigapotheken sind, ganztägig von der Verpflichtung zur Dienstbereitschaft mit Ausnahme einer Dauer von täglich sechs Stunden zwischen 8:00 und 18:00 Uhr im Zeitraum von Montag bis Freitag, soweit sie keine gesetzlichen Feiertage sind.
 
-- 1. montags bis sonnabends von 0:00 Uhr bis 8:00 Uhr,
+(2) Zur Sicherstellung der Arzneimittelversorgung kann die zuständige Behörde auch Zweigapotheken zwischen 20:00 und 22:00 Uhr zu Notdiensten einteilen. Sie befreit Zweigapotheken außerhalb der Notdienste ganztägig von der Verpflichtung zur Dienstbereitschaft mit Ausnahme einer Dauer von täglich vier Stunden zwischen 8:00 und 18:00 Uhr im Zeitraum von Montag bis Freitag, soweit sie keine gesetzlichen Feiertage sind.
 
-- 2. montags bis freitags von 18:30 Uhr bis 24:00 Uhr,
+(3) Von der Verpflichtung zur Dienstbereitschaft kann die zuständige Behörde für die Dauer der Mittwochnachmittage, am 24. Dezember und am 31. Dezember oder für die Dauer der Betriebsferien und, sofern ein berechtigter Grund vorliegt, auch außerhalb dieser Zeiten befreien, wenn die Arzneimittelversorgung in dieser Zeit durch eine andere Apotheke, die sich auch in einer anderen Gemeinde befinden kann, die im Regelfall nicht mehr als 25 Straßenkilometer entfernt sein darf, sichergestellt ist.
 
-- 3. sonnabends von 14:00 Uhr bis 24:00 Uhr,
-
-- 4. am 24. und 31. Dezember von 14:00 Uhr bis 24:00 Uhr,
-
-- 5. sonntags und an gesetzlichen Feiertagen.
-
-(2) Von der Verpflichtung zur Dienstbereitschaft kann die zuständige Behörde für die Dauer der ortsüblichen Schließzeiten, der Mittwochnachmittage, Sonnabende oder der Betriebsferien und, sofern ein berechtigter Grund vorliegt, auch außerhalb dieser Zeiten befreien, wenn die Arzneimittelversorgung in dieser Zeit durch eine andere Apotheke, die sich auch in einer anderen Gemeinde befinden kann, sichergestellt ist.
-
-(3) Während der Zeiten nach Absatz 1 Satz 2 genügt es zur Gewährleistung der Dienstbereitschaft, wenn sich der Apothekenleiter oder eine vertretungsberechtigte Person in unmittelbarer Nachbarschaft zu den Apothekenbetriebsräumen aufhält und jederzeit erreichbar ist. Die zuständige Behörde kann in begründeten Einzelfällen einen Apothekenleiter auf Antrag von der Verpflichtung nach Satz 1 befreien, wenn der Apothekenleiter oder eine vertretungsberechtigte Person jederzeit erreichbar und die Arzneimittelversorgung in einer für den Kunden zumutbaren Weise sichergestellt ist.
+(4) Während der Notdienste nach Absatz 1 Satz 2 genügt es zur Gewährleistung der Dienstbereitschaft der Apotheke, wenn sich der Apothekenleiter oder eine vertretungsberechtigte Person in unmittelbarer Nachbarschaft zu den Apothekenbetriebsräumen aufhält und jederzeit erreichbar ist. Die zuständige Behörde kann in begründeten Einzelfällen einen Apothekenleiter auf Antrag von der Verpflichtung nach Satz 1 befreien, wenn der Apothekenleiter oder eine vertretungsberechtigte Person jederzeit erreichbar und die Arzneimittelversorgung in einer für Patienten und andere Kunden zumutbaren Weise sichergestellt ist.
 
 (5) An nicht dienstbereiten Apotheken ist für Patienten oder andere Kunden an deutlich sichtbarer Stelle ein gut lesbarer Hinweis auf die nächstgelegenen dienstbereiten Apotheken anzubringen.
 
-(6) Apotheken, die Krankenhäuser mit Arzneimitteln und apothekenpflichtigen Medizinprodukten versorgen, haben unbeschadet der Vorschriften der Absätze 1 bis 4 mit dem Träger des Krankenhauses eine Dienstbereitschaftsregelung zu treffen, die die ordnungsgemäße Arzneimittelversorgung des Krankenhauses und Beratung durch einen Apotheker der Apotheke gewährleistet.
+(6) Krankenhausversorgende Apotheken haben unbeschadet der Vorschriften der Absätze 1 bis 3 mit dem Träger des Krankenhauses eine Dienstbereitschaftsregelung zu treffen, die die ordnungsgemäße Arzneimittelversorgung des Krankenhauses und die Beratung durch einen Apotheker der Apotheke gewährleistet.
 
 ### § 24 Rezeptsammelstellen
 

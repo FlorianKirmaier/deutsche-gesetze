@@ -1357,7 +1357,7 @@ Die Anfechtung der Entscheidung über die Kosten ist unzulässig, wenn nicht geg
 
 ### § 150
 
-Soll zugunsten des Bundes, eines Landes, eines Gemeindeverbands, einer Gemeinde oder einer Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts als Abgabenberechtigte vollstreckt werden, so richtet sich die Vollstreckung nach den Bestimmungen der Abgabenordnung, soweit nicht durch Gesetz etwas anderes bestimmt ist. Vollstreckungsbehörden sind die Finanzämter und Hauptzollämter. Für die Vollstreckung gilt § 69 sinngemäß.
+Soll zugunsten des Bundes, eines Landes, eines Gemeindeverbands, einer Gemeinde oder einer Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts als Abgabenberechtigte vollstreckt werden, so richtet sich die Vollstreckung nach den Bestimmungen der Abgabenordnung, soweit nicht durch Gesetz etwas anderes bestimmt ist. Vollstreckungsbehörden sind die Finanzämter und Zolldirektionen. Für die Vollstreckung gilt § 69 sinngemäß.
 
 ### § 151
 

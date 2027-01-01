@@ -33,11 +33,9 @@ Der Vorbereitungsdienst dauert in der Regel zwei Jahre. Über eine Verkürzung o
 
 ### § 4 Einstellungsbehörden, Ausbildungsbehörden, Dienstaufsicht
 
-(1) Einstellungsbehörden sind die Behörden der Zollverwaltung, die vom Bundesministerium der Finanzen oder bei entsprechender Delegation auf die Generalzolldirektion von dieser als solche bestimmt worden sind. Sie sind für alle beamtenrechtlichen Entscheidungen zuständig, soweit diese Entscheidungen durch diese Verordnung nicht anderen Behörden übertragen werden.
+(1) Einstellungs- und Ausbildungsbehörden sind die Behörden der Zollverwaltung, die vom Bundesministerium der Finanzen oder bei entsprechender Delegation auf die Generalzolldirektion von dieser als solche bestimmt worden sind. Die Einstellungsbehörden sind für alle beamtenrechtlichen Entscheidungen zuständig, soweit diese Entscheidungen durch diese Verordnung nicht anderen Behörden übertragen werden.
 
-(2) Ausbildungsbehörden sind die Hauptzollämter, die vom Bundesministerium der Finanzen oder bei entsprechender Delegation auf die Generalzolldirektion von dieser als solche bestimmt worden sind.
-
-(3) Dienstvorgesetzte oder Dienstvorgesetzter der Auszubildenden ist die Leiterin oder der Leiter der Einstellungsbehörde. Daneben unterstehen die Auszubildenden auch der Dienstaufsicht der Leiterin oder des Leiters der Ausbildungsbehörde, in deren oder dessen Zuständigkeitsbereich sie sich zum jeweiligen Abschnitt der Ausbildung befinden.
+(2) Dienstvorgesetzte oder Dienstvorgesetzter der Auszubildenden ist die Leiterin oder der Leiter der Einstellungsbehörde. Daneben unterstehen die Auszubildenden auch der Dienstaufsicht der Leiterin oder des Leiters der Ausbildungsbehörde, in deren oder dessen Zuständigkeitsbereich sie sich zum jeweiligen Abschnitt der Ausbildung befinden.
 
 ### § 5 Nachteilsausgleich im Auswahlverfahren, bei Leistungstests und Prüfungen
 

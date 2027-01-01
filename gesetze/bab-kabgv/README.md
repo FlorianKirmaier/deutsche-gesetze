@@ -40,7 +40,7 @@ Zur Sicherung der Ansprüche auf Zahlung der Konzessionsabgabe kann das Bundesam
 
 ### § 5 Anwendung der Abgabenordnung
 
-Auf die Konzessionsabgabe sind ergänzend die Vorschriften der Abgabenordnung über die Führung von Büchern und Aufzeichnungen (§§ 140 bis 148), über Steuererklärungen (§§ 149 bis 153), über die Steuerfestsetzung (§§ 155 bis 168), über die Festsetzungsverjährung (§ 169 Abs. 1, 2 Satz 1 Nr. 2, Satz 2 und 3, §§ 170 und 171), über die Bestandskraft (§§ 172 bis 177), über das Erhebungsverfahren (§§ 218 bis 222, 224, 234, 240 bis 248), über die Vollstreckung (§§ 249 bis 346) und des Umsatzsteuergesetzes über Aufzeichnungspflichten (§ 22) sinngemäß anzuwenden.
+Auf die Konzessionsabgabe sind ergänzend die Vorschriften der Abgabenordnung über die Führung von Büchern und Aufzeichnungen (§§ 140 bis 146 und 147), über Steuererklärungen (§§ 149 bis 153), über die Steuerfestsetzung (§§ 155 bis 168), über die Festsetzungsverjährung (§ 169 Abs. 1, 2 Satz 1 Nr. 2, Satz 2 und 3, §§ 170 und 171), über die Bestandskraft (§§ 172 bis 177), über das Erhebungsverfahren (§§ 218 bis 222, 224, 234, 240 bis 248), über die Vollstreckung (§§ 249 bis 346) und des Umsatzsteuergesetzes über Aufzeichnungspflichten (§ 22) sinngemäß anzuwenden.
 
 ### § 6 Inkrafttreten
 

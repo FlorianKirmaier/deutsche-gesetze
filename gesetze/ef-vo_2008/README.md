@@ -46,7 +46,7 @@ verordnet das Bundesministerium der Finanzen:
 
 - 2. Drittlandsgebiet:
 
-  ein Gebiet, in dem die Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. EU Nr. L 347 S. 1, 2007 Nr. L 335 S. 6), zuletzt geändert durch die Richtlinie 2008/8/EG des Rates vom 12. Februar 2008 (ABl. EU Nr. L 44 S. 11), oder die Richtlinie 92/12/EWG des Rates vom 25. Februar 1992 über das allgemeine System, den Besitz, die Beförderung und die Kontrolle verbrauchsteuerpflichtiger Waren (ABl. EG Nr. L 76 S. 1, 1995 Nr. L 17 S. 20, 1996 Nr. L 135 S. 36), zuletzt geändert durch die Richtlinie 2004/106/EG des Rates vom 16. November 2004 (ABl. EU Nr. L 359 S. 30), nicht gilt;
+  ein Gebiet, in dem die Richtlinie 2006/112/EG oder die Richtlinie (EU) 2020/262 nicht gelten;
 
 - 3. Flug- oder Seereisende:
 
@@ -156,9 +156,9 @@ ist die Abgabenbefreiung nach § 2 Abs. 1 Nr. 1 auf
 
 - e) eine anteilige Zusammenstellung dieser Waren
 
-beschränkt und für Alkohol und alkoholhaltige Getränke ausgeschlossen. Die Abgabenbefreiung nach § 2 Abs. 1 Nr. 5 ist unabhängig von der Verkehrsart auf Waren bis zu einem Warenwert von insgesamt 90 Euro beschränkt; davon dürfen nicht mehr als 30 Euro auf Lebensmittel des täglichen Bedarfs entfallen. Die Abgabenbefreiung darf nur einmal am Tag in Anspruch genommen werden.
+beschränkt und für Alkohol und alkoholhaltige Getränke ausgeschlossen. Die Abgabenbefreiung nach § 2 Abs. 1 Nr. 5 ist unabhängig von der Verkehrsart auf Waren bis zu einem Warenwert von insgesamt 120 Euro beschränkt; davon dürfen nicht mehr als 40 Euro auf Lebensmittel des täglichen Bedarfs entfallen. Die Abgabenbefreiung darf nur einmal am Tag in Anspruch genommen werden.
 
-(2) Die Abgabenbefreiung ist ausgeschlossen für Waren, die Personen bei der Rückkehr aus einer Freizone des Kontrolltyps I (§ 1 Abs. 1 Satz 1 des Zollverwaltungsgesetzes) oder die Personen, die in einer Freizone des Kontrolltyps I wohnen, bei der Einreise aus der Freizone des Kontrolltyps I mit sich führen.
+(2) Die Abgabenbefreiung ist ausgeschlossen für Waren, die Personen bei der Rückkehr aus einer Freizone (§ 1 Abs. 1 Satz 1 des Zollverwaltungsgesetzes) oder die Personen, die in einer Freizone wohnen, bei der Einreise aus der Freizone mit sich führen.
 
 (3) Reist eine Person mit einem privaten nichtgewerblichen Wasserfahrzeug ein, so hängt die Abgabenbefreiung für Tabakwaren, Alkohol und alkoholhaltige Getränke davon ab, dass die Waren nachweislich nicht als Schiffsbedarf nach § 27 der Zollverordnung vom 23. Dezember 1993 (BGBl. I S. 2449, 1994 I S. 162), die zuletzt durch die Verordnung vom 17. Dezember 2007 (BGBl. I S. 3002) geändert worden ist, in der jeweils geltenden Fassung bezogen worden sind.
 

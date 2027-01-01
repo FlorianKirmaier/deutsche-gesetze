@@ -18,7 +18,7 @@
 |  |  |  | Maßnahmen der Sicherstellung von Arbeitsleistungen | § 2 |
 |  |  |  | Voraussetzungen für die Sicherstellung von Arbeitsleistungen | § 3 |
 |  |  |  | Anwendungsbereich | § 4 |
-|  |  |  | Befreiungen | § 5 |
+|  |  |  | Befreiungen, Verordnungsermächtigung | § 5 |
 |  |  |  | Abgrenzung zum Wehrdienst und anderen Dienstleistungen | § 6 |
 | **Zweiter Abschnitt:** |  |  |  |  |
 |  | Beschränkung der Beendigung eines Arbeitsverhältnisses im Verteidigungsfall und in Spannungszeiten |  |  |  |
@@ -152,33 +152,29 @@ Militärausrüstung im Sinne des Satzes 1 Nummer 1c ist jede Ausrüstung, die ei
 
 - 2. nach Absatz 1 Satz 1 Nummer 9.
 
-### § 5 Befreiungen
+### § 5 Befreiungen, Verordnungsermächtigung
 
 (1) § 2 gilt nicht für
 
-- 1. schwerbehinderte Menschen im Sinne des § 2 Abs. 2 des Neunten Buches Sozialgesetzbuch,
+- 1. Mitglieder oberster Verfassungsorgane des Bundes und der Länder,
 
-- 2. sonstige Personen, deren Minderung der Erwerbsfähigkeit oder deren Grad der Schädigungsfolgen nicht nur vorübergehend mindestens 50 beträgt,
+- 2. Richter auf Lebenszeit oder auf Zeit,
 
-- 3. Personen, die hilfsbedürftige Angehörige oder andere hilfsbedürftige Personen aus rechtlicher oder sittlicher Verpflichtung zu pflegen haben, es sei denn, daß die erforderliche Pflege gewährleistet ist,
+- 3. ordinierte Geistliche evangelischen Bekenntnisses,
 
-- 4. Mitglieder oberster Verfassungsorgane des Bundes und der Länder,
+- 4. Geistliche römisch-katholischen Bekenntnisses, die die Diakonatsweihe oder Subdiakonatsweihe empfangen haben,
 
-- 5. Richter auf Lebenszeit oder auf Zeit,
+- 5. hauptamtlich tätige Geistliche anderer Bekenntnisse, deren Amt dem eines ordinierten Geistlichen evangelischen oder eines Geistlichen römisch-katholischen Bekenntnisses, der die Diakonatsweihe oder Subdiakonatsweihe empfangen hat, entspricht.
 
-- 6. ordinierte Geistliche evangelischen Bekenntnisses,
+(2) § 2 Nummer 2 und 3 gilt nicht für
 
-- 7. Geistliche römisch-katholischen Bekenntnisses, die die Subdiakonatsweihe empfangen haben,
+- 1. Personen, die nicht im Sinne des § 8 Absatz 1 des Zweiten Buches Sozialgesetzbuch erwerbsfähig sind,
 
-- 8. hauptamtlich tätige Geistliche anderer Bekenntnisse, deren Amt dem eines ordinierten Geistlichen evangelischen oder eines Geistlichen römisch-katholischen Bekenntnisses, der die Subdiakonatsweihe empfangen hat, entspricht.
+- 2. Mitglieder der Betriebs- und Personalräte und Schwerbehindertenvertretungen.
 
-(2) § 2 Nr. 2 und 3 gilt nicht für Mitglieder der Betriebs- und Personalräte.
+(3) § 2 Nummer 1 und 3 gilt nicht für Frauen vom Beginn der Schwangerschaft an bis vier Monate nach der Geburt eines Kindes.
 
-(3) § 2 Nr. 2 und 3 gilt nicht für Personen, deren Verpflichtung einen bereits weitgehend geförderten Ausbildungsabschnitt unterbrechen würde, wenn dies für sie eine unzumutbare Härte bedeutet.
-
-(4) § 2 Nr. 1 und 3 gilt nicht für Frauen vom Beginn der Schwangerschaft an bis vier Monate nach der Niederkunft sowie Frauen mit einem Kind unter 15 Jahren, das mit ihnen in häuslicher Gemeinschaft lebt.
-
-(5) Das Bundesministerium für Arbeit und Soziales kann durch Rechtsverordnung weitere Personengruppen von der Anwendung des § 2 Nr. 2 und 3 befreien, wenn die Fortführung ihrer Tätigkeit oder Berufsausbildung im öffentlichen Interesse liegt und mit der Verpflichtung nach dieser Vorschrift unvereinbar ist.
+(4) Das Bundesministerium für Arbeit und Soziales kann durch Rechtsverordnung ohne Zustimmung des Bundesrates weitere Personengruppen von der Anwendung des § 2 Nummer 2 und 3 befreien, wenn die Fortführung ihrer Tätigkeit oder Berufsausbildung im öffentlichen Interesse liegt und mit der Verpflichtung nach dieser Vorschrift unvereinbar ist.
 
 ### § 6 Abgrenzung zum Wehrdienst und anderen Dienstleistungen
 
@@ -191,6 +187,8 @@ Die Verpflichtung zum Dienst in den Streitkräften, in der Bundespolizei, in ein
 (1) Arbeitnehmer und private Arbeitgeber im Anwendungsbereich des Gesetzes (§ 4) bedürfen nach Eintritt der Voraussetzungen für die Sicherstellung von Arbeitsleistungen (§ 3) für die Beendigung eines Arbeitsverhältnisses der Zustimmung der Agentur für Arbeit. Die Agentur für Arbeit hat der Beendigung zuzustimmen, sofern durch sie die Sicherstellung von Arbeitsleistungen nicht beeinträchtigt wird oder die Fortsetzung des Arbeitsverhältnisses unzumutbar ist. § 1 ist zu beachten.
 
 (2) Durch die Zustimmung wird nicht über die arbeitsrechtliche Berechtigung der Beendigung des Arbeitsverhältnisses entschieden.
+
+(3) Bei der Entscheidung über die Zustimmung sind die in § 12 Absatz 2 Satz 1 genannten Belange schwerbehinderter Menschen zu berücksichtigen. Die Zustimmung zu einer Beendigung durch den Arbeitnehmer ist zu erteilen, wenn ihr oder ihm die Fortsetzung des Arbeitsverhältnisses wegen dieser Belange nicht zugemutet werden kann.
 
 ### § 8 Ausnahmen von der Zustimmungsbedürftigkeit
 
@@ -226,9 +224,19 @@ Durch den Verpflichtungsbescheid (§ 13) wird ein Arbeitsverhältnis begründet.
 
 ### § 12 Grundsätze für die Verpflichtung
 
-(1) Die Verpflichtungsbehörde darf Personen nur in zumutbare Arbeitsverhältnisse verpflichten. Dabei sind Ausbildung, berufliche Tätigkeit, körperliche und geistige Fähigkeiten und die sozialen und wirtschaftlichen Verhältnisse der zu verpflichtenden Person sowie die besonderen Verhältnisse des Arbeitsplatzes zu berücksichtigen. § 1 ist zu beachten. Den Belangen des bisherigen Arbeitgebers ist nach Möglichkeit Rechnung zu tragen. Das Bundesministerium für Arbeit und Soziales kann hierzu allgemeine Verwaltungsvorschriften erlassen; für die in § 11 Abs. 2 genannten Verpflichtungsbehörden bedürfen sie der Zustimmung des Bundesrates.
+(1) Die Verpflichtungsbehörde darf Personen nur in zumutbare Arbeitsverhältnisse verpflichten. Dabei sind Ausbildung, berufliche Tätigkeit, körperliche, geistige und seelische Fähigkeiten und die sozialen und wirtschaftlichen Verhältnisse der zu verpflichtenden Person sowie die besonderen Verhältnisse des Arbeitsplatzes zu berücksichtigen. § 1 ist zu beachten. Den Belangen des bisherigen Arbeitgebers ist nach Möglichkeit Rechnung zu tragen.
 
-(2) Bei Personen, die in einem Dienst- oder Arbeitsverhältnis mit dem Bund, einem Land, einer Gemeinde oder einem Gemeindeverband stehen, bedarf die Verpflichtung der vorherigen Zustimmung der für Personalangelegenheiten zuständigen Behörde. Die Zustimmung kann nur verweigert werden, wenn die Person lebens- und verteidigungswichtige Aufgaben der Behörde wahrzunehmen hat.
+(2) Bei der Zumutbarkeit einer Verpflichtung und bei den wesentlichen Bedingungen des Arbeitsverhältnisses, in das verpflichtet wird, sind angemessen zu berücksichtigen:
+
+- 1. die besonderen Bedürfnisse und behinderungsbedingten Einschränkungen schwerbehinderter Menschen im Sinne des § 2 Absatz 2 des Neunten Buches Sozialgesetzbuch sowie von Personen, bei denen eine Minderung der Erwerbsfähigkeit oder ein Grad der Schädigungsfolgen von nicht nur vorübergehend mindestens 50 beträgt sowie von gleichgestellten Personen insbesondere im Hinblick auf eine Beschäftigung entsprechend § 164 Absatz 4 Satz 1 Nummer 1, 4 und 5 des Neunten Buches Sozialgesetzbuch,
+
+- 2. die Gefährdung der Erziehung eines Kindes der zu verpflichtenden Person oder des Kindes ihrer Partnerin oder ihres Partners, wobei die Erziehung eines Kindes, das den 14. Lebensmonat vollendet hat, in der Regel nicht gefährdet ist, soweit die Betreuung in einer Tageseinrichtung oder in Tagespflege im Sinne der Vorschrift des Achten Buches Sozialgesetzbuch oder auf sonstige Weise sichergestellt ist, und
+
+- 3. die Vereinbarkeit mit der Pflege eines Angehörigen oder einer anderen hilfsbedürftigen Person, die aus rechtlicher oder sittlicher Verpflichtung gepflegt wird, wenn die Pflege nicht auf andere Weise sichergestellt werden kann.
+
+(3) Das Bundesministerium für Arbeit und Soziales kann zu den Absätzen 1 und 2 allgemeine Verwaltungsvorschriften erlassen, für die in § 11 Absatz 2 genannten Verpflichtungsbehörden bedürfen sie der Zustimmung des Bundesrates.
+
+(4) Bei Personen, die in einem Dienst- oder Arbeitsverhältnis mit dem Bund, einem Land, einer Gemeinde oder einem Gemeindeverband stehen, bedarf die Verpflichtung der vorherigen Zustimmung der für Personalangelegenheiten zuständigen Behörde. Die Zustimmung kann nur verweigert werden, wenn die Person lebens- und verteidigungswichtige Aufgaben der Behörde wahrzunehmen hat.
 
 ### § 13 Verpflichtungsbescheid
 

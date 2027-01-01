@@ -62,7 +62,7 @@ Die Verpflichtung nach § 37a Absatz 1 Satz 1 und 2 in Verbindung mit § 37a Abs
 
 ### § 8 Zuständige Stelle
 
-Zuständige Stelle im Sinne des § 37d Absatz 1 Satz 1 des Bundes-Immissionsschutzgesetzes ist das Hauptzollamt Frankfurt (Oder), soweit diese Verordnung nichts anderes bestimmt.
+Zuständige Stelle im Sinne des § 37d Absatz 1 Satz 1 des Bundes-Immissionsschutzgesetzes ist die Zolldirektion Frankfurt (Oder), soweit diese Verordnung nichts anderes bestimmt.
 
 ### § 9 Tierische Fette und Öle
 

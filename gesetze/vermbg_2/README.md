@@ -293,7 +293,13 @@ Vermögenswirksame Leistungen werden nur dann nach den Vorschriften dieses Geset
 
 (2) Auf die Arbeitnehmer-Sparzulage sind die für Steuervergütungen geltenden Vorschriften der Abgabenordnung entsprechend anzuwenden. Dies gilt nicht für § 163 der Abgabenordnung.
 
-(3) Für die Arbeitnehmer-Sparzulage gelten die Strafvorschriften des § 370 Abs. 1 bis 4, der §§ 371, 375 Abs. 1 und des § 376 sowie die Bußgeldvorschriften der §§ 378, 379 Abs. 1 und 4 und der §§ 383 und 384 der Abgabenordnung entsprechend. Für das Strafverfahren wegen einer Straftat nach Satz 1 sowie der Begünstigung einer Person, die eine solche Tat begangen hat, gelten die §§ 385 bis 408, für das Bußgeldverfahren wegen einer Ordnungswidrigkeit nach Satz 1 die §§ 409 bis 412 der Abgabenordnung entsprechend.
+(3) Für die Arbeitnehmer-Sparzulage gelten die folgenden Vorschriften der Abgabenordnung entsprechend:
+
+- 1. die Strafvorschriften des § 370 Absatz 1 bis 4, der §§ 371 und 375 Absatz 1 und des § 376 sowie
+
+- 2. die Bußgeldvorschriften der §§ 378 und 379 Absatz 1 Satz 1 Nummer 1 bis 3 und 7 und Absatz 4 sowie der §§ 383 und 384.
+
+Für das Strafverfahren wegen einer Straftat nach Satz 1 sowie der Begünstigung einer Person, die eine solche Tat begangen hat, gelten die §§ 385 bis 408, für das Bußgeldverfahren wegen einer Ordnungswidrigkeit nach Satz 1 die §§ 409 bis 412 der Abgabenordnung entsprechend.
 
 (4) Die Arbeitnehmer-Sparzulage wird auf Antrag durch das für die Besteuerung des Arbeitnehmers nach dem Einkommen zuständige Finanzamt festgesetzt. Der Arbeitnehmer hat den Antrag nach amtlich vorgeschriebenem Vordruck zu stellen. Die Arbeitnehmer-Sparzulage wird fällig
 

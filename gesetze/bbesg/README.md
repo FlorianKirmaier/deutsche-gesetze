@@ -1885,9 +1885,9 @@ Sind gleichzeitig mehrere Tatbestände nach Satz 1 Nummer 1 bis 3 erfüllt, wird
 
 Beamte in Laufbahnen des mittleren Dienstes, in denen die Meisterprüfung oder die Abschlussprüfung als staatlich geprüfter Techniker vorgeschrieben ist, erhalten, wenn sie die Prüfung bestanden haben, eine Stellenzulage nach Anlage IX.
 
-**13. Zulage für Beamte im Außendienst der Steuerprüfung oder der Zollfahndung sowie bei der Zentralstelle für Finanztransaktionsuntersuchungen**
+**13. Zulage für Beamte im Außendienst des Prüfungsdienstes der Steuer- oder Zollverwaltung sowie bei der Zentralstelle für Finanztransaktionsuntersuchungen**
 
-(1) Beamte des mittleren Dienstes und des gehobenen Dienstes in der Steuerverwaltung und der Zollverwaltung erhalten für die Zeit ihrer Verwendung im Außendienst der Steuerprüfung oder der Zollfahndung eine Stellenzulage nach Anlage IX.
+(1) Beamte des mittleren Dienstes und des gehobenen Dienstes in der Steuerverwaltung und der Zollverwaltung erhalten für die Zeit ihrer Verwendung im Außendienst des Prüfungsdienstes der Steuer- oder Zollverwaltung eine Stellenzulage nach Anlage IX.
 
 (2) Beamte, die bei der Zentralstelle für Finanztransaktionsuntersuchungen verwendet werden, erhalten eine Stellenzulage nach Anlage IX. Mit der Zulage werden die mit der Tätigkeit allgemein verbundenen Aufwendungen abgegolten.
 

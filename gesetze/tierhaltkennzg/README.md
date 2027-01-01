@@ -352,7 +352,7 @@ so sind die Anteile der einzelnen Haltungsformen, die in der Verpackung enthalte
 
 ### § 12 Mitteilung von Haltungseinrichtungen inländischer Betriebe
 
-(1) Ein Inhaber eines tierhaltenden Betriebs muss die Haltung von Tieren, von denen nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel gewonnen werden, in einer Haltungseinrichtung der zuständigen Behörde nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen, sobald er in dieser Haltungseinrichtung mit der Haltung von Tieren beginnt. Ein Inhaber eines tierhaltenden Betriebs kann die Haltung von Tieren einer in Anlage 2 genannten Tierart, von denen Lebensmittel nach Anlage 1 gewonnen werden, die nicht nach Satz 1 mitgeteilt werden muss, der zuständigen Behörde freiwillig nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen.
+(1) Ein Inhaber eines tierhaltenden Betriebs muss die Haltung von Tieren, von denen nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel gewonnen werden, in einer Haltungseinrichtung der zuständigen Behörde nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen, sobald er in dieser Haltungseinrichtung mit der Haltung von Tieren beginnt. Abweichend von Satz 1 muss ein Inhaber eines tierhaltenden Betriebs die Haltung von Tieren in einer Haltungseinrichtung nicht mitteilen, wenn mit dieser nicht die Haltungsform „Stall+Platz“, „Frischluftstall“ oder „Auslauf/Weide“ umgesetzt wird. Ein Inhaber eines tierhaltenden Betriebs kann die Haltung von Tieren einer in Anlage 2 genannten Tierart, von denen Lebensmittel nach Anlage 1 gewonnen werden, die nicht nach Satz 1 mitgeteilt werden muss, der zuständigen Behörde freiwillig nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen.
 
 (2) Die Mitteilung nach Absatz 1 hat zu enthalten:
 
@@ -740,7 +740,13 @@ Vorbehaltlich anderer gesetzlicher Regelungen sind personenbezogene und nicht pe
 
 (2) Die Aufnahmen oder Aufzeichnungen nach Absatz 1 sind zu vernichten, sobald sie nicht mehr erforderlich sind, spätestens jedoch mit Ablauf des dritten Jahres nach dem Tag ihrer Aufnahme oder Aufzeichnung. Die Frist nach Satz 1 gilt nicht, wenn wegen eines anhängigen Bußgeldverfahrens, eines staatsanwaltlichen Ermittlungsverfahrens oder eines gerichtlichen Verfahrens eine längere Aufbewahrung erforderlich ist. In diesem Fall sind die Aufnahmen oder Aufzeichnungen mit rechtskräftigem Abschluss des Verfahrens zu vernichten.
 
-(3) Absatz 1 Nummer 1 gilt nicht für Wohnräume.
+(3) Absatz 1 gilt nicht gegenüber dem Inhaber eines tierhaltenden Betriebs in Bezug auf eine Haltungseinrichtung, wenn
+
+- 1. für diese eine Zertifizierung nach Artikel 35 Absatz 1 Satz 1 der Verordnung (EU) 2018/848 in der Fassung vom 13. Dezember 2024 vorliegt oder
+
+- 2. mit dieser nicht die Haltungsform „Stall+Platz“, „Frischluftstall“ oder „Auslauf /Weide“ umgesetzt wird.
+
+(4) Absatz 1 Nummer 1 gilt nicht für Wohnräume.
 
 ### § 35 Mitwirkungspflichten
 
@@ -752,7 +758,7 @@ Vorbehaltlich anderer gesetzlicher Regelungen sind personenbezogene und nicht pe
 
 - 3. Räume und Behältnisse öffnen.
 
-(2) Die nach Absatz 1 Satz 2 Nummer 1 zur Auskunft verpflichtete Person kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
+(2) Die nach Absatz 1 Satz 2 Nummer 1 zur Auskunft verpflichtete Person kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Die Sätze 1 und 2 gelten nicht im Falle des § 34 Absatz 3.
 
 ### § 36 Übertragung von Aufgaben der zuständigen Behörde auf Personen des Privatrechts
 
@@ -816,7 +822,7 @@ eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
 
 (1) Abweichend von § 12 Absatz 1 sind Haltungseinrichtungen, in denen am 24. August 2023 Tiere gehalten werden, von denen nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel gewonnen werden, der zuständigen Behörde durch den Inhaber des tierhaltenden Betriebes bis zum 1. August 2024 mitzuteilen. Auf die Mitteilung ist § 12 Absatz 2 bis 5 anzuwenden.
 
-(2) Nach Maßgabe dieses Gesetzes kennzeichnungspflichtige Lebensmittel, die vor dem 1. Januar 2027 in Verkehr gebracht oder gekennzeichnet werden und die den Anforderungen dieses Gesetzes nicht entsprechen, dürfen weiterhin in Verkehr gebracht werden, bis die jeweiligen Bestände aufgebraucht sind.
+(2) Nach Maßgabe dieses Gesetzes kennzeichnungspflichtige Lebensmittel, die vor dem 1. Oktober 2027 in Verkehr gebracht oder gekennzeichnet werden und die den Anforderungen dieses Gesetzes nicht entsprechen, dürfen weiterhin in Verkehr gebracht werden, bis die jeweiligen Bestände aufgebraucht sind.
 
 ### § 41 Verweisungen auf Vorschriften des Rechts der Europäischen Gemeinschaft oder der Europäischen Union
 

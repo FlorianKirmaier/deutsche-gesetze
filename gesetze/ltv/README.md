@@ -13,7 +13,7 @@ Die V wurde als Artikel 1 der V v. 26.1.2009 I 97 vom Bundesministerium für Ver
 
 ### § 1
 
-(1) Für Wasserfahrzeuge, die ein Seelotsrevier befahren, sind Lotsabgaben nach der Anlage 1 zu entrichten. Satz 1 gilt nicht für
+(1) Für Wasserfahrzeuge, die ein Seelotsrevier befahren, sind Lotsinfrastrukturabgaben nach der Anlage 1 zu entrichten. Satz 1 gilt nicht für
 
 - 1. Wasserfahrzeuge mit einer Bruttoraumzahl (BRZ) bis zu 300, die keine Beratung durch Seelotsen an Bord oder von einer Landradarzentrale aus in Anspruch nehmen,
 
@@ -21,7 +21,7 @@ Die V wurde als Artikel 1 der V v. 26.1.2009 I 97 vom Bundesministerium für Ver
 
 - 3. folgende Fahrzeuge
 
-  - a) Dienstfahrzeuge des Geschäftsbereiches des Bundesministeriums für Verkehr und digitale Infrastruktur,
+  - a) Dienstfahrzeuge des Geschäftsbereiches des Bundesministeriums für Verkehr,
 
   - b) Dienstfahrzeuge von Bund und Ländern, sofern diese Fahrzeuge der Wahrnehmung schifffahrtspolizeilicher Vollzugsaufgaben dienen, sowie
 
@@ -29,9 +29,9 @@ Die V wurde als Artikel 1 der V v. 26.1.2009 I 97 vom Bundesministerium für Ver
 
 (1a) (weggefallen)
 
-(2) Kehrt ein Fahrzeug um und tritt es nach Wegfall der die Umkehr veranlassenden Gründe die Fahrt in der ursprünglichen Richtung erneut an, so ist die Lotsabgabe nur einmal zu entrichten.
+(2) Kehrt ein Fahrzeug um und tritt es nach Wegfall der die Umkehr veranlassenden Gründe die Fahrt in der ursprünglichen Richtung erneut an, so ist die Lotsinfrastrukturabgabe nur einmal zu entrichten.
 
-(3) Die Lotsabgaben werden ermäßigt
+(3) Die Lotsinfrastrukturabgaben werden ermäßigt
 
 - 1. für Fahrzeuge, die keinen Seelotsen annehmen,
 
@@ -103,7 +103,7 @@ Die V wurde als Artikel 1 der V v. 26.1.2009 I 97 vom Bundesministerium für Ver
 
 Die vorstehenden Ermäßigungen können nicht nebeneinander geltend gemacht werden.
 
-(4) Die Lotsabgaben werden erhöht im Seelotsrevier Wismar/Rostock/Stralsund um 15 vom Hundert für Schiffe mit gasförmiger oder flüssiger Ladung einschließlich Tanker in Ballast sowie für Schiffe mit feuergefährlicher oder explosiver Gesamtladung, die einen Seelotsen annehmen.
+(4) Die Lotsinfrastrukturabgaben werden erhöht im Seelotsrevier Wismar/Rostock/Stralsund um 15 vom Hundert für Schiffe mit gasförmiger oder flüssiger Ladung einschließlich Tanker in Ballast sowie für Schiffe mit feuergefährlicher oder explosiver Gesamtladung, die einen Seelotsen annehmen.
 
 ### § 2
 
@@ -139,11 +139,7 @@ des Beratungsgeldes zu entrichten.
 
   40 vom Hundert
 
-- 2. auf der Trave
-
-  - a) für Fahrzeuge, die im Außenbereich bis Lübeck-Travemünde von der Lotsenannahmepflicht befreit sind, um 15 vom Hundert,
-
-  - b) für die Fahrtstrecken nach Anlage 2 Abschnitt A Nummer 1.8 Buchstabe e und f um 20 vom Hundert.
+- 2. auf der Trave für Fahrzeuge, die im Außenbereich bis Lübeck-Travemünde von der Lotsenannahmepflicht befreit sind, um 15 vom Hundert,
 
 - 3. auf dem Seelotsrevier Wismar/Rostock/Stralsund
 
@@ -165,19 +161,19 @@ Die vorstehenden Ermäßigungen können nicht nebeneinander geltend gemacht werd
 
 ### § 3
 
-Zur Zahlung der Lotsabgaben und der Lotsgelder sind neben dem Eigentümer des Wasserfahrzeuges diejenigen Personen verpflichtet, die das Befahren des Reviers und die Inanspruchnahme der Leistungen der Seelotsen im eigenen oder fremden Namen veranlasst haben. Mehrere Zahlungspflichtige haften als Gesamtschuldner.
+Zur Zahlung der Lotsinfrastrukturabgaben und der Lotsgelder sind neben dem Eigentümer des Wasserfahrzeuges diejenigen Personen verpflichtet, die das Befahren des Reviers und die Inanspruchnahme der Leistungen der Seelotsen im eigenen oder fremden Namen veranlasst haben. Mehrere Zahlungspflichtige haften als Gesamtschuldner.
 
 ### § 4
 
-(1) Die Zahlungspflicht entsteht bei den Lotsabgaben mit Befahren des Reviers, bei den Lotsgeldern mit der Anforderung des Seelotsen.
+(1) Die Zahlungspflicht entsteht bei den Lotsinfrastrukturabgaben mit Befahren des Reviers, bei den Lotsgeldern mit der Anforderung des Seelotsen.
 
-(2) Lotsabgaben und Lotsgelder werden mit Rechnungserteilung fällig. Sie sind ab dem 15. Tag nach Fälligkeit nach den Vorschriften der §§ 288 und 247 des Bürgerlichen Gesetzbuches zu verzinsen, § 286 Absatz 4 des Bürgerlichen Gesetzbuches findet entsprechend Anwendung.
+(2) Lotsinfrastrukturabgaben und Lotsgelder werden mit Rechnungserteilung fällig. Sie sind ab dem 15. Tag nach Fälligkeit nach den Vorschriften der §§ 288 und 247 des Bürgerlichen Gesetzbuches zu verzinsen, § 286 Absatz 4 des Bürgerlichen Gesetzbuches findet entsprechend Anwendung.
 
 (3) Besteht ein Zahlungsrückstand kann das Befahren des Reviers und die Tätigkeit der Seelotsen von der Zahlung eines angemessenen Vorschusses oder von einer angemessenen Sicherheitsleistung abhängig gemacht werden.
 
 ### § 5
 
-(1) Der Anspruch auf Zahlung der Lotsabgaben und der Lotsgelder verjährt nach drei Jahren. Die Verjährung beginnt mit Ablauf des Kalenderjahres, in dem der Anspruch fällig geworden ist.
+(1) Der Anspruch auf Zahlung der Lotsinfrastrukturabgaben und der Lotsgelder verjährt nach drei Jahren. Die Verjährung beginnt mit Ablauf des Kalenderjahres, in dem der Anspruch fällig geworden ist.
 
 (2) Die Verjährung ist gehemmt, solange der Anspruch innerhalb der letzten sechs Monate der Frist wegen höherer Gewalt nicht verfolgt werden kann.
 
@@ -185,57 +181,63 @@ Zur Zahlung der Lotsabgaben und der Lotsgelder sind neben dem Eigentümer des Wa
 
 (4) Mit Ablauf des Kalenderjahres, in dem die Unterbrechung endet, beginnt eine neue Verjährung.
 
-(5) Wird eine Entscheidung über die zu entrichtenden Lotsabgaben und Lotsgelder angefochten, so erlöschen Ansprüche aus ihr nicht vor Ablauf von sechs Monaten, nachdem die Entscheidung unanfechtbar geworden ist oder das Verfahren sich auf andere Weise erledigt hat.
+(5) Wird eine Entscheidung über die zu entrichtenden Lotsinfrastrukturabgaben und Lotsgelder angefochten, so erlöschen Ansprüche aus ihr nicht vor Ablauf von sechs Monaten, nachdem die Entscheidung unanfechtbar geworden ist oder das Verfahren sich auf andere Weise erledigt hat.
 
 ### § 6
 
-(1) Für die Berechnung der Lotsabgaben und Lotsgelder ist für ein Seeschiff der Internationale Schiffsmessbrief (1969) und für ein Binnenschiff der amtliche Eichschein vorzulegen. Können der Schiffsmessbrief oder der Eichschein nicht vorgelegt werden, wird
+(1) Für die Berechnung der Lotsinfrastrukturabgaben und der Lotsgelder ist für ein Seeschiff der Internationale Schiffsmessbrief (1969) und für ein Binnenschiff der amtliche Eichschein vorzulegen. Können der Schiffsmessbrief oder der Eichschein nicht vorgelegt werden, hat der nach § 3 Satz 1 Verpflichtete die Schiffsgröße durch die Generaldirektion Wasserstraßen und Schifffahrt, einen von der Generaldirektion Wasserstraßen und Schifffahrt bestimmten Sachverständigen oder die Schiffsvermessungsbehörde nach Maßgabe der Nummer 1 oder 2 festlegen zu lassen:
 
-- 1. bei einem Seeschiff oder einem anderen nicht vermessenen Fahrzeug die Bruttoraumzahl und
+- 1. bei einem Seeschiff oder einem anderen nicht vermessenen Fahrzeug die Bruttoraumzahl oder
 
 - 2. bei einem Binnenschiff oder einem anderen nicht geeichten Fahrzeug
 
-  - a) die Tragfähigkeit in Tonnen bei Güter transportierenden Fahrzeugen oder
+  - a) die Tragfähigkeit in Tonnen bei Fahrzeugen, die Güter transportieren, oder
 
-  - b) die Wasserverdrängung in Tonnen bei anderen Fahrzeugen
+  - b) die Wasserverdrängung in Tonnen bei anderen als in Buchstabe a genannten Fahrzeugen.
 
-von einem von der Generaldirektion Wasserstraßen und Schifffahrt bestimmten Sachverständigen oder der Schiffsvermessungsbehörde geschätzt; die Kosten der Schätzung hat der zur Zahlung der Lotsabgaben und Lotsgelder Verpflichtete zu tragen.
+Die Kosten der Festlegung durch einen Sachverständigen hat der zur Zahlung der Lotsinfrastrukturabgaben und der Lotsgelder Verpflichtete zu tragen.
 
-(2) Bei der Bemessung der Lotsabgaben und der Lotsgelder werden als Bruttoraumzahl zugrunde gelegt:
+(2) Die Generaldirektion Wasserstraßen und Schifffahrt legt die nach Absatz 1 Satz 2 festzulegende Schiffsgröße anhand der Formel: „K1 x V“ fest, hierbei bedeuten
 
-- 1. bei Seeschiffen die Bruttoraumzahl nach dem Internationalen Schiffsmessbrief (1969) nach der Anlage II des Internationalen Schiffsvermessungs-Übereinkommens von 1969 (BGBl. 1975 II S. 65, 67), bei lukendeckellosen Containerschiffen, bei denen das reduzierte Vermessungsergebnis nach der MSC.234(82)-Resolution von der Schiffsvermessungsbehörde bescheinigt ist, die reduzierte Bruttoraumzahl; bei Ro-Ro-Schiffen, Passagierautofähren und Autotransportern reduziert sich die Bruttoraumzahl nach dem Internationalen Schiffsmessbrief (1969) um 15 vom Hundert;
+- 1. K1: 0,2 + 0,02 x log
 
-- 2. bei Tankschiffen, bei denen das um den Raumgehalt der getrennten Wasserballasttanks verminderte Vermessungsergebnis von der Schiffsvermessungsbehörde nach der IMO-Resolution A.747(18) bescheinigt ist, die verminderte Bruttoraumzahl;
+  10
 
-- 3. bei Binnenschiffen die Hälfte der im Eichschein ausgewiesenen Tragfähigkeit in Tonnen;
+  V,
+
+- 2. V: Länge eines Schiffes x Breite eines Schiffes x größtmöglicher Tiefgang.
+
+(3) Bei der Bemessung der Lotsinfrastrukturabgaben und der Lotsgelder werden als Bruttoraumzahl zugrunde gelegt:
+
+- 1. bei Seeschiffen die Bruttoraumzahl nach dem Internationalen Schiffsmessbrief (1969) nach der Anlage II des Internationalen Schiffsvermessungs-Übereinkommens von 1969 (BGBl. 1975 II S. 65, 67), bei lukendeckellosen Containerschiffen, bei denen das reduzierte Vermessungsergebnis nach der Entschließung MSC.234(82) (VkBl. 2008 S. 120) von der Schiffsvermessungsbehörde bescheinigt ist, die reduzierte Bruttoraumzahl; bei Ro-Ro-Schiffen, Passagierautofähren und Autotransportern reduziert sich die Bruttoraumzahl nach dem Internationalen Schiffsmessbrief (1969) um 15 vom Hundert;
+
+- 2. bei Tankschiffen, bei denen das um den Raumgehalt der getrennten Wasserballasttanks verminderte Vermessungsergebnis von der Schiffsvermessungsbehörde nach der Entschließung A.747(18) (VkBl. 2016 S. 868) bescheinigt ist, die verminderte Bruttoraumzahl;
+
+- 3. bei Binnengüterschiffen die Hälfte der im Eichschein ausgewiesenen Tragfähigkeit in Tonnen, bei Binnenpassagierschiffen die Hälfte der Wasserverdrängung in Tonnen bei größter Eintauchung;
 
 - 4. bei Marinefahrzeugen, für die keine Schiffsmessbriefe ausgestellt sind, die Wasserverdrängung in Tonnen;
 
-- 5. bei anderen Fahrzeugen, die nicht vermessen oder nicht geeicht sind, die nach Absatz 1 Satz 2 geschätzte Bruttoraumzahl oder Wasserverdrängung in Tonnen;
+- 5. bei Fahrzeugen, die nicht vermessen oder nicht geeicht sind, die nach Absatz 1 Satz 2 festgelegte Bruttoraumzahl, Tragfähigkeit in Tonnen oder Wasserverdrängung in Tonnen;
 
-- 6. bei Schlepp- und Schubverbänden die Summe der nach den Nummern 1 bis 4 ermittelten Bruttoraumzahlen, die Tragfähigkeit aller Fahrzeuge in Tonnen oder die Wasserverdrängung aller Fahrzeuge in Tonnen.
+- 6. bei Schlepp- und Schubverbänden die Summe der nach den Nummern 1 bis 5 ermittelten Bruttoraumzahlen, die Tragfähigkeit aller Fahrzeuge in Tonnen oder die Wasserverdrängung aller Fahrzeuge in Tonnen.
 
-(3) Zahlungen sind in Euro zu leisten. Bruchteile eines Euro werden unter 0,50 € nach unten abgerundet und ab 0,50 € nach oben aufgerundet.
+(4) Zahlungen sind in Euro zu leisten. Bruchteile eines Euro werden unter 0,50 Euro nach unten abgerundet und ab 0,50 Euro nach oben aufgerundet.
 
 ### § 7
 
-(1) Die Lotsabgaben und Lotsgelder werden von der Generaldirektion Wasserstraßen und Schifffahrt erhoben und eingezogen. Diese kann Dritte mit der Entgegennahme der Zahlungen beauftragen.
+(1) Die Lotsinfrastrukturabgaben und Lotsgelder werden von der Generaldirektion Wasserstraßen und Schifffahrt erhoben und eingezogen. Diese kann Dritte mit der Entgegennahme der Zahlungen beauftragen.
 
-(2) Die Generaldirektion Wasserstraßen und Schifffahrt kann von der Zahlung der Lotsabgaben aus Gründen des öffentlichen Interesses ganz oder teilweise befreien.
+(2) Die Generaldirektion Wasserstraßen und Schifffahrt kann von der Zahlung der Lotsinfrastrukturabgaben aus Gründen des öffentlichen Interesses ganz oder teilweise befreien.
 
-### § 8
-
-§ 2 Absatz 4 Satz 1 Nummer 2 Buchstabe b ist ab dem 1. Januar 2024 nicht mehr anzuwenden.
-
-### Anlage 1 (zu § 1 Absatz 1)Verzeichnis und Tabelle der Lotsabgaben
+### Anlage 1 (zu § 1 Absatz 1)Verzeichnis und Tabelle der Lotsinfrastrukturabgaben
 
 (Fundstelle: BGBl. I 2009, 100 - 110;<br>bzgl. einzelner Änderungen vgl. Fußnote)
 
-A. Verzeichnis der Lotsabgaben
+A. Verzeichnis der Lotsinfrastrukturabgaben
 
-- **1** Lotsabgaben für Fahrtstrecken
+- **1** Lotsinfrastrukturabgaben für Fahrtstrecken
 
-  Die Lotsabgabe für die Fahrtstrecke beträgt
+  Die Lotsinfrastrukturabgabe für die Fahrtstrecke beträgt
 
 - 1.1 auf der Ems
 
@@ -489,444 +491,348 @@ A. Verzeichnis der Lotsabgaben
 
   des Betrages nach Abschnitt B Teil III Spalte 3.
 
-- **2** Zusätzliche Lotsabgabe in besonderen Fällen
+**2 Zusätzliche Lotsinfrastrukturabgabe in besonderen Fällen**
 
-Die Lotsabgabe beträgt
+Die zusätzliche Lotsinfrastrukturabgabe beträgt in den in der Tabelle aufgeführten Fällen die dort angegebene Höhe des Höchstbetrages nach Abschnitt B Teil I:
 
-- 2.1 für Fahrzeuge, die eingehend oder ein- und ausgehend zur Annahme von Seelotsen verpflichtet sind oder ohne Annahmepflicht Seelotsenberatung in Anspruch nehmen, im Verkehr auf Fahrtstrecken zwischen den Außenstationen der Lotsenschiffe bei
+| im Versetzverkehr | auf Fahrtstrecken zwischen den Außenstationen der Lotsenschiffe bei |  |  |
+| --- | --- | --- | --- |
+| der Leuchttonne<br>„Westerems“ und der<br>Lotsenversetzposition<br>bei der Leuchttonne<br>„GW/TG“ | der Leuchttonne<br>„3/Jade2“ und den<br>Lotsenversetzpositionen bei dem Feuerschiff „GB“ oder im Verkehrstrennungsgebiet „Jade Approach“ | der Leuchttonne<br>„Elbe“ und der Lotsenversetzposition<br>bei der Leuchttonne<br>„E3“ |  |
+| per Schiff für Fahrzeuge, die eingehend oder ein- und ausgehend zur Annahme von Seelotsen verpflichtet sind oder ohne Annahmepflicht Seelotsberatung in Anspruch nehmen | 50 vom Hundert | 50 vom Hundert | 50 vom Hundert |
+| per Hubschrauber, weil eine andere Versetzungsart nicht möglich ist | 70 vom Hundert | 70 vom Hundert | 70 vom Hundert |
+| per Hubschrauber auf Wunsch<br>der Schiffsführung, obwohl eine Versetzung durch ein Schiff hätte erfolgen können | 100 vom Hundert | 100 vom Hundert | 100 vom Hundert |
+| bei vergeblich eingesetztem Lotsenversetzmittel aus nicht<br>revierbedingten Gründen | 50 vom Hundert | 50 vom Hundert | 50 vom Hundert |
 
-  - a) der Leuchttonne
+Die Lotsinfrastrukturabgabe nach Satz 1 ist nicht zu entrichten, wenn sich der Lotse bereits vor Beginn der Lotsung an Bord befindet oder nach der Lotsung an Bord verbleibt.
 
-    „Westerems“ und
-
-    der Lotsenversetzposition bei der
-
-    Leuchttonne
-
-| „GW/TG“ | 50 vom Hundert |
-| --- | --- |
-
-  - b) der Leuchttonne
-
-    „3/Jade2“ und den
-
-    Lotsenversetzpositionen bei dem
-
-    Feuerschiff „GB“
-
-    oder im Verkehrstrennungsgebiet
-
-| „Jade Approach“ | 50 vom Hundert |
-| --- | --- |
-
-  - c) der „Tonne Elbe“
-
-    und der Lotsenversetzstation bei der
-
-| Tonne „E3“ | 50 vom Hundert |
-| --- | --- |
-
-  des Höchstbetrages nach Abschnitt B Teil I;
-
-  dies gilt nicht, wenn sich der Lotse bereits vor Beginn der Lotsung an Bord befindet oder nach der Lotsung an Bord verbleibt;
-
-- 2.2 für Fahrzeuge, wenn das Lotsenversetzmittel aus nicht revierbedingten Gründen vergeblich eingesetzt wird bei den Lotsenversetzpositionen
-
-  - a) Leuchttonne „Westerems“ oder
-
-    Leuchttonne
-
-| „GW/TG“ | 50 vom Hundert |
-| --- | --- |
-
-  - b) Leuchttonne
-
-    „3/Jade“ oder im
-
-    Verkehrstrennungsgebiet
-
-| „Jade Approach“ | 50 vom Hundert |
-| --- | --- |
-
-  - c) Tonne „Elbe“ oder
-
-| Tonne „E3“ | 50 vom Hundert |
-| --- | --- |
-
-  des Höchstbetrages nach Abschnitt B Teil I;
-
-- 2.3 wenn der Seelotse bei den Außenstationen der Lotsenschiffe durch Hubschrauber versetzt oder ausgeholt wird, weil eine andere Versetzungsart nicht möglich ist, bei
-
-  - a) Leuchttonne
-
-| „Westerems“ | 70 vom Hundert |
-| --- | --- |
-
-  - b) Leuchttonne
-
-| „3/Jade2“ | 70 vom Hundert |
-| --- | --- |
-
-  - c) | Tonne „Elbe“ | 70 vom Hundert |
-| --- | --- |
-
-  des Höchstbetrages nach Abschnitt B Teil I;
-
-- 2.4 wenn der Seelotse auf Wunsch der Schiffsführung durch Hubschrauber versetzt oder ausgeholt wird, obwohl eine Versetzung durch ein Schiff hätte erfolgen können bei den Lotsenversetzpositionen
-
-  - a) Leuchttonne „Westerems“ oder
-
-    Leuchttonne
-
-| „GW/TG“ | 100 vom Hundert |
-| --- | --- |
-
-  - b) Leuchttonne
-
-    „3/Jade2“ oder im
-
-    Verkehrstrennungsgebiet „Jade
-
-| Approach“ | 100 vom Hundert |
-| --- | --- |
-
-    100 vom Hundert
-
-  - c) Tonne „Elbe“ oder
-
-| Tonne „E3“ | 100 vom Hundert |
-| --- | --- |
-
-  des Höchstbetrages nach Abschnitt B Teil I.
-
-**B – Tabelle der Lotsabgaben**
+**B – Tabelle der Lotsinfrastrukturabgaben**
 
 | Bruttoraumzahl | Ems<br> Euro | Weser<br> Euro | Jade<br> Euro | Elbe<br> Euro |
 | --- | --- | --- | --- | --- |
 | über – bis | 1 | 2 | 3 | 4 |
-| 0 – 300 | 77 | 78 | 106 | 90 |
-| 300 – 400 | 90 | 102 | 131 | 121 |
-| 400 – 500 | 104 | 125 | 153 | 153 |
-| 500 – 600 | 116 | 150 | 171 | 155 |
-| 600 – 700 | 122 | 175 | 188 | 169 |
-| 700 – 800 | 125 | 188 | 204 | 173 |
-| 800 – 900 | 131 | 201 | 219 | 177 |
-| 900 – 1 000 | 134 | 214 | 239 | 181 |
-| 1 000 – 1 100 | 139 | 228 | 256 | 186 |
-| 1 100 – 1 200 | 144 | 242 | 274 | 195 |
-| 1 200 – 1 300 | 148 | 258 | 295 | 207 |
-| 1 300 – 1 400 | 153 | 274 | 312 | 211 |
-| 1 400 – 1 500 | 162 | 295 | 332 | 218 |
-| 1 500 – 1 600 | 166 | 314 | 352 | 230 |
-| 1 600 – 1 700 | 173 | 333 | 372 | 239 |
-| 1 700 – 1 800 | 179 | 352 | 389 | 249 |
-| 1 800 – 1 900 | 185 | 371 | 409 | 259 |
-| 1 900 – 2 000 | 192 | 386 | 429 | 270 |
-| 2 000 – 2 100 | 196 | 400 | 448 | 279 |
-| 2 100 – 2 200 | 203 | 414 | 467 | 294 |
-| 2 200 – 2 300 | 209 | 425 | 487 | 302 |
-| 2 300 – 2 400 | 214 | 437 | 506 | 312 |
-| 2 400 – 2 500 | 224 | 447 | 524 | 324 |
-| 2 500 – 2 600 | 230 | 459 | 544 | 335 |
-| 2 600 – 2 700 | 239 | 469 | 561 | 351 |
-| 2 700 – 2 800 | 247 | 483 | 577 | 360 |
-| 2 800 – 2 900 | 257 | 495 | 597 | 385 |
-| 2 900 – 3 000 | 269 | 510 | 617 | 395 |
-| 3 000 – 3 200 | 280 | 529 | 649 | 427 |
-| 3 200 – 3 400 | 297 | 551 | 689 | 447 |
-| 3 400 – 3 600 | 314 | 574 | 723 | 469 |
-| 3 600 – 3 800 | 333 | 598 | 762 | 500 |
-| 3 800 – 4 000 | 352 | 622 | 799 | 528 |
-| 4 000 – 4 200 | 372 | 646 | 837 | 561 |
-| 4 200 – 4 400 | 393 | 672 | 872 | 584 |
-| 4 400 – 4 600 | 418 | 693 | 910 | 618 |
-| 4 600 – 4 800 | 447 | 717 | 948 | 662 |
-| 4 800 – 5 000 | 486 | 748 | 991 | 696 |
-| 5 000 – 5 500 | 534 | 786 | 1 064 | 765 |
-| 5 500 – 6 000 | 586 | 844 | 1 138 | 816 |
-| 6 000 – 6 500 | 645 | 918 | 1 213 | 886 |
-| 6 500 – 7 000 | 706 | 993 | 1 290 | 959 |
-| 7 000 – 7 500 | 775 | 1 063 | 1 369 | 1 030 |
-| 7 500 – 8 000 | 843 | 1 127 | 1 445 | 1 102 |
-| 8 000 – 8 500 | 914 | 1 187 | 1 522 | 1 178 |
-| 8 500 – 9 000 | 987 | 1 244 | 1 599 | 1 251 |
-| 9 000 – 9 500 | 1 053 | 1 296 | 1 678 | 1 326 |
-| 9 500 – 10 000 | 1 118 | 1 350 | 1 756 | 1 358 |
-| 10 000 – 10 500 | 1 177 | 1 400 | 1 833 | 1 396 |
-| 10 500 – 11 000 | 1 227 | 1 451 | 1 909 | 1 431 |
-| 11 000 – 11 500 | 1 274 | 1 499 | 1 986 | 1 500 |
-| 11 500 – 12 000 | 1 324 | 1 548 | 2 065 | 1 569 |
-| 12 000 – 12 500 | 1 371 | 1 599 | 2 143 | 1 641 |
-| 12 500 – 13 000 | 1 422 | 1 652 | 2 221 | 1 709 |
-| 13 000 – 13 500 | 1 482 | 1 708 | 2 299 | 1 776 |
-| 13 500 – 14 000 | 1 542 | 1 761 | 2 376 | 1 851 |
-| 14 000 – 14 500 | 1 604 | 1 815 | 2 451 | 1 922 |
-| 14 500 – 15 000 | 1 665 | 1 864 | 2 523 | 1 994 |
-| 15 000 – 15 500 | 1 725 | 1 916 | 2 596 | 2 068 |
-| 15 500 – 16 000 | 1 787 | 1 969 | 2 665 | 2 136 |
-| 16 000 – 16 500 | 1 851 | 2 023 | 2 737 | 2 210 |
-| 16 500 – 17 000 | 1 913 | 2 076 | 2 810 | 2 282 |
-| 17 000 – 17 500 | 1 977 | 2 131 | 2 887 | 2 357 |
-| 17 500 – 18 000 | 2 038 | 2 182 | 2 963 | 2 429 |
-| 18 000 – 18 500 | 2 099 | 2 235 | 3 040 | 2 508 |
-| 18 500 – 19 000 | 2 161 | 2 286 | 3 116 | 2 582 |
-| 19 000 – 19 500 | 2 225 | 2 333 | 3 195 | 2 656 |
-| 19 500 – 20 000 | 2 287 | 2 376 | 3 273 | 2 730 |
-| 20 000 – 20 500 | 2 349 | 2 418 | 3 345 | 2 806 |
-| 20 500 – 21 000 | 2 413 | 2 460 | 3 415 | 2 878 |
-| 21 000 – 21 500 | 2 475 | 2 504 | 3 486 | 2 956 |
-| 21 500 – 22 000 | 2 538 | 2 544 | 3 558 | 3 030 |
-| 22 000 – 22 500 | 2 600 | 2 590 | 3 627 | 3 106 |
-| 22 500 – 23 000 | 2 662 | 2 635 | 3 698 | 3 176 |
-| 23 000 – 23 500 | 2 724 | 2 678 | 3 771 | 3 256 |
-| 23 500 – 24 000 | 2 786 | 2 723 | 3 846 | 3 331 |
-| 24 000 – 24 500 | 2 849 | 2 769 | 3 920 | 3 393 |
-| 24 500 – 25 000 | 2 911 | 2 813 | 3 996 | 3 476 |
-| 25 000 – 25 500 | 2 971 | 2 858 | 4 075 | 3 558 |
-| 25 500 – 26 000 | 3 027 | 2 904 | 4 152 | 3 641 |
-| 26 000 – 26 500 | 3 086 | 2 951 | 4 227 | 3 721 |
-| 26 500 – 27 000 | 3 145 | 2 995 | 4 298 | 3 802 |
-| 27 000 – 27 500 | 3 205 | 3 041 | 4 369 | 3 885 |
-| 27 500 – 28 000 | 3 267 | 3 087 | 4 438 | 3 969 |
-| 28 000 – 28 500 | 3 334 | 3 131 | 4 506 | 4 048 |
-| 28 500 – 29 000 | 3 408 | 3 176 | 4 558 | 4 129 |
-| 29 000 – 29 500 | 3 486 | 3 225 | 4 611 | 4 213 |
-| 29 500 – 30 000 | 3 571 | 3 274 | 4 664 | 4 295 |
-| 30 000 – 31 000 | 3 664 | 3 330 | 4 718 | 4 374 |
-| 31 000 – 32 000 | 3 761 | 3 396 | 4 770 | 4 458 |
-| 32 000 – 33 000 | 3 886 | 3 481 | 4 824 | 4 540 |
-| 33 000 – 34 000 | 4 013 | 3 577 | 4 878 | 4 620 |
-| 34 000 – 35 000 | 4 141 | 3 685 | 4 931 | 4 701 |
-| 35 000 – 36 000 | 4 267 | 3 813 | 4 985 | 4 784 |
-| 36 000 – 37 000 | 4 393 | 3 942 | 5 036 | 4 869 |
-| 37 000 – 38 000 | 4 522 | 4 085 | 5 091 | 4 944 |
-| 38 000 – 39 000 | 4 648 | 4 244 | 5 142 | 5 028 |
-| 39 000 – 40 000 | 4 776 | 4 404 | 5 195 | 5 112 |
-| 40 000 – 42 000 | 4 887 | 4 565 | 5 239 | 5 152 |
-| 42 000 – 44 000 | 4 985 | 4 714 | 5 258 | 5 184 |
-| 44 000 – 46 000 | 5 066 | 4 863 | 5 275 | 5 204 |
-| 46 000 – 48 000 | 5 141 | 4 994 | 5 297 | 5 233 |
-| 48 000 – 50 000 | 5 215 | 5 107 | 5 309 | 5 255 |
-| 50 000 – 52 000 | 5 291 | 5 199 | 5 322 | 5 258 |
-| über 52 000 | 5 322 | 5 322 | 5 322 | 5 322 |
+| 0 – 300 | 83 | 84 | 115 | 97 |
+| 300 – 400 | 97 | 110 | 142 | 131 |
+| 400 – 500 | 113 | 135 | 166 | 166 |
+| 500 – 600 | 126 | 162 | 185 | 168 |
+| 600 – 700 | 132 | 190 | 204 | 183 |
+| 700 – 800 | 135 | 204 | 221 | 187 |
+| 800 – 900 | 142 | 218 | 237 | 192 |
+| 900 – 1 000 | 145 | 232 | 259 | 196 |
+| 1 000 – 1 100 | 151 | 247 | 277 | 201 |
+| 1 100 – 1 200 | 156 | 262 | 297 | 211 |
+| 1 200 – 1 300 | 160 | 279 | 319 | 224 |
+| 1 300 – 1 400 | 166 | 297 | 338 | 229 |
+| 1 400 – 1 500 | 175 | 319 | 360 | 236 |
+| 1 500 – 1 600 | 180 | 340 | 381 | 249 |
+| 1 600 – 1 700 | 187 | 361 | 403 | 259 |
+| 1 700 – 1 800 | 194 | 381 | 421 | 270 |
+| 1 800 – 1 900 | 200 | 402 | 443 | 280 |
+| 1 900 – 2 000 | 208 | 418 | 465 | 292 |
+| 2 000 – 2 100 | 212 | 433 | 485 | 302 |
+| 2 100 – 2 200 | 220 | 448 | 506 | 318 |
+| 2 200 – 2 300 | 226 | 460 | 527 | 327 |
+| 2 300 – 2 400 | 232 | 473 | 548 | 338 |
+| 2 400 – 2 500 | 243 | 484 | 567 | 351 |
+| 2 500 – 2 600 | 249 | 497 | 589 | 363 |
+| 2 600 – 2 700 | 259 | 508 | 608 | 380 |
+| 2 700 – 2 800 | 268 | 523 | 625 | 390 |
+| 2 800 – 2 900 | 278 | 536 | 647 | 417 |
+| 2 900 – 3 000 | 291 | 552 | 668 | 428 |
+| 3 000 – 3 200 | 303 | 573 | 703 | 462 |
+| 3 200 – 3 400 | 322 | 597 | 746 | 484 |
+| 3 400 – 3 600 | 340 | 622 | 783 | 508 |
+| 3 600 – 3 800 | 361 | 648 | 825 | 542 |
+| 3 800 – 4 000 | 381 | 674 | 865 | 572 |
+| 4 000 – 4 200 | 403 | 700 | 906 | 608 |
+| 4 200 – 4 400 | 426 | 728 | 944 | 632 |
+| 4 400 – 4 600 | 453 | 751 | 986 | 669 |
+| 4 600 – 4 800 | 484 | 777 | 1 027 | 717 |
+| 4 800 – 5 000 | 526 | 810 | 1 073 | 754 |
+| 5 000 – 5 500 | 578 | 851 | 1 152 | 828 |
+| 5 500 – 6 000 | 635 | 914 | 1 232 | 884 |
+| 6 000 – 6 500 | 699 | 994 | 1 314 | 960 |
+| 6 500 – 7 000 | 765 | 1 075 | 1 397 | 1 039 |
+| 7 000 – 7 500 | 839 | 1 151 | 1 483 | 1 115 |
+| 7 500 – 8 000 | 913 | 1 221 | 1 565 | 1 193 |
+| 8 000 – 8 500 | 990 | 1 286 | 1 648 | 1 276 |
+| 8 500 – 9 000 | 1 069 | 1 347 | 1 732 | 1 355 |
+| 9 000 – 9 500 | 1 140 | 1 404 | 1 817 | 1 436 |
+| 9 500 – 10 000 | 1 211 | 1 462 | 1 902 | 1 471 |
+| 10 000 – 10 500 | 1 275 | 1 516 | 1 985 | 1 512 |
+| 10 500 – 11 000 | 1 329 | 1 571 | 2 067 | 1 550 |
+| 11 000 – 11 500 | 1 380 | 1 623 | 2 151 | 1 625 |
+| 11 500 – 12 000 | 1 434 | 1 676 | 2 236 | 1 699 |
+| 12 000 – 12 500 | 1 485 | 1 732 | 2 321 | 1 777 |
+| 12 500 – 13 000 | 1 540 | 1 789 | 2 405 | 1 851 |
+| 13 000 – 13 500 | 1 605 | 1 850 | 2 490 | 1 923 |
+| 13 500 – 14 000 | 1 670 | 1 907 | 2 573 | 2 005 |
+| 14 000 – 14 500 | 1 737 | 1 966 | 2 654 | 2 082 |
+| 14 500 – 15 000 | 1 803 | 2 019 | 2 732 | 2 160 |
+| 15 000 – 15 500 | 1 868 | 2 075 | 2 811 | 2 240 |
+| 15 500 – 16 000 | 1 935 | 2 132 | 2 886 | 2 313 |
+| 16 000 – 16 500 | 2 005 | 2 191 | 2 964 | 2 393 |
+| 16 500 – 17 000 | 2 072 | 2 248 | 3 043 | 2 471 |
+| 17 000 – 17 500 | 2 141 | 2 308 | 3 127 | 2 553 |
+| 17 500 – 18 000 | 2 207 | 2 363 | 3 209 | 2 631 |
+| 18 000 – 18 500 | 2 273 | 2 421 | 3 292 | 2 716 |
+| 18 500 – 19 000 | 2 340 | 2 476 | 3 375 | 2 796 |
+| 19 000 – 19 500 | 2 410 | 2 527 | 3 460 | 2 876 |
+| 19 500 – 20 000 | 2 477 | 2 573 | 3 545 | 2 957 |
+| 20 000 – 20 500 | 2 544 | 2 619 | 3 623 | 3 039 |
+| 20 500 – 21 000 | 2 613 | 2 664 | 3 698 | 3 117 |
+| 21 000 – 21 500 | 2 680 | 2 712 | 3 775 | 3 201 |
+| 21 500 – 22 000 | 2 749 | 2 755 | 3 853 | 3 281 |
+| 22 000 – 22 500 | 2 816 | 2 805 | 3 928 | 3 364 |
+| 22 500 – 23 000 | 2 883 | 2 854 | 4 005 | 3 440 |
+| 23 000 – 23 500 | 2 950 | 2 900 | 4 084 | 3 526 |
+| 23 500 – 24 000 | 3 017 | 2 949 | 4 165 | 3 607 |
+| 24 000 – 24 500 | 3 085 | 2 999 | 4 245 | 3 675 |
+| 24 500 – 25 000 | 3 153 | 3 046 | 4 328 | 3 765 |
+| 25 000 – 25 500 | 3 218 | 3 095 | 4 413 | 3 853 |
+| 25 500 – 26 000 | 3 278 | 3 145 | 4 497 | 3 943 |
+| 26 000 – 26 500 | 3 342 | 3 196 | 4 578 | 4 030 |
+| 26 500 – 27 000 | 3 406 | 3 244 | 4 655 | 4 118 |
+| 27 000 – 27 500 | 3 471 | 3 293 | 4 732 | 4 207 |
+| 27 500 – 28 000 | 3 538 | 3 343 | 4 806 | 4 298 |
+| 28 000 – 28 500 | 3 611 | 3 391 | 4 880 | 4 384 |
+| 28 500 – 29 000 | 3 691 | 3 440 | 4 936 | 4 472 |
+| 29 000 – 29 500 | 3 775 | 3 493 | 4 994 | 4 563 |
+| 29 500 – 30 000 | 3 867 | 3 546 | 5 051 | 4 651 |
+| 30 000 – 31 000 | 3 968 | 3 606 | 5 110 | 4 737 |
+| 31 000 – 32 000 | 4 073 | 3 678 | 5 166 | 4 828 |
+| 32 000 – 33 000 | 4 209 | 3 770 | 5 224 | 4 917 |
+| 33 000 – 34 000 | 4 346 | 3 874 | 5 283 | 5 003 |
+| 34 000 – 35 000 | 4 485 | 3 991 | 5 340 | 5 091 |
+| 35 000 – 36 000 | 4 621 | 4 129 | 5 399 | 5 181 |
+| 36 000 – 37 000 | 4 758 | 4 269 | 5 454 | 5 273 |
+| 37 000 – 38 000 | 4 897 | 4 424 | 5 514 | 5 354 |
+| 38 000 – 39 000 | 5 034 | 4 596 | 5 569 | 5 445 |
+| 39 000 – 40 000 | 5 172 | 4 770 | 5 626 | 5 536 |
+| 40 000 – 42 000 | 5 293 | 4 944 | 5 674 | 5 580 |
+| 42 000 – 44 000 | 5 399 | 5 105 | 5 694 | 5 614 |
+| 44 000 – 46 000 | 5 486 | 5 267 | 5 713 | 5 636 |
+| 46 000 – 48 000 | 5 568 | 5 409 | 5 737 | 5 667 |
+| 48 000 – 50 000 | 5 648 | 5 531 | 5 750 | 5 691 |
+| 50 000 – 52 000 | 5 730 | 5 631 | 5 764 | 5 694 |
+| über 52 000 | 5 764 | 5 764 | 5 764 | 5 764 |
 
 | Bruttoraumzahl | Nord-Ostsee-Kanal<br> Euro | Kieler Förde<br> Euro | Trave<br> Euro | Flensburger Förde<br> Euro |
 | --- | --- | --- | --- | --- |
 | über – bis | 1 | 2 | 3 | 4 |
-| 0 – 300 | 40 | 33 | 25 | 34 |
-| 300 – 400 | 49 | 37 | 36 | 40 |
-| 400 – 500 | 62 | 40 | 41 | 44 |
-| 500 – 600 | 72 | 44 | 49 | 49 |
-| 600 – 700 | 86 | 49 | 56 | 59 |
-| 700 – 800 | 91 | 59 | 60 | 70 |
-| 800 – 900 | 103 | 62 | 65 | 72 |
-| 900 – 1 000 | 114 | 70 | 76 | 79 |
-| 1 000 – 1 100 | 118 | 76 | 80 | 92 |
-| 1 100 – 1 200 | 121 | 79 | 83 | 111 |
-| 1 200 – 1 300 | 129 | 83 | 90 | 119 |
-| 1 300 – 1 400 | 132 | 88 | 96 | 129 |
-| 1 400 – 1 500 | 135 | 90 | 103 | 139 |
-| 1 500 – 1 600 | 139 | 96 | 111 | 153 |
-| 1 600 – 1 700 | 148 | 103 | 121 | 164 |
-| 1 700 – 1 800 | 153 | 111 | 129 | 175 |
-| 1 800 – 1 900 | 154 | 116 | 133 | 183 |
-| 1 900 – 2 000 | 163 | 121 | 139 | 192 |
-| 2 000 – 2 100 | 171 | 129 | 148 | 215 |
-| 2 100 – 2 200 | 175 | 133 | 154 | 239 |
-| 2 200 – 2 300 | 179 | 139 | 164 | 247 |
-| 2 300 – 2 400 | 181 | 141 | 173 | 257 |
-| 2 400 – 2 500 | 184 | 148 | 181 | 269 |
-| 2 500 – 2 600 | 188 | 154 | 184 | 274 |
-| 2 600 – 2 700 | 195 | 163 | 192 | 289 |
-| 2 700 – 2 800 | 207 | 171 | 201 | 296 |
-| 2 800 – 2 900 | 209 | 177 | 209 | 305 |
-| 2 900 – 3 000 | 212 | 183 | 215 | 316 |
-| 3 000 – 3 200 | 228 | 188 | 230 | 406 |
-| 3 200 – 3 400 | 239 | 199 | 239 | 429 |
-| 3 400 – 3 600 | 247 | 208 | 250 | 448 |
-| 3 600 – 3 800 | 251 | 215 | 258 | 468 |
-| 3 800 – 4 000 | 269 | 225 | 270 | 488 |
-| 4 000 – 4 200 | 274 | 238 | 276 | 529 |
-| 4 200 – 4 400 | 276 | 242 | 294 | 551 |
-| 4 400 – 4 600 | 290 | 257 | 302 | 574 |
-| 4 600 – 4 800 | 294 | 269 | 312 | 597 |
-| 4 800 – 5 000 | 296 | 280 | 325 | 618 |
-| 5 000 – 5 500 | 311 | 295 | 336 | 721 |
-| 5 500 – 6 000 | 318 | 304 | 366 | 783 |
-| 6 000 – 6 500 | 335 | 324 | 389 | 944 |
-| 6 500 – 7 000 | 351 | 336 | 424 | 1 015 |
-| 7 000 – 7 500 | 363 | 363 | 445 | 1 181 |
-| 7 500 – 8 000 | 378 | 379 | 471 | 1 256 |
-| 8 000 – 8 500 | 389 | 395 | 503 | 1 327 |
-| 8 500 – 9 000 | 397 | 426 | 526 | 1 400 |
-| 9 000 – 9 500 | 417 | 447 | 556 | 1 473 |
-| 9 500 – 10 000 | 429 | 469 | 575 | 1 579 |
-| 10 000 – 10 500 | 438 | 491 | 607 | 1 690 |
-| 10 500 – 11 000 | 450 | 515 | 631 | 1 798 |
-| 11 000 – 11 500 | 465 | 526 | 657 | 1 859 |
-| 11 500 – 12 000 | 483 | 541 | 673 | 2 027 |
-| 12 000 – 12 500 | 488 | 565 | 692 | 2 152 |
-| 12 500 – 13 000 | 507 | 577 | 712 | 2 233 |
-| 13 000 – 13 500 | 520 | 605 | 738 | 2 304 |
-| 13 500 – 14 000 | 526 | 629 | 758 | 2 389 |
-| 14 000 – 14 500 | 544 | 649 | 779 | 2 470 |
-| 14 500 – 15 000 | 559 | 668 | 801 | 2 628 |
-| 15 000 – 15 500 | 569 | 689 | 808 | 2 740 |
-| 15 500 – 16 000 | 584 | 706 | 822 | 2 856 |
-| 16 000 – 16 500 | 599 | 727 | 830 | 2 945 |
-| 16 500 – 17 000 | 612 | 747 | 840 | 3 033 |
-| 17 000 – 17 500 | 627 | 761 | 846 | 3 116 |
-| 17 500 – 18 000 | 639 | 779 | 862 | 3 206 |
-| 18 000 – 18 500 | 651 | 799 | 872 | 3 255 |
-| 18 500 – 19 000 | 660 | 816 | 883 | 3 300 |
-| 19 000 – 19 500 | 676 | 830 | 892 | 3 358 |
-| 19 500 – 20 000 | 690 | 845 | 903 | 3 420 |
-| 20 000 – 20 500 | 705 | 867 | 916 | 3 476 |
-| 20 500 – 21 000 | 716 | 883 | 928 | 3 532 |
-| 21 000 – 21 500 | 736 | 898 | 934 | 3 596 |
-| 21 500 – 22 000 | 747 | 918 | 944 | 3 655 |
-| 22 000 – 22 500 | 758 | 934 | 957 | 3 721 |
-| 22 500 – 23 000 | 775 | 953 | 970 | 3 784 |
-| 23 000 – 23 500 | 783 | 965 | 979 | 3 853 |
-| 23 500 – 24 000 | 800 | 982 | 988 | 3 917 |
-| 24 000 – 24 500 | 809 | 1 000 | 998 | 3 987 |
-| 24 500 – 25 000 | 824 | 1 019 | 1 009 | 4 051 |
-| 25 000 – 25 500 | 838 | 1 041 | 1 019 | 4 124 |
-| 25 500 – 26 000 | 845 | 1 061 | 1 027 | 4 195 |
-| 26 000 – 26 500 | 866 | 1 081 | 1 041 | 4 269 |
-| 26 500 – 27 000 | 875 | 1 099 | 1 053 | 4 345 |
-| 27 000 – 27 500 | 891 | 1 118 | 1 063 | 4 403 |
-| 27 500 – 28 000 | 902 | 1 138 | 1 072 | 4 461 |
-| 28 000 – 28 500 | 918 | 1 157 | 1 083 | 4 461 |
-| 28 500 – 29 000 | 932 | 1 178 | 1 091 | 4 461 |
-| 29 000 – 29 500 | 944 | 1 197 | 1 102 | 4 461 |
-| 29 500 – 30 000 | 957 | 1 218 | 1 114 | 4 461 |
-| 30 000 – 31 000 | 982 | 1 238 | 1 137 | 4 461 |
-| 31 000 – 32 000 | 1 010 | 1 256 | 1 156 | 4 461 |
-| 32 000 – 33 000 | 1 037 | 1 274 | 1 178 | 4 461 |
-| 33 000 – 34 000 | 1 063 | 1 290 | 1 197 | 4 461 |
-| 34 000 – 35 000 | 1 091 | 1 314 | 1 218 | 4 461 |
-| 35 000 – 36 000 | 1 117 | 1 324 | 1 238 | 4 461 |
-| 36 000 – 37 000 | 1 142 | 1 350 | 1 262 | 4 461 |
-| 37 000 – 38 000 | 1 174 | 1 376 | 1 280 | 4 461 |
-| 38 000 – 39 000 | 1 197 | 1 406 | 1 298 | 4 461 |
-| 39 000 – 40 000 | 1 223 | 1 428 | 1 318 | 4 461 |
-| 40 000 – 42 000 | 1 275 | 1 486 | 1 365 | 4 461 |
-| 42 000 – 44 000 | 1 331 | 1 537 | 1 403 | 4 461 |
-| 44 000 – 46 000 | 1 382 | 1 589 | 1 443 | 4 461 |
-| 46 000 – 48 000 | 1 438 | 1 642 | 1 486 | 4 461 |
-| 48 000 – 50 000 | 1 493 | 1 697 | 1 528 | 4 461 |
-| für jede weiteren<br> angefangenen<br> 2 000 über 50 000 | <br><br> 59 | <br><br> 56 | <br><br> 14 | <br><br>– |
-| höchstens jedoch | 4 461 | 4 461 | 4 461 | – |
+| 0 – 300 | 43 | 36 | 27 | 37 |
+| 300 – 400 | 53 | 40 | 39 | 43 |
+| 400 – 500 | 67 | 43 | 44 | 48 |
+| 500 – 600 | 78 | 48 | 53 | 53 |
+| 600 – 700 | 93 | 53 | 61 | 64 |
+| 700 – 800 | 99 | 64 | 65 | 76 |
+| 800 – 900 | 112 | 67 | 70 | 78 |
+| 900 – 1 000 | 123 | 76 | 82 | 86 |
+| 1 000 – 1 100 | 128 | 82 | 87 | 100 |
+| 1 100 – 1 200 | 131 | 86 | 90 | 120 |
+| 1 200 – 1 300 | 140 | 90 | 97 | 129 |
+| 1 300 – 1 400 | 143 | 95 | 104 | 140 |
+| 1 400 – 1 500 | 146 | 97 | 112 | 151 |
+| 1 500 – 1 600 | 151 | 104 | 120 | 166 |
+| 1 600 – 1 700 | 160 | 112 | 131 | 178 |
+| 1 700 – 1 800 | 166 | 120 | 140 | 190 |
+| 1 800 – 1 900 | 167 | 126 | 144 | 198 |
+| 1 900 – 2 000 | 177 | 131 | 151 | 208 |
+| 2 000 – 2 100 | 185 | 140 | 160 | 233 |
+| 2 100 – 2 200 | 190 | 144 | 167 | 259 |
+| 2 200 – 2 300 | 194 | 151 | 178 | 268 |
+| 2 300 – 2 400 | 196 | 153 | 187 | 278 |
+| 2 400 – 2 500 | 199 | 160 | 196 | 291 |
+| 2 500 – 2 600 | 204 | 167 | 199 | 297 |
+| 2 600 – 2 700 | 211 | 177 | 208 | 313 |
+| 2 700 – 2 800 | 224 | 185 | 218 | 321 |
+| 2 800 – 2 900 | 226 | 192 | 226 | 330 |
+| 2 900 – 3 000 | 230 | 198 | 233 | 342 |
+| 3 000 – 3 200 | 247 | 204 | 249 | 440 |
+| 3 200 – 3 400 | 259 | 216 | 259 | 465 |
+| 3 400 – 3 600 | 268 | 225 | 271 | 485 |
+| 3 600 – 3 800 | 272 | 233 | 279 | 507 |
+| 3 800 – 4 000 | 291 | 244 | 292 | 529 |
+| 4 000 – 4 200 | 297 | 258 | 299 | 573 |
+| 4 200 – 4 400 | 299 | 262 | 318 | 597 |
+| 4 400 – 4 600 | 314 | 278 | 327 | 622 |
+| 4 600 – 4 800 | 318 | 291 | 338 | 647 |
+| 4 800 – 5 000 | 321 | 303 | 352 | 669 |
+| 5 000 – 5 500 | 337 | 319 | 364 | 781 |
+| 5 500 – 6 000 | 344 | 329 | 396 | 848 |
+| 6 000 – 6 500 | 363 | 351 | 421 | 1 022 |
+| 6 500 – 7 000 | 380 | 364 | 459 | 1 099 |
+| 7 000 – 7 500 | 393 | 393 | 482 | 1 279 |
+| 7 500 – 8 000 | 409 | 410 | 510 | 1 360 |
+| 8 000 – 8 500 | 421 | 428 | 545 | 1 437 |
+| 8 500 – 9 000 | 430 | 461 | 570 | 1 516 |
+| 9 000 – 9 500 | 452 | 484 | 602 | 1 595 |
+| 9 500 – 10 000 | 465 | 508 | 623 | 1 710 |
+| 10 000 – 10 500 | 474 | 532 | 657 | 1 830 |
+| 10 500 – 11 000 | 487 | 558 | 683 | 1 947 |
+| 11 000 – 11 500 | 504 | 570 | 712 | 2 013 |
+| 11 500 – 12 000 | 523 | 586 | 729 | 2 195 |
+| 12 000 – 12 500 | 529 | 612 | 749 | 2 331 |
+| 12 500 – 13 000 | 549 | 625 | 771 | 2 418 |
+| 13 000 – 13 500 | 563 | 655 | 799 | 2 495 |
+| 13 500 – 14 000 | 570 | 681 | 821 | 2 587 |
+| 14 000 – 14 500 | 589 | 703 | 844 | 2 675 |
+| 14 500 – 15 000 | 605 | 723 | 867 | 2 846 |
+| 15 000 – 15 500 | 616 | 746 | 875 | 2 967 |
+| 15 500 – 16 000 | 632 | 765 | 890 | 3 093 |
+| 16 000 – 16 500 | 649 | 787 | 899 | 3 189 |
+| 16 500 – 17 000 | 663 | 809 | 910 | 3 285 |
+| 17 000 – 17 500 | 679 | 824 | 916 | 3 375 |
+| 17 500 – 18 000 | 692 | 844 | 934 | 3 472 |
+| 18 000 – 18 500 | 705 | 865 | 944 | 3 525 |
+| 18 500 – 19 000 | 715 | 884 | 956 | 3 574 |
+| 19 000 – 19 500 | 732 | 899 | 966 | 3 637 |
+| 19 500 – 20 000 | 747 | 915 | 978 | 3 704 |
+| 20 000 – 20 500 | 764 | 939 | 992 | 3 765 |
+| 20 500 – 21 000 | 775 | 956 | 1 005 | 3 825 |
+| 21 000 – 21 500 | 797 | 973 | 1 012 | 3 894 |
+| 21 500 – 22 000 | 809 | 994 | 1 022 | 3 958 |
+| 22 000 – 22 500 | 821 | 1 012 | 1 036 | 4 030 |
+| 22 500 – 23 000 | 839 | 1 032 | 1 051 | 4 098 |
+| 23 000 – 23 500 | 848 | 1 045 | 1 060 | 4 173 |
+| 23 500 – 24 000 | 866 | 1 064 | 1 070 | 4 242 |
+| 24 000 – 24 500 | 876 | 1 083 | 1 081 | 4 318 |
+| 24 500 – 25 000 | 892 | 1 104 | 1 093 | 4 387 |
+| 25 000 – 25 500 | 908 | 1 127 | 1 104 | 4 466 |
+| 25 500 – 26 000 | 915 | 1 149 | 1 112 | 4 543 |
+| 26 000 – 26 500 | 938 | 1 171 | 1 127 | 4 623 |
+| 26 500 – 27 000 | 948 | 1 190 | 1 140 | 4 706 |
+| 27 000 – 27 500 | 965 | 1 211 | 1 151 | 4 768 |
+| 27 500 – 28 000 | 977 | 1 232 | 1 161 | 4 831 |
+| 28 000 – 28 500 | 994 | 1 253 | 1 173 | 4 831 |
+| 28 500 – 29 000 | 1 009 | 1 276 | 1 182 | 4 831 |
+| 29 000 – 29 500 | 1 022 | 1 296 | 1 193 | 4 831 |
+| 29 500 – 30 000 | 1 036 | 1 319 | 1 206 | 4 831 |
+| 30 000 – 31 000 | 1 064 | 1 341 | 1 231 | 4 831 |
+| 31 000 – 32 000 | 1 094 | 1 360 | 1 252 | 4 831 |
+| 32 000 – 33 000 | 1 123 | 1 380 | 1 276 | 4 831 |
+| 33 000 – 34 000 | 1 151 | 1 397 | 1 296 | 4 831 |
+| 34 000 – 35 000 | 1 182 | 1 423 | 1 319 | 4 831 |
+| 35 000 – 36 000 | 1 210 | 1 434 | 1 341 | 4 831 |
+| 36 000 – 37 000 | 1 237 | 1 462 | 1 367 | 4 831 |
+| 37 000 – 38 000 | 1 271 | 1 490 | 1 386 | 4 831 |
+| 38 000 – 39 000 | 1 296 | 1 523 | 1 406 | 4 831 |
+| 39 000 – 40 000 | 1 325 | 1 547 | 1 427 | 4 831 |
+| 40 000 – 42 000 | 1 381 | 1 609 | 1 478 | 4 831 |
+| 42 000 – 44 000 | 1 441 | 1 665 | 1 519 | 4 831 |
+| 44 000 – 46 000 | 1 497 | 1 721 | 1 563 | 4 831 |
+| 46 000 – 48 000 | 1 557 | 1 778 | 1 609 | 4 831 |
+| 48 000 – 50 000 | 1 617 | 1 838 | 1 655 | 4 831 |
+| für jede weitere<br> angefangene<br> Bruttoraumzahl<br> von 2 000 | <br><br><br> 64 | <br><br><br> 61 | <br><br><br> 15 | <br><br><br> – |
+| höchstens jedoch | 4 831 | 4 831 | 4 831 | 4 831 |
 
 | Bruttoraumzahl | Wismar<br> Euro | Rostock<br> Euro | Stralsund<br> Euro |
 | --- | --- | --- | --- |
 | über – bis | 1 | 2 | 3 |
-| 0 – 300 | 36 | 29 | 37 |
-| 300 – 400 | 44 | 36 | 46 |
-| 400 – 500 | 56 | 42 | 61 |
-| 500 – 600 | 116 | 80 | 125 |
-| 600 – 700 | 138 | 92 | 149 |
-| 700 – 800 | 155 | 114 | 173 |
-| 800 – 900 | 179 | 129 | 193 |
-| 900 – 1 000 | 199 | 139 | 216 |
-| 1 000 – 1 100 | 211 | 154 | 231 |
-| 1 100 – 1 200 | 231 | 173 | 251 |
-| 1 200 – 1 300 | 251 | 184 | 272 |
-| 1 300 – 1 400 | 270 | 203 | 296 |
-| 1 400 – 1 500 | 295 | 215 | 318 |
-| 1 500 – 1 600 | 312 | 230 | 336 |
-| 1 600 – 1 700 | 333 | 246 | 363 |
-| 1 700 – 1 800 | 355 | 261 | 386 |
-| 1 800 – 1 900 | 372 | 272 | 406 |
-| 1 900 – 2 000 | 393 | 290 | 429 |
-| 2 000 – 2 100 | 416 | 295 | 449 |
-| 2 100 – 2 200 | 431 | 309 | 469 |
-| 2 200 – 2 300 | 450 | 319 | 494 |
-| 2 300 – 2 400 | 471 | 335 | 513 |
-| 2 400 – 2 500 | 491 | 352 | 535 |
-| 2 500 – 2 600 | 511 | 364 | 561 |
-| 2 600 – 2 700 | 530 | 379 | 580 |
-| 2 700 – 2 800 | 556 | 393 | 606 |
-| 2 800 – 2 900 | 574 | 406 | 626 |
-| 2 900 – 3 000 | 591 | 424 | 649 |
-| 3 000 – 3 200 | 622 | 432 | 685 |
-| 3 200 – 3 400 | 662 | 448 | 727 |
-| 3 400 – 3 600 | 705 | 471 | 767 |
-| 3 600 – 3 800 | 744 | 500 | 809 |
-| 3 800 – 4 000 | 783 | 526 | 861 |
-| 4 000 – 4 200 | 824 | 556 | 898 |
-| 4 200 – 4 400 | 867 | 577 | 944 |
-| 4 400 – 4 600 | 905 | 607 | 988 |
-| 4 600 – 4 800 | 944 | 630 | 1 030 |
-| 4 800 – 5 000 | 987 | 662 | 1 073 |
-| 5 000 – 5 500 | 1 025 | 668 | 1 118 |
-| 5 500 – 6 000 | 1 069 | 690 | 1 161 |
-| 6 000 – 6 500 | 1 109 | 716 | 1 205 |
-| 6 500 – 7 000 | 1 147 | 744 | 1 251 |
-| 7 000 – 7 500 | 1 187 | 769 | 1 293 |
-| 7 500 – 8 000 | 1 227 | 800 | 1 336 |
-| 8 000 – 8 500 | 1 267 | 825 | 1 382 |
-| 8 500 – 9 000 | 1 310 | 846 | 1 426 |
-| 9 000 – 9 500 | 1 349 | 877 | 1 467 |
-| 9 500 – 10 000 | 1 388 | 905 | 1 515 |
-| 10 000 – 10 500 | 1 428 | 993 | 1 559 |
-| 10 500 – 11 000 | 1 466 | 1 037 | 1 599 |
-| 11 000 – 11 500 | 1 508 | 1 083 | 1 647 |
-| 11 500 – 12 000 | 1 549 | 1 132 | 1 690 |
-| 12 000 – 12 500 | 1 588 | 1 179 | 1 732 |
-| 12 500 – 13 000 | 1 627 | 1 225 | 1 776 |
-| 13 000 – 13 500 | 1 668 | 1 273 | 1 821 |
-| 13 500 – 14 000 | 1 709 | 1 324 | 1 864 |
-| 14 000 – 14 500 | 1 748 | 1 371 | 1 909 |
-| 14 500 – 15 000 | 1 787 | 1 415 | 1 954 |
-| 15 000 – 15 500 | 1 830 | 1 462 | 2 000 |
-| 15 500 – 16 000 | 1 875 | 1 510 | 2 040 |
-| 16 000 – 16 500 | 1 909 | 1 559 | 2 087 |
-| 16 500 – 17 000 | 1 950 | 1 606 | 2 131 |
-| 17 000 – 17 500 | 1 992 | 1 651 | 2 173 |
-| 17 500 – 18 000 | 2 030 | 1 701 | 2 216 |
-| 18 000 – 18 500 | 2 072 | 1 748 | 2 264 |
-| 18 500 – 19 000 | 2 112 | 1 797 | 2 305 |
-| 19 000 – 19 500 | 2 152 | 1 801 | 2 348 |
-| 19 500 – 20 000 | 2 192 | 1 806 | 2 393 |
-| 20 000 – 20 500 | 2 231 | 1 817 | 2 433 |
-| 20 500 – 21 000 | 2 273 | 1 821 | 2 477 |
-| 21 000 – 21 500 | 2 317 | 1 830 | 2 523 |
-| 21 500 – 22 000 | 2 351 | 1 834 | 2 569 |
-| 22 000 – 22 500 | 2 393 | 1 841 | 2 609 |
-| 22 500 – 23 000 | 2 431 | 1 851 | 2 658 |
-| 23 000 – 23 500 | 2 472 | 1 854 | 2 700 |
-| 23 500 – 24 000 | 2 513 | 1 861 | 2 745 |
-| 24 000 – 24 500 | 2 552 | 1 875 | 2 785 |
-| 24 500 – 25 000 | 2 597 | 1 878 | 2 831 |
-| 25 000 – 25 500 | 2 635 | 1 906 | 2 873 |
-| 25 500 – 26 000 | 2 675 | 1 910 | 2 918 |
-| 26 000 – 26 500 | 2 717 | 1 917 | 2 962 |
-| 26 500 – 27 000 | 2 755 | 1 923 | 3 008 |
-| 27 000 – 27 500 | 2 795 | 1 933 | 3 050 |
-| 27 500 – 28 000 | 2 833 | 1 939 | 3 093 |
-| 28 000 – 28 500 | 2 873 | 1 954 | 3 140 |
-| 28 500 – 29 000 | 2 916 | 1 972 | 3 182 |
-| 29 000 – 29 500 | 2 957 | 1 986 | 3 227 |
-| 29 500 – 30 000 | 2 995 | 2 008 | 3 272 |
-| 30 000 – 31 000 | 3 035 | 2 074 | 3 315 |
-| 31 000 – 32 000 | 3 077 | 2 140 | 3 354 |
-| 32 000 – 33 000 | 3 125 | 2 211 | 3 411 |
-| 33 000 – 34 000 | 3 225 | 2 279 | 3 520 |
-| 34 000 – 35 000 | 3 319 | 2 344 | 3 621 |
-| 35 000 – 36 000 | 3 412 | 2 413 | 3 731 |
-| 36 000 – 37 000 | 3 510 | 2 477 | 3 833 |
-| 37 000 – 38 000 | 3 608 | 2 551 | 3 939 |
-| 38 000 – 39 000 | 3 703 | 2 628 | 4 044 |
-| 39 000 – 40 000 | 3 800 | 2 709 | 4 148 |
-| 40 000 – 42 000 | 3 990 | 2 803 | 4 251 |
-| 42 000 – 44 000 | 4 182 | 2 920 | 4 359 |
-| 44 000 – 46 000 | 4 358 | 3 059 | 4 461 |
-| 46 000 – 48 000 | 4 414 | 3 204 | 4 461 |
-| 48 000 – 50 000 | 4 461 | 3 346 | 4 461 |
-| für jede weiteren<br> angefangenen<br> 2 000 über 50 000 | <br><br>– | <br><br> 125 | <br><br>– |
-| höchstens jedoch | 4 461 | 4 461 | 4 461 |
+| 0 – 300 | 39 | 31 | 40 |
+| 300 – 400 | 48 | 39 | 50 |
+| 400 – 500 | 61 | 45 | 66 |
+| 500 – 600 | 126 | 87 | 135 |
+| 600 – 700 | 149 | 100 | 161 |
+| 700 – 800 | 168 | 123 | 187 |
+| 800 – 900 | 194 | 140 | 209 |
+| 900 – 1 000 | 216 | 151 | 234 |
+| 1 000 – 1 100 | 229 | 167 | 250 |
+| 1 100 – 1 200 | 250 | 187 | 272 |
+| 1 200 – 1 300 | 272 | 199 | 295 |
+| 1 300 – 1 400 | 292 | 220 | 321 |
+| 1 400 – 1 500 | 319 | 233 | 344 |
+| 1 500 – 1 600 | 338 | 249 | 364 |
+| 1 600 – 1 700 | 361 | 266 | 393 |
+| 1 700 – 1 800 | 384 | 283 | 418 |
+| 1 800 – 1 900 | 403 | 295 | 440 |
+| 1 900 – 2 000 | 426 | 314 | 465 |
+| 2 000 – 2 100 | 451 | 319 | 486 |
+| 2 100 – 2 200 | 467 | 335 | 508 |
+| 2 200 – 2 300 | 487 | 345 | 535 |
+| 2 300 – 2 400 | 510 | 363 | 556 |
+| 2 400 – 2 500 | 532 | 381 | 579 |
+| 2 500 – 2 600 | 553 | 394 | 608 |
+| 2 600 – 2 700 | 574 | 410 | 628 |
+| 2 700 – 2 800 | 602 | 426 | 656 |
+| 2 800 – 2 900 | 622 | 440 | 678 |
+| 2 900 – 3 000 | 640 | 459 | 703 |
+| 3 000 – 3 200 | 674 | 468 | 742 |
+| 3 200 – 3 400 | 717 | 485 | 787 |
+| 3 400 – 3 600 | 764 | 510 | 831 |
+| 3 600 – 3 800 | 806 | 542 | 876 |
+| 3 800 – 4 000 | 848 | 570 | 932 |
+| 4 000 – 4 200 | 892 | 602 | 973 |
+| 4 200 – 4 400 | 939 | 625 | 1 022 |
+| 4 400 – 4 600 | 980 | 657 | 1 070 |
+| 4 600 – 4 800 | 1 022 | 682 | 1 115 |
+| 4 800 – 5 000 | 1 069 | 717 | 1 162 |
+| 5 000 – 5 500 | 1 110 | 723 | 1 211 |
+| 5 500 – 6 000 | 1 158 | 747 | 1 257 |
+| 6 000 – 6 500 | 1 201 | 775 | 1 305 |
+| 6 500 – 7 000 | 1 242 | 806 | 1 355 |
+| 7 000 – 7 500 | 1 286 | 833 | 1 400 |
+| 7 500 – 8 000 | 1 329 | 866 | 1 447 |
+| 8 000 – 8 500 | 1 372 | 893 | 1 497 |
+| 8 500 – 9 000 | 1 419 | 916 | 1 544 |
+| 9 000 – 9 500 | 1 461 | 950 | 1 589 |
+| 9 500 – 10 000 | 1 503 | 980 | 1 641 |
+| 10 000 – 10 500 | 1 547 | 1 075 | 1 688 |
+| 10 500 – 11 000 | 1 588 | 1 123 | 1 732 |
+| 11 000 – 11 500 | 1 633 | 1 173 | 1 784 |
+| 11 500 – 12 000 | 1 678 | 1 226 | 1 830 |
+| 12 000 – 12 500 | 1 720 | 1 277 | 1 876 |
+| 12 500 – 13 000 | 1 762 | 1 327 | 1 923 |
+| 13 000 – 13 500 | 1 806 | 1 379 | 1 972 |
+| 13 500 – 14 000 | 1 851 | 1 434 | 2 019 |
+| 14 000 – 14 500 | 1 893 | 1 485 | 2 067 |
+| 14 500 – 15 000 | 1 935 | 1 532 | 2 116 |
+| 15 000 – 15 500 | 1 982 | 1 583 | 2 166 |
+| 15 500 – 16 000 | 2 031 | 1 635 | 2 209 |
+| 16 000 – 16 500 | 2 067 | 1 688 | 2 260 |
+| 16 500 – 17 000 | 2 112 | 1 739 | 2 308 |
+| 17 000 – 17 500 | 2 157 | 1 788 | 2 353 |
+| 17 500 – 18 000 | 2 198 | 1 842 | 2 400 |
+| 18 000 – 18 500 | 2 244 | 1 893 | 2 452 |
+| 18 500 – 19 000 | 2 287 | 1 946 | 2 496 |
+| 19 000 – 19 500 | 2 331 | 1 950 | 2 543 |
+| 19 500 – 20 000 | 2 374 | 1 956 | 2 592 |
+| 20 000 – 20 500 | 2 416 | 1 968 | 2 635 |
+| 20 500 – 21 000 | 2 462 | 1 972 | 2 683 |
+| 21 000 – 21 500 | 2 509 | 1 982 | 2 732 |
+| 21 500 – 22 000 | 2 546 | 1 986 | 2 782 |
+| 22 000 – 22 500 | 2 592 | 1 994 | 2 826 |
+| 22 500 – 23 000 | 2 633 | 2 005 | 2 879 |
+| 23 000 – 23 500 | 2 677 | 2 008 | 2 924 |
+| 23 500 – 24 000 | 2 722 | 2 015 | 2 973 |
+| 24 000 – 24 500 | 2 764 | 2 031 | 3 016 |
+| 24 500 – 25 000 | 2 813 | 2 034 | 3 066 |
+| 25 000 – 25 500 | 2 854 | 2 064 | 3 111 |
+| 25 500 – 26 000 | 2 897 | 2 069 | 3 160 |
+| 26 000 – 26 500 | 2 943 | 2 076 | 3 208 |
+| 26 500 – 27 000 | 2 984 | 2 083 | 3 258 |
+| 27 000 – 27 500 | 3 027 | 2 093 | 3 303 |
+| 27 500 – 28 000 | 3 068 | 2 100 | 3 350 |
+| 28 000 – 28 500 | 3 111 | 2 116 | 3 401 |
+| 28 500 – 29 000 | 3 158 | 2 136 | 3 446 |
+| 29 000 – 29 500 | 3 202 | 2 151 | 3 495 |
+| 29 500 – 30 000 | 3 244 | 2 175 | 3 544 |
+| 30 000 – 31 000 | 3 287 | 2 246 | 3 590 |
+| 31 000 – 32 000 | 3 332 | 2 318 | 3 632 |
+| 32 000 – 33 000 | 3 384 | 2 395 | 3 694 |
+| 33 000 – 34 000 | 3 493 | 2 468 | 3 812 |
+| 34 000 – 35 000 | 3 594 | 2 539 | 3 922 |
+| 35 000 – 36 000 | 3 695 | 2 613 | 4 041 |
+| 36 000 – 37 000 | 3 801 | 2 683 | 4 151 |
+| 37 000 – 38 000 | 3 907 | 2 763 | 4 266 |
+| 38 000 – 39 000 | 4 010 | 2 846 | 4 380 |
+| 39 000 – 40 000 | 4 115 | 2 934 | 4 492 |
+| 40 000 – 42 000 | 4 321 | 3 036 | 4 604 |
+| 42 000 – 44 000 | 4 529 | 3 162 | 4 721 |
+| 44 000 – 46 000 | 4 720 | 3 313 | 4 831 |
+| 46 000 – 48 000 | 4 780 | 3 470 | 4 831 |
+| 48 000 – 50 000 | 4 831 | 3 624 | 4 831 |
+| für jede weitere<br> angefangene<br> Bruttoraumzahl<br> von 2 000 | <br><br><br> – | <br><br><br> 135 | <br><br><br> – |
+| höchstens jedoch | 4 831 | 4 831 | 4 831 |
 
 ### Anlage 2 (zu § 2 Absatz 1)Verzeichnis und Tabelle der Lotsgelder
 
@@ -1044,13 +950,70 @@ Die Lotsabgabe beträgt
 
 - 1.7 auf der Kieler Förde
 
-  im Verkehr auf den Fahrtstrecken zwischen den Schleusen oder den Reeden in
+  im Verkehr auf den Fahrtstrecken zwischen
 
-  Kiel-Holtenau, Heikendorf und der Lotsenstation auf dem Leuchtturm Kiel, wenn
+  - a) | dem Leuchtturm Kiel und dem Leuchtturm Friedrichsort | 40 vom Hundert |
+| --- | --- |
 
-| a) | der Leuchtturm Friedrichsort passiert wird | 100 vom Hundert |
-| --- | --- | --- |
-| b) | der Leuchtturm Friedrichsort nicht passiert wird | 40 vom Hundert |
+  - b) | dem Leuchtturm Kiel und Laboe oder Strande oder der Tonne 7 | 40 vom Hundert |
+| --- | --- |
+
+  - c) | dem Leuchtturm Kiel und dem Tiessenkai oder Friedrichsort | 100 vom Hundert |
+| --- | --- |
+
+  - d) | dem Leuchtturm Kiel und den Schleusen Kiel | 100 vom Hundert |
+| --- | --- |
+
+  - e) | dem Leuchtturm Kiel und der Holtenau-Reede oder der Heikendorf-Reede | 100 vom Hundert |
+| --- | --- |
+
+  - f) | dem Leuchtturm Kiel und den Kieler Förde-Häfen | 125 vom Hundert |
+| --- | --- |
+
+  - g) | dem Leuchtturm Kiel und dem Kieler Hafen | 150 vom Hundert |
+| --- | --- |
+
+  - h) | den Schleusen Kiel und der Holtenau-Reede oder der Heikendorf-Reede<br>oder dem Leuchtturm Friedrichsort | 40 vom Hundert |
+| --- | --- |
+
+  - i) | den Schleusen Kiel und dem Tiessenkai oder Friedrichsort | 40 vom Hundert |
+| --- | --- |
+
+  - j) | den Schleusen Kiel und den Kieler Förde-Häfen | 65 vom Hundert |
+| --- | --- |
+
+  - k) | den Schleusen Kiel und dem Kieler Hafen | 90 vom Hundert |
+| --- | --- |
+
+  - l) | den Schleusen Kiel und Laboe oder Strande | 100 vom Hundert |
+| --- | --- |
+
+  - m) | dem Leuchtturm Friedrichsort und der Holtenau-Reede oder der<br>Heikendorf-Reede | 40 vom Hundert |
+| --- | --- |
+
+  - n) | den Kieler Förde-Häfen und dem Leuchtturm Friedrichsort oder der<br>Holtenau-Reede oder der Heikendorf-Reede | 65 vom Hundert |
+| --- | --- |
+
+  - o) | dem Kieler Hafen und der Holtenau-Reede oder der Heikendorf-Reede<br>oder dem Leuchtturm Friedrichsort | 90 vom Hundert |
+| --- | --- |
+
+  - p) | dem Kieler Hafen und dem Tiessenkai oder Friedrichsort | 90 vom Hundert |
+| --- | --- |
+
+  - q) | dem Kieler Hafen und den Kieler Förde-Häfen | 100 vom Hundert |
+| --- | --- |
+
+  - r) | dem Kieler Hafen und Laboe oder Strande oder der Tonne 7 | 150 vom Hundert |
+| --- | --- |
+
+  - s) | den Liegeplätzen innerhalb der Kieler Förde-Häfen | 50 vom Hundert |
+| --- | --- |
+
+  - t) | den Liegeplätzen innerhalb des Kieler Hafens | 50 vom Hundert |
+| --- | --- |
+
+  - u) | der Holtenau-Reede und der Heikendorf-Reede | 40 vom Hundert |
+| --- | --- |
 
   des Betrages nach Abschnitt B Teil II Spalte 2;
 
@@ -1070,10 +1033,10 @@ Die Lotsabgabe beträgt
   - d) | den Kaianlagen von Lübeck-Travemünde und der Leuchttonne „Trave“<br> in der Lübecker Bucht | 72 vom Hundert |
 | --- | --- |
 
-  - e) | den Liegeplätzen der Kaianlagen Lübeck-Siems, Lübeck-Schlutup<br>und Lübeck-Herrenwyk untereinander unter Benutzung der<br>Bundeswasserstraße Trave | 55 vom Hundert |
+  - e) | den Liegeplätzen der Kaianlagen Lübeck-Siems, Lübeck-Schlutup<br>und Lübeck-Herrenwyk untereinander unter Benutzung der<br>Bundeswasserstraße Trave | 75 vom Hundert |
 | --- | --- |
 
-  - f) | den Liegeplätzen innerhalb der Lübecker Stadthäfen und<br> Lübeck-Travemünde unter Benutzung der Bundeswasserstraße Trave | 55 vom Hundert |
+  - f) | den Liegeplätzen innerhalb der Lübecker Stadthäfen und<br> Lübeck-Travemünde unter Benutzung der Bundeswasserstraße Trave | 75 vom Hundert |
 | --- | --- |
 
   des Betrages nach Abschnitt B Teil II Spalte 3;
@@ -1169,338 +1132,340 @@ Die Lotsabgabe beträgt
 
 - 3.5 ein geldlicher Ausgleich nach dem Abschnitt B Teil IV Nr. 7, wenn die Schiffsführung nicht in der Lage ist, den Seelotsen im Bedarfsfall angemessen unterzubringen;
 
-- 3.6 die notwendigen, tatsächlich entstandenen Fahrtkosten für den Weg zwischen der Wohnung und der Einsatzstation und der Einsatzstation und dem Fahrzeug. Die Wahl des Verkehrsmittels richtet sich nach den jeweiligen Erfordernissen einer möglichst zügigen und termingerechten Besetzung des Fahrzeugs. Werden für den Weg zwischen der Einsatzstation und dem Fahrzeug öffentliche Verkehrsmittel benutzt, so sind die Fahrtkosten der 1. Klasse und die Flugkosten der Economy- oder Business-Klasse erstattungsfähig. Für die Höhe der Fahrtauslagen ist die jeweils verkehrsgünstigste Strecke zugrunde zu legen. Die Generaldirektion Wasserstraßen und Schifffahrt kann die Art des Verkehrsmittels und die Höhe der Auslagen durch Richtlinien festlegen.
+- 3.6 die notwendigen, tatsächlich entstandenen Fahrtkosten für den Weg zwischen der Wohnung und der Einsatzstation und der Einsatzstation und dem Fahrzeug. Die Wahl des Verkehrsmittels richtet sich nach den jeweiligen Erfordernissen einer möglichst zügigen und termingerechten Besetzung des Fahrzeugs. Werden für den Weg zwischen der Einsatzstation und dem Fahrzeug öffentliche Verkehrsmittel benutzt, so sind die Fahrtkosten der 1. Klasse und die Flugkosten der Economy- oder Business-Klasse erstattungsfähig. Für die Höhe der Fahrtauslagen ist die jeweils verkehrsgünstigste Strecke zugrunde zu legen. Die Generaldirektion Wasserstraßen und Schifffahrt kann die Art des Verkehrsmittels und die Höhe der Auslagen durch Richtlinien festlegen;
+
+- 3.7 die notwendigen, tatsächlich entstandenen Gebühren für eine Einreisegenehmigung.
 
 **B – Tabelle der Lotsgelder**
 
 | Bruttoraumzahl | Ems<br> Euro | Unterweser<br> Euro | Außenweser<br> Euro | Jade<br> Euro | Elbe<br> Euro |
 | --- | --- | --- | --- | --- | --- |
 | über – bis | 1 | 2 | 3 | 4 | 5 |
-| 0 – 300 | 373 | 410 | 237 | 212 | 224 |
-| 300 – 400 | 386 | 433 | 250 | 220 | 230 |
-| 400 – 500 | 401 | 453 | 264 | 230 | 238 |
-| 500 – 600 | 418 | 475 | 278 | 241 | 242 |
-| 600 – 700 | 434 | 498 | 290 | 252 | 253 |
-| 700 – 800 | 452 | 520 | 303 | 266 | 262 |
-| 800 – 900 | 475 | 541 | 315 | 283 | 277 |
-| 900 – 1 000 | 497 | 562 | 328 | 301 | 287 |
-| 1 000 – 1 100 | 521 | 584 | 339 | 318 | 297 |
-| 1 100 – 1 200 | 544 | 606 | 352 | 336 | 308 |
-| 1 200 – 1 300 | 568 | 627 | 365 | 355 | 318 |
-| 1 300 – 1 400 | 593 | 648 | 376 | 373 | 327 |
-| 1 400 – 1 500 | 617 | 669 | 388 | 392 | 338 |
-| 1 500 – 1 600 | 641 | 690 | 400 | 409 | 350 |
-| 1 600 – 1 700 | 666 | 711 | 412 | 427 | 356 |
-| 1 700 – 1 800 | 691 | 731 | 423 | 444 | 367 |
-| 1 800 – 1 900 | 716 | 752 | 436 | 461 | 374 |
-| 1 900 – 2 000 | 740 | 774 | 446 | 475 | 384 |
-| 2 000 – 2 100 | 766 | 795 | 459 | 488 | 390 |
-| 2 100 – 2 200 | 790 | 816 | 471 | 499 | 400 |
-| 2 200 – 2 300 | 815 | 838 | 483 | 510 | 405 |
-| 2 300 – 2 400 | 838 | 859 | 495 | 521 | 415 |
-| 2 400 – 2 500 | 862 | 880 | 507 | 533 | 426 |
-| 2 500 – 2 600 | 888 | 901 | 519 | 545 | 432 |
-| 2 600 – 2 700 | 912 | 922 | 531 | 556 | 443 |
-| 2 700 – 2 800 | 938 | 943 | 543 | 568 | 450 |
-| 2 800 – 2 900 | 961 | 965 | 554 | 579 | 459 |
-| 2 900 – 3 000 | 986 | 985 | 567 | 592 | 473 |
-| 3 000 – 3 200 | 1 011 | 1 008 | 581 | 605 | 485 |
-| 3 200 – 3 400 | 1 037 | 1 030 | 595 | 622 | 498 |
-| 3 400 – 3 600 | 1 064 | 1 052 | 610 | 639 | 507 |
-| 3 600 – 3 800 | 1 092 | 1 075 | 624 | 657 | 530 |
-| 3 800 – 4 000 | 1 120 | 1 096 | 639 | 675 | 544 |
-| 4 000 – 4 200 | 1 149 | 1 122 | 656 | 695 | 559 |
-| 4 200 – 4 400 | 1 181 | 1 152 | 673 | 715 | 575 |
-| 4 400 – 4 600 | 1 213 | 1 186 | 689 | 736 | 589 |
-| 4 600 – 4 800 | 1 246 | 1 223 | 705 | 756 | 611 |
-| 4 800 – 5 000 | 1 281 | 1 262 | 722 | 776 | 635 |
-| 5 000 – 5 500 | 1 316 | 1 304 | 739 | 797 | 658 |
-| 5 500 – 6 000 | 1 356 | 1 344 | 755 | 819 | 683 |
-| 6 000 – 6 500 | 1 401 | 1 385 | 770 | 842 | 711 |
-| 6 500 – 7 000 | 1 449 | 1 425 | 783 | 865 | 741 |
-| 7 000 – 7 500 | 1 498 | 1 467 | 798 | 889 | 773 |
-| 7 500 – 8 000 | 1 547 | 1 508 | 813 | 913 | 798 |
-| 8 000 – 8 500 | 1 597 | 1 548 | 828 | 937 | 829 |
-| 8 500 – 9 000 | 1 646 | 1 589 | 842 | 962 | 856 |
-| 9 000 – 9 500 | 1 696 | 1 631 | 856 | 986 | 887 |
-| 9 500 – 10 000 | 1 746 | 1 671 | 871 | 1 010 | 909 |
-| 10 000 – 10 500 | 1 796 | 1 712 | 885 | 1 036 | 938 |
-| 10 500 – 11 000 | 1 845 | 1 752 | 900 | 1 060 | 963 |
-| 11 000 – 11 500 | 1 895 | 1 794 | 915 | 1 083 | 978 |
-| 11 500 – 12 000 | 1 945 | 1 835 | 930 | 1 108 | 997 |
-| 12 000 – 12 500 | 1 995 | 1 874 | 944 | 1 132 | 1 016 |
-| 12 500 – 13 000 | 2 047 | 1 915 | 959 | 1 155 | 1 034 |
-| 13 000 – 13 500 | 2 099 | 1 952 | 974 | 1 179 | 1 050 |
-| 13 500 – 14 000 | 2 150 | 1 991 | 988 | 1 201 | 1 073 |
-| 14 000 – 14 500 | 2 201 | 2 028 | 1 002 | 1 223 | 1 097 |
-| 14 500 – 15 000 | 2 252 | 2 066 | 1 015 | 1 245 | 1 122 |
-| 15 000 – 15 500 | 2 303 | 2 105 | 1 029 | 1 268 | 1 141 |
-| 15 500 – 16 000 | 2 352 | 2 142 | 1 042 | 1 290 | 1 164 |
-| 16 000 – 16 500 | 2 400 | 2 180 | 1 056 | 1 312 | 1 187 |
-| 16 500 – 17 000 | 2 449 | 2 218 | 1 070 | 1 334 | 1 213 |
-| 17 000 – 17 500 | 2 497 | 2 257 | 1 082 | 1 357 | 1 239 |
-| 17 500 – 18 000 | 2 542 | 2 296 | 1 095 | 1 378 | 1 261 |
-| 18 000 – 18 500 | 2 587 | 2 336 | 1 108 | 1 399 | 1 287 |
-| 18 500 – 19 000 | 2 631 | 2 377 | 1 119 | 1 420 | 1 310 |
-| 19 000 – 19 500 | 2 676 | 2 418 | 1 131 | 1 440 | 1 332 |
-| 19 500 – 20 000 | 2 718 | 2 460 | 1 143 | 1 461 | 1 359 |
-| 20 000 – 20 500 | 2 757 | 2 500 | 1 155 | 1 482 | 1 379 |
-| 20 500 – 21 000 | 2 797 | 2 541 | 1 168 | 1 503 | 1 404 |
-| 21 000 – 21 500 | 2 835 | 2 579 | 1 181 | 1 522 | 1 426 |
-| 21 500 – 22 000 | 2 873 | 2 617 | 1 194 | 1 543 | 1 450 |
-| 22 000 – 22 500 | 2 912 | 2 654 | 1 206 | 1 563 | 1 474 |
-| 22 500 – 23 000 | 2 950 | 2 690 | 1 219 | 1 584 | 1 499 |
-| 23 000 – 23 500 | 2 988 | 2 726 | 1 232 | 1 605 | 1 522 |
-| 23 500 – 24 000 | 3 025 | 2 761 | 1 246 | 1 627 | 1 546 |
-| 24 000 – 24 500 | 3 062 | 2 798 | 1 259 | 1 649 | 1 571 |
-| 24 500 – 25 000 | 3 095 | 2 835 | 1 273 | 1 670 | 1 594 |
-| 25 000 – 25 500 | 3 127 | 2 871 | 1 288 | 1 692 | 1 619 |
-| 25 500 – 26 000 | 3 156 | 2 908 | 1 303 | 1 716 | 1 645 |
-| 26 000 – 26 500 | 3 181 | 2 945 | 1 320 | 1 739 | 1 671 |
-| 26 500 – 27 000 | 3 204 | 2 982 | 1 337 | 1 763 | 1 694 |
-| 27 000 – 27 500 | 3 227 | 3 021 | 1 355 | 1 789 | 1 720 |
-| 27 500 – 28 000 | 3 249 | 3 059 | 1 375 | 1 814 | 1 744 |
-| 28 000 – 28 500 | 3 271 | 3 099 | 1 394 | 1 838 | 1 769 |
-| 28 500 – 29 000 | 3 295 | 3 137 | 1 414 | 1 863 | 1 794 |
-| 29 000 – 29 500 | 3 317 | 3 177 | 1 434 | 1 887 | 1 823 |
-| 29 500 – 30 000 | 3 338 | 3 219 | 1 454 | 1 913 | 1 843 |
-| 30 000 – 31 000 | 3 360 | 3 261 | 1 474 | 1 937 | 1 870 |
-| 31 000 – 32 000 | 3 383 | 3 305 | 1 495 | 1 961 | 1 898 |
-| 32 000 – 33 000 | 3 403 | 3 350 | 1 515 | 1 986 | 1 923 |
-| 33 000 – 34 000 | 3 426 | 3 396 | 1 535 | 2 010 | 1 946 |
-| 34 000 – 35 000 | 3 447 | 3 444 | 1 556 | 2 035 | 1 974 |
-| 35 000 – 36 000 | 3 469 | 3 493 | 1 577 | 2 060 | 1 998 |
-| 36 000 – 37 000 | 3 491 | 3 543 | 1 598 | 2 084 | 2 019 |
-| 37 000 – 38 000 | 3 513 | 3 604 | 1 620 | 2 108 | 2 049 |
-| 38 000 – 39 000 | 3 535 | 3 669 | 1 641 | 2 133 | 2 074 |
-| 39 000 – 40 000 | 3 556 | 3 740 | 1 663 | 2 158 | 2 107 |
-| für jede weiteren<br> angefangenen<br> 2 000 über 40 000 | <br><br> 30 | <br><br> 114 | <br><br> 45 | <br><br> 48 | <br><br> 44 |
-| höchstens jedoch | 4 100 | 4 100 | 4 100 | 4 100 | 4 100 |
+| 0 – 300 | 403 | 439 | 251 | 218 | 233 |
+| 300 – 400 | 417 | 463 | 265 | 226 | 239 |
+| 400 – 500 | 433 | 485 | 280 | 237 | 247 |
+| 500 – 600 | 451 | 508 | 294 | 248 | 251 |
+| 600 – 700 | 469 | 533 | 307 | 259 | 263 |
+| 700 – 800 | 488 | 556 | 321 | 274 | 272 |
+| 800 – 900 | 513 | 579 | 334 | 291 | 288 |
+| 900 – 1 000 | 537 | 601 | 347 | 310 | 298 |
+| 1 000 – 1 100 | 563 | 625 | 359 | 327 | 308 |
+| 1 100 – 1 200 | 588 | 648 | 373 | 346 | 320 |
+| 1 200 – 1 300 | 613 | 671 | 387 | 365 | 330 |
+| 1 300 – 1 400 | 640 | 693 | 398 | 384 | 340 |
+| 1 400 – 1 500 | 666 | 716 | 411 | 403 | 351 |
+| 1 500 – 1 600 | 692 | 738 | 424 | 421 | 364 |
+| 1 600 – 1 700 | 719 | 761 | 436 | 439 | 370 |
+| 1 700 – 1 800 | 746 | 782 | 448 | 457 | 381 |
+| 1 800 – 1 900 | 773 | 805 | 462 | 474 | 388 |
+| 1 900 – 2 000 | 799 | 828 | 472 | 489 | 399 |
+| 2 000 – 2 100 | 827 | 851 | 486 | 502 | 405 |
+| 2 100 – 2 200 | 853 | 873 | 499 | 513 | 415 |
+| 2 200 – 2 300 | 880 | 897 | 511 | 525 | 421 |
+| 2 300 – 2 400 | 905 | 919 | 524 | 536 | 431 |
+| 2 400 – 2 500 | 931 | 942 | 537 | 548 | 442 |
+| 2 500 – 2 600 | 959 | 964 | 550 | 561 | 449 |
+| 2 600 – 2 700 | 985 | 987 | 562 | 572 | 460 |
+| 2 700 – 2 800 | 1 013 | 1 009 | 575 | 584 | 467 |
+| 2 800 – 2 900 | 1 038 | 1 033 | 587 | 596 | 477 |
+| 2 900 – 3 000 | 1 065 | 1 054 | 600 | 609 | 491 |
+| 3 000 – 3 200 | 1 092 | 1 079 | 615 | 623 | 504 |
+| 3 200 – 3 400 | 1 120 | 1 102 | 630 | 640 | 517 |
+| 3 400 – 3 600 | 1 149 | 1 126 | 646 | 658 | 527 |
+| 3 600 – 3 800 | 1 179 | 1 150 | 661 | 676 | 550 |
+| 3 800 – 4 000 | 1 210 | 1 173 | 677 | 695 | 565 |
+| 4 000 – 4 200 | 1 241 | 1 201 | 695 | 715 | 581 |
+| 4 200 – 4 400 | 1 275 | 1 233 | 713 | 736 | 597 |
+| 4 400 – 4 600 | 1 310 | 1 269 | 730 | 757 | 612 |
+| 4 600 – 4 800 | 1 346 | 1 309 | 747 | 778 | 635 |
+| 4 800 – 5 000 | 1 383 | 1 350 | 765 | 799 | 660 |
+| 5 000 – 5 500 | 1 421 | 1 395 | 783 | 820 | 683 |
+| 5 500 – 6 000 | 1 464 | 1 438 | 800 | 843 | 709 |
+| 6 000 – 6 500 | 1 513 | 1 482 | 815 | 866 | 738 |
+| 6 500 – 7 000 | 1 565 | 1 525 | 829 | 890 | 770 |
+| 7 000 – 7 500 | 1 618 | 1 570 | 845 | 915 | 803 |
+| 7 500 – 8 000 | 1 671 | 1 614 | 861 | 939 | 829 |
+| 8 000 – 8 500 | 1 725 | 1 656 | 877 | 964 | 861 |
+| 8 500 – 9 000 | 1 778 | 1 700 | 892 | 990 | 889 |
+| 9 000 – 9 500 | 1 832 | 1 745 | 907 | 1 015 | 921 |
+| 9 500 – 10 000 | 1 886 | 1 788 | 922 | 1 039 | 944 |
+| 10 000 – 10 500 | 1 940 | 1 832 | 937 | 1 066 | 974 |
+| 10 500 – 11 000 | 1 993 | 1 875 | 953 | 1 091 | 1 000 |
+| 11 000 – 11 500 | 2 047 | 1 920 | 969 | 1 114 | 1 016 |
+| 11 500 – 12 000 | 2 101 | 1 963 | 985 | 1 140 | 1 036 |
+| 12 000 – 12 500 | 2 155 | 2 005 | 1 000 | 1 165 | 1 055 |
+| 12 500 – 13 000 | 2 211 | 2 049 | 1 016 | 1 188 | 1 074 |
+| 13 000 – 13 500 | 2 267 | 2 089 | 1 031 | 1 213 | 1 091 |
+| 13 500 – 14 000 | 2 322 | 2 130 | 1 046 | 1 236 | 1 114 |
+| 14 000 – 14 500 | 2 377 | 2 170 | 1 061 | 1 258 | 1 139 |
+| 14 500 – 15 000 | 2 432 | 2 211 | 1 075 | 1 281 | 1 165 |
+| 15 000 – 15 500 | 2 487 | 2 252 | 1 090 | 1 305 | 1 185 |
+| 15 500 – 16 000 | 2 540 | 2 292 | 1 103 | 1 327 | 1 209 |
+| 16 000 – 16 500 | 2 592 | 2 333 | 1 118 | 1 350 | 1 233 |
+| 16 500 – 17 000 | 2 645 | 2 373 | 1 133 | 1 373 | 1 260 |
+| 17 000 – 17 500 | 2 697 | 2 415 | 1 146 | 1 396 | 1 287 |
+| 17 500 – 18 000 | 2 745 | 2 457 | 1 160 | 1 418 | 1 310 |
+| 18 000 – 18 500 | 2 794 | 2 500 | 1 173 | 1 440 | 1 337 |
+| 18 500 – 19 000 | 2 841 | 2 543 | 1 185 | 1 461 | 1 361 |
+| 19 000 – 19 500 | 2 890 | 2 587 | 1 198 | 1 482 | 1 383 |
+| 19 500 – 20 000 | 2 935 | 2 632 | 1 210 | 1 503 | 1 412 |
+| 20 000 – 20 500 | 2 978 | 2 675 | 1 223 | 1 525 | 1 432 |
+| 20 500 – 21 000 | 3 021 | 2 719 | 1 237 | 1 547 | 1 458 |
+| 21 000 – 21 500 | 3 062 | 2 760 | 1 251 | 1 566 | 1 481 |
+| 21 500 – 22 000 | 3 103 | 2 800 | 1 264 | 1 588 | 1 506 |
+| 22 000 – 22 500 | 3 145 | 2 840 | 1 277 | 1 608 | 1 531 |
+| 22 500 – 23 000 | 3 186 | 2 878 | 1 291 | 1 630 | 1 557 |
+| 23 000 – 23 500 | 3 227 | 2 917 | 1 305 | 1 652 | 1 581 |
+| 23 500 – 24 000 | 3 267 | 2 954 | 1 320 | 1 674 | 1 606 |
+| 24 000 – 24 500 | 3 307 | 2 994 | 1 333 | 1 697 | 1 632 |
+| 24 500 – 25 000 | 3 343 | 3 033 | 1 348 | 1 718 | 1 656 |
+| 25 000 – 25 500 | 3 377 | 3 072 | 1 364 | 1 741 | 1 682 |
+| 25 500 – 26 000 | 3 408 | 3 112 | 1 380 | 1 766 | 1 709 |
+| 26 000 – 26 500 | 3 435 | 3 151 | 1 398 | 1 789 | 1 736 |
+| 26 500 – 27 000 | 3 460 | 3 191 | 1 416 | 1 814 | 1 759 |
+| 27 000 – 27 500 | 3 485 | 3 232 | 1 435 | 1 841 | 1 786 |
+| 27 500 – 28 000 | 3 509 | 3 273 | 1 456 | 1 867 | 1 811 |
+| 28 000 – 28 500 | 3 533 | 3 316 | 1 476 | 1 891 | 1 837 |
+| 28 500 – 29 000 | 3 559 | 3 357 | 1 497 | 1 917 | 1 863 |
+| 29 000 – 29 500 | 3 582 | 3 399 | 1 519 | 1 942 | 1 893 |
+| 29 500 – 30 000 | 3 605 | 3 444 | 1 540 | 1 968 | 1 914 |
+| 30 000 – 31 000 | 3 629 | 3 489 | 1 561 | 1 993 | 1 942 |
+| 31 000 – 32 000 | 3 654 | 3 536 | 1 583 | 2 018 | 1 971 |
+| 32 000 – 33 000 | 3 675 | 3 585 | 1 604 | 2 044 | 1 997 |
+| 33 000 – 34 000 | 3 700 | 3 634 | 1 626 | 2 068 | 2 021 |
+| 34 000 – 35 000 | 3 723 | 3 685 | 1 648 | 2 094 | 2 050 |
+| 35 000 – 36 000 | 3 747 | 3 738 | 1 670 | 2 120 | 2 075 |
+| 36 000 – 37 000 | 3 770 | 3 791 | 1 692 | 2 144 | 2 097 |
+| 37 000 – 38 000 | 3 794 | 3 856 | 1 716 | 2 169 | 2 128 |
+| 38 000 – 39 000 | 3 818 | 3 926 | 1 738 | 2 195 | 2 154 |
+| 39 000 – 40 000 | 3 840 | 4 002 | 1 761 | 2 221 | 2 188 |
+| für jede weitere<br> angefangene<br> Bruttoraumzahl<br> von 2 000 | <br><br><br> 32 | <br><br><br> 122 | <br><br><br> 48 | <br><br><br> 49 | <br><br><br> 46 |
+| höchstens jedoch | 4 285 | 4 285 | 4 285 | 4 285 | 4 285 |
 
 | Bruttoraumzahl | Nord-Ostsee-Kanal<br> Euro | Kieler Förde<br> Euro | Trave<br> Euro | Flensburger Förde<br> Euro |
 | --- | --- | --- | --- | --- |
 | über – bis | 1 | 2 | 3 | 4 |
-| 0 – 300 | 1 388 | 268 | 147 | 159 |
-| 300 – 400 | 1 392 | 271 | 151 | 199 |
-| 400 – 500 | 1 394 | 275 | 155 | 245 |
-| 500 – 600 | 1 395 | 278 | 161 | 302 |
-| 600 – 700 | 1 439 | 280 | 174 | 343 |
-| 700 – 800 | 1 478 | 282 | 186 | 379 |
-| 800 – 900 | 1 523 | 287 | 195 | 421 |
-| 900 – 1 000 | 1 568 | 290 | 209 | 465 |
-| 1 000 – 1 100 | 1 611 | 292 | 220 | 485 |
-| 1 100 – 1 200 | 1 661 | 293 | 234 | 504 |
-| 1 200 – 1 300 | 1 708 | 296 | 244 | 539 |
-| 1 300 – 1 400 | 1 760 | 298 | 261 | 578 |
-| 1 400 – 1 500 | 1 803 | 299 | 272 | 596 |
-| 1 500 – 1 600 | 1 847 | 304 | 282 | 634 |
-| 1 600 – 1 700 | 1 893 | 312 | 292 | 696 |
-| 1 700 – 1 800 | 1 933 | 321 | 309 | 718 |
-| 1 800 – 1 900 | 1 975 | 325 | 321 | 734 |
-| 1 900 – 2 000 | 2 013 | 334 | 333 | 750 |
-| 2 000 – 2 100 | 2 045 | 344 | 344 | 753 |
-| 2 100 – 2 200 | 2 084 | 356 | 353 | 790 |
-| 2 200 – 2 300 | 2 111 | 365 | 366 | 832 |
-| 2 300 – 2 400 | 2 152 | 375 | 378 | 859 |
-| 2 400 – 2 500 | 2 185 | 385 | 393 | 895 |
-| 2 500 – 2 600 | 2 218 | 401 | 402 | 925 |
-| 2 600 – 2 700 | 2 259 | 411 | 421 | 958 |
-| 2 700 – 2 800 | 2 289 | 422 | 435 | 993 |
-| 2 800 – 2 900 | 2 343 | 433 | 455 | 1 026 |
-| 2 900 – 3 000 | 2 397 | 449 | 469 | 1 037 |
-| 3 000 – 3 200 | 2 450 | 465 | 475 | 1 050 |
-| 3 200 – 3 400 | 2 497 | 474 | 492 | 1 065 |
-| 3 400 – 3 600 | 2 548 | 489 | 500 | 1 099 |
-| 3 600 – 3 800 | 2 606 | 501 | 515 | 1 125 |
-| 3 800 – 4 000 | 2 664 | 515 | 534 | 1 162 |
-| 4 000 – 4 200 | 2 723 | 524 | 539 | 1 170 |
-| 4 200 – 4 400 | 2 783 | 537 | 557 | 1 197 |
-| 4 400 – 4 600 | 2 838 | 551 | 570 | 1 239 |
-| 4 600 – 4 800 | 2 918 | 572 | 580 | 1 263 |
-| 4 800 – 5 000 | 2 991 | 588 | 596 | 1 298 |
-| 5 000 – 5 500 | 3 070 | 611 | 623 | 1 348 |
-| 5 500 – 6 000 | 3 153 | 626 | 645 | 1 421 |
-| 6 000 – 6 500 | 3 237 | 650 | 668 | 1 459 |
-| 6 500 – 7 000 | 3 320 | 669 | 692 | 1 506 |
-| 7 000 – 7 500 | 3 412 | 686 | 708 | 1 524 |
-| 7 500 – 8 000 | 3 502 | 699 | 734 | 1 558 |
-| 8 000 – 8 500 | 3 595 | 709 | 751 | 1 650 |
-| 8 500 – 9 000 | 3 684 | 725 | 774 | 1 727 |
-| 9 000 – 9 500 | 3 771 | 738 | 794 | 1 774 |
-| 9 500 – 10 000 | 3 870 | 748 | 814 | 1 820 |
-| 10 000 – 10 500 | 3 960 | 759 | 833 | 1 897 |
-| 10 500 – 11 000 | 4 056 | 775 | 852 | 1 936 |
-| 11 000 – 11 500 | 4 148 | 798 | 871 | 1 979 |
-| 11 500 – 12 000 | 4 225 | 807 | 892 | 2 021 |
-| 12 000 – 12 500 | 4 297 | 819 | 901 | 2 025 |
-| 12 500 – 13 000 | 4 371 | 828 | 909 | 2 105 |
-| 13 000 – 13 500 | 4 444 | 836 | 918 | 2 180 |
-| 13 500 – 14 000 | 4 511 | 847 | 928 | 2 224 |
-| 14 000 – 14 500 | 4 562 | 858 | 937 | 2 265 |
-| 14 500 – 15 000 | 4 607 | 869 | 951 | 2 287 |
-| 15 000 – 15 500 | 4 651 | 877 | 957 | 2 320 |
-| 15 500 – 16 000 | 4 694 | 888 | 962 | 2 387 |
-| 16 000 – 16 500 | 4 740 | 897 | 976 | 2 423 |
-| 16 500 – 17 000 | 4 782 | 908 | 982 | 2 453 |
-| 17 000 – 17 500 | 5 003 | 920 | 992 | 2 530 |
-| 17 500 – 18 000 | 5 021 | 931 | 1 002 | 2 596 |
-| 18 000 – 18 500 | 5 039 | 944 | 1 011 | 2 638 |
-| 18 500 – 19 000 | 5 058 | 953 | 1 020 | 2 677 |
-| 19 000 – 19 500 | 5 077 | 967 | 1 032 | 2 719 |
-| 19 500 – 20 000 | 5 095 | 976 | 1 042 | 2 760 |
-| 20 000 – 20 500 | 5 114 | 990 | 1 056 | 2 784 |
-| 20 500 – 21 000 | 5 134 | 1 002 | 1 063 | 2 833 |
-| 21 000 – 21 500 | 5 152 | 1 013 | 1 069 | 2 884 |
-| 21 500 – 22 000 | 5 170 | 1 022 | 1 081 | 2 932 |
-| 22 000 – 22 500 | 5 190 | 1 036 | 1 095 | 2 983 |
-| 22 500 – 23 000 | 5 205 | 1 044 | 1 099 | 3 032 |
-| 23 000 – 23 500 | 5 226 | 1 059 | 1 107 | 3 088 |
-| 23 500 – 24 000 | 5 247 | 1 072 | 1 118 | 3 142 |
-| 24 000 – 24 500 | 5 264 | 1 083 | 1 126 | 3 195 |
-| 24 500 – 25 000 | 5 282 | 1 094 | 1 137 | 3 246 |
-| 25 000 – 25 500 | 5 305 | 1 111 | 1 142 | 3 305 |
-| 25 500 – 26 000 | 5 319 | 1 125 | 1 152 | 3 359 |
-| 26 000 – 26 500 | 5 336 | 1 135 | 1 162 | 3 422 |
-| 26 500 – 27 000 | 5 357 | 1 147 | 1 172 | 3 478 |
-| 27 000 – 27 500 | 5 374 | 1 162 | 1 179 | 3 538 |
-| 27 500 – 28 000 | 5 394 | 1 173 | 1 192 | 3 603 |
-| 28 000 – 28 500 | 5 414 | 1 185 | 1 201 | 3 662 |
-| 28 500 – 29 000 | 5 432 | 1 202 | 1 212 | 3 729 |
-| 29 000 – 29 500 | 5 451 | 1 213 | 1 218 | 3 792 |
-| 29 500 – 30 000 | 5 470 | 1 227 | 1 223 | 3 801 |
-| 30 000 – 31 000 | 5 491 | 1 239 | 1 242 | 3 811 |
-| 31 000 – 32 000 | 5 507 | 1 254 | 1 258 | 3 822 |
-| 32 000 – 33 000 | 5 526 | 1 266 | 1 277 | 3 828 |
-| 33 000 – 34 000 | 5 547 | 1 278 | 1 294 | 3 840 |
-| 34 000 – 35 000 | 5 564 | 1 297 | 1 309 | 3 849 |
-| 35 000 – 36 000 | 5 583 | 1 306 | 1 330 | 3 857 |
-| 36 000 – 37 000 | 5 602 | 1 317 | 1 346 | 3 868 |
-| 37 000 – 38 000 | 5 620 | 1 343 | 1 363 | 3 877 |
-| 38 000 – 39 000 | 5 640 | 1 375 | 1 378 | 3 886 |
-| 39 000 – 40 000 | 5 656 | 1 390 | 1 397 | 3 895 |
-| für jede weiteren<br> angefangenen<br> 2 000 über 40 000 | <br><br> 38 | <br><br> 28 | <br><br> 31 | <br><br> 25 |
-| höchstens jedoch | 6 371 | 4 024 | 3 705 | 4 323 |
+| 0 – 300 | 1 457 | 278 | 147 | 167 |
+| 300 – 400 | 1 462 | 281 | 151 | 209 |
+| 400 – 500 | 1 464 | 286 | 155 | 258 |
+| 500 – 600 | 1 465 | 289 | 161 | 318 |
+| 600 – 700 | 1 511 | 291 | 174 | 361 |
+| 700 – 800 | 1 552 | 293 | 186 | 399 |
+| 800 – 900 | 1 599 | 298 | 195 | 443 |
+| 900 – 1 000 | 1 646 | 301 | 209 | 489 |
+| 1 000 – 1 100 | 1 692 | 303 | 220 | 510 |
+| 1 100 – 1 200 | 1 744 | 304 | 234 | 530 |
+| 1 200 – 1 300 | 1 793 | 307 | 244 | 567 |
+| 1 300 – 1 400 | 1 848 | 310 | 261 | 608 |
+| 1 400 – 1 500 | 1 893 | 311 | 272 | 627 |
+| 1 500 – 1 600 | 1 939 | 316 | 282 | 667 |
+| 1 600 – 1 700 | 1 988 | 324 | 292 | 732 |
+| 1 700 – 1 800 | 2 030 | 333 | 309 | 756 |
+| 1 800 – 1 900 | 2 074 | 338 | 321 | 772 |
+| 1 900 – 2 000 | 2 114 | 347 | 333 | 789 |
+| 2 000 – 2 100 | 2 147 | 357 | 344 | 792 |
+| 2 100 – 2 200 | 2 188 | 370 | 353 | 831 |
+| 2 200 – 2 300 | 2 217 | 379 | 366 | 876 |
+| 2 300 – 2 400 | 2 260 | 389 | 378 | 904 |
+| 2 400 – 2 500 | 2 294 | 400 | 393 | 942 |
+| 2 500 – 2 600 | 2 329 | 416 | 402 | 973 |
+| 2 600 – 2 700 | 2 372 | 427 | 421 | 1 008 |
+| 2 700 – 2 800 | 2 403 | 438 | 435 | 1 045 |
+| 2 800 – 2 900 | 2 460 | 450 | 455 | 1 080 |
+| 2 900 – 3 000 | 2 517 | 466 | 469 | 1 091 |
+| 3 000 – 3 200 | 2 573 | 483 | 475 | 1 105 |
+| 3 200 – 3 400 | 2 622 | 492 | 492 | 1 121 |
+| 3 400 – 3 600 | 2 675 | 508 | 500 | 1 157 |
+| 3 600 – 3 800 | 2 736 | 520 | 515 | 1 184 |
+| 3 800 – 4 000 | 2 797 | 535 | 534 | 1 223 |
+| 4 000 – 4 200 | 2 859 | 544 | 539 | 1 231 |
+| 4 200 – 4 400 | 2 922 | 558 | 557 | 1 260 |
+| 4 400 – 4 600 | 2 980 | 572 | 570 | 1 304 |
+| 4 600 – 4 800 | 3 064 | 594 | 580 | 1 329 |
+| 4 800 – 5 000 | 3 141 | 611 | 596 | 1 366 |
+| 5 000 – 5 500 | 3 224 | 635 | 623 | 1 419 |
+| 5 500 – 6 000 | 3 311 | 650 | 645 | 1 495 |
+| 6 000 – 6 500 | 3 399 | 675 | 668 | 1 535 |
+| 6 500 – 7 000 | 3 486 | 695 | 692 | 1 585 |
+| 7 000 – 7 500 | 3 583 | 713 | 708 | 1 604 |
+| 7 500 – 8 000 | 3 677 | 726 | 734 | 1 640 |
+| 8 000 – 8 500 | 3 775 | 736 | 751 | 1 736 |
+| 8 500 – 9 000 | 3 868 | 753 | 774 | 1 817 |
+| 9 000 – 9 500 | 3 960 | 767 | 794 | 1 867 |
+| 9 500 – 10 000 | 4 064 | 777 | 814 | 1 915 |
+| 10 000 – 10 500 | 4 158 | 788 | 833 | 1 996 |
+| 10 500 – 11 000 | 4 259 | 805 | 852 | 2 037 |
+| 11 000 – 11 500 | 4 355 | 829 | 871 | 2 083 |
+| 11 500 – 12 000 | 4 436 | 838 | 892 | 2 127 |
+| 12 000 – 12 500 | 4 512 | 851 | 901 | 2 131 |
+| 12 500 – 13 000 | 4 590 | 860 | 909 | 2 215 |
+| 13 000 – 13 500 | 4 666 | 868 | 918 | 2 294 |
+| 13 500 – 14 000 | 4 737 | 880 | 928 | 2 341 |
+| 14 000 – 14 500 | 4 790 | 891 | 937 | 2 384 |
+| 14 500 – 15 000 | 4 837 | 903 | 951 | 2 407 |
+| 15 000 – 15 500 | 4 884 | 911 | 957 | 2 442 |
+| 15 500 – 16 000 | 4 929 | 922 | 962 | 2 512 |
+| 16 000 – 16 500 | 4 977 | 932 | 976 | 2 550 |
+| 16 500 – 17 000 | 5 021 | 943 | 982 | 2 582 |
+| 17 000 – 17 500 | 5 253 | 956 | 992 | 2 663 |
+| 17 500 – 18 000 | 5 272 | 967 | 1 002 | 2 732 |
+| 18 000 – 18 500 | 5 291 | 980 | 1 011 | 2 776 |
+| 18 500 – 19 000 | 5 311 | 990 | 1 020 | 2 817 |
+| 19 000 – 19 500 | 5 331 | 1 004 | 1 032 | 2 861 |
+| 19 500 – 20 000 | 5 350 | 1 014 | 1 042 | 2 905 |
+| 20 000 – 20 500 | 5 370 | 1 028 | 1 056 | 2 930 |
+| 20 500 – 21 000 | 5 391 | 1 041 | 1 063 | 2 981 |
+| 21 000 – 21 500 | 5 410 | 1 052 | 1 069 | 3 035 |
+| 21 500 – 22 000 | 5 429 | 1 062 | 1 081 | 3 086 |
+| 22 000 – 22 500 | 5 450 | 1 076 | 1 095 | 3 139 |
+| 22 500 – 23 000 | 5 465 | 1 084 | 1 099 | 3 191 |
+| 23 000 – 23 500 | 5 487 | 1 100 | 1 107 | 3 250 |
+| 23 500 – 24 000 | 5 509 | 1 113 | 1 118 | 3 307 |
+| 24 000 – 24 500 | 5 527 | 1 125 | 1 126 | 3 362 |
+| 24 500 – 25 000 | 5 546 | 1 136 | 1 137 | 3 416 |
+| 25 000 – 25 500 | 5 570 | 1 154 | 1 142 | 3 478 |
+| 25 500 – 26 000 | 5 585 | 1 168 | 1 152 | 3 535 |
+| 26 000 – 26 500 | 5 603 | 1 179 | 1 162 | 3 601 |
+| 26 500 – 27 000 | 5 625 | 1 191 | 1 172 | 3 660 |
+| 27 000 – 27 500 | 5 643 | 1 207 | 1 179 | 3 723 |
+| 27 500 – 28 000 | 5 664 | 1 218 | 1 192 | 3 792 |
+| 28 000 – 28 500 | 5 685 | 1 231 | 1 201 | 3 854 |
+| 28 500 – 29 000 | 5 704 | 1 248 | 1 212 | 3 924 |
+| 29 000 – 29 500 | 5 724 | 1 260 | 1 218 | 3 991 |
+| 29 500 – 30 000 | 5 744 | 1 274 | 1 223 | 4 000 |
+| 30 000 – 31 000 | 5 766 | 1 287 | 1 242 | 4 011 |
+| 31 000 – 32 000 | 5 782 | 1 302 | 1 258 | 4 022 |
+| 32 000 – 33 000 | 5 802 | 1 315 | 1 277 | 4 029 |
+| 33 000 – 34 000 | 5 824 | 1 327 | 1 294 | 4 041 |
+| 34 000 – 35 000 | 5 842 | 1 347 | 1 309 | 4 051 |
+| 35 000 – 36 000 | 5 862 | 1 356 | 1 330 | 4 059 |
+| 36 000 – 37 000 | 5 882 | 1 368 | 1 346 | 4 071 |
+| 37 000 – 38 000 | 5 901 | 1 395 | 1 363 | 4 080 |
+| 38 000 – 39 000 | 5 922 | 1 428 | 1 378 | 4 090 |
+| 39 000 – 40 000 | 5 939 | 1 444 | 1 397 | 4 099 |
+| für jede weitere<br> angefangene<br> Bruttoraumzahl<br> von 2 000 | <br><br><br> 40 | <br><br><br> 29 | <br><br><br> 31 | <br><br><br> 26 |
+| höchstens jedoch | 6 690 | 4 180 | 3 705 | 4 550 |
 
 | Bruttoraumzahl | Wismar<br> Euro | Rostock<br> Euro | Stralsund<br> Euro |
 | --- | --- | --- | --- |
 | über – bis | 1 | 2 | 3 |
-| 0 – 300 | 39 | 39 | 43 |
-| 300 – 400 | 55 | 45 | 64 |
-| 400 – 500 | 66 | 60 | 90 |
-| 500 – 600 | 115 | 101 | 112 |
-| 600 – 700 | 131 | 118 | 136 |
-| 700 – 800 | 160 | 137 | 162 |
-| 800 – 900 | 193 | 155 | 186 |
-| 900 – 1 000 | 224 | 159 | 210 |
-| 1 000 – 1 100 | 256 | 179 | 228 |
-| 1 100 – 1 200 | 280 | 199 | 249 |
-| 1 200 – 1 300 | 304 | 219 | 268 |
-| 1 300 – 1 400 | 327 | 243 | 288 |
-| 1 400 – 1 500 | 352 | 261 | 306 |
-| 1 500 – 1 600 | 372 | 280 | 325 |
-| 1 600 – 1 700 | 395 | 300 | 345 |
-| 1 700 – 1 800 | 414 | 324 | 363 |
-| 1 800 – 1 900 | 444 | 325 | 381 |
-| 1 900 – 2 000 | 465 | 327 | 401 |
-| 2 000 – 2 100 | 489 | 346 | 421 |
-| 2 100 – 2 200 | 514 | 368 | 436 |
-| 2 200 – 2 300 | 536 | 390 | 454 |
-| 2 300 – 2 400 | 561 | 410 | 470 |
-| 2 400 – 2 500 | 581 | 430 | 487 |
-| 2 500 – 2 600 | 606 | 454 | 505 |
-| 2 600 – 2 700 | 629 | 476 | 526 |
-| 2 700 – 2 800 | 644 | 495 | 552 |
-| 2 800 – 2 900 | 662 | 518 | 572 |
-| 2 900 – 3 000 | 682 | 539 | 596 |
-| 3 000 – 3 200 | 698 | 563 | 622 |
-| 3 200 – 3 400 | 713 | 584 | 649 |
-| 3 400 – 3 600 | 729 | 589 | 678 |
-| 3 600 – 3 800 | 744 | 591 | 708 |
-| 3 800 – 4 000 | 760 | 595 | 735 |
-| 4 000 – 4 200 | 785 | 634 | 763 |
-| 4 200 – 4 400 | 807 | 676 | 792 |
-| 4 400 – 4 600 | 833 | 717 | 824 |
-| 4 600 – 4 800 | 858 | 759 | 849 |
-| 4 800 – 5 000 | 882 | 803 | 879 |
-| 5 000 – 5 500 | 915 | 843 | 907 |
-| 5 500 – 6 000 | 952 | 889 | 935 |
-| 6 000 – 6 500 | 1 078 | 906 | 949 |
-| 6 500 – 7 000 | 1 140 | 973 | 982 |
-| 7 000 – 7 500 | 1 189 | 1 019 | 1 005 |
-| 7 500 – 8 000 | 1 237 | 1 056 | 1 042 |
-| 8 000 – 8 500 | 1 350 | 1 094 | 1 056 |
-| 8 500 – 9 000 | 1 417 | 1 129 | 1 068 |
-| 9 000 – 9 500 | 1 462 | 1 165 | 1 079 |
-| 9 500 – 10 000 | 1 510 | 1 203 | 1 094 |
-| 10 000 – 10 500 | 1 554 | 1 237 | 1 103 |
-| 10 500 – 11 000 | 1 602 | 1 299 | 1 117 |
-| 11 000 – 11 500 | 1 645 | 1 357 | 1 129 |
-| 11 500 – 12 000 | 1 694 | 1 410 | 1 165 |
-| 12 000 – 12 500 | 1 736 | 1 418 | 1 221 |
-| 12 500 – 13 000 | 1 779 | 1 420 | 1 281 |
-| 13 000 – 13 500 | 1 818 | 1 422 | 1 344 |
-| 13 500 – 14 000 | 1 861 | 1 423 | 1 407 |
-| 14 000 – 14 500 | 1 904 | 1 534 | 1 471 |
-| 14 500 – 15 000 | 1 949 | 1 564 | 1 543 |
-| 15 000 – 15 500 | 1 989 | 1 594 | 1 616 |
-| 15 500 – 16 000 | 2 032 | 1 625 | 1 698 |
-| 16 000 – 16 500 | 2 074 | 1 655 | 1 767 |
-| 16 500 – 17 000 | 2 116 | 1 712 | 1 832 |
-| 17 000 – 17 500 | 2 160 | 1 841 | 1 899 |
-| 17 500 – 18 000 | 2 202 | 1 902 | 1 966 |
-| 18 000 – 18 500 | 2 242 | 1 944 | 2 031 |
-| 18 500 – 19 000 | 2 285 | 1 988 | 2 098 |
-| 19 000 – 19 500 | 2 330 | 2 030 | 2 164 |
-| 19 500 – 20 000 | 2 369 | 2 072 | 2 229 |
-| 20 000 – 20 500 | 2 413 | 2 116 | 2 294 |
-| 20 500 – 21 000 | 2 454 | 2 160 | 2 363 |
-| 21 000 – 21 500 | 2 497 | 2 202 | 2 428 |
-| 21 500 – 22 000 | 2 540 | 2 229 | 2 495 |
-| 22 000 – 22 500 | 2 583 | 2 258 | 2 559 |
-| 22 500 – 23 000 | 2 628 | 2 283 | 2 628 |
-| 23 000 – 23 500 | 2 668 | 2 313 | 2 669 |
-| 23 500 – 24 000 | 2 708 | 2 338 | 2 710 |
-| 24 000 – 24 500 | 2 714 | 2 366 | 2 714 |
-| 24 500 – 25 000 | 2 714 | 2 393 | 2 714 |
-| 25 000 – 25 500 | 2 714 | 2 420 | 2 714 |
-| 25 500 – 26 000 | 2 714 | 2 446 | 2 714 |
-| 26 000 – 26 500 | 2 714 | 2 475 | 2 714 |
-| 26 500 – 27 000 | 2 714 | 2 500 | 2 714 |
-| 27 000 – 27 500 | 2 714 | 2 529 | 2 714 |
-| 27 500 – 28 000 | 2 714 | 2 555 | 2 714 |
-| 28 000 – 28 500 | 2 714 | 2 583 | 2 714 |
-| 28 500 – 29 000 | 2 714 | 2 609 | 2 714 |
-| 29 000 – 29 500 | 2 714 | 2 635 | 2 714 |
-| 29 500 – 30 000 | 2 714 | 2 662 | 2 714 |
-| 30 000 – 31 000 | 2 714 | 2 690 | 2 714 |
-| 31 000 – 32 000 | 2 714 | 2 714 | 2 714 |
-| 32 000 – 33 000 | 2 714 | 2 743 | 2 714 |
-| 33 000 – 34 000 | 2 714 | 2 755 | 2 714 |
-| 34 000 – 35 000 | 2 714 | 2 770 | 2 714 |
-| 35 000 – 36 000 | 2 714 | 2 785 | 2 714 |
-| 36 000 – 37 000 | 2 714 | 2 799 | 2 714 |
-| 37 000 – 38 000 | 2 714 | 2 812 | 2 714 |
-| 38 000 – 39 000 | 2 714 | 2 827 | 2 714 |
-| 39 000 – 40 000 | 2 714 | 2 841 | 2 714 |
-| für jede weiteren<br> angefangenen<br> 2 000 über 40 000 | <br><br>– | <br><br> 28 | <br><br>– |
-| höchstens jedoch | 2 714 | 3 480 | 2 714 |
+| 0 – 300 | 40 | 40 | 45 |
+| 300 – 400 | 57 | 47 | 66 |
+| 400 – 500 | 68 | 62 | 93 |
+| 500 – 600 | 119 | 105 | 116 |
+| 600 – 700 | 136 | 122 | 141 |
+| 700 – 800 | 166 | 142 | 168 |
+| 800 – 900 | 200 | 161 | 193 |
+| 900 – 1 000 | 232 | 165 | 218 |
+| 1 000 – 1 100 | 266 | 186 | 237 |
+| 1 100 – 1 200 | 291 | 206 | 258 |
+| 1 200 – 1 300 | 315 | 227 | 278 |
+| 1 300 – 1 400 | 339 | 252 | 299 |
+| 1 400 – 1 500 | 365 | 271 | 317 |
+| 1 500 – 1 600 | 386 | 291 | 337 |
+| 1 600 – 1 700 | 410 | 311 | 358 |
+| 1 700 – 1 800 | 430 | 336 | 377 |
+| 1 800 – 1 900 | 461 | 337 | 395 |
+| 1 900 – 2 000 | 482 | 339 | 416 |
+| 2 000 – 2 100 | 507 | 359 | 437 |
+| 2 100 – 2 200 | 533 | 382 | 452 |
+| 2 200 – 2 300 | 556 | 405 | 471 |
+| 2 300 – 2 400 | 582 | 425 | 488 |
+| 2 400 – 2 500 | 603 | 446 | 505 |
+| 2 500 – 2 600 | 629 | 471 | 524 |
+| 2 600 – 2 700 | 653 | 494 | 546 |
+| 2 700 – 2 800 | 668 | 514 | 573 |
+| 2 800 – 2 900 | 687 | 537 | 593 |
+| 2 900 – 3 000 | 708 | 559 | 618 |
+| 3 000 – 3 200 | 724 | 584 | 645 |
+| 3 200 – 3 400 | 740 | 606 | 673 |
+| 3 400 – 3 600 | 756 | 611 | 703 |
+| 3 600 – 3 800 | 772 | 613 | 735 |
+| 3 800 – 4 000 | 789 | 617 | 763 |
+| 4 000 – 4 200 | 814 | 658 | 792 |
+| 4 200 – 4 400 | 837 | 701 | 822 |
+| 4 400 – 4 600 | 864 | 744 | 855 |
+| 4 600 – 4 800 | 890 | 787 | 881 |
+| 4 800 – 5 000 | 915 | 833 | 912 |
+| 5 000 – 5 500 | 949 | 875 | 941 |
+| 5 500 – 6 000 | 988 | 922 | 970 |
+| 6 000 – 6 500 | 1 118 | 940 | 985 |
+| 6 500 – 7 000 | 1 183 | 1 009 | 1 019 |
+| 7 000 – 7 500 | 1 234 | 1 057 | 1 043 |
+| 7 500 – 8 000 | 1 283 | 1 096 | 1 081 |
+| 8 000 – 8 500 | 1 401 | 1 135 | 1 096 |
+| 8 500 – 9 000 | 1 470 | 1 171 | 1 108 |
+| 9 000 – 9 500 | 1 517 | 1 209 | 1 119 |
+| 9 500 – 10 000 | 1 567 | 1 248 | 1 135 |
+| 10 000 – 10 500 | 1 612 | 1 283 | 1 144 |
+| 10 500 – 11 000 | 1 662 | 1 348 | 1 159 |
+| 11 000 – 11 500 | 1 707 | 1 408 | 1 171 |
+| 11 500 – 12 000 | 1 758 | 1 463 | 1 209 |
+| 12 000 – 12 500 | 1 801 | 1 471 | 1 267 |
+| 12 500 – 13 000 | 1 846 | 1 473 | 1 329 |
+| 13 000 – 13 500 | 1 886 | 1 475 | 1 394 |
+| 13 500 – 14 000 | 1 931 | 1 476 | 1 460 |
+| 14 000 – 14 500 | 1 975 | 1 592 | 1 526 |
+| 14 500 – 15 000 | 2 022 | 1 623 | 1 601 |
+| 15 000 – 15 500 | 2 064 | 1 654 | 1 677 |
+| 15 500 – 16 000 | 2 108 | 1 686 | 1 762 |
+| 16 000 – 16 500 | 2 152 | 1 717 | 1 833 |
+| 16 500 – 17 000 | 2 195 | 1 776 | 1 901 |
+| 17 000 – 17 500 | 2 241 | 1 910 | 1 970 |
+| 17 500 – 18 000 | 2 285 | 1 973 | 2 040 |
+| 18 000 – 18 500 | 2 326 | 2 017 | 2 107 |
+| 18 500 – 19 000 | 2 371 | 2 063 | 2 177 |
+| 19 000 – 19 500 | 2 417 | 2 106 | 2 245 |
+| 19 500 – 20 000 | 2 458 | 2 150 | 2 313 |
+| 20 000 – 20 500 | 2 503 | 2 195 | 2 380 |
+| 20 500 – 21 000 | 2 546 | 2 241 | 2 452 |
+| 21 000 – 21 500 | 2 591 | 2 285 | 2 519 |
+| 21 500 – 22 000 | 2 635 | 2 313 | 2 589 |
+| 22 000 – 22 500 | 2 680 | 2 343 | 2 655 |
+| 22 500 – 23 000 | 2 727 | 2 369 | 2 727 |
+| 23 000 – 23 500 | 2 768 | 2 400 | 2 769 |
+| 23 500 – 24 000 | 2 810 | 2 426 | 2 812 |
+| 24 000 – 24 500 | 2 816 | 2 455 | 2 816 |
+| 24 500 – 25 000 | 2 816 | 2 483 | 2 816 |
+| 25 000 – 25 500 | 2 816 | 2 511 | 2 816 |
+| 25 500 – 26 000 | 2 816 | 2 538 | 2 816 |
+| 26 000 – 26 500 | 2 816 | 2 568 | 2 816 |
+| 26 500 – 27 000 | 2 816 | 2 594 | 2 816 |
+| 27 000 – 27 500 | 2 816 | 2 624 | 2 816 |
+| 27 500 – 28 000 | 2 816 | 2 651 | 2 816 |
+| 28 000 – 28 500 | 2 816 | 2 680 | 2 816 |
+| 28 500 – 29 000 | 2 816 | 2 707 | 2 816 |
+| 29 000 – 29 500 | 2 816 | 2 734 | 2 816 |
+| 29 500 – 30 000 | 2 816 | 2 762 | 2 816 |
+| 30 000 – 31 000 | 2 816 | 2 791 | 2 816 |
+| 31 000 – 32 000 | 2 816 | 2 816 | 2 816 |
+| 32 000 – 33 000 | 2 816 | 2 846 | 2 816 |
+| 33 000 – 34 000 | 2 816 | 2 858 | 2 816 |
+| 34 000 – 35 000 | 2 816 | 2 874 | 2 816 |
+| 35 000 – 36 000 | 2 816 | 2 889 | 2 816 |
+| 36 000 – 37 000 | 2 816 | 2 904 | 2 816 |
+| 37 000 – 38 000 | 2 816 | 2 917 | 2 816 |
+| 38 000 – 39 000 | 2 816 | 2 933 | 2 816 |
+| 39 000 – 40 000 | 2 816 | 2 948 | 2 816 |
+| für jede weitere<br> angefangene<br> Bruttoraumzahl<br> von 2 000 | <br><br><br> – | <br><br><br> 29 | <br><br><br> – |
+| höchstens jedoch | 2 816 | 3 611 | 2 816 |
 
 | Lfd.<br> Nr. | Art der Lotsgelder | Abschnittsnummer | Euro |
 | --- | --- | --- | --- |
 | 1 | Beratungsgeld für das Verholen |  |  |
-|  | Grundbetrag |  | 99 |
-|  | zuzüglich für jede angefangene Bruttoraumzahl von 100 | 1.14 | 3,02 |
+|  | Grundbetrag |  | 103 |
+|  | zuzüglich für jede angefangene Bruttoraumzahl von 100 | 1.14 | 3,14 |
 | 2 | Zusätzliches Beratungsgeld bei einem Bruttoraumgehalt<br> des Fahrzeuges in Registertonnen oder einer Bruttoraumzahl | <br> 1.15 und 1.16 |  |
-|  | bis 2 000 |  | 50 |
-|  | über 2 000 bis 5 000 |  | 80 |
-|  | über 5 000 bis 10 000 |  | 130 |
-|  | über 10 000 bis 20 000 |  | 229 |
-|  | über 20 000 bis 30 000 |  | 295 |
-|  | über 30 000 |  | 360 |
-| 3 | Wartegeld | 2.1 | 102 |
+|  | bis 2 000 |  | 52 |
+|  | über 2 000 bis 5 000 |  | 83 |
+|  | über 5 000 bis 10 000 |  | 135 |
+|  | über 10 000 bis 20 000 |  | 238 |
+|  | über 20 000 bis 30 000 |  | 306 |
+|  | über 30 000 |  | 374 |
+| 3 | Wartegeld | 2.1 | 106 |
 |  | Auslagen: |  |  |
-| 4 | Für vergeblichen Weg | 3.1 | 75 |
-| 5 | Tagegeld | 3.2, 3.3 und 3.4 | 130 |
-| 6 | Ermäßigtes Tagegeld | 3.2.1 | 25 |
-| 7 | Für fehlende Unterkunft | 3.5 | 47 |
-| 8 | Beratungsgeld Baustellenfahrzeuge NOK | 1.17 | 282,51 |
+| 4 | Für vergeblichen Weg | 3.1 | 78 |
+| 5 | Tagegeld | 3.2, 3.3 und 3.4 | 135 |
+| 6 | Ermäßigtes Tagegeld | 3.2.1 | 26 |
+| 7 | Für fehlende Unterkunft | 3.5 | 49 |
+| 8 | Beratungsgeld Baustellenfahrzeuge NOK | 1.17 | 293,43 |

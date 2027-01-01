@@ -495,7 +495,7 @@ Für Leistungsberechtigte des Asylbewerberleistungsgesetzes, auf die bis zum 21.
 
 ### § 16 Sofortzuschlag
 
-Minderjährige Leistungsberechtigte sowie Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 42a Absatz 2 Satz 2 des Zwölften Buches Sozialgesetzbuch zusammenleben, haben Anspruch auf einen monatlichen Sofortzuschlag in Höhe von 25 Euro. Der Sofortzuschlag wird erstmalig für den Monat Juli 2022 erbracht.
+Minderjährige Leistungsberechtigte sowie Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben, unverheiratet sind und mit mindestens einem Elternteil in einer Wohnung im Sinne von § 42a Absatz 2 Satz 2 des Zwölften Buches Sozialgesetzbuch zusammenleben, haben Anspruch auf einen monatlichen Sofortzuschlag in Höhe von 25 Euro. Der Sofortzuschlag wurde erstmals für den Monat Juli 2022 und wird vorbehaltlich des Satzes 3 letztmals für den Monat Dezember 2026 erbracht. Abweichend von Satz 2 ist Satz 1 für Sofortzuschläge, die vor dem 1. Januar 2027 bewilligt worden sind, bis zum Ende des jeweiligen Bewilligungszeitraums, längstens jedoch bis zum Ablauf des 31. Mai 2027, weiter anzuwenden. Soweit die Bewilligung des Sofortzuschlags über den 31. Mai 2027 hinausreicht, wird sie mit Ablauf dieses Tages unwirksam. Die leistungsberechtigte Person ist über die Unwirksamkeit der Bewilligung des Sofortzuschlags zu unterrichten.
 
 ### § 17 Einmalzahlung für den Monat Juli 2022
 

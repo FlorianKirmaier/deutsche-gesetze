@@ -75,7 +75,7 @@ Die Angaben nach Satz 1 Nr. 3 und 4 können unter Verwendung eines Straftatensch
 
 - 1. die mitteilende Stelle,
 
-- 2. die sachbearbeitende Stelle der Polizei, der Zoll- und der Steuerfahndung,
+- 2. die sachbearbeitende Stelle der Polizei, der Zollverwaltung- und der Steuerfahndung,
 
 - 3. die Aktenzeichen und Tagebuchnummern der in den Nummern 1 und 2 bezeichneten Stellen.
 
@@ -117,7 +117,13 @@ Die Berichtigung, Löschung und Einschränkung der Verarbeitung der gespeicherte
 
 - 3. die Finanzbehörden in steuerstrafrechtlichen Ermittlungsverfahren der Staatsanwaltschaft (§ 402 der Abgabenordnung),
 
-- 4. die Steuer- und Zollfahndungsdienststellen, soweit sie im Einzelfall strafverfolgend tätig sind,
+- 4. die Steuerfahndungsdienststellen, soweit sie im Einzelfall strafverfolgend tätig sind,
+
+- 4a. die Behörden der Zollverwaltung,
+
+  - a) soweit sie im Einzelfall strafverfolgend tätig sind, oder
+
+  - b) nach Maßgabe des § 492 Absatz 3 Satz 4 der Strafprozessordnung oder des § 63 Absatz 6 Satz 3 des Zollkriminalitätsbekämpfungsgesetzes,
 
 - 5. die Waffenbehörden nach Maßgabe des § 492 Absatz 3 Satz 4 der Strafprozessordnung und des § 5 Absatz 5 Satz 1 Nummer 2 und Satz 2 des Waffengesetzes,
 

@@ -35,13 +35,13 @@ Das G wurde als Artikel 2 des G v. 21.6.2013 I 1650 vom Bundestag beschlossen. E
 
 ### § 2 Steuertarif
 
-(1) Die Steuer bemisst sich nach der im Alkoholerzeugnis enthaltenen Alkoholmenge. Sie beträgt für einen Hektoliter reinen Alkohols (hl A), gemessen bei einer Temperatur von 20 Grad Celsius, als Regelsatz 1 303 Euro.
+(1) Die Steuer bemisst sich nach der im Alkoholerzeugnis enthaltenen Alkoholmenge. Sie beträgt für einen Hektoliter reinen Alkohols (hl A), gemessen bei einer Temperatur von 20 Grad Celsius, als Regelsatz 1 564 Euro.
 
 (2) Die Steuer ermäßigt sich für Alkohol, der
 
-- 1. in einer Abfindungsbrennerei (§ 9) oder von einem Stoffbesitzer (§ 11) innerhalb der zulässigen Jahreserzeugung gewonnen worden ist, auf 1 022 Euro je hl A,
+- 1. in einer Abfindungsbrennerei (§ 9) oder von einem Stoffbesitzer (§ 11) innerhalb der zulässigen Jahreserzeugung gewonnen worden ist, auf 1 226 Euro je hl A,
 
-- 2. in einer Verschlussbrennerei mit einer Jahreserzeugung von bis zu 4 hl A gewonnen worden ist, zum Ausgleich der in einer Abfindungsbrennerei zulässigen steuerfreien Überausbeute, auf 730 Euro je hl A.
+- 2. in einer Verschlussbrennerei mit einer Jahreserzeugung von bis zu 4 hl A gewonnen worden ist, zum Ausgleich der in einer Abfindungsbrennerei zulässigen steuerfreien Überausbeute, auf 876 Euro je hl A.
 
 Die Steuerermäßigungen sind auf den Erzeuger des Alkohols beschränkt und setzen voraus, dass die Brennerei rechtlich und wirtschaftlich unabhängig von einer anderen Brennerei und kein Lizenznehmer ist.
 

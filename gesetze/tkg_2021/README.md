@@ -4121,7 +4121,7 @@ Die ersuchende Stelle prüft unverzüglich, inwieweit sie die als Antwort überm
 
 - 2. den Polizeivollzugsbehörden des Bundes und der Länder für Zwecke der Gefahrenabwehr,
 
-- 3. dem Zollkriminalamt und den Zollfahndungsämtern für Zwecke eines Strafverfahrens sowie dem Zollkriminalamt zur Vorbereitung und Durchführung von Maßnahmen nach § 72 des Zollfahndungsdienstgesetzes,
+- 3. den Behörden der Zollverwaltung für Zwecke eines Strafverfahrens und für Maßnahmen zum Schutz des Vertrauens in den Rechtsstaat und damit auch in das Wirtschafts- und Finanzsystem sowie der Generalzolldirektion zur Vorbereitung und Durchführung von Maßnahmen nach § 72 des Zollkriminalitätsbekämpfungsgesetzes,
 
 - 4. den Verfassungsschutzbehörden des Bundes und der Länder, dem Militärischen Abschirmdienst, dem Bundesnachrichtendienst,
 
@@ -4235,7 +4235,7 @@ Eine Verwendung der Protokolldaten für andere Zwecke ist unzulässig. Die Proto
 
     - bb) um ein Auskunftsersuchen einer ausländischen Polizeibehörde im Rahmen des polizeilichen Dienstverkehrs zur Verhütung der Straftat zu erledigen,
 
-- 4. an das Zollkriminalamt als Zentralstelle nach § 3 des Zollfahndungsdienstgesetzes,
+- 4. an die Generalzolldirektion als Zentralstelle nach § 3 des Zollkriminalitätsbekämpfungsgesetzes,
 
   - a) sofern zureichende tatsächliche Anhaltspunkte für eine Straftat vorliegen und die in die Auskunft aufzunehmenden Daten erforderlich sind, um
 
@@ -4245,7 +4245,7 @@ Eine Verwendung der Protokolldaten für andere Zwecke ist unzulässig. Die Proto
 
   - b) sofern dies im Einzelfall erforderlich ist
 
-    - aa) zur Abwehr einer Gefahr für die öffentliche Sicherheit,
+    - aa) zur Abwehr einer Gefahr für die öffentliche Sicherheit, einschließlich für Maßnahmen zum Schutz des Vertrauens in den Rechtsstaat und damit auch in das Wirtschafts- und Finanzsystem,
 
     - bb) zum Schutz von Leib, Leben, Freiheit der Person, sexueller Selbstbestimmung, dem Bestand und der Sicherheit des Bundes oder eines Landes, der freiheitlich demokratischen Grundordnung, Gütern der Allgemeinheit, deren Bedrohung die Grundlagen der Existenz der Menschen berührt, sowie nicht unerheblichen Sachwerten, wenn Tatsachen den Schluss auf ein wenigstens seiner Art nach konkretisiertes und zeitlich absehbares Geschehen zulassen, an dem bestimmte Personen beteiligt sein werden, oder
 
@@ -4315,7 +4315,7 @@ Eine Verwendung der Protokolldaten für andere Zwecke ist unzulässig. Die Proto
 
     - bb) ein Auskunftsersuchen einer ausländischen Polizeibehörde im Rahmen des polizeilichen Dienstverkehrs zur Verhütung der Straftat zu erledigen,
 
-- 4. das Zollkriminalamt als Zentralstelle nach § 3 des Zollfahndungsdienstgesetzes, sofern
+- 4. die Generalzolldirektion als Zentralstelle nach § 3 des Zollkriminalitätsbekämpfungsgesetzes, sofern
 
   - a) im Einzelfall zureichende tatsächliche Anhaltspunkte für eine Straftat vorliegen und die in die Auskunft aufzunehmenden Daten erforderlich sind, um
 

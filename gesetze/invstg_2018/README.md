@@ -252,7 +252,7 @@ Wird in den Fällen des Satzes 1 Nummer 3 der Nachweis geführt, dass die Einkü
 
 - 1. an dem Investmentfonds Anleger, die die Voraussetzungen des § 44a Absatz 7 Satz 1 des Einkommensteuergesetzes erfüllen, oder vergleichbare ausländische Anleger mit Sitz und Geschäftsleitung in einem Amts- und Beitreibungshilfe leistenden ausländischen Staat beteiligt sind, oder
 
-- 2. die Anteile an dem Investmentfonds im Rahmen von Altersvorsorge- oder Basisrentenverträgen gehalten werden, die nach den §§ 5 oder 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifiziert wurden.
+- 2. die Anteile an dem Investmentfonds im Rahmen von Altersvorsorge- oder Basisrentenverträgen gehalten werden, die nach den §§ 5 oder 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifiziert wurden oder die von der Deutschen Bundesbank im Rahmen der kollektiven Kapitalanlage nach § 21 des Frühstartrentengesetzes gehalten werden.
 
 (2) Inländische Immobilienerträge sind auf Antrag des Investmentfonds steuerbefreit, soweit an dem Investmentfonds beteiligt sind:
 
@@ -286,9 +286,9 @@ Satz 1 ist auch auf sonstige inländische Einkünfte anzuwenden, die bei Vereinn
 
 (2) Die Befreiungsbescheinigung ist nur auszustellen, wenn der ausländische Anleger die Vergleichbarkeit nachweist. Eine Vergleichbarkeit setzt voraus, dass der ausländische Anleger eine Körperschaft, Personenvereinigung oder Vermögensmasse ist, die nach der Satzung, dem Stiftungsgeschäft oder der sonstigen Verfassung und nach der tatsächlichen Geschäftsführung ausschließlich und unmittelbar gemeinnützigen, mildtätigen oder kirchlichen Zwecken dient (§§ 51 bis 68 der Abgabenordnung). § 7 Absatz 4 ist auf die Befreiungsbescheinigung entsprechend anzuwenden.
 
-(3) Die Steuerbefreiung nach § 8 Absatz 1 Nummer 2 setzt voraus, dass der Anbieter eines Altersvorsorge- oder Basisrentenvertrags dem Investmentfonds innerhalb eines Monats nach dessen Geschäftsjahresende mitteilt, zu welchen Zeitpunkten und in welchem Umfang Anteile erworben oder veräußert wurden.
+(3) Die Steuerbefreiung nach § 8 Absatz 1 Nummer 2 setzt voraus, dass der Anbieter eines Altersvorsorge- oder Basisrentenvertrags oder die Deutsche Bundesbank dem Investmentfonds innerhalb eines Monats nach dessen Geschäftsjahresende mitteilt, zu welchen Zeitpunkten und in welchem Umfang Anteile erworben oder veräußert wurden.
 
-(+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++)
+(+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) <br>(+++ § 9: Zur Anwendung vgl. § 57 +++)
 
 ### § 10 Investmentfonds oder Anteilklassen für steuerbegünstigte Anleger; Nachweis der Steuerbefreiung
 
@@ -302,7 +302,7 @@ Satz 1 ist auch auf sonstige inländische Einkünfte anzuwenden, die bei Vereinn
 
 - 1. ein Anleger nach § 8 Absatz 1 Nummer 1 oder Absatz 2 eine gültige Bescheinigung nach § 9 Absatz 1 an den Investmentfonds zu übermitteln und
 
-- 2. der Anbieter eines Altersvorsorge- oder Basisrentenvertrags gegenüber dem Investmentfonds mitzuteilen, dass er die Investmentanteile ausschließlich im Rahmen von Altersvorsorge- und Basisrentenverträgen erwirbt.
+- 2. der Anbieter eines Altersvorsorge- oder Basisrentenvertrags gegenüber dem Investmentfonds mitzuteilen, dass er die Investmentanteile ausschließlich im Rahmen von Altersvorsorge- und Basisrentenverträgen erwirbt, oder die Deutsche Bundesbank gegenüber dem Investmentfonds mitzuteilen, dass sie die Investmentanteile ausschließlich im Rahmen der kollektiven Kapitalanlage nach § 21 des Frühstartrentengesetzes erwirbt.
 
 (5) Bei der Auszahlung von Kapitalerträgen an steuerbefreite Investmentfonds oder Anteilklassen im Sinne des Absatzes 1 Satz 1 ist kein Steuerabzug vorzunehmen.
 
@@ -1379,3 +1379,5 @@ in der Fassung des Artikels 14 des Gesetzes vom 16. Dezember 2022 (BGBl. I S. 22
 - 3. § 6 Absatz 4 Satz 1 Nummer 4 auf Einkünfte, die einem Investmentfonds oder Spezial-Investmentfonds in einem Geschäftsjahr zufließen, das nach dem 9. Februar 2026 beginnt, soweit die Gewinne aus der Veräußerung von Anteilen im Sinne des § 49 Absatz 1 Nummer 2 Buchstabe e Doppelbuchstabe cc des Einkommensteuergesetzes stammen, bei denen die Veräußerung nach dem 27. März 2024 erfolgt und nur soweit den Gewinnen nach dem 27. März 2024 eingetretene Wertveränderungen zugrunde liegen.
 
 (13) § 3 Absatz 3 und § 17 Absatz 2 in der Fassung des Artikels 8 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) sind anzuwenden ab dem 23. Dezember 2026. § 56 Absatz 3b in der Fassung des Artikel 8 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) ist auf Fälle anzuwenden, in denen Alt-Anteile nach dem 23. Dezember 2026 in ein anderes Betriebsvermögen überführt, übertragen oder tatsächlich veräußert werden.
+
+(14) § 8 Absatz 1 Nummer 2, § 9 Absatz 3 und § 10 Absatz 4 Satz 2 Nummer 2 in der Fassung des Artikels 4 des Gesetzes vom 8. Dezember 2026 (BGBl. 2026 I Nr. 371) sind ab dem 1. Januar 2027 anzuwenden.

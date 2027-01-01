@@ -53,7 +53,7 @@ Die Erhebungen werden durchgeführt bei den produzierenden Betrieben von höchst
 
     die Investitionen;
 
-- B. bei Betrieben, die nicht nach Buchstabe A erfasst werden,
+- B. bei Betrieben mit zehn oder mehr tätigen Personen, die nicht nach Buchstabe A erfasst werden,
 
   - I. vierteljährlich
 
@@ -70,6 +70,8 @@ Die Erhebungen werden durchgeführt bei den produzierenden Betrieben von höchst
     - 3. den Umsatz,
 
     - 4. die Investitionen.
+
+Sofern mehr als ein Viertel des gesamten Umsatzes eines Wirtschaftszweiges auf Betriebe mit weniger als zehn tätigen Personen entfällt, wird die Erhebung für diesen Wirtschaftszweig auch bei diesen Betrieben durchgeführt. Die Überprüfung der in Satz 3 genannten Umsatzgrenze erfolgt alle fünf Jahre.
 
 ### § 3 Erhebungen bei Unternehmen
 
@@ -107,9 +109,7 @@ Die Erhebungen erfassen
 
     - 6. die Kosten nach Kostenarten,
 
-    - 7. die Umsatzsteuer,
-
-    - 8. die Subventionen;
+    - 7. die Subventionen;
 
     bei Unternehmen mit weniger als 20 Beschäftigten, von denen höchstens 6 000 befragt werden, werden nur die Sachverhalte nach den Nummern 1, 2 und 6 sowie zusätzlich die Investitionen erfasst;
 
@@ -125,7 +125,7 @@ Die Erhebungen erfassen
 
 Die Erhebungen erfassen
 
-- A. bei den Baubetrieben von höchstens 15 000 Unternehmen des Bauhauptgewerbes sowie bei Baubetrieben der anderen Unternehmen - jeweils ohne ausbaugewerbliche Betriebe und Bauträger -
+- A. bei den Baubetrieben von höchstens 15 000 Unternehmen des Bauhauptgewerbes sowie bei Baubetrieben der anderen Unternehmen - jeweils ohne ausbaugewerbliche Betriebe -
 
   - I. monatlich
 
@@ -149,7 +149,7 @@ Die Erhebungen erfassen
 
     den Umsatz für das vorhergehende Jahr;
 
-- B. bei den übrigen Baubetrieben - ohne ausbaugewerbliche Betriebe und Bauträger -
+- B. bei den übrigen Baubetrieben - ohne ausbaugewerbliche Betriebe -
 
   jährlich
 
@@ -167,11 +167,11 @@ Die Erhebungen erfassen
 
     -  den Umsatz;
 
-- C. bei ausbaugewerblichen Betrieben von Unternehmen des Ausbaugewerbes sowie der anderen Unternehmen und bei Bauträgern
+- C. bei ausbaugewerblichen Betrieben von Unternehmen des Ausbaugewerbes sowie der anderen Unternehmen
 
   - I. bei höchstens 14 000 Betrieben
 
-    - 1. vierteljährlich
+    - 1. vierteljährlich für Berichtszeiträume bis zum 31. Dezember 2027 auch bei Bauträgern
 
       - a) die tätigen Personen,
 
@@ -235,9 +235,7 @@ Die Erhebungen erfassen jährlich
 
   - 6. die Kosten nach Kostenarten,
 
-  - 7. die Umsatzsteuer,
-
-  - 8. die Subventionen;
+  - 7. die Subventionen;
 
   bei Unternehmen mit weniger als 20 Beschäftigten, von denen höchstens 6 000 befragt werden, werden nur die Sachverhalte nach den Nummern 1, 2 und 6 sowie zusätzlich die Investitionen erfasst.
 
@@ -259,55 +257,37 @@ Die Erhebungen erfassen
 
   der Sachverhalt nach Nummer 1 wird auch für fachliche Betriebsteile erfasst;
 
-- B. jährlich
+- B. jährlich bei höchstens 3 000 Unternehmen der Energieversorgung
 
-  - I. bei höchstens 3 000 Unternehmen der Energieversorgung für die Unternehmen, die fachlichen Unternehmensteile und die Betriebe
+  - 1. die Investitionen,
 
-    - 1. die Investitionen,
+  - 2. den Verkaufserlös aus dem Abgang von Anlagegütern,
 
-    - 2. den Verkaufserlös aus dem Abgang von Anlagegütern;
+  - 3. die tätigen Personen,
 
-    der Sachverhalt nach Nummer 2 wird nicht für die Betriebe erfasst;
+  - 4. die Lohn- und Gehaltssummen,
 
-  - II. bei den nach Ziffer I erfassten Unternehmen
+  - 5. den Umsatz,
 
-    - 1. für die Unternehmen und die fachlichen Unternehmensteile
+  - 6. die selbst erstellten Anlagen,
 
-      - a) die tätigen Personen,
+  - 7. die Aufwendungen für gemietete und gepachtete Anlagegüter,
 
-      - b) die Arbeitsstunden,
+  - 8. den Materialverbrauch und Wareneinsatz,
 
-      - c) die Lohn- und Gehaltsummen,
+  - 9. die Material- und Warenbestände einschließlich fertiger und unfertiger Erzeugnisse am Anfang und am Ende des Jahres,
 
-      - d) den Umsatz,
+  - 10. den Material- und Wareneingang,
 
-      - e) die selbst erstellten Anlagen,
+  - 11. die Subventionen,
 
-      - f) die Aufwendungen für gemietete und gepachtete Anlagegüter,
+  - 12. die Abgabe von Wasser,
 
-      - g) den Materialverbrauch und Wareneinsatz,
+  - 13. den Wert der Ein- und Ausfuhr von Wasser,
 
-      - h) die Material- und Warenbestände einschließlich fertiger und unfertiger Erzeugnisse am Anfang und Ende des Jahres;
+  - 14. die Kosten nach Kostenarten, soweit nicht nach den Nummern 1 bis 13 erfasst.
 
-    - 2. für die Unternehmen
-
-      - a) den Material- und Wareneingang,
-
-      - b) die Kosten nach Kostenarten, soweit nicht nach Nummer 1 erfasst,
-
-      - c) die Umsatzsteuer,
-
-      - d) die Subventionen,
-
-      - e) die Abgabe von Wasser,
-
-      - f) den Wert der Ein- und Ausfuhr von Wasser;
-
-    - 3. für die fachlichen Unternehmensteile
-
-      - a) die von anderen Unternehmen und den fachlichen Unternehmensteilen bezogenen Erzeugnisse und Dienstleistungen,
-
-      - b) die Lieferungen und Leistungen an die fachlichen Unternehmensteile.
+Für Betriebe der Unternehmen nach Satz 1 wird nur der Sachverhalt nach Buchstabe B Nummer 1 erfasst.
 
 ### § 6a Erhebungen bei Betrieben und Unternehmen der Wasserversorgung, der Abwasser- und Abfallentsorgung und der Beseitigung von Umweltverschmutzungen
 
@@ -325,71 +305,43 @@ Die Erhebungen erfassen
 
   der Sachverhalt nach Nummer 1 wird auch für fachliche Betriebsteile erfasst;
 
-- B. jährlich
+- B. jährlich bei höchstens 7 000 Unternehmen der Wasserversorgung, der Abwasserentsorgung, der Sammlung, Verwertung und Beseitigung von Abfällen und der Beseitigung von Umweltverschmutzungen sowie der sonstigen Tätigkeiten in der Abfallbewirtschaftung
 
-  - I. bei höchstens 7 000 Unternehmen der Wasserversorgung, der Abwasser- und Abfallentsorgung und der Beseitigung von Umweltverschmutzungen für die Unternehmen, die fachlichen Unternehmensteile und die Betriebe
+  - 1. die Investitionen,
 
-    - 1. die Investitionen,
+  - 2. den Verkaufserlös aus dem Abgang von Anlagegütern,
 
-    - 2. den Verkaufserlös aus dem Abgang von Anlagegütern,
+  - 3. die tätigen Personen,
 
-    - 3. die tätigen Personen für die Betriebe der Abwasser- und Abfallentsorgung und Beseitigung von Umweltverschmutzungen;
+  - 4. die Lohn- und Gehaltssummen,
 
-    der Sachverhalt nach Nummer 2 wird nicht für die Betriebe erfasst;
+  - 5. den Umsatz,
 
-  - II. bei den nach Ziffer I erfassten Unternehmen
+  - 6. die selbst erstellten Anlagen,
 
-    - 1. für die Unternehmen und die fachlichen Unternehmensteile
+  - 7. die Aufwendungen für gemietete und gepachtete Anlagegüter,
 
-      - a) die tätigen Personen,
+  - 8. den Materialverbrauch und Wareneinsatz,
 
-      - b) die Arbeitsstunden,
+  - 9. die Material- und Warenbestände einschließlich fertiger und unfertiger Erzeugnisse am Anfang und am Ende des Jahres,
 
-      - c) die Lohn- und Gehaltsummen,
+  - 10. den Material- und Wareneingang,
 
-      - d) den Umsatz,
+  - 11. die Subventionen,
 
-      - e) die selbst erstellten Anlagen,
+  - 12. die Abgabe von Wasser,
 
-      - f) die Aufwendungen für gemietete und gepachtete Anlagegüter,
+  - 13. den Wert der Ein- und Ausfuhr von Wasser,
 
-      - g) den Materialverbrauch und Wareneinsatz,
+  - 14. die Kosten nach Kostenarten, soweit nicht nach den Nummern 1 bis 13 erfasst.
 
-      - h) die Material- und Warenbestände einschließlich fertiger und unfertiger Erzeugnisse am Anfang und Ende des Jahres;
-
-    - 2. für die Unternehmen
-
-      - a) den Material- und Wareneingang,
-
-      - b) die Kosten nach Kostenarten, soweit nicht nach Nummer 1 erfasst,
-
-      - c) die Umsatzsteuer,
-
-      - d) die Subventionen,
-
-      - e) die Abgabe von Wasser,
-
-      - f) den Wert der Ein- und Ausfuhr von Wasser;
-
-    - 3. für die fachlichen Unternehmensteile
-
-      - a) die von anderen Unternehmen und den fachlichen Unternehmensteilen bezogenen Erzeugnisse und Dienstleistungen,
-
-      - b) die Lieferungen und Leistungen an die fachlichen Unternehmensteile.
+Für Betriebe der Unternehmen nach Satz 1 werden nur die Investitionen erfasst. Für Betriebe der Unternehmen nach Satz 1 aus dem Bereich der Abwasserentsorgung, der Sammlung, Verwertung und Beseitigung von Abfällen und der Beseitigung von Umweltverschmutzungen sowie der sonstigen Tätigkeiten in der Abfallbewirtschaftung werden auch die tätigen Personen erfasst.
 
 ## 4. Abschnitt – Allgemeine Bestimmungen
 
 ### § 7 Zusätzliche Erhebungsmerkmale, Hilfsmerkmale, Unternehmens- und Betriebsbegriff
 
-(1) Bei den Erhebungen werden zusätzlich erfasst:
-
-- 1. bei Betrieben und Unternehmen die wirtschaftliche Tätigkeit,
-
-- 2. bei Betrieben die Art des Betriebs,
-
-- 3. bei Unternehmen die Rechtsform,
-
-- 4. bei fachlichen Unternehmensteilen nach den §§ 6 und 6a die wirtschaftliche Tätigkeit.
+(1) Bei den Erhebungen wird bei Betrieben und Unternehmen zusätzlich die wirtschaftliche Tätigkeit erfasst.
 
 (2) Hilfsmerkmale der Erhebungen sind:
 
@@ -409,7 +361,7 @@ Die Erhebungen erfassen
 
 (3) Im Sinne dieses Gesetzes ist
 
-- 1. ein Unternehmen die kleinste rechtlich selbständige Einheit, die aus handels- oder steuerrechtlichen Gründen Bücher führt; folgende statistische Einheiten sind bei Erhebungen nach den §§ 6 und 6a Unternehmen gleichzustellen:
+- 1. ein Unternehmen die kleinste rechtlich selbständige Einheit, die aus handels- oder steuerrechtlichen Gründen Bücher führt und bei der es sich um einen Marktproduzenten nach Kapitel 3 Nummer 3.24 des Anhangs A zur Verordnung (EU) Nr. 549/2013 handelt; folgende statistische Einheiten sind bei Erhebungen nach den §§ 6 und 6a Unternehmen gleichzustellen:
 
   - a) Einheiten ohne eigene Rechtspersönlichkeit (Eigenbetriebe),
 
@@ -433,7 +385,7 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechts
 
 (1) Für die Erhebungen besteht Auskunftspflicht. Auskunftspflichtig ist der Inhaber, die Inhaberin, der Leiter oder die Leiterin der in den §§ 2 bis 6a bezeichneten Betriebe und Unternehmen sowie der in § 7 Abs. 2 Nr. 4 bezeichneten Einheiten. Die Auskunftserteilung zu den Angaben nach § 7 Abs. 2 Nr. 2 ist freiwillig.
 
-(2) Für Unternehmen, deren Inhaber oder Inhaberinnen Existenzgründer oder Existenzgründerinnen sind, besteht im Kalenderjahr der Betriebseröffnung abweichend von Absatz 1 Satz 1 und 2 keine Auskunftspflicht. In den beiden folgenden Kalenderjahren besteht dann keine Auskunftspflicht, wenn das Unternehmen im letzten abgeschlossenen Geschäftsjahr Umsätze in Höhe von weniger als 800 000 Euro erwirtschaftet hat. Gesellschaften können sich auf die Befreiung von der Auskunftspflicht berufen, wenn alle an der Gesellschaft Beteiligten Existenzgründer oder Existenzgründerinnen sind.
+(2) Für Unternehmen, deren Inhaber oder Inhaberinnen Existenzgründer oder Existenzgründerinnen sind, besteht im Kalenderjahr der Betriebseröffnung abweichend von Absatz 1 Satz 1 und 2 keine Auskunftspflicht. In den drei folgenden Kalenderjahren besteht dann keine Auskunftspflicht, wenn das Unternehmen im letzten abgeschlossenen Geschäftsjahr Umsätze in Höhe von weniger als 1 000 000 Euro erwirtschaftet hat. Gesellschaften können sich auf die Befreiung von der Auskunftspflicht berufen, wenn alle an der Gesellschaft Beteiligten Existenzgründer oder Existenzgründerinnen sind.
 
 (3) Existenzgründer und Existenzgründerinnen im Sinne von Absatz 2 sind natürliche Personen, die eine gewerbliche oder freiberufliche Tätigkeit in Form einer Neugründung, einer Übernahme oder einer tätigen Beteiligung aus abhängiger Beschäftigung oder aus der Nichtbeschäftigung heraus aufnehmen.
 
@@ -445,9 +397,9 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechts
 
 ### § 11 Erhebung und Aufbereitung
 
-(1) Die Angaben nach § 3 Buchstabe A Ziffer III, § 3 Buchstabe B, § 5 Ziffer II, § 6 Buchstabe B Ziffer II und § 6a Buchstabe B Ziffer II werden vom Statistischen Bundesamt erhoben und aufbereitet. Die Angaben nach § 6 Buchstabe B Ziffer III werden vom Statistischen Bundesamt aufbereitet.
+(1) Die Angaben nach § 3 Buchstabe A Ziffer III und Buchstabe B, § 5 Ziffer II, § 6 Satz 1 Buchstabe B Nummer 3 bis 14 und § 6a Satz 1 Buchstabe B Nummer 3 bis 14 werden vom Statistischen Bundesamt erhoben und aufbereitet.
 
-(2) Für die Erhebung und Aufbereitung der Angaben nach § 6 Buchstabe B Ziffer I und § 6a Buchstabe B Ziffer I übermittelt das Statistische Bundesamt den statistischen Ämtern der Länder jeweils für ihren Zuständigkeitsbereich Einzelangaben nach § 6 Buchstabe B Ziffer II und § 6a Buchstabe B Ziffer II. Für die Erhebung und Aufbereitung der Angaben nach § 6 Buchstabe B Ziffer II und § 6a Buchstabe B Ziffer II übermitteln die statistischen Ämter der Länder dem Statistischen Bundesamt Einzelangaben aus den Erhebungen nach § 6 Buchstabe B Ziffer I und § 6a Buchstabe B Ziffer I.
+(2) Für die Erhebung und Aufbereitung der Angaben nach § 6 Satz 1 Buchstabe B Nummer 1 und 2 und § 6a Satz 1 Buchstabe B Nummer 1 und 2 übermittelt das Statistische Bundesamt den statistischen Ämtern der Länder jeweils für ihren Zuständigkeitsbereich Einzelangaben nach § 6 Satz 1 Buchstabe B Nummer 3 bis 14 und § 6a Satz 1 Buchstabe B Nummer 3 bis 14. Für die Erhebung und Aufbereitung der Angaben nach § 6 Satz 1 Buchstabe B Nummer 3 bis 14 und § 6a Satz 1 Buchstabe B Nummer 3 bis 14 übermitteln die statistischen Ämter der Länder dem Statistischen Bundesamt Einzelangaben aus den Erhebungen nach § 6 Satz 1 Buchstabe B Nummer 1 und 2 und Satz 2 sowie nach § 6a Satz 1 Buchstabe B Nummer 1 und 2, Satz 2 und 3.
 
 (3) Die statistischen Ämter der Länder übermitteln dem Statistischen Bundesamt auf Anforderung die von ihnen erhobenen Einzelangaben für Sonderaufbereitungen des Bundes.
 

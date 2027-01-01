@@ -168,7 +168,7 @@ Das Gesetz wurde vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es is
 | § 91 | Neufestsetzung nach Schul- oder Berufsausbildung |  |  |  |  |  |
 |  |  |  |  |  | Vierter Unterabschnitt |  |
 |  |  |  |  |  |  | Besondere Vorschriften für die bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation versicherten Seeleute und ihre Hinterbliebenen |
-| § 92 | Jahresarbeitsverdienst für Seeleute |  |  |  |  |  |
+| § 92 | Jahresarbeitsverdienst für selbständige Küstenschiffer und Küstenfischer |  |  |  |  |  |
 |  |  |  |  |  | Fünfter Unterabschnitt |  |
 |  |  |  |  |  |  | Besondere Vorschriften für die Versicherten der landwirtschaftlichen Unfallversicherung und ihre Hinterbliebenen |
 | § 93 | Jahresarbeitsverdienst für landwirtschaftliche Unternehmer, ihre Ehegatten und Familienangehörigen |  |  |  |  |  |
@@ -1717,7 +1717,7 @@ Bei Berufskrankheiten gilt für die Berechnung des Jahresarbeitsverdienstes als 
 
 der im Zeitpunkt des Versicherungsfalls maßgebenden Bezugsgröße.
 
-(1b) Die Absätze 1 und 1a finden keine Anwendung auf Versicherte nach § 3 Absatz 1 Nummer 3.
+(1b) Die Absätze 1 und 1a finden keine Anwendung auf Versicherte nach § 3 Absatz 1 Nummer 3. Dies gilt auch für versicherte ausländische Seeleute, die ohne Wohnsitz oder ständigen Aufenthalt im Inland auf Schiffen beschäftigt werden, die nach § 12 des Flaggenrechtsgesetzes in der Fassung der Bekanntmachung vom 26. Oktober 1994 (BGBl. I. S. 3140), das zuletzt durch Artikel 2 Absatz 40 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2752) geändert worden ist, in das Internationale Seeschifffahrtsregister eingetragen sind und denen keine deutschen Tarifheuern gezahlt werden. Die Regelungen des über- und zwischenstaatlichen Rechts bleiben hiervon unberührt.
 
 (2) Der Jahresarbeitsverdienst beträgt höchstens das Zweifache der im Zeitpunkt des Versicherungsfalls maßgebenden Bezugsgröße. Die Satzung kann eine höhere Obergrenze bestimmen.
 
@@ -1769,23 +1769,9 @@ Beginnt die vom Jahresarbeitsverdienst abhängige Geldleistung nach dem 30. Juni
 
 ## Vierter Unterabschnitt – Besondere Vorschriften für die bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation versicherten Seeleute und ihre Hinterbliebenen
 
-### § 92 Jahresarbeitsverdienst für Seeleute
+### § 92 Jahresarbeitsverdienst für selbständige Küstenschiffer und Küstenfischer
 
-(1) Als Jahresarbeitsverdienst für Versicherte, die an Bord eines Seeschiffs beschäftigt sind, gilt das Zwölffache des nach Absatz 2 oder 4 festgesetzten monatlichen Durchschnitts des baren Entgelts einschließlich des Durchschnittssatzes des Werts der auf Seeschiffen gewährten Beköstigung oder Verpflegungsvergütung (Durchschnittsentgelt) zur Zeit des Versicherungsfalls. Für Versicherte, die als ausländische Seeleute ohne Wohnsitz oder ständigen Aufenthalt im Inland auf Schiffen beschäftigt werden, die nach § 12 des Flaggenrechtsgesetzes in der Fassung der Bekanntmachung vom 26. Oktober 1994 (BGBl. I S. 3140) in das Internationale Seeschiffahrtsregister eingetragen sind, und denen keine deutschen Tarifheuern gezahlt werden, gelten für die Berechnung des Jahresarbeitsverdienstes die allgemeinen Vorschriften über den Jahresarbeitsverdienst mit Ausnahme der Vorschrift über den Mindestjahresarbeitsverdienst.
-
-(2) Die Satzung kann bestimmen, daß für Versicherte mit stark schwankendem Arbeitsentgelt besondere Durchschnittsentgelte entsprechend dem üblicherweise erzielten Jahresarbeitsentgelt festgesetzt werden.
-
-(3) Als Jahresarbeitsverdienst für die kraft Gesetzes versicherten selbständig tätigen Küstenschiffer und Küstenfischer und ihre mitarbeitenden Ehegatten oder mitarbeitenden Lebenspartner gilt der nach Absatz 4 festgesetzte Durchschnitt des Jahreseinkommens; dabei wird das gesamte Jahreseinkommen berücksichtigt.
-
-(4) Das monatliche Durchschnittsentgelt für die in Absatz 1 Satz 1 und Absatz 2 genannten Versicherten sowie der Durchschnitt des Jahreseinkommens für die in Absatz 3 genannten Versicherten werden von Ausschüssen festgesetzt, die die Vertreterversammlung bildet.
-
-(5) Die Festsetzung erfolgt im Bereich gleicher Tätigkeiten einheitlich für den Geltungsbereich dieses Gesetzes. Bei der Festsetzung werden die zwischen Reedern und Vereinigungen seemännischer Arbeitnehmer abgeschlossenen Tarifverträge berücksichtigt; ausgenommen bleiben die Entgelte für Versicherte, für deren Jahresarbeitsverdienst Absatz 1 Satz 2 gilt. Für die in Absatz 1 genannten Versicherten, die neben dem baren Entgelt, der Beköstigung oder Verpflegungsvergütung regelmäßige Nebeneinnahmen haben, wird auch deren durchschnittlicher Geldwert bei der Festsetzung des Durchschnitts eingerechnet.
-
-(6) Die Festsetzung bedarf der Genehmigung des Bundesamtes für Soziale Sicherung. Das Bundesamt für Soziale Sicherung kann für die Festsetzung eine Frist bestimmen; nach Ablauf der Frist kann es die Durchschnittssätze selbst festsetzen.
-
-(7) Die Festsetzung wird in jedem Jahr einmal nachgeprüft. Das Bundesamt für Soziale Sicherung kann auch in der Zwischenzeit Nachprüfungen anordnen.
-
-(8) Die Satzung hat zu bestimmen, daß und unter welchen Voraussetzungen die in Absatz 3 genannten Versicherten auf ihren Antrag mit einem höheren Jahresarbeitsverdienst versichert werden.
+Als Jahresarbeitsverdienst für die kraft Gesetzes versicherten selbständig tätigen Küstenschiffer und Küstenfischer und ihre mitarbeitenden Ehegatten oder Lebenspartner gilt der festgesetzte Durchschnitt des Jahreseinkommens; dabei wird das gesamte Jahreseinkommen berücksichtigt. Das Nähere wird durch die Satzung geregelt.
 
 ## Fünfter Unterabschnitt – Besondere Vorschriften für die Versicherten der landwirtschaftlichen Unfallversicherung und ihre Hinterbliebenen
 
@@ -2689,7 +2675,7 @@ Die Mittel für die Einrichtungen nach § 24 werden von den Unternehmern aufgebr
 
 (1) Berechnungsgrundlage für die Beiträge der kraft Gesetzes versicherten selbständig Tätigen, der kraft Satzung versicherten Unternehmer, Ehegatten und Lebenspartner und der freiwillig Versicherten nach § 6 Abs. 1 Nr. 1 und 2 ist anstelle der Arbeitsentgelte der kraft Satzung bestimmte Jahresarbeitsverdienst (Versicherungssumme). Beginnt oder endet die Versicherung im Laufe eines Kalenderjahres, wird der Beitragsberechnung nur ein entsprechender Teil des Jahresarbeitsverdienstes zugrunde gelegt. Für die Berechnung der Beiträge der freiwillig Versicherten nach § 6 Abs. 1 Nr. 3 und 4 gilt § 155 entsprechend. Die Beiträge werden für volle Monate erhoben.
 
-(2) Soweit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation für das Arbeitsentgelt oder das Arbeitseinkommen Durchschnittssätze gelten, sind diese maßgebend. Die Satzung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation kann bestimmen, daß der Beitragsberechnung der Jahresarbeitsverdienst von Versicherten, die nicht als Besatzungsmitglied tätig sind, nur zum Teil zugrunde gelegt wird.
+(2) Soweit bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation für das Arbeitseinkommen Durchschnittssätze gelten, sind diese maßgebend. Die Satzung der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation kann bestimmen, daß der Beitragsberechnung der Jahresarbeitsverdienst von Versicherten, die nicht als Besatzungsmitglied tätig sind, nur zum Teil zugrunde gelegt wird.
 
 (3) Berechnungsgrundlagen für die Beiträge sind in den Fällen des § 152 Absatz 3 der für diesen Personenkreis erforderliche Finanzbedarf und das Arbeitsentgelt der Versicherten der Unternehmen und Einrichtungen der Wohlfahrtspflege.
 

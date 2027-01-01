@@ -7,6 +7,7 @@
 - **Stand:** Zuletzt geändert durch Art. 9 G v. 20.7.2026 I Nr. 215
 - **Hinweis:** Änderung durch Art. 3 G v. 21.12.2026 I Nr. 421 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 - **Hinweis:** Änderung durch Art. 1 G v. 21.12.2026 I Nr. 424 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+- **Hinweis:** Änderung durch Art. 2 G v. 21.12.2026 I Nr. 439 ist berücksichtigt
 - **Sonst:** Mittelbare Änderung gem. Art. 10 G v. 20.7.2026 I Nr. 215 ist berücksichtigt
 - **Quelle:** <https://www.gesetze-im-internet.de/gwb/> (BJNR252110998.xml)
 
@@ -1494,7 +1495,7 @@ Das Verbot nach Satz 1 gilt in den Fällen des § 40 Absatz 6 nicht für Vollzug
 
 ### § 47a Einrichtung, Zuständigkeit, Organisation
 
-(1) Zur Sicherstellung einer wettbewerbskonformen Bildung der Großhandelspreise von Elektrizität und Gas wird eine Markttransparenzstelle bei der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (Bundesnetzagentur) eingerichtet. Sie beobachtet laufend die Vermarktung und den Handel mit Elektrizität und Erdgas auf der Großhandelsstufe.
+(1) Zur Sicherstellung einer wettbewerbskonformen Bildung der Großhandelspreise von Elektrizität und Gas wird eine Markttransparenzstelle bei der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (Bundesnetzagentur) eingerichtet. Sie beobachtet laufend die Vermarktung und den Handel mit Elektrizität, Erdgas und Wasserstoff auf der Großhandelsstufe.
 
 (2) Die Aufgaben der Markttransparenzstelle nehmen die Bundesnetzagentur und das Bundeskartellamt einvernehmlich wahr.
 
@@ -1510,9 +1511,9 @@ Das Verbot nach Satz 1 gilt in den Fällen des § 40 Absatz 6 nicht für Vollzug
 
 ### § 47b Aufgaben
 
-(1) Die Markttransparenzstelle beobachtet laufend den gesamten Großhandel mit Elektrizität und Erdgas, unabhängig davon, ob er auf physikalische oder finanzielle Erfüllung gerichtet ist, um Auffälligkeiten bei der Preisbildung aufzudecken, die auf Missbrauch von Marktbeherrschung, Insiderinformationen oder auf Marktmanipulation beruhen können. Die Markttransparenzstelle beobachtet zu diesem Zweck auch die Erzeugung, den Kraftwerkseinsatz und die Vermarktung von Elektrizität und Erdgas durch die Erzeugungsunternehmen sowie die Vermarktung von Elektrizität und Erdgas als Regelenergie. Die Markttransparenzstelle kann Wechselwirkungen zwischen den Großhandelsmärkten für Elektrizität und Erdgas und dem Emissionshandelssystem berücksichtigen.
+(1) Die Markttransparenzstelle beobachtet laufend den gesamten Großhandel mit Elektrizität, Erdgas und Wasserstoff, unabhängig davon, ob er auf physikalische oder finanzielle Erfüllung gerichtet ist, um Auffälligkeiten bei der Preisbildung aufzudecken, die auf Missbrauch von Marktbeherrschung, Insiderinformationen oder auf Marktmanipulation beruhen können. Die Markttransparenzstelle beobachtet zu diesem Zweck auch die Erzeugung, den Kraftwerkseinsatz und die Vermarktung von Elektrizität, Erdgas und Wasserstoff durch die Erzeugungsunternehmen sowie die Vermarktung von Elektrizität, Erdgas und Wasserstoff als Regelenergie. Die Markttransparenzstelle kann Wechselwirkungen zwischen den Großhandelsmärkten für Elektrizität und Erdgas und dem Emissionshandelssystem berücksichtigen.
 
-(2) Die Markttransparenzstelle überwacht als nationale Marktüberwachungsstelle gemäß Artikel 7 Absatz 2 Unterabsatz 2 der Verordnung (EU) Nr. 1227/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts (ABl. L 326 vom 8.12.2011, S. 1) zusammen mit der Bundesnetzagentur den Großhandel mit Elektrizität und Erdgas. Sie arbeitet dabei mit der Agentur für die Zusammenarbeit der Energieregulierungsbehörden nach Artikel 7 Absatz 2 und Artikel 10 der Verordnung (EU) Nr. 1227/2011 zusammen.
+(2) Die Markttransparenzstelle überwacht als nationale Marktüberwachungsstelle gemäß Artikel 7 Absatz 2 Unterabsatz 2 der Verordnung (EU) Nr. 1227/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts (ABl. L 326 vom 8.12.2011, S. 1) zusammen mit der Bundesnetzagentur den Großhandel mit Elektrizität, Erdgas und Wasserstoff. Sie arbeitet dabei mit der Agentur für die Zusammenarbeit der Energieregulierungsbehörden nach Artikel 7 Absatz 2 und Artikel 10 der Verordnung (EU) Nr. 1227/2011 zusammen.
 
 (3) Die Markttransparenzstelle erhebt und sammelt die Daten und Informationen, die sie zur Erfüllung ihrer Aufgaben benötigt. Dabei berücksichtigt sie Meldepflichten der Mitteilungsverpflichteten gegenüber den in § 47i genannten Behörden oder Aufsichtsstellen sowie Meldepflichten, die von der Europäischen Kommission nach Artikel 8 Absatz 2 und 6 der Verordnung (EU) Nr. 1227/2011 festzulegen sind. Für die Datenerfassung sind nach Möglichkeit bestehende Quellen und Meldesysteme zu nutzen.
 
@@ -1524,7 +1525,7 @@ Das Verbot nach Satz 1 gilt in den Fällen des § 40 Absatz 6 nicht für Vollzug
 
 (7) Gibt es Anhaltspunkte dafür, dass eine natürliche oder juristische Person gegen die in Absatz 6 genannten gesetzlichen Bestimmungen verstößt, muss die Markttransparenzstelle umgehend die zuständigen Behörden informieren und den Vorgang an sie abgeben. Bei Verdacht eines Verstoßes gegen die §§ 1, 19, 20 und 29 dieses Gesetzes oder gegen die Artikel 101 und 102 des Vertrages über die Arbeitsweise der Europäischen Union informiert die Markttransparenzstelle die zuständige Beschlussabteilung im Bundeskartellamt. Kommt die Prüfzuständigkeit mehrerer Behörden in Betracht, so informiert die Markttransparenzstelle jede dieser Behörden über den Verdachtsfall und über die Benachrichtigung der anderen Behörden. Die Markttransparenzstelle leitet alle von den Behörden benötigten oder angeforderten Informationen und Daten unverzüglich an diese gemäß § 47i weiter.
 
-(8) Die Absätze 1 bis 3 können auch Anwendung finden auf die Erzeugung und Vermarktung im Ausland und auf Handelsgeschäfte, die im Ausland stattfinden, sofern sie sich auf die Preisbildung von Elektrizität und Erdgas im Geltungsbereich dieses Gesetzes auswirken.
+(8) Die Absätze 1 bis 3 können auch Anwendung finden auf die Erzeugung und Vermarktung im Ausland und auf Handelsgeschäfte, die im Ausland stattfinden, sofern sie sich auf die Preisbildung von Elektrizität, Erdgas und Wasserstoff im Geltungsbereich dieses Gesetzes auswirken.
 
 ### § 47c Datenverwendung
 
@@ -1718,7 +1719,7 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Wege der 
 
 (1) Die Markttransparenzstelle unterrichtet das Bundesministerium für Wirtschaft und Energie über die Übermittlung von Informationen nach § 47b Absatz 7 Satz 1.
 
-(2) Die Markttransparenzstelle erstellt alle zwei Jahre einen Bericht über ihre Tätigkeit. Soweit der Großhandel mit Elektrizität und Erdgas betroffen ist, erstellt sie ihn im Einvernehmen mit dem Bundeskartellamt. Geschäftsgeheimnisse, von denen die Markttransparenzstelle bei der Durchführung ihrer Aufgaben Kenntnis erhalten hat, werden aus dem Bericht entfernt. Der Bericht wird auf der Internetseite der Markttransparenzstelle veröffentlicht. Der Bericht kann zeitgleich mit dem Bericht des Bundeskartellamts nach § 53 Absatz 3 erfolgen und mit diesem verbunden werden.
+(2) Die Markttransparenzstelle erstellt alle zwei Jahre einen Bericht über ihre Tätigkeit. Soweit der Großhandel mit Elektrizität, Erdgas und Wasserstoff betroffen ist, erstellt sie ihn im Einvernehmen mit dem Bundeskartellamt. Geschäftsgeheimnisse, von denen die Markttransparenzstelle bei der Durchführung ihrer Aufgaben Kenntnis erhalten hat, werden aus dem Bericht entfernt. Der Bericht wird auf der Internetseite der Markttransparenzstelle veröffentlicht. Der Bericht kann zeitgleich mit dem Bericht des Bundeskartellamts nach § 53 Absatz 3 erfolgen und mit diesem verbunden werden.
 
 (3) Die Markttransparenzstelle veröffentlicht die nach § 47b Absatz 5 erstellten Listen und deren Entwürfe auf ihrer Internetseite.
 
@@ -1730,7 +1731,7 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Wege der 
 
 - 1. der Bundesanstalt für Finanzdienstleistungsaufsicht,
 
-- 2. den Börsenaufsichtsbehörden sowie Handelsüberwachungsstellen derjenigen Börsen, an denen Elektrizität und Gas sowie Energiederivate im Sinne des § 3 Nummer 33 des Energiewirtschaftsgesetzes gehandelt werden,
+- 2. den Börsenaufsichtsbehörden sowie Handelsüberwachungsstellen derjenigen Börsen, an denen Elektrizität, Gas und Wasserstoff sowie Energiederivate im Sinne des § 3 Nummer 33 des Energiewirtschaftsgesetzes gehandelt werden,
 
 - 3. der Agentur für die Zusammenarbeit der Energieregulierungsbehörden und der Europäischen Kommission, soweit diese Aufgaben nach der Verordnung (EU) Nr. 1227/2011 wahrnehmen, und
 
@@ -1738,7 +1739,7 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Wege der 
 
 Diese Stellen können unabhängig von der jeweils gewählten Verfahrensart untereinander Informationen einschließlich personenbezogener Daten und Betriebs- und Geschäftsgeheimnisse austauschen, soweit dies zur Erfüllung ihrer jeweiligen Aufgaben erforderlich ist. Sie können diese Informationen in ihren Verfahren verwerten. Beweisverwertungsverbote bleiben unberührt. Die Regelungen über die Rechtshilfe in Strafsachen sowie Amts- und Rechtshilfeabkommen bleiben unberührt.
 
-(2) Die Markttransparenzstelle kann mit Zustimmung des Bundesministeriums für Wirtschaft und Energie Kooperationsvereinbarungen mit der Bundesanstalt für Finanzdienstleistungsaufsicht, den Börsenaufsichtsbehörden sowie Handelsüberwachungsstellen derjenigen Börsen, an denen Elektrizität und Gas sowie Energiederivate im Sinne des § 3 Nummer 33 des Energiewirtschaftsgesetzes gehandelt werden, und der Agentur für die Zusammenarbeit der Energieregulierungsbehörden schließen.
+(2) Die Markttransparenzstelle kann mit Zustimmung des Bundesministeriums für Wirtschaft und Energie Kooperationsvereinbarungen mit der Bundesanstalt für Finanzdienstleistungsaufsicht, den Börsenaufsichtsbehörden sowie Handelsüberwachungsstellen derjenigen Börsen, an denen Elektrizität, Gas und Wasserstoff sowie Energiederivate im Sinne des § 3 Nummer 33 des Energiewirtschaftsgesetzes gehandelt werden, und der Agentur für die Zusammenarbeit der Energieregulierungsbehörden schließen.
 
 ### § 47j Vertrauliche Informationen, operationelle Zuverlässigkeit, Datenschutz
 
@@ -1816,7 +1817,7 @@ Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden K
 
 (2) Weist eine Vorschrift dieses Gesetzes eine Zuständigkeit nicht einer bestimmten Kartellbehörde zu, so nimmt das Bundeskartellamt die in diesem Gesetz der Kartellbehörde übertragenen Aufgaben und Befugnisse wahr, wenn die Wirkung des wettbewerbsbeschränkenden oder diskriminierenden Verhaltens oder einer Wettbewerbsregel über das Gebiet eines Landes hinausreicht. In allen übrigen Fällen nimmt diese Aufgaben und Befugnisse die nach Landesrecht zuständige oberste Landesbehörde wahr.
 
-(3) Das Bundeskartellamt führt ein Monitoring durch über den Grad der Transparenz, auch der Großhandelspreise, sowie den Grad und die Wirksamkeit der Marktöffnung und den Umfang des Wettbewerbs auf Großhandels- und Endkundenebene auf den Strom- und Gasmärkten sowie an Elektrizitäts- und Gasbörsen. Das Bundeskartellamt wird die beim Monitoring gewonnenen Daten der Bundesnetzagentur unverzüglich zur Verfügung stellen.
+(3) Das Bundeskartellamt führt ein Monitoring durch über den Grad der Transparenz, auch der Großhandelspreise, sowie den Grad und die Wirksamkeit der Marktöffnung und den Umfang des Wettbewerbs auf Großhandels- und Endkundenebene auf den Strom-, Gas- und Wasserstoffmärkten sowie an Elektrizitäts-, Gas- und Wasserstoffbörsen. Das Bundeskartellamt wird die beim Monitoring gewonnenen Daten der Bundesnetzagentur unverzüglich zur Verfügung stellen.
 
 ### § 49 Bundeskartellamt und oberste Landesbehörde
 

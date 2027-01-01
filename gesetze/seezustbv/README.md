@@ -15,7 +15,7 @@ Auf Grund des § 4 Abs. 3 des Seeaufgabengesetzes in der Fassung der Bekanntmach
 
 ### § 1
 
-Seewärts der Begrenzung des deutschen Küstenmeeres sind die Beamten der Bundespolizei sowie, soweit sie im deutschen Küstenmeer zuständig sind, die Beamten des Zollgrenz- und des Zollfahndungsdienstes zur Durchführung der Maßnahmen nach der Strafprozeßordnung zuständig bei
+Seewärts der Begrenzung des deutschen Küstenmeeres sind die Beamten der Bundespolizei sowie, soweit sie im deutschen Küstenmeer zuständig sind, die Beamten der Zollverwaltung zur Durchführung der Maßnahmen nach der Strafprozeßordnung zuständig bei
 
 - 1. Taten, die auf Schiffen begangen worden sind, die berechtigt sind, die Bundesflagge zu führen;
 

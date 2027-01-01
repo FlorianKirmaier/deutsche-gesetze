@@ -44,57 +44,61 @@ Für alle baulichen Maßnahmen nach Satz 1 gilt, dass die Aufwendungen für den 
 
 - 1. Mauer- und Betonbauarbeiten,
 
-- 2. Stukkateurarbeiten,
+- 2. Ofen- und Luftheizungsbau,
 
-- 3. Maler- und Lackierungsarbeiten,
+- 3. Zimmererarbeiten,
 
-- 4. Zimmerer-, Tischler- und Schreinerarbeiten,
+- 4. Dachdeckerarbeiten,
 
 - 5. Wärme-, Kälte- und Schallisolierungsarbeiten,
 
-- 6. Steinmetz- und Steinbildhauarbeiten,
+- 6. Brunnenbauarbeiten,
 
-- 7. Brunnenbauarbeiten,
+- 7. Steinmetz- und Steinbildhauerarbeiten,
 
-- 8. Dachdeckerarbeiten,
+- 8. Stuckateurarbeiten,
 
-- 9. Klempnerarbeiten,
+- 9. Maler- und Lackierungsarbeiten,
 
-- 10. Glasarbeiten,
+- 10. Schornsteinfegerarbeiten,
 
-- 11. Installateur- und Heizungsbauarbeiten,
+- 11. Metallbau,
 
 - 12. Kälteanlagenbau,
 
-- 13. Elektrotechnik und -installation,
+- 13. Klempnerarbeiten,
 
-- 14. Metallbau,
+- 14. Installateur- und Heizungsbauarbeiten,
 
-- 15. Ofen- und Luftheizungsbau,
+- 15. Elektrotechnik,
 
-- 16. Rollladen- und Sonnenschutztechnik,
+- 16. Tischlerarbeiten,
 
-- 17. Schornsteinfegerarbeiten,
+- 17. Glasarbeiten,
 
 - 18. Fliesen-, Platten- und Mosaiklegerarbeiten,
 
-- 19. Betonstein- und Terrazzoherstellung.
+- 19. Werkstein- und Terrazzoherstellung,
+
+- 20. Estricharbeiten,
+
+- 21. Rollladen- und Sonnenschutztechnik.
 
 Als Fachunternehmen im Sinne von § 35c Absatz 1 Satz 6 des Einkommensteuergesetzes gelten auch Unternehmen, die sich auf die Fenstermontage spezialisiert haben und in diesem Bereich gewerblich tätig sind. Bei der ausgeführten energetischen Maßnahme muss es sich zudem um eine Maßnahme handeln, die dem Gewerk des Fachunternehmens zugehörig ist.
 
-(2) Die Voraussetzungen nach § 35c Absatz 1 Satz 7 des Einkommensteuergesetzes erfüllen zudem Personen mit Ausstellungsberechtigung nach § 88 des Gebäudeenergiegesetzes, sofern
+(2) Die Voraussetzungen nach § 35c Absatz 1 Satz 7 des Einkommensteuergesetzes erfüllen zudem Personen mit Ausstellungsberechtigung nach § 88 des Gebäudemodernisierungsgesetzes, sofern
 
 - 1. die energetische Maßnahme durch ein Fachunternehmen nach Absatz 1 Satz 1 und 2 ausgeführt wird,
 
 - 2. die Maßnahme dem Gewerk dieses Unternehmens zugehörig ist und
 
-- 3. die Person mit Ausstellungsberechtigung nach § 88 des Gebäudeenergiegesetzes durch das Unternehmen oder den Steuerpflichtigen mit der planerischen Begleitung oder Beaufsichtigung der energetischen Maßnahme betraut worden ist.
+- 3. die Person mit Ausstellungsberechtigung nach § 88 des Gebäudemodernisierungsgesetzes durch das Unternehmen oder den Steuerpflichtigen mit der planerischen Begleitung oder Beaufsichtigung der energetischen Maßnahme betraut worden ist.
 
 (+++ § 2: Zur Anwendung vgl. § 3 +++)
 
 ### § 3 Anwendungsregelungen
 
-Diese Fassung der Verordnung ist erstmals für den Veranlagungszeitraum 2025 anzuwenden; sie gilt für energetische Maßnahmen, mit denen nach dem 31. Dezember 2024 begonnen wurde.
+Diese Fassung der Verordnung ist erstmals für den Veranlagungszeitraum 2027 anzuwenden; sie gilt für energetische Maßnahmen, mit denen nach dem 31. Dezember 2026 begonnen wurde.
 
 ### § 4 Inkrafttreten, Außerkrafttreten
 
@@ -162,13 +166,13 @@ Bei Sanierungsmaßnahmen, insbesondere an der wärmeübertragenden Gebäudehüll
 
 ### Anlage 4 Erneuerung der Fenster oder Außentüren
 
-(Fundstelle: BGBl. I 2021, 1785)
+(Fundstelle: BGBl. 2026 I Nr. 408, S. 35)
 
 Die in der nachfolgenden Tabelle genannten Anforderungen an die Wärmedurchgangskoeffizienten (U-Werte) sind bei Sanierung der jeweiligen Bauteile einzuhalten. Die Anforderungen beziehen sich nur auf die wärmeübertragenden Umfassungsflächen.
 
 Anforderungen an die Wärmedurchgangskoeffizienten (U-Werte) der jeweiligen Bauteile
 
-| lfd. Nummer | Bauteil | Höchstwerte der<br> Wärmedurchgangskoeffizienten U<sub>max</sub> in W/(m<sup>2</sup> K) |
+| lfd. Nummer | Bauteil | Höchstwerte der Wärmedurchgangskoeffizienten<br>U<sub>max</sub> in W/(m<sup>2</sup> K) |
 | --- | --- | --- |
 | 4.1 | Fenster, Balkon- und Terrassentüren | 0,95 |
 | 4.2 | Barrierearme oder einbruchhemmende Fenster, Balkon- und Terrassentüren | <br>1,1 |
@@ -177,15 +181,15 @@ Anforderungen an die Wärmedurchgangskoeffizienten (U-Werte) der jeweiligen Baut
 | 4.5 | Dachflächenfenster | 1,0 |
 | 4.6 | Fenster, Balkon- und Terrassentüren von Baudenkmalen und von sonstiger besonders erhaltenswerter Bausubstanz | <br>1,4 |
 | 4.7 | Fenster, Balkon- und Terrassentüren mit echten glasteilenden Sprossen bei Baudenkmalen und bei sonstiger besonders erhaltenswerter Bausubstanz | <br><br>1,6 |
-| 4.8 | Ertüchtigung von Fenstern, Balkon- und Terrassentüren an Baudenkmalen oder sonstiger besonders erhaltenswerter Bausubstanz | <br>1,6 |
+| 4.8 | Ertüchtigung von Fenstern, Balkon- und Terrassentüren an Baudenkmalen oder sonstiger besonders erhaltenswerter Bausubstanz | <br><br>1,6 |
 | 4.9 | Außentüren beheizter Räume, Hauseingangstüren | 1,3 |
 | 4.10 | Glasdächer | 1,6 |
 | 4.11 | Lichtbänder und Lichtkuppeln | 1,5 |
 | 4.12 | Vorhangfassaden | 1,3 |
 
-Bei Sanierungsmaßnahmen, insbesondere an der wärmeübertragenden Gebäudehülle, ist stets zu prüfen, ob Maßnahmen zur Einhaltung des Mindestfeuchteschutzes, insbesondere zur Vermeidung von Tauwasserausfall und Schimmelpilzbildung durch Einhaltung des Mindestluftwechsels und des Mindestwärmeschutzes, erforderlich sind. Bei allen Maßnahmen ist auf eine wärmebrückenminimierte und luftdichte Ausführung zu achten. Entsprechende Nachweise sind zu führen. Notwendige Maßnahmen sind umzusetzen.
+Bei Sanierungsmaßnahmen, insbesondere an der wärmeübertragenden Gebäudehülle, ist stets zu prüfen, ob Maßnahmen zur Einhaltung des Mindestfeuchteschutzes, insbesondere zur Vermeidung von Tauwasserausfall und Schimmelpilzbildung, durch Einhaltung des Mindestluftwechsels und des Mindestwärmeschutzes erforderlich sind. Bei allen Maßnahmen ist auf eine wärmebrückenminimierte und luftdichte Ausführung zu achten. Entsprechende Nachweise sind zu führen. Notwendige Maßnahmen sind umzusetzen.
 
-Sonderverglasungen sind die in Fußnote 4 der Tabelle in Anlage 7 des Gebäudeenergiegesetzes beschriebenen Verglasungen zum Schallschutz, Brandschutz sowie zur Durchschusshemmung, Durchbruchhemmung oder Sprengwirkungshemmung, die aufgrund von Vorschriften der Landesbauordnung oder anderer Vorschriften für den bestimmungsgemäßen Betrieb eines Gebäudes einzubauen sind.
+Sonderverglasungen sind die in Fußnote 4 der Tabelle in Anlage 7 des Gebäudemodernisierungsgesetzes beschriebenen Verglasungen zum Schallschutz, Brandschutz sowie zur Durchschusshemmung, Durchbruchhemmung oder Sprengwirkungshemmung, die aufgrund von Vorschriften der Landesbauordnung oder anderer Vorschriften für den bestimmungsgemäßen Betrieb eines Gebäudes einzubauen sind.
 
 Bei der Erneuerung barrierearmer Fenster, Balkon- und Terrassentüren müssen diese mit einem geringen Kraftaufwand bedient werden können. Beim Ver- und Entriegeln der Fenster muss das Drehmoment am Fenstergriff kleiner als 5 Nm und die auf das Hebelende aufgebrachte Kraft kleiner als 30 N sein. Die Fenstergriffe dürfen nicht höher als 1,05 m über dem Fußboden angeordnet sein. Ist dies baustrukturell nicht möglich, sind automatische Öffnungs- und Schließsysteme förderfähig. Bei Balkon- und Terrassentüren darf die untere Schwelle eine Höhe von 2 cm nicht überschreiten.
 
@@ -203,7 +207,7 @@ Von der Steuerermäßigung umfasst ist der Ersatz oder erstmalige Einbau von au�
 
 ### Anlage 5 Erneuerung oder Einbau einer Lüftungsanlage
 
-(Fundstelle: BGBl. I 2021, 1787)
+(Fundstelle: BGBl. 2026 I Nr. 408, S. 36)
 
 Förderfähig sind folgende Anlagensysteme:
 
@@ -221,15 +225,11 @@ Förderfähig sind folgende Anlagensysteme:
 
 - – Zentrale, dezentrale oder raumweise Anlagen mit Wärmeübertrager, mit denen
 
-  - – ein Wärmebereitstellungsgrad von
-
-    η
+  - – ein Wärmebereitstellungsgrad von η
 
     WBG
 
-    ≥
-
-    80 Prozent bei einer spezifischen elektrischen Leistungsaufnahme von P
+    ≥ 80 Prozent bei einer spezifischen elektrischen Leistungsaufnahme von P
 
     el,Vent
 
@@ -241,9 +241,7 @@ Förderfähig sind folgende Anlagensysteme:
 
     /h) oder
 
-  - – ein Wärmebereitstellungsgrad von
-
-    η
+  - – ein Wärmebereitstellungsgrad von η
 
     WBG
 
@@ -263,47 +261,33 @@ Förderfähig sind folgende Anlagensysteme:
 
   erreicht wird.
 
-- – Kompaktgeräte mit Luft-Luft-Wärmeübertrager und mit Abluftwärmepumpe, mit denen
+- – Kompaktgeräte mit Luft-Luft-Wärmeübertrager und mit Abluftwärmepumpe, mit denen ein Wärmebereitstellungsgrad von η
 
-  - – ein Wärmebereitstellungsgrad von
+  WBG
 
-    η
+  ≥
 
-    WBG
+  75 Prozent bei einer jahreszeitbedingten Raumheizungseffizienz von η
 
-    ≥
+  s
 
-    75 Prozent bei
+  (ETA S)
 
-  - – einer jahreszeitbedingten Raumheizungseffizienz von
+  ≥
 
-    η
+  140 Prozent (bei 35 °C) und eine spezifische elektrische Leistungsaufnahme der Ventilatoren von P
 
-    s
+  el,Vent
 
-    (ETA S)
+  ≤
 
-    ≥
+  0,45 W/(m
 
-    140 Prozent (bei 35 °C) und
+  3
 
-  - – eine spezifische elektrische Leistungsaufnahme der Ventilatoren von P
+  /h) erreicht wird.
 
-    el,Vent
-
-    ≤
-
-    0,45 W/(m
-
-    3
-
-    /h)
-
-  erreicht wird.
-
-- – Kompaktgeräte ohne Luft-Luft-Wärmeübertrager und mit Abluftwärmepumpe, mit denen eine jahreszeitbedingte Raumheizungseffizienz von
-
-  η
+- – Kompaktgeräte ohne Luft-Luft-Wärmeübertrager und mit Abluftwärmepumpe, mit denen eine jahreszeitbedingte Raumheizungseffizienz von η
 
   s
 
@@ -321,17 +305,11 @@ Förderfähig sind folgende Anlagensysteme:
 
   3
 
-  /h) erreicht wird. Eine Lüftungsanlage muss einreguliert sein und mindestens in der Lage sein, die in DIN 1946‑6 genannte Lüftung zum Feuchteschutz für das Gebäude beziehungsweise für mindestens sämtliche Nutzungseinheiten sicherzustellen.
+  /h) erreicht wird.
 
-Die jeweiligen Anforderungen an die spezifische elektrische Leistungsaufnahme von Ventilatoren und an den Wärmebereitstellungsgrad von Lüftungsanlagen werden gleichwertig erfüllt, wenn die Lüftungsanlage einen spezifischen Energieverbrauch von SEV
+Eine Lüftungsanlage muss einreguliert sein und mindestens in der Lage sein, die in DIN 1946‑6 genannte Lüftung zum Feuchteschutz für die gesamte Nutzungseinheit sicherzustellen.
 
-&lt;
-
-26 kWh / (m
-
-2
-
-a) gemäß Ökodesign-Richtlinie aufweist.
+Die jeweiligen Anforderungen an die spezifische elektrische Leistungsaufnahme von Ventilatoren und an den Wärmebereitstellungsgrad von Lüftungsanlagen werden gleichwertig erfüllt, wenn die Lüftungsanlage einen spezifischen Energieverbrauch von SEV &lt; –34 kWh / (m² a) gemäß Ökodesign-Richtlinie aufweist.
 
 Lüftungsanlagen müssen die zum Zeitpunkt des Einbaus geltenden Anforderungen der Ökodesign-Richtlinie an die umweltgerechte Gestaltung von Wohnungslüftungsanlagen einhalten.
 
@@ -339,25 +317,27 @@ Lüftungsanlagen müssen die zum Zeitpunkt des Einbaus geltenden Anforderungen d
 
 ### Anlage 6 Erneuerung der Heizungsanlage
 
-(Fundstelle: BGBl. 2024 I Nr. 341, S. 4 – 7)
+(Fundstelle: BGBl. 2026 I Nr. 408, S. 37 – 41)
 
 Übergreifende technische Mindestanforderungen
 
-Bei der Planung und der Ausführung sind stets die geltenden nationalen und europäischen Bestimmungen sowie die allgemein anerkannten Regeln der Technik zu berücksichtigen. Zur korrekten Auslegung einer Heizungsanlage (Vermeidung von über- oder unterdimensionierten Anlagen) ist die Dimensionierung der Anlage anhand einer Heizlastermittlung nach DIN EN/TS 12831 durchzuführen. Dabei sind Vereinfachungen möglich (siehe Leistungsbeschreibung im Bestätigungsformular für Einzelmaßnahmen der „VdZ − Wirtschaftsvereinigung Gebäude und Energie e. V.“; www.vdzev.de/broschueren/formulare-hydraulischer-abgleich). Zudem ist die Durchführung folgender Maßnahmen und die Installation folgender technischer Komponenten für eine Steuerermäßigung grundsätzlich erforderlich:
+Bei der Planung und der Ausführung sind stets die geltenden nationalen und europäischen Bestimmungen sowie die allgemein anerkannten Regeln der Technik zu berücksichtigen. Zur korrekten Auslegung einer Heizungsanlage (Vermeidung von über- oder unterdimensionierten Anlagen) ist die Dimensionierung der Anlage anhand einer raumweisen Heizlastermittlung nach DIN EN 12831 durchzuführen. Dabei sind Vereinfachungen möglich (siehe Leistungsbeschreibung im Bestätigungsformular für Einzelmaßnahmen der VdZ − Wirtschaftsvereinigung Gebäude und Energie e. V., www.vdzev.de/broschueren/formulare-hydraulischer-abgleich). Zudem ist die Durchführung folgender Maßnahmen und die Installation folgender technischer Komponenten für eine Steuerermäßigung grundsätzlich erforderlich:
 
 - – Alle Energieverbräuche sowie alle erzeugten Wärmemengen eines begünstigten Wärmeerzeugers müssen messtechnisch erfasst werden.
 
-- – Alle begünstigten Heizsysteme müssen mit einer Energieverbrauchs- und Effizienzanzeige ausgestattet sein. Ausnahmen: Bei begünstigten Biomasseheizungen müssen lediglich die erzeugten Wärmemengen gemessen werden. Eine Effizienzanzeigepflicht besteht nicht. Bei begünstigten Wärmepumpen, die über das Medium Luft heizen, müssen die Wärmemengen gemessen werden. Eine Energieverbrauchsbilanzierung nach DIN EN 12831 Beiblatt 2 ist dabei zulässig. Bei Wärme- und Gebäudenetzanschlüssen sind keine Energieverbrauchs- oder Effizienzanzeigen notwendig.
+- – Alle begünstigten Heizsysteme müssen mit einer Energieverbrauchs- und Effizienzanzeige ausgestattet sein. Ausnahmen: Bei begünstigten Biomasseheizungen müssen lediglich die erzeugten Wärmemengen gemessen werden. Eine Effizienzanzeigepflicht besteht nicht. Bei begünstigten Wärmepumpen, die über das Medium Luft heizen, müssen die Wärmemengen gemessen werden. Eine Energieverbrauchsbilanzierung nach
 
-- – Durchführung eines hydraulischen Abgleichs nach Verfahren B gemäß Bestätigungsformular des hydraulischen Abgleichs der „VdZ − Wirtschaftsvereinigung Gebäude und Energie e. V.“ (www.vdzev.de/broschueren/formulare-hydraulischer-abgleich). Bei luftgeführten Systemen sind die Luftvolumenströme anzupassen.
+  DIN EN 12831
 
-- – Rohrleitungen sind mindestens gemäß den Anforderungen des jeweils geltenden Gebäudeenergiegesetzes zu dämmen.
+  Beiblatt 2 ist dabei zulässig. Bei Wärme- und Gebäudenetzanschlüssen sind keine Energieverbrauchs- oder Effizienzanzeigen notwendig.
+
+- – Durchführung eines hydraulischen Abgleichs nach Verfahren B gemäß Bestätigungsformular des hydraulischen Abgleichs der VdZ − Wirtschaftsvereinigung Gebäude und Energie e. V. (www.vdzev.de/broschueren/formulare-hydraulischer-abgleich). Bei luftgeführten Systemen sind die Luftvolumenströme anzupassen.
+
+- – Rohrleitungen sind mindestens gemäß den Anforderungen des jeweils geltenden Gebäudemodernisierungsgesetzes zu dämmen.
 
 - – Anpassung der Heizkurve an das Gebäude.
 
-- – Bei Verfügbarkeit einer Internetverbindung und einer technischen Schnittstelle am Gerät ist die Verbindung der Heizungsanlagen mit dem Internet herzustellen.
-
-Gegenstand der Steuerermäßigung sind die Errichtung oder Erweiterung von Anlagen zur Wärmeerzeugung, die überwiegend (mit mehr als 50 Prozent der erzeugten Wärme) mindestens einem der folgenden Zwecke dienen:
+Gegenstand der Steuerermäßigung sind die Errichtung oder Erweiterung von Anlagen zur Wärmeerzeugung, die überwiegend (mit mehr als 50 Prozent der erzeugten Wärme oder Kälte) mindestens einem der folgenden Zwecke dienen:
 
 - – Warmwasserbereitung,
 
@@ -367,13 +347,17 @@ Gegenstand der Steuerermäßigung sind die Errichtung oder Erweiterung von Anlag
 
 - – solare Kälteerzeugung,
 
-- – die Zuführung der Wärme oder solaren Kälte in ein Gebäudenetz.
+- – Zuführung der Wärme oder solaren Kälte in ein Gebäudenetz.
 
 Nicht umfasst sind Anlagen, die ausschließlich der Stromerzeugung dienen (zum Beispiel Photovoltaikanlagen).
 
-In Gebieten mit ausgewiesenem Anschluss- und Benutzungszwang für ein Wärmenetz ist ausschließlich der Anschluss an das Netz und nicht die Errichtung von Einzelheizungen Gegenstand der Steuerermäßigung.
+Ausschließlich der Anschluss an das Wärmenetz und nicht die Errichtung von Einzelheizungen ist Gegenstand der Steuerermäßigung, wenn
 
-Bei Biomasseheizungen, Wärmepumpen und Brennstoffzellenheizungen und der Nachrüstung bivalenter Systeme müssen die durch die Anlagen versorgten Wohneinheiten oder Flächen nach Durchführung der Maßnahme zu mindestens 65 Prozent durch erneuerbare Energien beheizt werden.
+- – das betreffende Grundstück aufgrund einer kommunalen Entscheidung (beispielsweise durch Beschluss einer Satzung oder aufgrund eines Anschluss- und Benutzungszwangs) an ein Wärmenetz angeschlossen werden soll und die Kommune beziehungsweise zuständige Stelle eine entsprechende Entscheidung getroffen und transparent gemacht hat oder
+
+- – ein Wärmeversorger rechtsverbindlich erklärt hat, das betreffende Grundstück innerhalb von drei Jahren an sein Wärmenetz anzuschließen und die Verantwortung für die Richtigkeit dieser Angaben öffentlich erklärt hat.
+
+Bei Biomasseheizungen, Wärmepumpen, Brennstoffzellenheizungen und der Nachrüstung bivalenter Systeme müssen die durch die Anlagen versorgten Wohneinheiten oder Flächen nach Durchführung der Maßnahme zu mindestens 65 Prozent durch erneuerbare Energien beheizt werden.
 
 6.1 Solarkollektoranlagen (Solarthermische Anlagen)
 
@@ -383,7 +367,7 @@ Nicht förderfähig sind solarthermische Anlagen mit Kollektoren ohne transparen
 
 Die Anlagen müssen die folgenden technischen Mindestanforderungen erfüllen:
 
-- – Unabhängige Prüfung/Zertifizierung nach Solar-Keymark eines nach ISO 17025 akkreditierten Prüfinstituts im Sinne des § 71e des Gebäudeenergiegesetzes.
+- – Unabhängige Prüfung/Zertifizierung nach Solar-Keymark eines nach ISO 17025 akkreditierten Prüfinstituts im Sinne des § 44 des Gebäudemodernisierungsgesetzes.
 
 - – Jährlicher Kollektorertrag Q
 
@@ -447,7 +431,7 @@ Von der Steuerermäßigung umfasst ist die Installation von Anlagen zur Verbrenn
 
   - – durch ein gemäß ISO 17025 akkreditiertes Prüfinstitut nach EN 303-5 geprüft sind und
 
-  - – ein Pufferspeicher-Volumen von mindestens 30 Liter je kW Nennwärmeleistung einbinden;
+  - – ein Pufferspeicher-Volumen von mindestens 30 Litern je kW Nennwärmeleistung einbinden,
 
 - b) Pelletöfen mit Wassertasche, die
 
@@ -455,9 +439,9 @@ Von der Steuerermäßigung umfasst ist die Installation von Anlagen zur Verbrenn
 
   - – über Leistungs- und Feuerungsregelung sowie automatische Zündung verfügen,
 
-  - – durch ein gemäß ISO 17025 akkreditiertes Prüfinstitut nach EN 14785 geprüft sind und
+  - – durch ein gemäß ISO 17025 akkreditiertes Prüfinstitut nach EN 16510-2-6:2022 geprüft sind und
 
-  - – ein Pufferspeicher-Volumen von mindestens 30 Liter je kW Nennwärmeleistung einbinden;
+  - – ein Pufferspeicher-Volumen von mindestens 30 Litern je kW Nennwärmeleistung einbinden,
 
 - c) besonders emissionsarme Scheitholzvergaserkessel, die
 
@@ -467,9 +451,9 @@ Von der Steuerermäßigung umfasst ist die Installation von Anlagen zur Verbrenn
 
     -Gehalts im Abgasrohr oder gleichwertigen Sensoren) verfügen,
 
-  - – ein Pufferspeicher-Volumen von mindestens 55 Liter je kW Nennwärmeleistung einbinden und
+  - – ein Pufferspeicher-Volumen von mindestens 55 Litern je kW Nennwärmeleistung einbinden und
 
-  - – durch ein gemäß ISO 17025 akkreditiertes Prüfinstitut nach EN 303-5 geprüft sind;
+  - – durch ein gemäß ISO 17025 akkreditiertes Prüfinstitut nach EN 303-5 geprüft sind,
 
 - d) Kombinationskessel zur Verbrennung von Biomassepellets beziehungsweise -hackgut und Scheitholz, die
 
@@ -483,11 +467,11 @@ Von der Steuerermäßigung umfasst ist die Installation von Anlagen zur Verbrenn
 
     -Gehalts im Abgasrohr oder gleichwertigen Sensoren) verfügen und
 
-  - – ein Pufferspeicher-Volumen von mindestens 55 Liter je kW Nennwärmeleistung einbinden;
+  - – ein Pufferspeicher-Volumen von mindestens 55 Litern je kW Nennwärmeleistung einbinden,
 
 wenn die nachfolgend genannten technischen Vorgaben erfüllt werden.
 
-Der „jahreszeitbedingte Raumheizungsnutzungsgrad“ ƞ<sub>s</sub> (= ETAs) gemäß Ökodesign-Richtlinie begünstigter Biomasseanlagen muss bei durchschnittlichen Klimaverhältnissen mindestens 81 Prozent erreichen.
+Der jahreszeitbedingte Raumheizungsnutzungsgrad ƞ<sub>s</sub> (= ETAs) gemäß Ökodesign-Richtlinie begünstigter Biomasseanlagen muss bei durchschnittlichen Klimaverhältnissen mindestens 81 Prozent erreichen.
 
 Alle Biomasseanlagen müssen folgende Emissionsgrenzwerte einhalten (bezogen auf einen Volumengehalt an Sauerstoff im Abgas von 13 Prozent im Normzustand [273 K, 1013 hPa]):
 
@@ -501,9 +485,33 @@ Alle Biomasseanlagen müssen folgende Emissionsgrenzwerte einhalten (bezogen auf
 
   bei Teillastbetrieb (für Brennstoffe nach § 3 Absatz 1 Nummer 8 1. BImSchV);
 
-- – Staub: gemäß § 5 Absatz 1 Satz 1 1. BImSchV.
+- – Staub:
 
-Nicht umfasst sind:
+  ≤
+
+  10 mg/m
+
+  3
+
+  für Kessel zur Verbrennung von Biomassepellets und -hackgut sowie
+
+  ≤
+
+  15 mg/m
+
+  3
+
+  für Pelletöfen und Anlagen zur Verbrennung von Scheitholz; ab dem 1. Januar 2028 für alle Biomasseanlagen:
+
+  ≤
+
+  2,5 mg/m
+
+  3
+
+  .
+
+Nicht umfasst sind
 
 - – luftgeführte Pelletöfen,
 
@@ -517,28 +525,30 @@ Nicht umfasst sind:
 
 Von der Steuerermäßigung umfasst sind Anlagen, die erneuerbare Energien im Gebäude oder in unmittelbarer Nähe zum versorgten Gebäude zu den in den übergreifenden technischen Mindestanforderungen genannten Zwecken einsetzen. Wärmepumpen, die mit Gas betrieben werden oder Raumluft als Wärmequelle nutzen, sind hiervon ausgenommen. Elektrisch betriebene Wärmepumpen (auch als Komponente einer bivalenten Heizungsanlage) können Gegenstand der Steuerermäßigung sein, wenn die nachfolgend genannten technischen Vorgaben erfüllt werden.
 
-Die unabhängige Prüfung/Zertifizierung erfolgt durch Einzelprüfung nach EN 14511/EN 14825 oder darauf basierende Zertifizierung nach einem der etablierten europäischen Baureihenreglements (EHPA, Keymark, EUROVENT ECP, MCS, NF etc.) durch ein nach ISO 17025 akkreditiertes Prüfinstitut.
+Die unabhängige Prüfung/Zertifizierung erfolgt durch Einzelprüfung nach EN 14511/EN 14825 oder darauf basierende Zertifizierung nach einem der etablierten europäischen Baureihenreglements (EHPA, Keymark, EUROVENT ECP, MCS, NF) durch ein nach ISO 17025 akkreditiertes Prüfinstitut.
 
 Für die Energieeffizienz der Wärmepumpen gelten die folgenden Anforderungen:
 
 | **Beheizung über Wasser** |  |  |
 | --- | --- | --- |
-| Die „jahreszeitbedingte Raumheizungs-Energieeffizienz“ ƞ<sub>s</sub> (= ETAs) gemäß Ökodesign-Richtlinie begünstigter Wärmepumpen muss bei durchschnittlichen Klimaverhältnissen mindestens folgende Werte bei 35 °C und 55 °C erreichen; Wärmepumpen, die gemäß Ökodesign-Richtlinie als Niedertemperatur-Wärmepumpen gelten, müssen nur die ƞ<sub>s</sub>-Anforderungen bei 35 °C erfüllen: |  |  |
-|  | ƞ<sub>s</sub> bei (35 °C) | ƞ<sub>s</sub> bei (55 °C) |
-| Wärmequelle Luft | 145 % | 125 % |
+| Die jahreszeitbedingte Raumheizungs-Energieeffizienz ƞ<sub>s</sub> (= ETAs) gemäß Ökodesign-Richtlinie begünstigter Wärmepumpen muss bei durchschnittlichen Klimaverhältnissen mindestens folgende Werte bei 35 °C und 55 °C erreichen; Wärmepumpen, die gemäß Ökodesign-Richtlinie als Niedertemperatur-Wärmepumpen gelten, müssen nur die ƞ<sub>s</sub>-Anforderungen bei 35 °C erfüllen: |  |  |
+|  | ƞ<sub>s</sub> bei 35 °C | ƞ<sub>s</sub> bei 55 °C |
+| Wärmequelle Luft | 150 % | 125 % |
 | Wärmequelle Erdwärme | 180 % | 140 % |
 | Wärmequelle Wasser | 180 % | 140 % |
 | Sonstige Wärmequellen<br> (zum Beispiel Abwärme, Solarwärme) | 180 % | 140 % |
 
 | **Beheizung über Luft** |  |
 | --- | --- |
-| Die „jahreszeitbedingte Raumheizungs-Energieeffizienz“ ƞ<sub>s</sub> (= ETAs) beziehungsweise der „Raumheizungs-Jahresnutzungsgrad“ ƞ<sub>s,h</sub> (= ETAs,h) gemäß Ökodesign-Richtlinie begünstigter Wärmepumpen muss bei durchschnittlichen Klimaverhältnissen mindestens folgende Werte erreichen: |  |
-| Wärmepumpen ≤ 12 kW<br> (Wärmequelle Luft) | ƞ<sub>s</sub>≥ 181 %<br> Effizienzklasse A++ oder A+++ |
-| Wärmepumpen > 12 kW<br> (alle Wärmequellen) | ƞ<sub>s,h</sub>≥ 150 % |
+| Die jahreszeitbedingte Raumheizungs-Energieeffizienz ƞ<sub>s</sub> (= ETAs) beziehungsweise der Raumheizungs-Jahresnutzungsgrad ƞ<sub>s,h</sub> (= ETAs,h) gemäß Ökodesign-Richtlinie begünstigter Wärmepumpen muss bei durchschnittlichen Klimaverhältnissen mindestens folgende Werte erreichen: |  |
+| Wärmepumpen ≤ 12 kW<br> (Wärmequelle Luft) | ƞ<sub>s</sub> ≥ 181 %<br> Effizienzklasse A++ oder A+++ |
+| Wärmepumpen > 12 kW<br> (alle Wärmequellen) | ƞ<sub>s,h</sub> ≥ 150 % |
 
-Begünstigte Wärmepumpen müssen über Schnittstellen verfügen, über die sie automatisiert netzdienlich aktiviert und betrieben werden können (zum Beispiel anhand der Standards „SG Ready“, „VHP Ready“ oder VDE-AR-E 2829-6/EN 50631 – EEBUS), um an ein zertifiziertes Smart-Meter-Gateway angeschlossen werden zu können, damit energiewirtschaftlich relevante Mess- und Steuerungsvorgänge entsprechend den Anforderungen des Energiewirtschaftsgesetzes und des Messstellenbetriebsgesetzes abgewickelt werden können.
+____________________
 
-Ab 1. Januar 2028 müssen neu installierte Wärmepumpen natürliche Kältemittel einsetzen. Als solche werden beispielsweise anerkannt:
+Begünstigte Wärmepumpen müssen über eine digitale Schnittstelle zur netzorientierten Steuerung und zur Anbindung an ein intelligentes Messsystem einschließlich Steuerungseinrichtung verfügen. Die digitale Schnittstelle muss interoperabel ausgestaltet sein und die Umsetzung der netzorientierten Steuerung nach § 14a EnWG einschließlich der hierfür erforderlichen Status- und Rückmeldeinformationen ermöglichen. Ab dem 1. Januar 2028 ist die digitale Schnittstelle in einem dem Code of Conduct for Energy Smart Appliances der Europäischen Kommission entsprechenden Format (zum Beispiel EEBUS gemäß VDE-AR-E 2829-6) auszuführen. Die Anbindung an das intelligente Messsystem kann unmittelbar oder über ein Energiemanagementsystem erfolgen. Die digitale Schnittstelle muss auch die Einbindung in Energiemanagementsysteme ermöglichen. Des Weiteren muss der Steuerpflichtige nach erfolgter Inbetriebnahme der Wärmepumpe den Einbau eines intelligenten Messsystems (iMSys) inklusive Steuerungseinrichtung beim grundzuständigen oder bei einem wettbewerblichen Messstellenbetreiber beantragen, sofern der Haus- bzw. Gebäudeanschluss noch nicht mit einem iMSys ausgerüstet ist (iMSys-Bestellpflicht).
+
+Ab dem 1. Januar 2028 müssen neu installierte Wärmepumpen natürliche Kältemittel einsetzen. Als solche werden beispielsweise anerkannt:
 
 - – R290 Propan,
 
@@ -552,25 +562,25 @@ Ab 1. Januar 2028 müssen neu installierte Wärmepumpen natürliche Kältemittel
 
 - – R744 Kohlendioxid.
 
-Bei Luft-Wasser-Wärmepumpen müssen die Geräuschemissionen des Außengeräts zumindest 5 dB (ab 1. Januar 2026: 10 dB) niedriger liegen als die Geräuschemissionsgrenzwerte für Wärmepumpen in der Verordnung (EU) Nr. 813/2013 (Ökodesign-Verordnung) in der Fassung vom 2. August 2013.
+Bei Luft-Wasser-Wärmepumpen müssen die Geräuschemissionen des Außengeräts zumindest 10 dB niedriger liegen als die Geräuschemissionsgrenzwerte für Wärmepumpen in der Verordnung (EU) Nr. 813/2013 (Ökodesign-Verordnung) in der Fassung vom 2. August 2013.
 
 Wassergeführte Wärmepumpen sind so auszulegen, dass mindestens eine Jahresarbeitszahl von 3,0 gemäß Berechnung nach VDI 4650 Blatt 1: 2019-03 erreicht wird.
 
-Für Sole/Wasser-Wärmepumpen mit neuen Erdwärmesondenbohrungen müssen die Bohrfirmen nach der technischen Regel DVGW W120-2 zertifiziert und Bohrungen über eine verschuldensunabhängige Versicherung abgesichert sein.
+Für Sole/Wasser-Wärmepumpen mit neuen Erdwärmesondenbohrungen müssen die Bohrfirmen nach der Technischen Regel DVGW W120-2 zertifiziert und Bohrungen über eine verschuldensunabhängige Versicherung abgesichert sein.
 
 6.4 Brennstoffzellen
 
-Gegenstand der Steuerermäßigung ist der Einbau von stationären Brennstoffzellensystemen. Förderfähig sind sowohl integrierte Geräte als auch Beistellgeräte. Die Gesamtkosten des Brennstoffzellensystems setzen sich zusammen aus den Kosten für den Erwerb und Einbau der Brennstoffzelle und gegebenenfalls des zusätzlichen Wärmeerzeugers sowie den weiteren Kosten wie zum Beispiel für einen Pufferspeicher und für einen fest vereinbarten Vollwartungsvertrag. Integrierte Geräte sind Geräte, die mit einem zusätzlichen Wärmeerzeuger verbunden sind und somit eine technische Einheit bilden. Beistellgeräte sind Geräte, die individuell durch weitere Wärmeerzeuger (zum Beispiel Brennwertkessel) ergänzt werden müssen, um den notwendigen Wärmebedarf zu decken.
+Gegenstand der Steuerermäßigung ist der Einbau von stationären Brennstoffzellensystemen. Förderfähig sind sowohl integrierte Geräte als auch Beistellgeräte. Integrierte Geräte sind Geräte, die mit einem zusätzlichen Wärmeerzeuger verbunden sind und somit eine technische Einheit bilden. Beistellgeräte sind Geräte, die individuell durch weitere Wärmeerzeuger (zum Beispiel Brennwertkessel) ergänzt werden müssen, um den notwendigen Wärmebedarf zu decken. Die Gesamtkosten des Brennstoffzellensystems setzen sich zusammen aus den Kosten für den Erwerb und Einbau der Brennstoffzelle und gegebenenfalls des zusätzlichen Wärmeerzeugers sowie den weiteren Kosten wie zum Beispiel für einen Pufferspeicher und für einen fest vereinbarten Vollwartungsvertrag.
 
 Die folgenden Anforderungen sind zu erfüllen:
 
-Die Brennstoffzellen-Heizsysteme dürfen ausschließlich mit grünem oder blauem Wasserstoff nach § 3 Absatz 1 Nummer 4a und 13b des Gebäudeenergiegesetzes oder Biomethan betrieben werden. Ausgaben für die Herstellung des Wasserstoffs sind nicht förderfähig (zum Beispiel Ausgaben für Elektrolyseure). Die Brennstoffzelle ist in die Wärme- und Stromversorgung des Gebäudes einzubinden.
+Die Brennstoffzellen-Heizsysteme dürfen ausschließlich mit grünem oder blauem Wasserstoff nach § 3 Absatz 1 Nummer 4b und 13b des Gebäudemodernisierungsgesetzes oder Biomethan betrieben werden. Ausgaben für die Herstellung des Wasserstoffs sind nicht förderfähig (zum Beispiel Ausgaben für Elektrolyseure). Die Brennstoffzelle ist in die Wärme- und Stromversorgung des Gebäudes einzubinden.
 
-Zum Zeitpunkt der Inbetriebnahme der Brennstoffzelle muss der Gesamtwirkungsgrad η ≥ 0,82 und der elektrische Wirkungsgrad η<sub>el</sub>≥ 0,32 betragen.
+Zum Zeitpunkt der Inbetriebnahme der Brennstoffzelle muss der Gesamtwirkungsgrad η ≥ 0,82 und der elektrische Wirkungsgrad η<sub>el</sub> ≥ 0,32 betragen.
 
 Der Hersteller stellt – zum Beispiel über die Verfügbarkeit von Ersatzteilen – einen Betrieb der Brennstoffzelle für einen Zeitraum von zehn Jahren sicher.
 
-Für die Brennstoffzelle ist eine Vollwartung über mindestens zehn Jahre zu vereinbaren, die dem Käufer einen elektrischen Wirkungsgrad von mindestens η<sub>el</sub>≥ 0,26 sowie die Reparatur und Wiederinbetriebnahme im Fall von Störungen zusichert.
+Für die Brennstoffzelle ist eine Vollwartung über mindestens zehn Jahre zu vereinbaren, die dem Käufer einen elektrischen Wirkungsgrad von mindestens η<sub>el</sub> ≥ 0,26 sowie die Reparatur und Wiederinbetriebnahme im Fall von Störungen zusichert.
 
 6.5 Bivalente Heizungsanlagen
 
@@ -584,7 +594,7 @@ Aufwendungen für bivalente Heizungsanlagen, die Heizungsarten im Sinne der Numm
 
 Errichtung, Umbau und Erweiterung eines Gebäudenetzes
 
-Von der Steuerermäßigung umfasst ist die Errichtung, der Umbau oder die Erweiterung eines Gebäudenetzes gemäß § 3 Absatz 1 Nummer 9a des Gebäudeenergiegesetzes, sofern die Wärmeerzeugung, mit der das Gebäudenetz gespeist wird, nach Durchführung der Maßnahme zu mindestens 65 Prozent aus Anlagen im Sinne der Nummern 6.1 bis 6.4 oder unvermeidbarer Abwärme erfolgt.
+Von der Steuerermäßigung umfasst ist die Errichtung, der Umbau oder die Erweiterung eines Gebäudenetzes gemäß § 3 Absatz 1 Nummer 9a des Gebäudemodernisierungsgesetzes, sofern die Wärmeerzeugung, mit der das Gebäudenetz gespeist wird, nach Durchführung der Maßnahme zu mindestens 65 Prozent aus Anlagen im Sinne der Nummern 6.1 bis 6.4 oder unvermeidbarer Abwärme erfolgt und die übergreifenden technischen Mindestanforderungen eingehalten werden.
 
 Begünstigt sind folgende Komponenten:
 
@@ -664,13 +674,13 @@ Nicht förderfähig sind Endgeräte und Unterhaltungstechnik, wie zum Beispiel H
 
 (+++ Anlage 7: Zur Anwendung vgl. § 3 +++)
 
-### Anlage 8 Optimierung bestehender Heizungsanlagen, sofern diese älter als zwei Jahre sind
+### Anlage 8 Optimierung bestehender Heizungsanlagen, sofern diese älter als zwei Jahre und bei mit fossilen Brennstoffen betriebenen Heizungsanlagen nicht älter als 20 Jahre sind
 
-(Fundstelle: BGBl. 2024 I Nr. 341, S. 9 – 10)
+(Fundstelle: BGBl. 2026 I Nr. 408, S. 42 – 43)
 
 Maßnahmen zur Verbesserung der Anlageneffizienz
 
-Von der Steuerermäßigung umfasst sind Maßnahmen zur Optimierung bestehender Heizungsanlagen, sofern die Heizungsanlagen älter als zwei Jahre sind. Dazu zählen Maßnahmen, mit denen die Energieeffizienz des Systems erhöht wird, Maßnahmen zur Emissionsminderung von Biomasseheizungen sowie die geringinvestive Umstellung von wasserstofffähigen Heizungen auf den 100-prozentigen Wasserstoffbetrieb.
+Von der Steuerermäßigung umfasst sind Maßnahmen zur Optimierung bestehender Heizungsanlagen, sofern die Heizungsanlagen älter als zwei Jahre und bei mit fossilen Brennstoffen betriebenen Heizungsanlagen nicht älter als 20 Jahre sind. Dazu zählen Maßnahmen, mit denen die Energieeffizienz des Heizsystems erhöht wird, Maßnahmen zur Emissionsminderung von Biomasseheizungen sowie die geringinvestive Umstellung von wasserstofffähigen Heizungen auf den 100-prozentigen Wasserstoffbetrieb.
 
 Zu den Maßnahmen gehören
 
@@ -680,9 +690,9 @@ Zu den Maßnahmen gehören
 
 - – die Anpassung der Vorlauftemperatur und der Pumpenleistung,
 
-- – die Installation von Armaturen beziehungsweise Technik zur Volumenstromregelung wie voreinstellbare Thermostatventile, Einzelraumtemperaturregler, Strangregulierventile und Differenzdruckregler, Strangdifferenzdruckregler, Volumenstromregler, in Einrohrsystemen Maßnahmen zur Volumenstromregelung und der Umbau von Ein- in Zweirohrsysteme,
+- – die Installation von Armaturen beziehungsweise Technik zur Volumenstromregelung wie voreinstellbare/automatisierte Thermostatventile, Einzelraumtemperaturregler einschließlich der dazu erforderlichen Komponenten, Strangregulierventile und Differenzdruckregler, Strangdifferenzdruckregler, Volumenstromregler, in Einrohrsystemen Maßnahmen zur Volumenstromregelung und der Umbau von Ein- in Zweirohrsysteme,
 
-- – die Wärmedämmung ungedämmter oder unzureichend gedämmter Wärmeverteilleitungen,
+- – die nachträgliche Wärmedämmung ungedämmter oder unzureichend gedämmter Wärmeverteilleitungen,
 
 - – Maßnahmen zur Absenkung der Rücklauftemperatur bei Gebäudenetzen,
 
@@ -704,9 +714,9 @@ Zu den Maßnahmen gehören
 
 - – Rohrinnensanierungen,
 
-- – Filter, Schmutzfänger, Abscheider zur Erhaltung der Funktionalität, Effizienz und Lebensdauer von Heizungsanlagen (Schwerkraftfilter, Schlammabscheider, Magnetitabscheider, Entgasungsgeräte).
+- – Filter, Schmutzfänger, Abscheider zur Erhaltung der Funktionalität, Effizienz und Lebensdauer von Heizungsanlagen (zum Beispiel Schwerkraftfilter, Schlammabscheider, Magnetitabscheider, Entgasungsgeräte).
 
-Die Steuerermäßigung setzt bei wassergeführten Heizungssystemen ein hydraulisch abgeglichenes Heizungssystem voraus. Sofern ein Heizungssystem nicht abgeglichen ist, muss ein hydraulischer Abgleich nach Verfahren B gemäß Bestätigungsformular des hydraulischen Abgleichs sowie der zugehörigen Fachregel der „VdZ – Wirtschaftsvereinigung Gebäude und Energie e. V.“ (www.vdzev.de/broschueren/formulare-hydraulischer-abgleich) durchgeführt werden. Es ist nicht ausreichend, den hydraulischen Abgleich nur für einen Teil des Heizsystems, beispielsweise eine einzelne Wohneinheit in einem Mehrfamilienhaus mit Zentralheizung, durchzuführen. Weiterhin ist bei luftheizenden Systemen zu bestätigen, dass die Luftvolumenströme gemäß den rechnerisch ermittelten Einstellwerten einreguliert wurden.
+Die Steuerermäßigung setzt bei wassergeführten Heizungssystemen ein hydraulisch abgeglichenes Heizungssystem voraus. Sofern ein Heizungssystem nicht abgeglichen ist, muss ein hydraulischer Abgleich nach Verfahren B gemäß Bestätigungsformular des hydraulischen Abgleichs sowie der zugehörigen Fachregel der VdZ – Wirtschaftsvereinigung Gebäude und Energie e. V. (www.vdzev.de/broschueren/formulare-hydraulischer-abgleich) durchgeführt werden. Es ist nicht ausreichend, den hydraulischen Abgleich nur für einen Teil des Heizsystems, beispielsweise eine einzelne Wohneinheit in einem Mehrfamilienhaus mit Zentralheizung, durchzuführen. Weiterhin ist bei luftheizenden Systemen zu bestätigen, dass die Luftvolumenströme gemäß den rechnerisch ermittelten Einstellwerten einreguliert wurden.
 
 Pumpen müssen mindestens folgende Anforderungen erfüllen:
 
@@ -728,7 +738,7 @@ Pumpen müssen mindestens folgende Anforderungen erfüllen:
 
   0,6 gemäß Verordnung (EU) Nr. 547/2012.
 
-Für den Ersatz und erstmaligen Einbau von Pufferspeichern gilt: Wärmespeicher sind von der Steuerermäßigung umfasst, wenn sie Effizienzklasse A oder A+ gemäß Verordnung (EU) Nr. 812/2013 erreichen oder ihre Warmhalteverluste S in Watt in Abhängigkeit vom Speichervolumen V in Litern weniger als 8,5 W + 4,25 W/l V0,4 gemäß Verordnung (EU) Nr. 814/2013 betragen.
+Für den Ersatz und erstmaligen Einbau von Pufferspeichern gilt: Wärmespeicher sind von der Steuerermäßigung umfasst, wenn sie Effizienzklasse A oder A+ gemäß Verordnung (EU) Nr. 812/2013 erreichen.
 
 Nicht umfasst ist der Einbau beziehungsweise Austausch von Wärme- oder Stromerzeugern.
 
@@ -736,6 +746,6 @@ Anlagen zur Trinkwarmwassererwärmung (zum Beispiel solarthermische Warmwasserbe
 
 Maßnahmen zur Emissionsminderung von Biomasseheizungen
 
-Umfasst sind Maßnahmen zur Reduzierung der Staubemissionen von Feuerungsanlagen für feste Biomasse mit einer Nennwärmeleistung von 4 kW oder mehr, die älter als zwei Jahre sind, ausgenommen Einzelraumfeuerungsanlagen. Weitere Voraussetzung ist, dass die Reduzierung der Staubemissionen mindestens 80 Prozent im Vergleich zum Ausgangswert beträgt (bezogen auf einen Volumengehalt an Sauerstoff im Abgas von 13 Prozent im Normzustand [273 K, 1013 hPa]) sowie dass die Einhaltung der nach § 25 Absatz 1 in Verbindung mit § 5 Absatz 1 Satz 1 1. BImSchV geforderten Grenzwerte gewährleistet ist und zuvor bereits die Anforderungswerte der Stufe 1 nach § 5 Absatz 1 Satz 1 1. BImSchV eingehalten wurden.
+Umfasst sind Maßnahmen zur Reduzierung der Staubemissionen von Feuerungsanlagen für feste Biomasse mit einer Nennwärmeleistung von 4 kW oder mehr, die älter als zwei Jahre sind, ausgenommen Einzelraumfeuerungsanlagen. Weitere Voraussetzungen sind, dass die Reduzierung der Staubemissionen mindestens 80 Prozent im Vergleich zum Ausgangswert beträgt (bezogen auf einen Volumengehalt an Sauerstoff im Abgas von 13 Prozent im Normzustand [273 K, 1013 hPa]) sowie dass die Einhaltung der nach § 25 Absatz 1 in Verbindung mit § 5 Absatz 1 Satz 1 1. BImSchV geforderten Grenzwerte gewährleistet ist und zuvor bereits die Anforderungswerte der Stufe 1 nach § 5 Absatz 1 Satz 1 1. BImSchV eingehalten wurden.
 
 (+++ Anlage 8: Zur Anwendung vgl. § 3 +++)

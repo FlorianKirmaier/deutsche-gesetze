@@ -475,7 +475,7 @@ Die Kennzeichnung nach Satz 1 Nummer 1 kann auch durch Angabe der Rechtsgrundlag
 
 ### § 17 Projektbezogene gemeinsame Dateien
 
-(1) Das Bundeskriminalamt kann für die Dauer einer befristeten projektbezogenen Zusammenarbeit mit den Verfassungsschutzbehörden des Bundes und der Länder, dem Militärischen Abschirmdienst, dem Bundesnachrichtendienst, Polizeibehörden des Bundes und der Länder und dem Zollkriminalamt eine gemeinsame Datei errichten. Die projektbezogene Zusammenarbeit bezweckt nach Maßgabe der Aufgaben und Befugnisse der in Satz 1 genannten Behörden den Austausch und die gemeinsame Auswertung von polizeilichen oder nachrichtendienstlichen Erkenntnissen zu
+(1) Das Bundeskriminalamt kann für die Dauer einer befristeten projektbezogenen Zusammenarbeit mit den Verfassungsschutzbehörden des Bundes und der Länder, dem Militärischen Abschirmdienst, dem Bundesnachrichtendienst, Polizeibehörden des Bundes und der Länder und der Generalzolldirektion, soweit sie Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz wahrnimmt, eine gemeinsame Datei errichten. Die projektbezogene Zusammenarbeit bezweckt nach Maßgabe der Aufgaben und Befugnisse der in Satz 1 genannten Behörden den Austausch und die gemeinsame Auswertung von polizeilichen oder nachrichtendienstlichen Erkenntnissen zu
 
 - 1. Straftaten nach den §§ 94 bis 96 und den §§ 97a bis 100a des Strafgesetzbuchs,
 
@@ -853,17 +853,13 @@ Vor Ablehnung der Datenübermittlung soll der ersuchenden Stelle die Möglichkei
 
   - a) sie betraut sind mit der Wahrnehmung grenzpolizeilicher Aufgaben,
 
-  - b) sie betraut sind mit der Verhütung, Aufdeckung und Verfolgung von Steuerstraftaten,
+  - b) sie betraut sind mit der Wahrnehmung der Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz und dem Sanktionsdurchsetzungsgesetz oder
 
-  - c) sie betraut sind mit der Bekämpfung der Schwarzarbeit und der illegalen Beschäftigung oder
+  - c) dies bei der Erfüllung ihrer Aufgaben nach dem Zollverwaltungsgesetz oder nach anderen Rechtsvorschriften zur Sicherung ihrer selbst oder ihrer Bediensteter, zum Schutz Dritter sowie zur Sicherung von für die Durchführung der Aufgaben der Bundesfinanzbehörden notwendigen Einrichtungen und Einsatzmittel erforderlich ist,
 
-  - d) dies bei der Erfüllung ihrer Aufgaben nach dem Zollverwaltungsgesetz oder dem Zollfahndungsdienstgesetz zur Sicherung ihrer selbst, anderer Zollbediensteter sowie von für die Durchführung der Aufgaben der Bundesfinanzbehörden notwendigen Einrichtungen und Einsatzmittel erforderlich ist,
+- 5. die Zentralstelle für Finanztransaktionsuntersuchungen und
 
-- 5. die Zollfahndungsämter,
-
-- 6. das Zollkriminalamt und
-
-- 7. die mit der Steuerfahndung betrauten Dienststellen der Landesfinanzbehörden.
+- 6. die mit der Steuerfahndung betrauten Dienststellen der Landesfinanzbehörden.
 
 Die am polizeilichen Informationsverbund teilnehmenden Stellen haben das Recht, Daten zur Erfüllung der Verpflichtung nach § 32 im automatisierten Verfahren einzugeben und, soweit dies zur jeweiligen Aufgabenerfüllung erforderlich ist, abzurufen.
 
@@ -881,7 +877,7 @@ Die am polizeilichen Informationsverbund teilnehmenden Stellen haben das Recht, 
 
 (7) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, weitere im polizeilichen Informationsverbund gespeicherte Daten, die von den Staatsanwaltschaften zur Erfüllung ihrer Aufgaben benötigt werden, zum automatisierten Abruf freizugeben, soweit diese Form der Datenübermittlung unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen wegen der Vielzahl der Übermittlungen oder wegen ihrer besonderen Eilbedürftigkeit angemessen ist.
 
-(8) Die Einrichtung eines automatisierten Abrufverfahrens ist für andere Behörden zur Erfüllung vollzugspolizeilicher Aufgaben sowie für die Zentralstelle für Sanktionsdurchsetzung für Aufgaben nach dem Sanktionsdurchsetzungsgesetz mit Zustimmung des Bundesministeriums des Innern, für Bau und Heimat und der Innenministerien und Senatsinnenverwaltungen der Länder zulässig, soweit diese Form der Datenübermittlung unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen wegen der Vielzahl der Übermittlungen oder wegen ihrer besonderen Eilbedürftigkeit angemessen ist.
+(8) Die Einrichtung eines automatisierten Abrufverfahrens ist für andere Behörden zur Erfüllung vollzugspolizeilicher Aufgaben für Aufgaben nach dem Sanktionsdurchsetzungsgesetz mit Zustimmung des Bundesministeriums des Innern, für Bau und Heimat und der Innenministerien und Senatsinnenverwaltungen der Länder zulässig, soweit diese Form der Datenübermittlung unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen wegen der Vielzahl der Übermittlungen oder wegen ihrer besonderen Eilbedürftigkeit angemessen ist.
 
 (+++ § 29 Abs. 5: Zur Anwendung vgl. § 17 Abs. 3 +++)
 
@@ -943,7 +939,7 @@ Die am polizeilichen Informationsverbund teilnehmenden Stellen haben das Recht, 
 
 - 3. Ermittlungsbefugnisse zur Verfolgung von Steuerstraftaten nach § 369 der Abgabenordnung wahrgenommen werden.
 
-Im Übrigen richtet sich die Informationsübermittlung der Zollbehörden an das Bundeskriminalamt nach den Vorschriften der Abgabenordnung, des Zollverwaltungsgesetzes und des Zollfahndungsdienstgesetzes sowie des Schwarzarbeitsbekämpfungsgesetzes.
+Im Übrigen richtet sich die Informationsübermittlung der Zollbehörden an das Bundeskriminalamt nach den Vorschriften der Abgabenordnung, des Zollverwaltungsgesetzes, des Zollkriminalitätsbekämpfungsgesetzes, des Sanktionsdurchsetzungsgesetzes sowie des Schwarzarbeitsbekämpfungsgesetzes.
 
 (4) Für die im Rahmen seiner Aufgaben nach den §§ 3 bis 8 gewonnenen Informationen gelten für das Bundeskriminalamt die Unterrichtungspflichten nach Absatz 1 Satz 1 entsprechend.
 
@@ -1005,13 +1001,13 @@ Das Bundeskriminalamt stellt den nach § 33b Absatz 1 Satz 1 Nummer 1 bis 17 ber
 
 (2) Das Bundeskriminalamt hat durch organisatorische und technische Maßnahmen sicherzustellen, dass Zugriffe auf das N.SIS nur möglich sind, soweit die jeweiligen staatlichen Stellen nach den in Absatz 1 Satz 1 genannten Verordnungen hierzu berechtigt sind.
 
-(3) Zugriffe auf das SIS durch das Bundeskriminalamt, die Landeskriminalämter und die in § 29 Absatz 3 Satz 1 Nummer 1 bis 7 genannten Behörden erfolgen im polizeilichen Informationsverbund. Ausgenommen hiervon sind Ausschreibungen der Bundespolizei nach Artikel 3 der Verordnung (EU) 2018/1860; hierfür gilt Absatz 1 Satz 2 entsprechend.
+(3) Zugriffe auf das SIS durch das Bundeskriminalamt, die Landeskriminalämter und die in § 29 Absatz 3 Satz 1 Nummer 1 bis 6 genannten Behörden erfolgen im polizeilichen Informationsverbund. Ausgenommen hiervon sind Ausschreibungen der Bundespolizei nach Artikel 3 der Verordnung (EU) 2018/1860; hierfür gilt Absatz 1 Satz 2 entsprechend.
 
 (4) Das Bundeskriminalamt kann sich bei der Zurverfügungstellung des Zugriffs nach Absatz 1 Satz 2 für die Ausländerbehörden, das Auswärtige Amt, das Bundesamt für Auswärtige Angelegenheiten, die Auslandsvertretungen, das Bundesamt für Migration und Flüchtlinge und die obersten Landesbehörden der Unterstützung des Bundesverwaltungsamtes sowie bei der Zurverfügungstellung für die für die Zulassung von Kraftfahrzeugen zuständigen Behörden der technischen Unterstützung des Kraftfahrt-Bundesamtes bedienen. Soweit die in Satz 1 genannte Unterstützung des Bundesverwaltungsamtes über eine technische Unterstützung hinausgeht, verarbeitet es im Auftrag und nach Weisung des Bundeskriminalamtes Daten für den Betrieb des nationalen Teils des SIS.
 
 ### § 33b Auf das SIS zugriffsberechtigte Stellen
 
-(1) Die auf Grundlage der in § 33a Absatz 1 Satz 1 genannten Verordnungen auf das SIS zugriffsberechtigten staatlichen Stellen sind neben dem Bundeskriminalamt, den Landeskriminalämtern und den in § 29 Absatz 3 Satz 1 Nummer 1 bis 7 genannten Behörden:
+(1) Die auf Grundlage der in § 33a Absatz 1 Satz 1 genannten Verordnungen auf das SIS zugriffsberechtigten staatlichen Stellen sind neben dem Bundeskriminalamt, den Landeskriminalämtern und den in § 29 Absatz 3 Satz 1 Nummer 1 bis 6 genannten Behörden:
 
 - 1. die Ausländerbehörden für die Zwecke des Artikels 34 Absatz 1 Buchstabe d der Verordnung (EU) 2018/1861 sowie des Artikels 44 Absatz 1 Buchstabe d der Verordnung (EU) 2018/1862,
 
@@ -1343,7 +1339,7 @@ Die Anordnung ist auf höchstens einen Monat zu befristen. Eine Verlängerung um
 
 ### § 47 Ausschreibung zur polizeilichen Beobachtung, Ermittlungsanfrage oder gezielten Kontrolle
 
-(1) Das Bundeskriminalamt kann personenbezogene Daten, insbesondere die Personalien einer Person und die von ihr genutzten oder eingesetzten Kraftfahrzeuge unabhängig von der Antriebsart, Anhänger mit einem Leergewicht von mehr als 750 Kilogramm, Wohnwagen, Wasserfahrzeuge, Container, Luftfahrzeuge, Schusswaffen, amtliche oder gefälschte Blankodokumente, amtliche oder gefälschte Identitätsdokumente und bargeldlose Zahlungsmittel, in den nationalen Fahndungssystemen zur polizeilichen Beobachtung, Ermittlungsanfrage oder gezielten Kontrolle speichern, damit die Landeskriminalämter und die in § 29 Absatz 3 Nummer 1 bis 7 genannten Behörden
+(1) Das Bundeskriminalamt kann personenbezogene Daten, insbesondere die Personalien einer Person und die von ihr genutzten oder eingesetzten Kraftfahrzeuge unabhängig von der Antriebsart, Anhänger mit einem Leergewicht von mehr als 750 Kilogramm, Wohnwagen, Wasserfahrzeuge, Container, Luftfahrzeuge, Schusswaffen, amtliche oder gefälschte Blankodokumente, amtliche oder gefälschte Identitätsdokumente und bargeldlose Zahlungsmittel, in den nationalen Fahndungssystemen zur polizeilichen Beobachtung, Ermittlungsanfrage oder gezielten Kontrolle speichern, damit die Landeskriminalämter und die in § 29 Absatz 3 Satz 1 Nummer 1 bis 6 genannten Behörden
 
 - 1. Erkenntnisse über Ort und Zeit des Antreffens der Person, etwaiger Begleiter, des Fahrzeugs und seines Führers, mitgeführte Sachen oder die in Satz 1 genannten Sachen sowie unbare Zahlungsmittel und Umstände des Antreffens bei Gelegenheit einer Überprüfung aus anderem Anlass melden (Ausschreibung zur polizeilichen Beobachtung),
 
@@ -2019,11 +2015,123 @@ Absatz 3 Satz 2 bleibt unberührt. Die Auskunft nach den Absätzen 1 und 2 anhan
 
 Das Bundeskriminalamt kann zur Erfüllung seiner Aufgabe nach § 8 Absatz 1 die erforderlichen Maßnahmen treffen, um Gefahren für seine behördlichen Liegenschaften, sonstigen Einrichtungen und Veranstaltungen abzuwehren. § 63 Absatz 2, 4 bis 6 und 8 sowie die §§ 16 bis 21 des Bundespolizeigesetzes gelten entsprechend.
 
-### § 68 Sicherheitsüberprüfung
+### § 68 Datenerhebung und Maßnahmen der Vertrauenswürdigkeitsprüfung
 
-Für Personen, die für das Bundeskriminalamt tätig werden sollen, ist eine einfache Sicherheitsüberprüfung nach dem Sicherheitsüberprüfungsgesetz durchzuführen. § 8 Absatz 2 Nummer 2 des Sicherheitsüberprüfungsgesetzes gilt entsprechend.
+(1) Für Personen, die für das Bundeskriminalamt tätig werden sollen (zu überprüfende Personen), ist zu überprüfen, ob Erkenntnisse vorliegen, die Zweifel an ihrer Vertrauenswürdigkeit bei der Ausübung einer Tätigkeit für das Bundeskriminalamt, insbesondere an ihrer Zuverlässigkeit sowie an ihrem jederzeitigen Eintreten für die freiheitliche demokratische Grundordnung, begründen.
+
+(2) Die zu überprüfende Person hat
+
+- 1. sich zu Beziehungen zu erklären zu
+
+  - a) kriminellen und terroristischen Vereinigungen sowie
+
+  - b) Personenzusammenschlüssen und Einzelpersonen, bei denen tatsächliche Anhaltspunkte für das Verfolgen von Bestrebungen im Sinne des § 3 Absatz 1 des Bundesverfassungsschutzgesetzes vorliegen,
+
+- 2. die Adressen sämtlicher eigener Internetseiten sowie die Mitgliedschaft in sozialen Netzwerken im Internet einschließlich der verwendeten Nutzernamen zu benennen,
+
+- 3. eine Ablichtung eines amtlichen Identitätsdokuments sowie ein aktuelles digitales Lichtbild zu überlassen,
+
+- 4. die Wohnsitze der letzten fünf Jahre zu benennen und
+
+- 5. sämtliche berufliche Tätigkeiten, Beschäftigungsverhältnisse und Arbeitgeber der letzten fünf Jahre aufzuführen.
+
+(3) Die zu überprüfende Person ist zu wahrheitsgemäßen Angaben verpflichtet. Darüber ist sie vorher zu belehren.
+
+(4) Zum Zwecke der Überprüfung trifft das Bundeskriminalamt in der Regel die folgenden Maßnahmen:
+
+- 1. Feststellung der Identität der zu überprüfenden Person anhand der nach Absatz 2 Nummer 3 überlassenen Ablichtung eines amtlichen Identitätsdokuments und eines Abrufs der in § 34 Absatz 1 Satz 1 Nummer 1 bis 10 sowie Satz 2 Nummer 1 des Bundesmeldegesetzes bezeichneten Meldedaten,
+
+- 2. Auswertung der Erklärung nach Absatz 2 Nummer 1,
+
+- 3. Einholung einer unbeschränkten Auskunft aus dem Bundeszentralregister,
+
+- 4. Ersuchen um eine Datenübermittlung aus dem Zentralen staatsanwaltschaftlichen Verfahrensregister,
+
+- 5. Abfrage der zu überprüfenden Person
+
+  - a) in den Informationssystemen der Bundespolizei,
+
+  - b) im Informationssystem des Bundeskriminalamts und
+
+  - c) im polizeilichen Informationsverbund,
+
+- 6. Anfragen zu der zu überprüfenden Person an
+
+  - a) die Polizeibehörden der durch die zu überprüfende Person in den letzten fünf Jahren innegehabten Wohnsitze im Inland,
+
+  - b) das Bundesamt für Verfassungsschutz,
+
+  - c) den Bundesnachrichtendienst und
+
+  - d) den Militärische Abschirmdienst.
+
+(5) Das Bundeskriminalamt kann abhängig von Art oder Dauer der beabsichtigten Tätigkeit weitere Ermittlungen in erforderlichem Maße durchführen und hierzu
+
+- 1. Informationen auf öffentlich zugänglichen Internetplattformen einschließlich sozialer Netzwerke in erforderlichem Maße einholen,
+
+- 2. nach Zustimmung der zu überprüfenden Person Anfragen an die Arbeitgeber der letzten fünf Jahre inklusive des gegenwärtigen Arbeitgebers der zu überprüfenden Person nach dort vorhandenen, für die Beurteilung der Vertrauenswürdigkeit bedeutsamen Informationen richten sowie
+
+- 3. bei ausländischen zu überprüfenden Personen, die keine freizügigkeitsberechtigten Unionsbürger sind, soweit im Einzelfall erforderlich, um eine Übermittlung der nach § 3 Absatz 1 und 2 Nummer 5, 6 und 8 des AZR-Gesetzes gespeicherten Daten ersuchen.
+
+Haben die Maßnahmen nach Absatz 4 oder Satz 1 Hinweise auf Zweifel an der Vertrauenswürdigkeit der zu überprüfenden Person ergeben, kann das Bundeskriminalamt
+
+- 1. die zu überprüfende Person befragen,
+
+- 2. die zu überprüfende Person zum Beibringen geeigneter Unterlagen wie etwa ärztlicher Gutachten zur Überprüfung durch das Bundeskriminalamt auffordern,
+
+- 3. andere geeignete öffentliche Stellen befragen und von ihnen Akten beiziehen, von Gerichten, Staatsanwaltschaften oder Finanzbehörden auch über Strafverfahren wegen einer Steuerstraftat im Sinne des § 369 der Abgabenordnung sowie
+
+- 4. geeignete Auskunftspersonen befragen, soweit die Befragung der zu überprüfenden Person nicht ausreicht.
+
+(6) Bei Auslandsaufenthalten der zu überprüfenden Person von ununterbrochen längerer Dauer als sechs Monaten in den vergangenen fünf Jahren kann die zu überprüfende Person dem Bundeskriminalamt Leumundszeugnisse von mindestens zwei Personen sowie weitere geeignete Unterlagen zur Verfügung stellen, um eine Nichtüberprüfbarkeit zu vermeiden. Dem Bundeskriminalamt obliegt es, die Eignung der beigebrachten Unterlagen für die Zwecke der Vertrauenswürdigkeitsprüfung zu bewerten.
 
 ## Abschnitt 8a – Befugnisse zur Abwehr von Angriffen auf die Sicherheit in der Informationstechnik
+
+### § 68a Verfahren der Vertrauenswürdigkeitsprüfung
+
+(1) Das Bundeskriminalamt bewertet die Vertrauenswürdigkeit der zu überprüfenden Person aufgrund einer Gesamtwürdigung des Einzelfalles. In der Regel fehlt es an der erforderlichen Vertrauenswürdigkeit, wenn
+
+- 1. die zu überprüfende Person wegen einer vorsätzlichen Straftat zu einer Freiheitsstrafe, Jugendstrafe oder Geldstrafe von mindestens 60 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe verurteilt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
+
+- 2. die zu überprüfende Person wegen eines Verbrechens oder wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr verurteilt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind, sowie
+
+- 3. tatsächliche Anhaltspunkte dafür vorliegen, dass die zu überprüfende Person Bestrebungen nach § 3 Absatz 1 des Bundesverfassungsschutzgesetzes verfolgt oder unterstützt oder in den letzten zehn Jahren verfolgt oder unterstützt hat.
+
+Bei sonstigen Verurteilungen oder beim Vorliegen sonstiger Erkenntnisse ist im Wege der Gesamtwürdigung nach Satz 1 zu prüfen, ob sich daraus im Hinblick auf die Sicherheit Zweifel an der Vertrauenswürdigkeit der zu überprüfenden Person ergeben. Als sonstige Erkenntnisse kommen insbesondere in Betracht:
+
+- 1. laufende oder eingestellte Ermittlungs- oder Strafverfahren,
+
+- 2. Sachverhalte, aus denen sich eine Erpressbarkeit durch Dritte ergibt,
+
+- 3. Sachverhalte, aus denen sich Zweifel am Bekenntnis zur freiheitlichen demokratischen Grundordnung ergeben,
+
+- 4. Alkohol-, Rauschmittel- oder Medikamentenabhängigkeit oder regelmäßiger Missbrauch dieser Substanzen,
+
+- 5. Angabe von unterschiedlichen oder falschen Identitäten bei behördlichen Vorgängen.
+
+(2) Die Überprüfung erstreckt sich in der Regel auf den Zeitraum der letzten fünf Jahre. Bevor die Überprüfung nach § 68 Absatz 1 nicht mit dem Ergebnis abgeschlossen worden ist, dass keine Zweifel an der Vertrauenswürdigkeit der zu überprüfenden Person bestehen, darf diese ihre Tätigkeit nur mit Zustimmung der oder des Geheim- und Sabotageschutzbeauftragten des Bundeskriminalamtes aufnehmen. Falls die Vertrauenswürdigkeitsprüfung mangels erforderlicher Mitwirkung oder Überprüfbarkeit nicht abgeschlossen werden kann, ist eine Tätigkeit für das Bundeskriminalamt nicht möglich.
+
+(3) Das Bundeskriminalamt gibt der zu überprüfenden Person vor seiner Entscheidung Gelegenheit, sich zu den erhobenen Informationen zu äußern, soweit diese Zweifel an ihrer Vertrauenswürdigkeit begründen. Dies gilt nicht, wenn Nachteile für die Sicherheit des Bundes oder eines Landes entgegenstehen oder bei Auskünften durch Strafverfolgungsbehörden eine Gefährdung des Untersuchungszwecks zu besorgen ist. Stammen die Erkenntnisse von einer der in § 68 Absatz 4 Nummer 5 und 6 sowie Absatz 5 Satz 2 Nummer 3 genannten Stellen, ist das Einvernehmen dieser Stellen erforderlich.
+
+(4) Ist beabsichtigt, die zu überprüfende Person mit einer sicherheitsempfindlichen Tätigkeit im Sinne des § 1 des Sicherheitsüberprüfungsgesetzes zu betrauen, tritt an die Stelle der Überprüfung nach § 68 Absatz 1 eine Sicherheitsüberprüfung nach dem Sicherheitsüberprüfungsgesetz, es sei denn, die Sicherheitsüberprüfung kann nicht positiv abgeschlossen werden. Eine Vertrauenswürdigkeitsprüfung kann unterbleiben, wenn für die zu überprüfende Person bereits vor weniger als fünf Jahren eine gleichwertige Überprüfung der Vertrauenswürdigkeit mit positivem Ergebnis abgeschlossen wurde. In diesem Fall übermittelt das Bundeskriminalamt die Daten der zu überprüfenden Person nach Absatz 5 an die dort genannten Behörden.
+
+(5) Werden den nach § 68 Absatz 4 Nummer 5 und 6 sowie Absatz 5 Satz 1 Nummer 3 beteiligten Stellen im Nachhinein Informationen bekannt, die für die Beurteilung der Vertrauenswürdigkeit der zu überprüfenden Person von Bedeutung sind, sind diese Stellen verpflichtet, das Bundeskriminalamt unverzüglich über die vorliegenden Erkenntnisse zu informieren; dies gilt auch im Fall des Absatzes 4 Satz 3. Zu diesem Zweck dürfen sie Name, Vorname, Geburtsname, Geschlecht, Geburtsdatum, Geburtsort, Geburtsland, Wohnanschrift und aktuelle Staatsangehörigkeiten der zu überprüfenden Person sowie die Aktenfundstelle speichern. Das Bundesamt für Verfassungsschutz darf zu diesem Zweck die in Satz 2 genannten personenbezogenen Daten der zu überprüfenden Person sowie die Aktenfundstelle in den gemeinsamen Dateien nach § 6 des Bundesverfassungsschutzgesetzes speichern. Lehnt das Bundeskriminalamt die Einstellung ab, endet die Tätigkeit für das Bundeskriminalamt oder fällt die Nachberichtspflicht aus einem anderen Grund weg, hat das Bundeskriminalamt die zum Nachbericht verpflichtete Behörde davon unverzüglich zu unterrichten.
+
+(6) Die Vertrauenswürdigkeitsprüfung wird von der oder dem Geheim- und Sabotageschutzbeauftragten des Bundeskriminalamtes durchgeführt. Die nach dieser Vorschrift erhobenen Daten werden in einer gesonderten Überprüfungsakte getrennt von den übrigen für die Durchführung des Einstellungsverfahrens erforderlichen Daten und der Personalakte aufbewahrt. Die Überprüfungsakte darf weder der zu überprüfenden Person noch der personalverwaltenden Stelle zugänglich gemacht werden. Auf Antrag ist der zu überprüfenden Person vom Bundeskriminalamt unentgeltlich Auskunft zu erteilen, welche personenbezogenen Daten über sie im Rahmen der Vertrauenswürdigkeitsprüfung gespeichert wurden.
+
+(7) Die im Rahmen einer Vertrauenswürdigkeitsprüfung gespeicherten personenbezogenen Daten sind zu löschen
+
+- 1. vom Bundeskriminalamt
+
+  - a) unverzüglich nach Wegfall des Grundes für die Vertrauenswürdigkeitsprüfung, soweit über diese noch nicht entschieden wurde,
+
+  - b) innerhalb von zwei Jahren nach Ablehnung oder Widerruf der Feststellung der Vertrauenswürdigkeit,
+
+  - c) innerhalb von drei Jahren nach Beendigung der Tätigkeit der zu überprüfenden Person für das Bundeskriminalamt;
+
+- 2. von den nach § 68 Absatz 4 und 5 beteiligten Behörden und den nach § 68 Absatz 5 Satz 1 Nummer 3 beteiligten Stellen unverzüglich nach Mitteilung durch das Bundeskriminalamt in den Fällen der Nummer 1.
+
+Wenn Grund zu der Annahme besteht, dass durch die Löschung die schutzwürdigen Interessen der zu überprüfenden Person beeinträchtigt würden, ist die Verarbeitung der Daten einzuschränken.
 
 ### § 68a Befugnisse
 
@@ -2135,7 +2243,7 @@ Unbeschadet des § 5 Absatz 1 des Bundesdatenschutzgesetzes benennt das Bundeskr
 
 ### § 71 Aufgaben der oder des Datenschutzbeauftragten des Bundeskriminalamtes
 
-(1) Unbeschadet seiner in § 7 des Bundesdatenschutzgesetzes genannten Aufgaben arbeitet die oder der Datenschutzbeauftragte des Bundeskriminalamtes mit den Datenschutzbeauftragten der Landeskriminalämter, der Bundespolizei und des Zollkriminalamts zusammen. Diese Zusammenarbeit umfasst insbesondere den Informations- und Erfahrungsaustausch über Fragen zur Datenverarbeitung grundsätzlicher Art.
+(1) Unbeschadet seiner in § 7 des Bundesdatenschutzgesetzes genannten Aufgaben arbeitet die oder der Datenschutzbeauftragte des Bundeskriminalamtes mit den Datenschutzbeauftragten der Landeskriminalämter, der Bundespolizei und der Generalzolldirektion zusammen. Diese Zusammenarbeit umfasst insbesondere den Informations- und Erfahrungsaustausch über Fragen zur Datenverarbeitung grundsätzlicher Art.
 
 (2) Die Tätigkeit der oder des Datenschutzbeauftragten des Bundeskriminalamtes erstreckt sich auch auf personenbezogene Daten, die einem Berufs- oder besonderen Amtsgeheimnis, insbesondere dem Steuergeheimnis nach § 30 der Abgabenordnung, unterliegen.
 

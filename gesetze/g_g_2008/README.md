@@ -18,23 +18,31 @@ Das G wurde als Artikel 1 des G v. 11.3.2008 I 306 vom Bundestag erlassen. Es is
 
 Im Sinne dieses Gesetzes ist
 
-- 1. Grundstoff: ein erfasster Stoff im Sinne des Artikels 2 Buchstabe a in Verbindung mit Anhang I der Verordnung (EG) Nr. 273/2004 des Europäischen Parlaments und des Rates vom 11. Februar 2004 betreffend Drogenausgangsstoffe (ABl. EU Nr. L 47 S. 1) in ihrer jeweils geltenden Fassung und des Artikels 2 Buchstabe a in Verbindung mit dem Anhang der Verordnung (EG) Nr. 111/2005 des Rates vom 22. Dezember 2004 zur Festlegung von Vorschriften für die Überwachung des Handels mit Drogenausgangsstoffen zwischen der Gemeinschaft und Drittländern (ABl. EU 2005 Nr. L 22 S. 1, 2006 Nr. L 61 S. 23) in ihrer jeweils geltenden Fassung;
+- 1. Grundstoff: ein erfasster Stoff im Sinne des Artikels 2 Buchstabe a in Verbindung mit Anhang I der Verordnung (EG) Nr. 273/2004 und des Artikels 2 Buchstabe a in Verbindung mit dem Anhang der Verordnung (EG) Nr. 111/2005;
 
-- 2. Gemeinschaft: die Europäischen Gemeinschaften;
+- 2. grundstoffgleicher Stoff: ein synthetisch hergestellter Stoff, der nicht als Grundstoff eingestuft ist, der jedoch aufgrund seiner einem Grundstoff fast identischen chemischen Struktur oder seiner chemischen und physikalischen Reaktionsmerkmale nach dem aktuellen Stand der wissenschaftlichen Erkenntnisse
 
-- 3. Drittstaat: ein Staat außerhalb der Gemeinschaft;
+  - a) zur illegalen Herstellung von Suchtstoffen oder psychotropen Substanzen geeignet ist und
 
-- 4. Einfuhr: jede Verbringung von Grundstoffen in das Zollgebiet der Gemeinschaft im Sinne des Artikels 2 Buchstabe c der Verordnung (EG) Nr. 111/2005 oder in einen nicht zum Zollgebiet der Gemeinschaft gehörenden Teil des Hoheitsgebietes der Bundesrepublik Deutschland;
+  - b) bei dem sich erwiesen hat, dass er zur illegalen Herstellung von Suchtstoffen oder psychotropen Substanzen verwendet wird;
 
-- 5. Ausfuhr: jede Verbringung von Grundstoffen aus dem Zollgebiet der Gemeinschaft im Sinne des Artikels 2 Buchstabe d der Verordnung (EG) Nr. 111/2005 oder aus einem nicht zum Zollgebiet der Gemeinschaft gehörenden Teil des Hoheitsgebietes der Bundesrepublik Deutschland;
+  ausgenommen sind Stoffe, die bei der Herstellung von Suchtstoffen oder psychotropen Substanzen ausschließlich allgemeine Verfahrensfunktionen als Lösungsmittel, Verdünnungsmittel oder Reaktionsmedium erfüllen;
 
-- 6. Vermittlungsgeschäft: jede Tätigkeit zur Anbahnung des Ankaufs, des Verkaufs oder der Lieferung von Grundstoffen im Sinne des Artikels 2 Buchstabe e der Verordnung (EG) Nr. 111/2005;
+- 3. Gemeinschaft: die Europäischen Gemeinschaften;
 
-- 7. Inverkehrbringen: jede Abgabe von Grundstoffen im Sinne des Artikels 2 Buchstabe c der Verordnung (EG) Nr. 273/2004;
+- 4. Drittstaat: ein Staat außerhalb der Gemeinschaft;
 
-- 8. Herstellen: das Gewinnen, Synthetisieren, Anfertigen, Zubereiten, Be- oder Verarbeiten und Umwandeln von Grundstoffen;
+- 5. Einfuhr: jede Verbringung von Grundstoffen oder grundstoffgleichen Stoffen in das Zollgebiet der Gemeinschaft einschließlich der vorübergehenden Lagerung, der Verbringung in eine Freizone oder ein Freilager, der Überführung in ein Nichterhebungsverfahren und der Überführung in den zollrechtlich freien Verkehr im Sinne der Verordnung (EWG) Nr. 2913/92 oder in einen nicht zum Zollgebiet der Gemeinschaft gehörenden Teil des Hoheitsgebietes der Bundesrepublik Deutschland;
 
-- 9. Wirtschaftsbeteiligter: eine in Artikel 2 Buchstabe d der Verordnung (EG) Nr. 273/2004 oder in Artikel 2 Buchstabe f der Verordnung (EG) Nr. 111/2005 bezeichnete natürliche oder juristische Person.
+- 6. Ausfuhr: jede Verbringung von Grundstoffen oder grundstoffgleichen Stoffen aus dem Zollgebiet der Gemeinschaft, einschließlich der Verbringung von Grundstoffen und grundstoffgleichen Stoffen, für die eine Zollanmeldung abzugeben ist, und der Verbringung von Grundstoffen und grundstoffgleichen Stoffen nach der Lagerung in einer Freizone des Kontrolltyps I oder einem Freilager im Sinne der Verordnung (EWG) Nr. 2913/92 oder aus einem nicht zum Zollgebiet der Gemeinschaft gehörenden Teil des Hoheitsgebietes der Bundesrepublik Deutschland;
+
+- 7. Vermittlungsgeschäft: jede Tätigkeit zur Anbahnung des Ankaufs, des Verkaufs oder der Lieferung von Grundstoffen oder grundstoffgleichen Stoffen, die von einer natürlichen oder juristischen Person mit dem Ziel betrieben wird, zwischen zwei Parteien oder im Namen mindestens einer dieser beiden Parteien eine Einigung herbeizuführen, ohne dass sie diese Grundstoffe oder grundstoffgleichen Stoffe in ihren Besitz nimmt oder die Durchführung eines derartigen Vorgangs leitet, sowie jede Tätigkeit, die von einer natürlichen oder juristischen Person mit Wohnsitz beziehungsweise Sitz in der Gemeinschaft ausgeführt wird und die den Ankauf, den Verkauf oder die Lieferung von Grundstoffen oder grundstoffgleichen Stoffen beinhaltet, ohne dass diese Grundstoffe oder grundstoffgleichen Stoffe in das Zollgebiet der Gemeinschaft verbracht werden;
+
+- 8. Inverkehrbringen: jede Abgabe von Grundstoffen oder grundstoffgleichen Stoffen, sei es gegen Bezahlung oder unentgeltlich, einschließlich der Lagerung, Herstellung, Erzeugung, Weiterverarbeitung, des Handels, Vertriebs oder der Vermittlung dieser Grundstoffe oder grundstoffgleichen Stoffe zum Zwecke ihrer Abgabe in der Gemeinschaft;
+
+- 9. Herstellen: das Gewinnen, Synthetisieren, Anfertigen, Zubereiten, Be- oder Verarbeiten und Umwandeln von Grundstoffen oder grundstoffgleichen Stoffen;
+
+- 10. Wirtschaftsbeteiligter: eine in Artikel 2 Buchstabe d der Verordnung (EG) Nr. 273/2004 oder in Artikel 2 Buchstabe f der Verordnung (EG) Nr. 111/2005 bezeichnete natürliche oder juristische Person.
 
 ### § 2 Anwendung der Verordnungen (EG) Nr. 111/2005 und Nr. 1277/2005
 
@@ -42,13 +50,13 @@ Soweit die Verordnung (EG) Nr. 111/2005 und die Verordnung (EG) Nr. 1277/2005 de
 
 ### § 3 Verbote
 
-Es ist verboten, einen Grundstoff, der zur unerlaubten Herstellung von Betäubungsmitteln verwendet werden soll, zu besitzen, herzustellen, mit ihm Handel zu treiben, ihn, ohne Handel zu treiben, einzuführen, auszuführen, durch den oder im Geltungsbereich dieses Gesetzes zu befördern, zu veräußern, abzugeben oder in sonstiger Weise einem anderen die Möglichkeit zu eröffnen, die tatsächliche Verfügung über ihn zu erlangen, zu erwerben oder sich in sonstiger Weise zu verschaffen.
+Es ist verboten, einen Grundstoff oder grundstoffgleichen Stoff, der zur unerlaubten Herstellung von Suchtstoffen oder psychotropen Stoffen verwendet werden soll, zu besitzen, herzustellen, mit ihm Handel zu treiben, ihn, ohne Handel zu treiben, einzuführen, auszuführen, durch den oder im Geltungsbereich dieses Gesetzes zu befördern, zu veräußern, abzugeben oder in sonstiger Weise einem anderen die Möglichkeit zu eröffnen, die tatsächliche Verfügung über ihn zu erlangen, zu erwerben oder sich in sonstiger Weise zu verschaffen.
 
 ### § 4 Allgemeine Vorkehrungen gegen Abzweigung
 
-(1) Wirtschaftsbeteiligte sind verpflichtet, im Rahmen der im Verkehr erforderlichen Sorgfalt Vorkehrungen zu treffen, um eine Abzweigung von Grundstoffen zur unerlaubten Herstellung von Betäubungsmitteln zu verhindern.
+(1) Wirtschaftsbeteiligte sind verpflichtet, im Rahmen der im Verkehr erforderlichen Sorgfalt Vorkehrungen zu treffen, um eine Abzweigung von Grundstoffen oder grundstoffgleichen Stoffen zur unerlaubten Herstellung von Suchtstoffen oder psychotropen Stoffen zu verhindern.
 
-(2) Meldungen nach Artikel 8 Abs. 1 der Verordnung (EG) Nr. 273/2004 und Artikel 9 Abs. 1 der Verordnung (EG) Nr. 111/2005 sind an die Gemeinsame Grundstoffüberwachungsstelle nach § 6 zu richten. Mündliche Meldungen sind innerhalb von drei Tagen schriftlich oder elektronisch zu wiederholen. Die übermittelten personenbezogenen Daten dürfen nur verwendet werden, um Straftaten und Ordnungswidrigkeiten nach den §§ 19 und 20, die Abzweigung von Grundstoffen, die für die unerlaubte Herstellung von Betäubungsmitteln verwendet werden können, die unerlaubte Herstellung von Betäubungsmitteln und die mit den zuvor genannten Handlungen in unmittelbarem Zusammenhang stehenden Straftaten, Straftaten nach § 95 des Arzneimittelgesetzes und den §§ 324, 324a, 326, 330 und 330a des Strafgesetzbuchs sowie die in § 100a Abs. 2 der Strafprozessordnung genannten Straftaten zu verhindern und zu verfolgen.
+(2) Meldungen nach Artikel 8 Absatz 1 der Verordnung (EG) Nr. 273/2004 und Artikel 9 Absatz 1 der Verordnung (EG) Nr. 111/2005 sind an die Gemeinsame Grundstoffüberwachungsstelle nach § 6 zu richten. Mündliche Meldungen sind innerhalb von drei Tagen schriftlich oder elektronisch zu wiederholen. Die übermittelten personenbezogenen Daten dürfen nur verwendet werden, um Straftaten und Ordnungswidrigkeiten nach den §§ 19 und 20, die Abzweigung von Grundstoffen oder grundstoffgleichen Stoffen, die für die unerlaubte Herstellung von Suchtstoffen oder psychotropen Stoffen verwendet werden können, die unerlaubte Herstellung von Betäubungsmitteln und die mit den zuvor genannten Handlungen in unmittelbarem Zusammenhang stehenden Straftaten, Straftaten nach § 95 des Arzneimittelgesetzes und nach den §§ 324, 324a, 326, 330 und 330a des Strafgesetzbuches sowie die in § 100a Absatz 2 der Strafprozessordnung genannten Straftaten zu verhindern und zu verfolgen.
 
 (3) Wer nach Absatz 2 Satz 1 Tatsachen mitteilt, die auf eine Straftat nach § 19 schließen lassen, kann wegen dieser Mitteilung nicht verantwortlich gemacht werden, es sei denn, die Mitteilung ist vorsätzlich oder grob fahrlässig unrichtig erstattet worden.
 
@@ -58,29 +66,33 @@ Es ist verboten, einen Grundstoff, der zur unerlaubten Herstellung von Betäubun
 
 (1) Das Bundesinstitut für Arzneimittel und Medizinprodukte ist zuständige Behörde
 
-- 1. nach Artikel 3 (Mitteilung des verantwortlichen Beauftragten, Erlaubnis, Registrierung, Gebührenerhebung) und Artikel 8 Abs. 2 (Auskunft über Vorgänge mit erfassten Stoffen) der Verordnung (EG) Nr. 273/2004,
+- 1. nach Artikel 3 (Mitteilung des verantwortlichen Beauftragten, Erlaubnis, Registrierung, Gebührenerhebung) und Artikel 8 Absatz 2 (Auskunft über Vorgänge mit erfassten Stoffen) der Verordnung (EG) Nr. 273/2004,
 
-- 2. nach Artikel 6 (Erlaubnis), Artikel 7 Abs. 1 (Registrierung), Artikel 9 Abs. 2 (Auskunft über Ausfuhr-, Einfuhr- und Vermittlungstätigkeiten), Artikel 11 (Vorausfuhrunterrichtung), Artikel 12 Abs. 2, Artikel 13 Abs. 2, Artikel 14 Abs. 1 Unterabs. 1 und den Artikeln 15 bis 19 (Ausfuhrgenehmigung), den Artikeln 20, 21 Abs. 2 und den Artikeln 23 bis 25 (Einfuhrgenehmigung) und Artikel 26 Abs. 5 (Gebührenerhebung) der Verordnung (EG) Nr. 111/2005 und
+- 2. nach Artikel 6 (Erlaubnis), Artikel 7 Absatz 1 (Registrierung), Artikel 9 Absatz 2 (Auskunft über Ausfuhr-, Einfuhr- und Vermittlungstätigkeiten), Artikel 11 (Vorausfuhrunterrichtung), Artikel 12 Absatz 2, Artikel 13 Absatz 2, Artikel 14 Absatz 1 Unterabsatz 1 und den Artikeln 15 bis 19 (Ausfuhrgenehmigung), den Artikeln 20, 21 Absatz 2 und den Artikeln 23 bis 25 (Einfuhrgenehmigung) und Artikel 26 Absatz 5 (Gebührenerhebung) der Verordnung (EG) Nr. 111/2005 und
 
-- 3. nach Artikel 3 (Mitteilung des verantwortlichen Beauftragten), den Artikeln 5, 7 und 8 bis 11 (Erlaubnis), den Artikeln 17 bis 19 (Auskünfte und Meldungen), Artikel 21 (Vorausfuhrunterrichtung), den Artikeln 23, 25, 26 Abs. 2 und Artikel 27 Abs. 1 und 3 (Ausfuhr- und Einfuhrgenehmigung) und Artikel 31 (Widerruf offener Einzelausfuhrgenehmigungen) der Verordnung (EG) Nr. 1277/2005.
+- 3. nach Artikel 3 (Mitteilung des verantwortlichen Beauftragten), den Artikeln 5, 7 und 8 bis 11 (Erlaubnis), den Artikeln 17 bis 19 (Auskünfte und Meldungen), Artikel 21 (Vorausfuhrunterrichtung), den Artikeln 23, 25, 26 Absatz 2 und Artikel 27 Absatz 1 und 3 (Ausfuhr- und Einfuhrgenehmigung) und Artikel 31 (Widerruf offener Einzelausfuhrgenehmigungen) der Verordnung (EG) Nr. 1277/2005.
 
-(2) Zuständige Behörden für die Überwachung der Ein- und Ausfuhr von Grundstoffen sowie des Warenverkehrs mit diesen Stoffen zwischen den Mitgliedstaaten der Gemeinschaft sind die Zollbehörden.
+(2) Die Behörden der Zollverwaltung sind zuständig für
 
-(3) Benannte Behörden im Sinne des Artikels 11 Abs. 1 und 2 Satz 2 der Verordnung (EG) Nr. 273/2004 und des Artikels 27 Satz 2 der Verordnung (EG) Nr. 111/2005 sind das Bundesinstitut für Arzneimittel und Medizinprodukte, das Zollkriminalamt und die Gemeinsame Grundstoffüberwachungsstelle nach § 6. Für die Entgegennahme von Informationen, einschließlich personenbezogener Daten, die das Erlaubnis- und Genehmigungsverfahren sowie die innerstaatliche Überwachung betreffen, ist das Bundesinstitut für Arzneimittel und Medizinprodukte, für die Entgegennahme von Informationen zur Überwachung der Ein- und Ausfuhr sowie des Warenverkehrs zwischen den Mitgliedstaaten der Gemeinschaft ist das Zollkriminalamt, und für die Entgegennahme von Informationen zu strafrechtlichen und anderen Ermittlungen ist die Gemeinsame Grundstoffüberwachungsstelle nach § 6 zuständig.
+- 1. die Überwachung der Ein- und Ausfuhr von Grundstoffen oder grundstoffgleichen Stoffen,
 
-### § 6 Gemeinsame Grundstoffüberwachungsstelle des Zollkriminalamtes und des Bundeskriminalamtes beim Bundeskriminalamt
+- 2. die Überwachung des Warenverkehrs mit Grundstoffen oder grundstoffgleichen Stoffen zwischen den Mitgliedstaaten der Gemeinschaft.
 
-(1) Die Gemeinsame Grundstoffüberwachungsstelle des Zollkriminalamtes und des Bundeskriminalamtes ist beim Bundeskriminalamt eingerichtet. Sie nimmt Aufgaben des Zollkriminalamtes und des Bundeskriminalamtes im Bereich der Grundstoffüberwachung wahr. Die Aufgaben der Gemeinsamen Grundstoffüberwachungsstelle sowie die Verteilung der Aufgaben und Zuständigkeiten innerhalb dieser Stelle werden im Einzelnen von dem Bundesministerium des Innern, für Bau und Heimat und dem Bundesministerium der Finanzen einvernehmlich festgelegt.
+(3) Benannte Behörden im Sinne des Artikels 11 Absatz 1 und 2 Satz 2 der Verordnung (EG) Nr. 273/2004 und des Artikels 27 Satz 2 der Verordnung (EG) Nr. 111/2005 sind das Bundesinstitut für Arzneimittel und Medizinprodukte, die Generalzolldirektion und die Gemeinsame Grundstoffüberwachungsstelle nach § 6. Für die Entgegennahme von Informationen, einschließlich personenbezogener Daten, die das Erlaubnis- und Genehmigungsverfahren sowie die innerstaatliche Überwachung betreffen, ist das Bundesinstitut für Arzneimittel und Medizinprodukte, für die Entgegennahme von Informationen zur Überwachung der Ein- und Ausfuhr sowie des Warenverkehrs zwischen den Mitgliedstaaten der Gemeinschaft ist die Generalzolldirektion und für die Entgegennahme von Informationen zu strafrechtlichen und anderen Ermittlungen ist die Gemeinsame Grundstoffüberwachungsstelle nach § 6 zuständig.
 
-(2) Soweit es zur Verhinderung und Verfolgung der in § 4 Abs. 2 Satz 3 genannten Straftaten und Ordnungswidrigkeiten erforderlich ist, leitet die Gemeinsame Grundstoffüberwachungsstelle Mitteilungen nach § 4 Abs. 2, § 5 Abs. 3 Satz 2 und § 11 Abs. 1 Satz 2 und 3 unverzüglich weiter an
+### § 6 Gemeinsame Grundstoffüberwachungsstelle der Generalzolldirektion und des Bundeskriminalamtes beim Bundeskriminalamt
 
-- 1. das Bundeskriminalamt zur Erfüllung seiner Aufgaben nach den §§ 2 bis 4 Abs. 1 und 2 des Bundeskriminalamtgesetzes,
+(1) Die Gemeinsame Grundstoffüberwachungsstelle der Generalzolldirektion und des Bundeskriminalamtes ist beim Bundeskriminalamt eingerichtet. Sie nimmt Aufgaben der Generalzolldirektion und des Bundeskriminalamtes im Bereich der Grundstoffüberwachung wahr. Die Aufgaben der Gemeinsamen Grundstoffüberwachungsstelle sowie die Verteilung der Aufgaben und Zuständigkeiten innerhalb dieser Stelle werden im Einzelnen von dem Bundesministerium des Innern, für Bau und Heimat und dem Bundesministerium der Finanzen einvernehmlich festgelegt.
+
+(2) Soweit es zur Verhinderung und Verfolgung der in § 4 Absatz 2 Satz 3 genannten Straftaten und Ordnungswidrigkeiten erforderlich ist, leitet die Gemeinsame Grundstoffüberwachungsstelle Mitteilungen nach § 4 Absatz 2, § 5 Absatz 3 Satz 2 und § 11 Absatz 1 Satz 2 und 3 unverzüglich weiter an
+
+- 1. das Bundeskriminalamt zur Erfüllung seiner Aufgaben nach den §§ 2 bis 4 Absatz 1 und 2 des Bundeskriminalamtgesetzes,
 
 - 2. das zuständige Landeskriminalamt zur Erfüllung seiner Aufgabe als Zentralstelle und zur Verhinderung und Verfolgung von Straftaten,
 
-- 3. das Zollkriminalamt zur Erfüllung seiner Aufgaben nach den §§ 3 und 4 des Zollfahndungsdienstgesetzes oder
+- 3. die Generalzolldirektion zur Erfüllung ihrer Aufgaben nach den §§ 3 und 4 des Zollkriminalitätsbekämpfungsgesetzes oder
 
-- 4. das zuständige Zollfahndungsamt zur Verhinderung und Verfolgung von Straftaten und Ordnungswidrigkeiten nach § 5 Absatz 2 des Zollfahndungsdienstgesetzes.
+- 4. die zuständige Zolldirektion zur Verhinderung und Verfolgung von Straftaten und Ordnungswidrigkeiten nach § 5 Absatz 3 des Zollkriminalitätsbekämpfungsgesetzes.
 
 (3) Die Gemeinsame Grundstoffüberwachungsstelle leitet die Mitteilungen nach § 4 Abs. 2 und § 5 Abs. 3 Satz 2 unverzüglich an das Bundesinstitut für Arzneimittel und Medizinprodukte weiter, soweit aus ihrer Sicht die Kenntnis der Daten zur Erfüllung der Aufgaben des Bundesinstituts für Arzneimittel und Medizinprodukte nach diesem Gesetz erforderlich ist.
 
@@ -88,27 +100,27 @@ Es ist verboten, einen Grundstoff, der zur unerlaubten Herstellung von Betäubun
 
 ### § 7 Mitwirkung der Bundespolizei
 
-Das Bundesministerium der Finanzen kann im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat die Beamten der Bundespolizei, die mit Aufgaben des Grenzschutzes nach § 2 des Bundespolizeigesetzes betraut sind, mit der Wahrnehmung von Aufgaben betrauen, die nach § 5 Abs. 2 den Zollbehörden obliegen. In diesem Fall gilt § 101 Absatz 2 des Bundespolizeigesetzes entsprechend.
+Das Bundesministerium der Finanzen kann im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat die Beamten der Bundespolizei, die mit Aufgaben des Grenzschutzes nach § 2 des Bundespolizeigesetzes betraut sind, mit der Wahrnehmung von Aufgaben betrauen, die nach § 5 Absatz 2 den Behörden der Zollverwaltung obliegen. In diesem Fall gilt § 101 Absatz 2 des Bundespolizeigesetzes entsprechend.
 
-### § 8 Befugnisse der Zollbehörden
+### § 8 Befugnisse der Behörden der Zollverwaltung
 
-Bei Straftaten und Ordnungswidrigkeiten nach den §§ 19 und 20 kann die zuständige Verfolgungsbehörde Ermittlungen (§ 161 Abs. 1 Satz 1 der Strafprozessordnung, § 46 Abs. 1 des Gesetzes über Ordnungswidrigkeiten) auch durch die Hauptzollämter oder die Behörden des Zollfahndungsdienstes und deren Beamte vornehmen lassen. § 21 Absatz 2 bis 4 des Außenwirtschaftsgesetzes gilt entsprechend.
+Bei Straftaten und Ordnungswidrigkeiten nach den §§ 19 und 20 kann die zuständige Verfolgungsbehörde Ermittlungen nach § 161 Absatz 1 Satz 1 der Strafprozessordnung und nach § 46 Absatz 1 des Gesetzes über Ordnungswidrigkeiten auch durch die Behörden der Zollverwaltung und deren Beamte vornehmen lassen. § 21 Absatz 2 bis 4 des Außenwirtschaftsgesetzes gilt entsprechend.
 
 ### § 9 Daten beim Bundesinstitut für Arzneimittel und Medizinprodukte
 
 (1) Das Bundesinstitut für Arzneimittel und Medizinprodukte darf die in den Meldungen nach den Artikeln 17 und 18 der Verordnung (EG) Nr. 1277/2005 enthaltenen personenbezogenen Daten nur verwenden, um Straftaten nach § 19 zu verhindern und Ordnungswidrigkeiten nach § 20 zu verhindern und zu verfolgen.
 
-(2) Soweit es zur Verhinderung und Verfolgung der in § 4 Abs. 2 Satz 3 genannten Straftaten und Ordnungswidrigkeiten erforderlich ist, darf das Bundesinstitut für Arzneimittel und Medizinprodukte die in den Meldungen nach den Artikeln 17 und 18 der Verordnung (EG) Nr. 1277/2005 enthaltenen personenbezogenen Daten übermitteln an
+(2) Soweit es zur Verhinderung und Verfolgung der in § 4 Absatz 2 Satz 3 genannten Straftaten und Ordnungswidrigkeiten erforderlich ist, darf das Bundesinstitut für Arzneimittel und Medizinprodukte die in den Meldungen nach Artikel 9 Absatz 1 und 2 der Delegierten Verordnung (EU) 2015/1011 enthaltenen personenbezogenen Daten übermitteln an
 
-- 1. das Bundeskriminalamt zur Erfüllung seiner Aufgaben nach den §§ 2 bis 4 Abs. 1 und 2 des Bundeskriminalamtgesetzes,
+- 1. das Bundeskriminalamt zur Erfüllung seiner Aufgaben nach den §§ 2 bis 4 Absatz 1 und 2 des Bundeskriminalamtgesetzes,
 
-- 2. das Zollkriminalamt zur Erfüllung seiner Aufgaben nach den §§ 3 und 4 des Zollfahndungsdienstgesetzes und
+- 2. die Generalzolldirektion zur Erfüllung ihrer Aufgaben nach den §§ 3 und 4 des Zollkriminalitätsbekämpfungsgesetzes und
 
-- 3. die zuständige Zollbehörde zur Erfüllung ihrer Aufgaben nach § 5 Abs. 2 und zur Verhinderung und Verfolgung von Straftaten und Ordnungswidrigkeiten.
+- 3. die zuständige Behörde der Zollverwaltung zur Erfüllung ihrer Aufgaben nach § 5 Absatz 2 und zur Verhinderung und Verfolgung von Straftaten und Ordnungswidrigkeiten.
 
 ### § 10 Automatisierter Datenabruf
 
-(1) Das Zollkriminalamt darf die beim Bundesinstitut für Arzneimittel und Medizinprodukte gespeicherten Daten aus den Meldungen nach Artikel 18 der Verordnung (EG) Nr. 1277/2005, einschließlich personenbezogener Daten, im automatisierten Verfahren abrufen. Das Bundesinstitut für Arzneimittel und Medizinprodukte trifft geeignete technische und organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung.
+(1) Die Generalzolldirektion darf, soweit sie Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz wahrnimmt, die beim Bundesinstitut für Arzneimittel und Medizinprodukte gespeicherten Daten aus den Meldungen nach Artikel 9 Absatz 2 der Delegierten Verordnung (EU) 2015/1011, einschließlich personenbezogener Daten, im automatisierten Verfahren abrufen. Das Bundesinstitut für Arzneimittel und Medizinprodukte trifft geeignete technische und organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung.
 
 (2) Die Einrichtung von automatisierten Verfahren, die die Übermittlung der Daten nach Absatz 1 durch Abruf ermöglichen, ist zulässig, soweit diese Verfahren unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen und der Aufgaben der beteiligten Stellen im Sinne des Absatzes 1 Satz 1 angemessen sind. Die beteiligten Stellen im Sinne des Absatzes 1 Satz 1 haben zu gewährleisten, dass das Abrufverfahren kontrolliert werden kann. Hierzu haben sie Folgendes schriftlich festzulegen:
 
@@ -122,19 +134,19 @@ Bei Straftaten und Ordnungswidrigkeiten nach den §§ 19 und 20 kann die zustän
 
 Die erforderlichen Festlegungen können auch von den Fachaufsichtsbehörden getroffen werden. Das Bundesinstitut für Arzneimittel und Medizinprodukte unterrichtet den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit über die Einrichtung des automatisierten Abrufverfahrens und über die getroffenen Festlegungen. Die Verantwortung für die Zulässigkeit des einzelnen Abrufs trägt der Dritte, an den die Daten übermittelt werden. Das Bundesinstitut für Arzneimittel und Medizinprodukte prüft die Zulässigkeit der Abrufe nur, wenn dazu Anlass besteht. Es hat zu gewährleisten, dass die Übermittlung personenbezogener und sonstiger Daten zumindest durch geeignete Stichprobenverfahren festgestellt und überprüft werden kann. Wird ein Gesamtbestand dieser Daten abgerufen oder übermittelt, so bezieht sich die Gewährleistung der Feststellung und Überprüfung nur auf die Zulässigkeit des Abrufes oder der Übermittlung des Gesamtbestandes. Die Sätze 1 bis 6 gelten nicht für den Abruf allgemein zugänglicher Daten. Allgemein zugänglich sind Daten, die jedermann, sei es ohne oder nach vorheriger Anmeldung, Zulassung oder Entrichtung eines Entgelts, nutzen kann.
 
-(3) Das Bundesinstitut für Arzneimittel und Medizinprodukte und das Zollkriminalamt protokollieren die Zeitpunkte der Abrufe, die abgerufenen Daten sowie Angaben, die eine eindeutige Identifizierung der für den Abruf verantwortlichen Person ermöglichen. Die Protokolldaten dürfen ohne Einwilligung der betroffenen Person nur für die Kontrolle der Zulässigkeit der Abrufe verwendet werden und sind nach sechs Monaten zu löschen.
+(3) Das Bundesinstitut für Arzneimittel und Medizinprodukte und die Generalzolldirektion protokollieren die Zeitpunkte der Abrufe, die abgerufenen Daten sowie Angaben, die eine eindeutige Identifizierung der für den Abruf verantwortlichen Person ermöglichen. Die Protokolldaten dürfen ohne Einwilligung der betroffenen Person nur für die Kontrolle der Zulässigkeit der Abrufe verwendet werden und sind nach sechs Monaten zu löschen.
 
 ### § 11 Gegenseitige Unterrichtung
 
-(1) Sofern tatsächliche Anhaltspunkte für den Verdacht einer Straftat nach § 19 vorliegen, unterrichten die nach § 5 Abs. 2 zuständigen Zollbehörden sowie die nach § 7 betrauten Beamten der Bundespolizei unverzüglich das Zollkriminalamt zur Erfüllung seiner Aufgaben nach den §§ 3 und 4 des Zollfahndungsdienstgesetzes. Das Zollkriminalamt leitet diese Informationen unter Beachtung des § 30 der Abgabenordnung unbeschadet sonstiger Meldepflichten unverzüglich an die Gemeinsame Grundstoffüberwachungsstelle weiter. Sofern tatsächliche Anhaltspunkte für den Verdacht einer Straftat nach § 19 vorliegen, unterrichten das Bundesinstitut für Arzneimittel und Medizinprodukte und das Bundeskriminalamt unverzüglich die Gemeinsame Grundstoffüberwachungsstelle. Die Gemeinsame Grundstoffüberwachungsstelle darf die nach den Sätzen 2 und 3 übermittelten Informationen nur für die in § 4 Abs. 2 Satz 3 genannten Zwecke einschließlich der Weiterleitung nach § 6 Abs. 2 verwenden.
+(1) Sofern tatsächliche Anhaltspunkte für den Verdacht einer Straftat nach § 19 vorliegen, unterrichten die nach § 5 Absatz 2 zuständigen Behörden der Zollverwaltung sowie die nach § 7 betrauten Beamten der Bundespolizei unverzüglich die Generalzolldirektion zur Erfüllung ihrer Aufgaben nach den §§ 3 und 4 des Zollkriminalitätsbekämpfungsgesetzes. Die Generalzolldirektion leitet diese Informationen unter Beachtung des § 30 der Abgabenordnung unbeschadet sonstiger Meldepflichten unverzüglich an die Gemeinsame Grundstoffüberwachungsstelle weiter. Sofern tatsächliche Anhaltspunkte für den Verdacht einer Straftat nach § 19 vorliegen, unterrichten das Bundesinstitut für Arzneimittel und Medizinprodukte und das Bundeskriminalamt unverzüglich die Gemeinsame Grundstoffüberwachungsstelle. Die Gemeinsame Grundstoffüberwachungsstelle darf die nach den Sätzen 2 und 3 übermittelten Informationen nur für die in § 4 Absatz 2 Satz 3 genannten Zwecke einschließlich der Weiterleitung nach § 6 Absatz 2 verwenden.
 
-(2) Das Bundeskriminalamt, die Landeskriminalämter und das Zollkriminalamt übermitteln dem Bundesinstitut für Arzneimittel und Medizinprodukte unverzüglich Erkenntnisse über Tatsachen, einschließlich personenbezogener Daten, die aus ihrer Sicht für Entscheidungen des Bundesinstitutes für Arzneimittel und Medizinprodukte nach diesem Gesetz, der Verordnung (EG) Nr. 273/2004, der Verordnung (EG) Nr. 111/2005 oder der Verordnung (EG) Nr. 1277/2005 erforderlich sind. Eine Übermittlung unterbleibt, wenn sie den Untersuchungszweck gefährden kann oder besondere gesetzliche Verwendungsregelungen entgegenstehen.
+(2) Das Bundeskriminalamt, die Landeskriminalämter und die Generalzolldirektion übermitteln dem Bundesinstitut für Arzneimittel und Medizinprodukte unverzüglich Erkenntnisse über Tatsachen, einschließlich personenbezogener Daten, die aus ihrer Sicht für Entscheidungen des Bundesinstitutes für Arzneimittel und Medizinprodukte nach diesem Gesetz, der Verordnung (EG) Nr. 273/2004, der Verordnung (EG) Nr. 111/2005 oder der Delegierten Verordnung (EU) 2015/1011 oder der Durchführungsverordnung (EU) 2015/1013 erforderlich sind. Eine Übermittlung unterbleibt, wenn sie den Untersuchungszweck gefährden kann oder besondere gesetzliche Verwendungsregelungen entgegenstehen.
 
-(3) Bei Verdacht von Verstößen gegen Vorschriften, Verbote und Beschränkungen dieses Gesetzes, der Verordnung (EG) Nr. 111/2005 oder der Verordnung (EG) Nr. 1277/2005, der sich im Rahmen der Wahrnehmung der Aufgaben nach § 5 Abs. 2 ergibt, unterrichten die Zollbehörden sowie die nach § 7 mitwirkende Bundespolizei unverzüglich das Bundesinstitut für Arzneimittel und Medizinprodukte und das Zollkriminalamt, soweit es für deren Aufgabenerfüllung erforderlich ist.
+(3) Bei Verdacht von Verstößen gegen Vorschriften, Verbote und Beschränkungen dieses Gesetzes, der Verordnung (EG) Nr. 273/2004, der Verordnung (EG) Nr. 111/2005, der Delegierten Verordnung (EU) 2015/1011 oder der Durchführungsverordnung (EU) 2015/1013, der sich im Rahmen der Wahrnehmung der in § 5 Absatz 2 genannten Aufgaben ergibt, unterrichten die Behörden der Zollverwaltung sowie die nach § 7 mitwirkende Bundespolizei unverzüglich das Bundesinstitut für Arzneimittel und Medizinprodukte sowie die Generalzolldirektion, soweit es für deren Aufgabenerfüllung erforderlich ist.
 
-(4) Das Bundesinstitut für Arzneimittel und Medizinprodukte übermittelt die ihm bei der Erfüllung seiner Aufgaben nach diesem Gesetz bekannt gewordenen Informationen an die Zollbehörden, soweit dies zum Zwecke der Überwachung des Außenwirtschaftsverkehrs mit Grundstoffen erforderlich ist.
+(4) Das Bundesinstitut für Arzneimittel und Medizinprodukte übermittelt die ihm bei der Erfüllung seiner Aufgaben nach diesem Gesetz bekannt gewordenen Informationen an die Behörden der Zollverwaltung, soweit dies zum Zwecke der Überwachung des Außenwirtschaftsverkehrs mit Grundstoffen erforderlich ist.
 
-(5) Das Bundeskriminalamt, die Landeskriminalämter und das Zollkriminalamt übermitteln der Gemeinsamen Grundstoffüberwachungsstelle die zur Erfüllung der Berichtspflichten nach § 12 Abs. 1 und 3 erforderlichen Informationen.
+(5) Das Bundeskriminalamt, die Landeskriminalämter und die Generalzolldirektion übermitteln der Gemeinsamen Grundstoffüberwachungsstelle die zur Erfüllung der Berichtspflichten nach § 12 Absatz 1 und 3 erforderlichen Informationen.
 
 (6) Dritte, an die die Daten übermittelt werden, dürfen die Daten nur zu dem Zweck verwenden, für den sie übermittelt worden sind. Eine Verwendung für andere Zwecke ist zulässig, soweit die Daten auch für diese Zwecke hätten übermittelt werden dürfen.
 
@@ -168,25 +180,25 @@ Das Bundesinstitut für Arzneimittel und Medizinprodukte bestätigt dem Anzeigen
 
 ### § 16 Überwachungsmaßnahmen
 
-(1) Die für die Überwachung des Verkehrs mit Grundstoffen zuständigen Behörden oder die mit der Überwachung beauftragten Personen sind befugt,
+(1) Die für die Überwachung des Verkehrs mit Grundstoffen oder grundstoffgleichen Stoffen zuständigen Behörden oder die mit der Überwachung beauftragten Personen sind befugt,
 
 - 1. von Wirtschaftsbeteiligten alle für die Überwachung erforderlichen Auskünfte zu verlangen;
 
-- 2. die in Artikel 5 Abs. 2 und 3 der Verordnung (EG) Nr. 273/2004 und Artikel 3 der Verordnung (EG) Nr. 111/2005 bezeichneten Unterlagen einzusehen und hieraus Abschriften anzufertigen sowie Einsicht in die nach Artikel 5 Abs. 6 der Verordnung (EG) Nr. 273/2004 oder Artikel 4 Satz 3 der Verordnung (EG) Nr. 111/2005 angelegten elektronischen Dokumente zu nehmen und Ausdrucke dieser Dokumente zu verlangen, soweit diese für die Aufdeckung oder Verhinderung der unerlaubten Abzweigung von Grundstoffen erforderlich sind;
+- 2. die in Artikel 5 Absatz 2 und 3 der Verordnung (EG) Nr. 273/2004 und Artikel 3 der Verordnung (EG) Nr. 111/2005 bezeichneten Unterlagen einzusehen und hieraus Abschriften anzufertigen sowie Einsicht in die nach Artikel 5 Absatz 6 der Verordnung (EG) Nr. 273/2004 oder Artikel 4 Satz 3 der Verordnung (EG) Nr. 111/2005 angelegten elektronischen Dokumente zu nehmen und Ausdrucke dieser Dokumente zu verlangen, soweit diese für die Aufdeckung oder Verhinderung der unerlaubten Abzweigung von Grundstoffen erforderlich sind;
 
 - 3. die Datenverarbeitungssysteme von Wirtschaftsbeteiligten zur Prüfung der Unterlagen nach Nummer 2 zu nutzen; sie können auch verlangen, dass die Daten nach ihren Vorgaben automatisiert ausgewertet oder ihnen auf automatisiert verarbeitbaren Datenträgern zur Verfügung gestellt werden, soweit dies für die Aufdeckung oder Verhinderung der unerlaubten Abzweigung von Grundstoffen erforderlich ist;
 
-- 4. Grundstücke, Gebäude, Gebäudeteile, Einrichtungen und Transportmittel, die zum Verkehr mit Grundstoffen genutzt werden, zu betreten und zu besichtigen, um zu prüfen, ob die Vorschriften dieses Gesetzes sowie der Verordnung (EG) Nr. 273/2004, der Verordnung (EG) Nr. 111/2005 und der Verordnung (EG) Nr. 1277/2005 beachtet werden. Zur Abwehr dringender Gefahren für die öffentliche Sicherheit, insbesondere zur Verhinderung einer Straftat nach § 19 oder einer Ordnungswidrigkeit nach § 20, dürfen die bezeichneten Grundstücke, Gebäude, Gebäudeteile, Einrichtungen und Transportmittel auch außerhalb der Betriebs- und Geschäftszeit sowie zu Wohnzwecken dienende Räume betreten werden; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt;
+- 4. Grundstücke, Gebäude, Gebäudeteile, Einrichtungen und Transportmittel, die zum Verkehr mit Grundstoffen genutzt werden, zu betreten und zu besichtigen, um zu prüfen, ob die Vorschriften dieses Gesetzes sowie der Verordnung (EG) Nr. 273/2004, der Verordnung (EG) Nr. 111/2005, der Delegierten Verordnung (EU) 2015/1011 und der Durchführungsverordnung (EU) 2015/1013 beachtet werden, wobei zur Abwehr dringender Gefahren für die öffentliche Sicherheit, insbesondere zur Verhinderung einer Straftat nach § 19 oder einer Ordnungswidrigkeit nach § 20, die bezeichneten Grundstücke, Gebäude, Gebäudeteile, Einrichtungen und Transportmittel auch außerhalb der Betriebs- und Geschäftszeit sowie zu Wohnzwecken dienende Räume betreten werden dürfen; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt;
 
-- 5. zur Verhütung dringender Gefahren für die Sicherheit und Kontrolle des Grundstoffverkehrs vorläufige Anordnungen zu treffen, soweit Tatsachen die Annahme rechtfertigen, dass
+- 5. zur Verhütung dringender Gefahren für die Sicherheit und Kontrolle des Grundstoffverkehrs sowie des Verkehrs mit grundstoffgleichen Stoffen vorläufige Anordnungen zu treffen, soweit Tatsachen die Annahme rechtfertigen, dass
 
-  - a) ein Grundstoff zur unerlaubten Herstellung von Betäubungsmitteln abgezweigt werden soll oder
+  - a) ein Grundstoff oder grundstoffgleicher Stoff zur unerlaubten Herstellung von Suchtstoffen oder psychotropen Stoffen abgezweigt werden soll oder
 
-  - b) Vorschriften dieses Gesetzes, der Verordnung (EG) Nr. 273/2004, der Verordnung (EG) Nr. 111/2005 oder der Verordnung (EG) Nr. 1277/2005 nicht eingehalten werden.
+  - b) Vorschriften dieses Gesetzes, der Verordnung (EG) Nr. 273/2004, der Verordnung (EG) Nr. 111/2005, der Delegierten Verordnung (EU) 2015/1011 oder der Durchführungsverordnung (EU) 2015/1013 nicht eingehalten werden.
 
-  Insbesondere können sie die weitere Teilnahme am Grundstoffverkehr ganz oder teilweise untersagen und die Grundstoffbestände sicherstellen. Die zuständige Behörde hat innerhalb eines Monats nach Erlass einer vorläufigen Anordnung endgültig zu entscheiden. Maßnahmen der mit der Überwachung beauftragten Personen werden einen Monat nach ihrer Bekanntgabe unwirksam. Erfolgt eine Bekanntgabe nicht, werden sie einen Monat nach ihrer Vornahme unwirksam. Die zuständige Behörde kann Maßnahmen jeder mit der Überwachung beauftragten Person bereits vorher aufheben.
+Nach Satz 1 Nummer 5 können die für die Überwachung des Verkehrs mit Grundstoffen oder grundstoffgleichen Stoffen zuständigen Behörden oder die mit der Überwachung beauftragten Personen insbesondere die weitere Teilnahme am Grundstoffverkehr oder am Verkehr mit grundstoffgleichen Stoffen ganz oder teilweise untersagen und die Grundstoffbestände sowie die Bestände an grundstoffgleichen Stoffen sicherstellen. Die zuständige Behörde hat innerhalb eines Monats nach Erlass einer vorläufigen Anordnung nach Satz 1 Nummer 5 endgültig zu entscheiden. Von den mit der Überwachung beauftragten Personen nach Satz 1 Nummer 5 angeordnete Maßnahmen werden einen Monat nach ihrer Bekanntgabe unwirksam. Erfolgt keine Bekanntgabe, werden die Maßnahmen einen Monat nach ihrer Vornahme unwirksam. Die zuständige Behörde kann eine von einer mit der Überwachung beauftragten Person nach Satz 1 Nummer 5 angeordnete Maßnahme bereits vorher aufheben.
 
-(2) Die Zollbehörden prüfen im Rahmen ihrer Zuständigkeiten nach § 5 Abs. 2 die Einhaltung dieses Gesetzes und der auf diesem Gebiet erlassenen Rechtsakte der Europäischen Gemeinschaften. Sie können zu diesem Zweck von den am Warenverkehr mittelbar oder unmittelbar beteiligten Personen Auskünfte und die Vorlage von Unterlagen verlangen. Bestehen Zweifel an der Einhaltung der zuvor genannten Vorschriften, ordnen die Zollbehörden im Falle des innergemeinschaftlichen Warenverkehrs die Beschlagnahme, im Falle der Ein- und Ausfuhr die Aussetzung der Überlassung oder die Zurückhaltung der Waren an. Werden die Zweifel nicht innerhalb einer Frist von sieben Werktagen ausgeräumt, können die Zollbehörden die Einziehung der Waren anordnen, soweit nicht die Einziehung nach § 21 in Betracht kommt. Die Kosten für die in dieser Vorschrift genannten Sicherungsmaßnahmen können den Verfügungsberechtigten auferlegt werden.
+(2) Die Behörden der Zollverwaltung prüfen im Rahmen ihrer Zuständigkeiten nach § 5 Absatz 2 die Einhaltung dieses Gesetzes und der auf diesem Gebiet erlassenen Rechtsakte der Gemeinschaft. Sie können zu diesem Zweck von den am Warenverkehr mittelbar oder unmittelbar beteiligten Personen Auskünfte und die Vorlage von Unterlagen, insbesondere von Verwendungserklärungen und Gewerbeanmeldungen, verlangen. Bestehen Zweifel an der Einhaltung der zuvor genannten Vorschriften, ordnen die Behörden der Zollverwaltung im Falle des innergemeinschaftlichen Warenverkehrs die Beschlagnahme, im Falle der Ein- und Ausfuhr die Aussetzung der Überlassung oder die Zurückhaltung der Waren an. Werden die Zweifel nicht innerhalb einer Frist von sieben Werktagen ausgeräumt, können die Behörden der Zollverwaltung die Einziehung der Waren anordnen, soweit nicht die Einziehung nach § 21 in Betracht kommt. Die Kosten für die in dieser Vorschrift genannten Sicherungsmaßnahmen können den Verfügungsberechtigten auferlegt werden.
 
 (3) Die auf Grund von Überwachungsmaßnahmen nach Absatz 1 und 2 erlangten Informationen dürfen nur zu den in § 4 Abs. 2 Satz 3 genannten Zwecken verwendet werden. Die für die Überwachung des Verkehrs mit Grundstoffen zuständigen Behörden dürfen die Informationen auch ohne Ersuchen an die Gemeinsame Grundstoffüberwachungsstelle übermitteln, soweit aus ihrer Sicht die Kenntnis der Informationen für die in § 4 Abs. 2 Satz 3 genannten Zwecke erforderlich ist.
 
@@ -202,6 +214,10 @@ Das Bundesinstitut für Arzneimittel und Medizinprodukte bestätigt dem Anzeigen
 
 (2) Der zur Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen seiner in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Der zur Auskunft Verpflichtete ist vor der Auskunft über sein Recht zur Auskunftsverweigerung zu belehren.
 
+### § 18a Sicherstellung
+
+Die Behörden der Zollverwaltung können im Rahmen der Wahrnehmung ihrer in § 1 Absatz 3 des Zollverwaltungsgesetzes und in § 5 Absatz 2 genannten Aufgaben Waren sicherstellen, bei denen Grund zu der Annahme besteht, dass es sich um Grundstoffe oder grundstoffgleiche Stoffe handelt, die entgegen § 3 in den, aus dem oder durch den Geltungsbereich dieses Gesetzes verbracht worden sind oder verbracht werden sollen. Die §§ 41 bis 43 des Zollkriminalitätsbekämpfungsgesetzes gelten entsprechend. Kosten, die den Behörden der Zollverwaltung durch die Sicherstellung und Verwahrung entstehen, sind vom Verantwortlichen zu tragen; die §§ 38c und 38d des Zollkriminalitätsbekämpfungsgesetzes gelten entsprechend. Mehrere Verantwortliche haften als Gesamtschuldner. Die Kosten können im Verwaltungsvollstreckungsverfahren beigetrieben werden.
+
 ## Abschnitt 5 – Straf- und Bußgeldvorschriften
 
 ### § 19 Strafvorschriften
@@ -210,13 +226,13 @@ Das Bundesinstitut für Arzneimittel und Medizinprodukte bestätigt dem Anzeigen
 
 - 1. entgegen § 3 einen Grundstoff besitzt, herstellt, mit ihm Handel treibt, ihn, ohne Handel zu treiben, einführt, ausführt, durch den oder im Geltungsbereich dieses Gesetzes befördert, veräußert, abgibt oder in sonstiger Weise einem anderen die Möglichkeit eröffnet, die tatsächliche Verfügung über ihn zu erlangen, erwirbt oder sich in sonstiger Weise verschafft,
 
-- 2. entgegen Artikel 3 Absatz 2 der Verordnung (EG) Nr. 273/2004 in der Fassung vom 21. Mai 2025 einen in Kategorie 1 des Anhangs I dieser Verordnung bezeichneten Grundstoff ohne Erlaubnis besitzt oder in den Verkehr bringt,
+- 2. entgegen Artikel 3 Absatz 2 der Verordnung (EG) Nr. 273/2004 in der Fassung vom 9. Februar 2026 einen in Kategorie 1 des Anhangs I dieser Verordnung bezeichneten Grundstoff ohne Erlaubnis besitzt oder in den Verkehr bringt,
 
-- 3. entgegen Artikel 6 Absatz 1 Unterabsatz 1 der Verordnung (EG) Nr. 111/2005 in der Fassung vom 21. Mai 2025 einen in Kategorie 1 des Anhangs dieser Verordnung bezeichneten Grundstoff ohne Erlaubnis einführt, ausführt oder ein Vermittlungsgeschäft mit ihm betreibt,
+- 3. entgegen Artikel 6 Absatz 1 Unterabsatz 1 der Verordnung (EG) Nr. 111/2005 in der Fassung vom 9. Februar 2026 einen in Kategorie 1 des Anhangs dieser Verordnung bezeichneten Grundstoff ohne Erlaubnis einführt, ausführt oder ein Vermittlungsgeschäft mit ihm betreibt,
 
-- 4. entgegen Artikel 12 Absatz 1 Unterabsatz 1 der Verordnung (EG) Nr. 111/2005 in der Fassung vom 21. Mai 2025 einen in Kategorie 1, 2, 3 oder 4 des Anhangs dieser Verordnung bezeichneten Grundstoff ohne Ausfuhrgenehmigung ausführt oder
+- 4. entgegen Artikel 12 Absatz 1 Unterabsatz 1 der Verordnung (EG) Nr. 111/2005 in der Fassung vom 9. Februar 2026 einen in Kategorie 1, 2, 3 oder 4 des Anhangs dieser Verordnung bezeichneten Grundstoff ohne Ausfuhrgenehmigung ausführt oder
 
-- 5. entgegen Artikel 20 Absatz 1 Satz 1 der Verordnung (EG) Nr. 111/2005 in der Fassung vom 21. Mai 2025 einen in Kategorie 1 des Anhangs dieser Verordnung bezeichneten Grundstoff ohne Einfuhrgenehmigung einführt.
+- 5. entgegen Artikel 20 Absatz 1 Satz 1 der Verordnung (EG) Nr. 111/2005 in der Fassung vom 9. Februar 2026 einen in Kategorie 1 des Anhangs dieser Verordnung bezeichneten Grundstoff ohne Einfuhrgenehmigung einführt.
 
 (2) Der Versuch ist strafbar.
 

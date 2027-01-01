@@ -2471,7 +2471,7 @@ Die Vertreterinnen oder Vertreter der Länder werden auf gemeinsamen Vorschlag d
 
 (1) Zur Beurteilung der Auswirkungen dieses Buches und zu dessen Fortentwicklung werden folgende Merkmale erhoben:
 
-- 1. das Geschlecht der leistungsberechtigten Person,
+- 1. das Geschlecht, das Geburtsjahr und der gewöhnliche Aufenthaltsort der leistungsberechtigten Person,
 
 - 2. das Land und die Kennnummer des zuständigen Trägers der Sozialen Entschädigung,
 
@@ -2483,7 +2483,7 @@ Die Vertreterinnen oder Vertreter der Länder werden auf gemeinsamen Vorschlag d
 
 - 4. die Art des schädigenden Ereignisses:
 
-  - a) Gewalttat, aufgegliedert nach
+  - a) Art der Gewalttat, aufgegliedert nach Gruppen von Straftatbeständen und Täter-Opfer-Beziehung sowie
 
     - aa) Gewalttat im Inland oder
 
@@ -2491,7 +2491,13 @@ Die Vertreterinnen oder Vertreter der Länder werden auf gemeinsamen Vorschlag d
 
   - b) Weltkriegsauswirkungen und Fälle nach § 139,
 
-  - c) Schutzimpfung oder eine andere Maßnahme der spezifischen Prophylaxe,
+  - c) Schutzimpfung oder eine andere Maßnahme der spezifischen Prophylaxe, aufgegliedert nach
+
+    - aa) Datum der Schutzimpfung oder der anderen Maßnahme der spezifischen Prophylaxe,
+
+    - bb) Bezeichnung und Chargen-Bezeichnung des Impfstoffes oder der anderen Maßnahme der spezifischen Prophylaxe sowie
+
+    - cc) Name der Krankheit, gegen die geimpft oder eine andere Maßnahme der spezifischen Prophylaxe getroffen wurde,
 
   - d) Ereignis im Zusammenhang mit der Ableistung des Zivildienstes,
 
@@ -2501,9 +2507,13 @@ Die Vertreterinnen oder Vertreter der Länder werden auf gemeinsamen Vorschlag d
 
   - g) rechtsstaatswidrige Entscheidung oder Maßnahme im Sinne des Strafrechtlichen Rehabilitierungsgesetzes,
 
-- 5. die Zahl der Anträge im Erhebungsmonat, aufgegliedert nach Empfängergruppen,
+- 5. das Vorliegen des Krankenversicherungsverhältnisses und die Angabe, ob es sich um eine gesetzliche oder private Krankenversicherung handelt,
 
-- 6. die Zahl der im Erhebungsmonat erledigten Anträge, aufgegliedert nach
+- 6. die Art und Anzahl der erbrachten einmaligen Leistungen im Laufe des Erhebungsmonats sowie die Art und Anzahl der erbrachten laufenden Leistungen zum letzten Tag des Erhebungsmonats,
+
+- 7. die Zahl der Anträge im Erhebungsmonat, aufgegliedert nach Empfängergruppen,
+
+- 8. die Zahl der im Erhebungsmonat erledigten Anträge, aufgegliedert nach
 
   - a) Leistungsempfängergruppen und
 
@@ -2517,7 +2527,7 @@ Die Vertreterinnen oder Vertreter der Länder werden auf gemeinsamen Vorschlag d
 
     - dd) sonstige Erledigung,
 
-- 7. die Zahl der Fälle im Erhebungsmonat mit
+- 9. die Zahl der Fälle im Erhebungsmonat mit
 
   - a) Ausübung des Wahlrechts nach § 152 Absatz 1 oder
 
@@ -2535,11 +2545,133 @@ Die Vertreterinnen oder Vertreter der Länder werden auf gemeinsamen Vorschlag d
 
 - 5. die Dauer des Verwaltungsverfahrens einschließlich eines etwaigen Widerspruchsverfahrens.
 
+(3) Zusätzliche Erhebungsmerkmale von Absatz 1 Nummer 6 sind:
+
+- 1. Schnelle Hilfen, aufgegliedert nach
+
+  - a) Leistungen des Fallmanagements und
+
+  - b) Leistungen in einer Traumaambulanz, aufgegliedert nach
+
+    - aa) Anzahl der Sitzungen,
+
+    - bb) Dolmetscherkosten und
+
+    - cc) Fahrkosten,
+
+- 2. Leistungen der Krankenbehandlung der Sozialen Entschädigung, aufgegliedert nach
+
+  - a) ergänzenden Leistungen der Krankenbehandlung,
+
+  - b) Versorgung mit Hilfsmitteln,
+
+  - c) Krankengeld der Sozialen Entschädigung,
+
+  - d) Beihilfen bei erheblicher Beeinträchtigung der Erwerbsgrundlage,
+
+  - e) Zuschüssen bei Zahnersatz,
+
+  - f) Erstattung von Kosten bei selbstbeschaffter Krankenbehandlung,
+
+  - g) Erstattung von Kosten für Krankenbehandlung bei vorübergehendem Auslandsaufenthalt,
+
+  - h) Beiträgen zur Arbeitsförderung, zur gesetzlichen Rentenversicherung und zur Alterssicherung sowie
+
+  - i) Reisekosten, soweit diese nicht nach § 57 Absatz 2 Nummer 3 und Absatz 3 Nummer 3 von der zuständigen Krankenkasse erbracht werden,
+
+- 3. Leistungen zur Teilhabe, aufgegliedert nach
+
+  - a) Leistungen zur Teilhabe am Arbeitsleben,
+
+  - b) unterhaltssichernden und anderen ergänzenden Leistungen,
+
+  - c) Leistungen zur Teilhabe an Bildung und
+
+  - d) Leistungen zur Sozialen Teilhabe,
+
+- 4. Leistungen bei Pflegebedürftigkeit, aufgegliedert nach
+
+  - a) Leistungen nach dem Elften Buch mit Ausnahme der vollstationären Pflege,
+
+  - b) vollstationärer Pflege nach § 43 des Elften Buches,
+
+  - c) ergänzenden Leistungen nach § 75,
+
+  - d) häuslicher Pflege im Arbeitgebermodell,
+
+- 5. Leistungen bei Blindheit,
+
+- 6. Entschädigungszahlungen an Geschädigte, aufgegliedert nach
+
+  - a) monatlichen Entschädigungszahlungen und
+
+  - b) Abfindungen,
+
+- 7. Entschädigungszahlungen an Witwen und Witwer sowie an hinterbliebene Partnerinnen und Partner einer eheähnlichen Gemeinschaft, aufgegliedert nach
+
+  - a) monatlichen Entschädigungszahlungen und
+
+  - b) Abfindungen,
+
+- 8. monatliche Entschädigungszahlungen an Waisen,
+
+- 9. monatliche Entschädigungszahlungen an hinterbliebene Eltern,
+
+- 10. Berufsschadensausgleich,
+
+- 11. Besondere Leistungen im Einzelfall, aufgegliedert nach
+
+  - a) Leistungen zum Lebensunterhalt,
+
+  - b) der Leistung zur Förderung einer Ausbildung,
+
+  - c) Leistungen zur Weiterführung des Haushalts und
+
+  - d) Leistungen in sonstigen Lebenslagen,
+
+- 12. Leistungen bei Überführung und Bestattung, aufgegliedert nach
+
+  - a) Überführung und
+
+  - b) Bestattung,
+
+- 13. Ausgleich in Härtefällen und
+
+- 14. Leistungen nach den Vorschriften zu Besitzständen mit Ausnahme der §§ 143 und 151, aufgegliedert nach
+
+  - a) der Zugehörigkeit zu den Empfängergruppen
+
+    - aa) Geschädigte,
+
+    - bb) Nichtgeschädigte mit eigenem Anspruch oder
+
+    - cc) Nichtgeschädigte mit mittelbarem Anspruch,
+
+  - b) der jeweiligen Vorschrift zu Besitzständen des Kapitels 23 und
+
+  - c) Art des schädigenden Ereignisses.
+
 (+++ § 127: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 
 ### § 128 Erhebungsmerkmale zu den Ausgaben und Einnahmen der Sozialen Entschädigung
 
-Zur Beurteilung der Auswirkungen dieses Buches und zu dessen Fortentwicklung wird jeweils die Gesamtsumme der Ausgaben und die Gesamtsumme der Einnahmen der Sozialen Entschädigung erhoben, aufgegliedert nach den in § 127 Absatz 1 Nummer 4 genannten Arten des schädigenden Ereignisses.
+Zur Beurteilung der Auswirkungen dieses Buches und zu dessen Fortentwicklung werden folgende Merkmale zu den Ausgaben und Einnahmen der Sozialen Entschädigung erhoben:
+
+- 1. die Ausgaben für die Erstattung an Krankenkassen nach § 60,
+
+- 2. die weiteren Ausgaben, aufgegliedert nach den in § 127 Absatz 3 genannten zusätzlichen Erhebungsmerkmalen, und
+
+- 3. die Einnahmen, jeweils im Inland und Ausland, aufgegliedert nach den Einnahmearten:
+
+  - a) Übergang und Überleitung von Ansprüchen,
+
+  - b) Erstattungsansprüche zwischen den Leistungsträgern,
+
+  - c) Rückforderungen gegenüber Erben und Geldinstituten bei Überzahlungen im Todesfall,
+
+  - d) Tilgung von Darlehen und
+
+  - e) Zinsen von Darlehen.
 
 (+++ § 128: Inkraft gem. Art. 60 Abs. 7 G v. 12.12.2019 I 2652 mWv 1.1.2024 +++)
 

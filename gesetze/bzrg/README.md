@@ -665,7 +665,7 @@ Wird eine weitere Verurteilung im Register eingetragen oder erfolgt eine weitere
 
 - 3. den Verfassungsschutzbehörden des Bundes und der Länder, dem Bundesnachrichtendienst und dem Militärischen Abschirmdienst für die diesen Behörden übertragenen Sicherheitsaufgaben,
 
-- 4. den Finanzbehörden für die Verfolgung von Straftaten, die zu ihrer Zuständigkeit gehören,
+- 4. den Finanzbehörden für die Verfolgung von Straftaten, die zu ihrer Zuständigkeit gehören, und den Behörden der Zollverwaltung für Zwecke der Vertrauenswürdigkeitsprüfung nach § 63 des Zollkriminalitätsbekämpfungsgesetzes,
 
 - 5. den Kriminaldienst verrichtenden Dienststellen der Polizei für Zwecke der Verhütung und Verfolgung von Straftaten,
 
@@ -685,7 +685,9 @@ Wird eine weitere Verurteilung im Register eingetragen oder erfolgt eine weitere
 
 - 13. den Luftsicherheitsbehörden für Zwecke der Zuverlässigkeitsüberprüfung nach § 7 des Luftsicherheitsgesetzes,
 
-- 14. der Zentralstelle für Finanztransaktionsuntersuchungen zur Erfüllung ihrer Aufgaben nach dem Geldwäschegesetz.
+- 14. der Zentralstelle für Finanztransaktionsuntersuchungen zur Erfüllung ihrer Aufgaben nach dem Geldwäschegesetz,
+
+- 15. dem Bundeskriminalamt für Zwecke der Vertrauenswürdigkeitsprüfung nach den §§ 68 und 68a des Bundeskriminalamtgesetzes.
 
 (2) Eintragungen nach § 17 und Verurteilungen zu Jugendstrafe, bei denen der Strafmakel als beseitigt erklärt ist, dürfen nicht nach Absatz 1 mitgeteilt werden; über sie wird nur noch den Strafgerichten und Staatsanwaltschaften für ein Strafverfahren gegen die betroffene Person Auskunft erteilt. Dies gilt nicht für Verurteilungen wegen einer Straftat nach den §§ 171, 174 bis 180a, 181a, 182 bis 184g, 184i bis 184l, 201a Absatz 3, den §§ 225, 232 bis 233a, 234, 235 oder § 236 des Strafgesetzbuchs. Die Angabe nach § 5 Absatz 1 Nummer 8 darf nicht nach Absatz 1 mitgeteilt werden.
 

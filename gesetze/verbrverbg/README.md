@@ -17,9 +17,9 @@ Die Behörden, die das Verbringen von Gegenständen in den räumlichen Geltungsb
 
 ### § 2
 
-(1) Die Hauptzollämter und ihre Beamten nehmen eine Nachprüfung vor, wenn sich tatsächliche Anhaltspunkte für den Verdacht ergeben, daß Gegenstände unter Verstoß gegen eines der in § 1 bezeichneten Strafgesetze in den räumlichen Geltungsbereich dieses Gesetzes verbracht werden, es sei denn, daß es sich lediglich um Reiselektüre handelt. Wird der Verdacht durch die Nachprüfung nicht ausgeräumt, so sind die Gegenstände der Staatsanwaltschaft vorzulegen.
+(1) Die Zolldirektionen und ihre Beamten nehmen eine Nachprüfung vor, wenn sich tatsächliche Anhaltspunkte für den Verdacht ergeben, dass Gegenstände unter Verstoß gegen eines der in § 1 bezeichneten Strafgesetze in den räumlichen Geltungsbereich dieses Gesetzes verbracht werden, es sei denn, dass es sich lediglich um Reiselektüre handelt. Wird der Verdacht durch die Nachprüfung nicht ausgeräumt, so sind die Gegenstände der Staatsanwaltschaft vorzulegen.
 
-(2) Die Beamten der Hauptzollämter sind berechtigt, zum Zwecke der Nachprüfung Beförderungsmittel, Gepäckstücke, sonstige Behältnisse und Sendungen aller Art zu öffnen und zu durchsuchen. Sie sind zur Beschlagnahme befugt, wenn sich die Gegenstände im Gewahrsam einer Person befinden, die zur freiwilligen Herausgabe nicht bereit ist. Im Falle der Beschlagnahme gilt § 98 Abs. 2 der Strafprozeßordnung entsprechend.
+(2) Die Beamten der Zolldirektionen sind berechtigt, zum Zwecke der Nachprüfung Beförderungsmittel, Gepäckstücke, sonstige Behältnisse und Sendungen aller Art zu öffnen und zu durchsuchen. Sie sind zur Beschlagnahme befugt, wenn sich die Gegenstände im Gewahrsam einer Person befinden, die zur freiwilligen Herausgabe nicht bereit ist. Im Falle der Beschlagnahme gilt § 98 Abs. 2 der Strafprozeßordnung entsprechend.
 
 (3) (weggefallen)
 

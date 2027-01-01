@@ -29,7 +29,7 @@ Der Arbeitgeber hat nach Maßgabe dieses Gesetzes Betriebsärzte und Fachkräfte
 
 ### § 2 Bestellung von Betriebsärzten
 
-(1) Der Arbeitgeber hat Betriebsärzte schriftlich zu bestellen und ihnen die in § 3 genannten Aufgaben zu übertragen, soweit dies erforderlich ist im Hinblick auf
+(1) Der Arbeitgeber hat Betriebsärzte in Textform zu bestellen und ihnen die in § 3 genannten Aufgaben zu übertragen, soweit dies erforderlich ist im Hinblick auf
 
 - 1. die Betriebsart und die damit für die Arbeitnehmer verbundenen Unfall- und Gesundheitsgefahren,
 
@@ -89,7 +89,7 @@ Der Arbeitgeber darf als Betriebsärzte nur Personen bestellen, die berechtigt s
 
 ### § 5 Bestellung von Fachkräften für Arbeitssicherheit
 
-(1) Der Arbeitgeber hat Fachkräfte für Arbeitssicherheit (Sicherheitsingenieure, -techniker, -meister) schriftlich zu bestellen und ihnen die in § 6 genannten Aufgaben zu übertragen, soweit dies erforderlich ist im Hinblick auf
+(1) Der Arbeitgeber hat Fachkräfte für Arbeitssicherheit (Sicherheitsingenieure, -techniker, -meister) in Textform zu bestellen und ihnen die in § 6 genannten Aufgaben zu übertragen, soweit dies erforderlich ist im Hinblick auf
 
 - 1. die Betriebsart und die damit für die Arbeitnehmer verbundenen Unfall- und Gesundheitsgefahren,
 
@@ -145,7 +145,7 @@ Die Fachkräfte für Arbeitssicherheit haben die Aufgabe, den Arbeitgeber beim A
 
 (2) Betriebsärzte und Fachkräfte für Arbeitssicherheit oder, wenn für einen Betrieb mehrere Betriebsärzte oder Fachkräfte für Arbeitssicherheit bestellt sind, der leitende Betriebsarzt und die leitende Fachkraft für Arbeitssicherheit, unterstehen unmittelbar dem Leiter des Betriebs.
 
-(3) Können sich Betriebsärzte oder Fachkräfte für Arbeitssicherheit über eine von ihnen vorgeschlagene arbeitsmedizinische oder sicherheitstechnische Maßnahme mit dem Leiter des Betriebs nicht verständigen, so können sie ihren Vorschlag unmittelbar dem Arbeitgeber und, wenn dieser eine juristische Person ist, dem zuständigen Mitglied des zur gesetzlichen Vertretung berufenen Organs unterbreiten. Ist für einen Betrieb oder ein Unternehmen ein leitender Betriebsarzt oder eine leitende Fachkraft für Arbeitssicherheit bestellt, steht diesen das Vorschlagsrecht nach Satz 1 zu. Lehnt der Arbeitgeber oder das zuständige Mitglied des zur gesetzlichen Vertretung berufenen Organs den Vorschlag ab, so ist dies den Vorschlagenden schriftlich mitzuteilen und zu begründen; der Betriebsrat erhält eine Abschrift.
+(3) Können sich Betriebsärzte oder Fachkräfte für Arbeitssicherheit über eine von ihnen vorgeschlagene arbeitsmedizinische oder sicherheitstechnische Maßnahme mit dem Leiter des Betriebs nicht verständigen, so können sie ihren Vorschlag unmittelbar dem Arbeitgeber und, wenn dieser eine juristische Person ist, dem zuständigen Mitglied des zur gesetzlichen Vertretung berufenen Organs unterbreiten. Ist für einen Betrieb oder ein Unternehmen ein leitender Betriebsarzt oder eine leitende Fachkraft für Arbeitssicherheit bestellt, steht diesen das Vorschlagsrecht nach Satz 1 zu. Lehnt der Arbeitgeber oder das zuständige Mitglied des zur gesetzlichen Vertretung berufenen Organs den Vorschlag ab, so ist dies den Vorschlagenden in Textform mitzuteilen und zu begründen; der Betriebsrat erhält eine Abschrift.
 
 ### § 9 Zusammenarbeit mit dem Betriebsrat
 
@@ -187,7 +187,7 @@ Der Arbeitsschutzausschuß hat die Aufgabe, Anliegen des Arbeitsschutzes und der
 
 (3) Die zuständige Behörde hat dem Arbeitgeber zur Ausführung der Anordnung eine angemessene Frist zu setzen.
 
-(4) Die zuständige Behörde hat den Betriebsrat über eine gegenüber dem Arbeitgeber getroffene Anordnung schriftlich in Kenntnis zu setzen.
+(4) Die zuständige Behörde hat den Betriebsrat über eine gegenüber dem Arbeitgeber getroffene Anordnung schriftlich oder elektronisch in Kenntnis zu setzen.
 
 ### § 13 Auskunfts- und Besichtigungsrechte
 

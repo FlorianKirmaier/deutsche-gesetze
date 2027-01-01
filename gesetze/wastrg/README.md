@@ -743,7 +743,7 @@ Die Wasserstraßen- und Schifffahrtsverwaltung des Bundes ist dafür verantwortl
 
 - 2. zur Verfolgung von Straftaten oder Ordnungswidrigkeiten, die im Zusammenhang mit der als Ordnungswidrigkeit verfolgten Tat stehen, den Gerichten, Staatsanwaltschaften sowie den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und der Wasserschutzpolizeien der Länder oder
 
-- 3. zur Vollstreckung von Bußgeldbescheiden oder von Anordnungen der Einziehung des Wertes von Taterträgen im Sinne des § 29a des Gesetzes über Ordnungswidrigkeiten den Gerichten, Staatsanwaltschaften und Hauptzollämtern.
+- 3. zur Vollstreckung von Bußgeldbescheiden oder von Anordnungen der Einziehung des Wertes von Taterträgen im Sinne des § 29a des Gesetzes über Ordnungswidrigkeiten den Gerichten, Staatsanwaltschaften und Zolldirektionen.
 
 (5) Die nach Absatz 2 gespeicherten personenbezogenen Daten sind zu löschen, soweit sie für die Aufgaben nach Absatz 1 nicht mehr erforderlich sind, spätestens jedoch nach dem Ende der Vollstreckungsverjährung. Dies gilt nicht, soweit bei Verfahren von besonderer Bedeutung eine längere Frist erforderlich ist.
 

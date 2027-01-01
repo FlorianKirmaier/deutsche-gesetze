@@ -106,9 +106,11 @@ Anwendungsbestimmungen
 
 ### § 1 Anwendungsbereich
 
-(1) Dieses Gesetz regelt die Meldepflicht von Plattformbetreibern und den automatischen Informationsaustausch aufgrund der Richtlinie 2011/16/EU des Rates vom 15. Februar 2011 über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG (ABl. L 64 vom 11.3.2011, S. 1; Amtshilferichtlinie) in der Fassung der Richtlinie (EU) 2021/514 (ABl. L 104 vom 25.3.2021, S. 1).
+(1) Dieses Gesetz regelt die Meldepflicht von Plattformbetreibern und den automatischen Informationsaustausch mit
 
-(2) Es gelten die Vorschriften der Abgabenordnung, soweit dieses Gesetz nichts anderes bestimmt.
+- 1. Mitgliedstaaten der Europäischen Union aufgrund der Richtlinie 2011/16/EU und
+
+- 2. Drittstaaten, die Vertragsparteien der von der Bundesrepublik Deutschland am 26. November 2024 in Asunción unterzeichneten Mehrseitigen Vereinbarung zwischen den zuständigen Behörden über den automatischen Austausch von Informationen über Einkünfte, die mittels digitaler Plattformen erzielt wurden, sind, die nach § 7 Absatz 1 dieser Mehrseitigen Vereinbarung notwendigen Notifikationen abgegeben haben und in der Notifikation der Bundesrepublik Deutschland gemäß § 7 Absatz 1 Satz 1 Buchstabe i dieser Mehrseitigen Vereinbarung aufgeführt sind.
 
 ## Unterabschnitt 2 – Begriffsbestimmungen
 
@@ -138,7 +140,7 @@ Eine Plattform liegt auch vor, wenn der Betreiber des Systems mit Anbietern oder
 
 - 1. gegenüber dem Bundeszentralamt für Steuern nach § 11 oder
 
-- 2. gegenüber der zuständigen Behörde eines anderen Mitgliedstaats der Europäischen Union im Einklang mit den dort geltenden Rechtsvorschriften
+- 2. im Einklang mit den jeweils dort geltenden Rechtsvorschriften gegenüber der zuständigen Behörde eines anderen Mitgliedstaats der Europäischen Union oder eines Drittstaates im Sinne von § 1 Absatz 1 Nummer 2
 
 den Nachweis erbracht hat, dass die von ihm betriebene Plattform nicht von meldepflichtigen Anbietern genutzt werden kann.
 
@@ -190,11 +192,13 @@ Ein Anbieter, der ausschließlich die Voraussetzungen des Satzes 1 Nummer 3 oder
 
 (6) Ein meldepflichtiger Anbieter ist ein aktiver Anbieter, bei dem es sich nicht um einen freigestellten Anbieter handelt und der
 
-- 1. im Inland ansässig ist oder relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht hat, das im Inland belegen ist, oder
+- 1. im Inland ansässig ist oder relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht hat, das im Inland belegen ist,
 
-- 2. in einem anderen Mitgliedstaat der Europäischen Union ansässig ist oder relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht hat, das in einem anderen Mitgliedstaat der Europäischen Union belegen ist.
+- 2. in einem anderen Mitgliedstaat der Europäischen Union ansässig ist oder relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht hat, das in einem anderen Mitgliedstaat der Europäischen Union belegen ist, oder
 
-Ein Anbieter gilt in dem Mitgliedstaat der Europäischen Union als ansässig, in dem er seinen Sitz oder, bei einer natürlichen Person, seinen Wohnsitz hat. Wurde die Steueridentifikationsnummer, die nach den §§ 17 und 18 bei dem Anbieter erhoben worden ist, von einem Mitgliedstaat der Europäischen Union erteilt, so gilt der Anbieter auch in dem Mitgliedstaat der Europäischen Union als ansässig, der die Steueridentifikationsnummer erteilt hat. Sofern bei dem Anbieter nach § 17 Absatz 2 Informationen zu einer Betriebsstätte erhoben worden sind, gilt der Anbieter auch in dem Mitgliedstaat der Europäischen Union als ansässig, in dem die Betriebsstätte gelegen ist. Ungeachtet der Sätze 2 bis 4 gilt ein Anbieter in jedem Mitgliedstaat der Europäischen Union als ansässig, der durch einen bereitgestellten Identifizierungsdienst nach § 17 Absatz 5 bestätigt wurde als Staat, in dem der Anbieter ansässig ist.
+- 3. in einem Drittstaat im Sinne des § 1 Absatz 1 Nummer 2 ansässig ist oder relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 in Bezug auf unbewegliches Vermögen erbracht hat, das in einem Drittstaat im Sinne des § 1 Absatz 1 Nummer 2 belegen ist.
+
+Ein Anbieter gilt in dem Mitgliedstaat der Europäischen Union oder in dem Drittstaat als ansässig, in dem er seinen Sitz oder, bei einer natürlichen Person, seinen Wohnsitz hat. Wurde die Steueridentifikationsnummer, die nach den §§ 17 und 18 bei dem Anbieter erhoben worden ist, von einem Mitgliedstaat der Europäischen Union oder von einem Drittstaat erteilt, so gilt der Anbieter auch in dem Mitgliedstaat der Europäischen Union oder in dem Drittstaat als ansässig, der die Steueridentifikationsnummer erteilt hat. Sofern bei dem Anbieter nach § 17 Absatz 2 Informationen zu einer Betriebsstätte erhoben worden sind, gilt der Anbieter auch in dem Mitgliedstaat der Europäischen Union oder dem Drittstaat als ansässig, in dem die Betriebsstätte gelegen ist. Ungeachtet der Sätze 2 bis 4 gilt ein Anbieter in jedem Mitgliedstaat der Europäischen Union und in jedem Drittstaat als ansässig, der durch einen bereitgestellten Identifizierungsdienst nach § 17 Absatz 5 bestätigt wurde als Staat, in dem der Anbieter ansässig ist.
 
 ### § 5 Relevante Tätigkeit; Vergütung
 
@@ -234,7 +238,7 @@ Beherrschung liegt dann vor, wenn ein Rechtsträger oder eine natürliche Person
 
 (4) Eine Steueridentifikationsnummer ist
 
-- 1. eine von einem Mitgliedstaat der Europäischen Union erteilte Identifikationsnummer eines Steuerpflichtigen oder eine funktionale Entsprechung, wenn keine Steueridentifikationsnummer vorhanden ist,
+- 1. eine von einem Mitgliedstaat der Europäischen Union oder von einem Drittstaat erteilte Identifikationsnummer eines Steuerpflichtigen oder eine funktionale Entsprechung, wenn keine Steueridentifikationsnummer vorhanden ist,
 
 - 2. im Fall der Bundesrepublik Deutschland
 
@@ -252,7 +256,7 @@ Beherrschung liegt dann vor, wenn ein Rechtsträger oder eine natürliche Person
 
 (8) Die Kennung des Finanzkontos ist die eindeutige, dem Plattformbetreiber vorliegende Kennnummer oder Referenz des jeweiligen Bankkontos oder eines ähnlichen Zahlungsdienstkontos, auf das die Vergütung gezahlt oder gutgeschrieben wird.
 
-(9) Ein Identifizierungsdienst ist ein elektronisches Verfahren, das ein Mitgliedstaat der Europäischen Union oder die Europäische Union einem Plattformbetreiber zur Feststellung der Identität und steuerlichen Ansässigkeit eines Anbieters unentgeltlich bereitstellt.
+(9) Ein Identifizierungsdienst ist ein elektronisches Verfahren, das ein Mitgliedstaat der Europäischen Union, die Europäische Union oder ein Drittstaat einem Plattformbetreiber zur Feststellung der Identität und steuerlichen Ansässigkeit eines Anbieters unentgeltlich bereitstellt.
 
 (10) Ein Drittstaat ist jeder Staat oder jedes Gebiet, der oder das nicht Mitgliedstaat der Europäischen Union ist.
 
@@ -292,15 +296,15 @@ Zuständige Behörde im Sinne dieses Gesetzes ist das Bundesministerium der Fina
 
 ### § 9 Aufgaben des Bundeszentralamts für Steuern
 
-(1) Das Bundeszentralamt für Steuern nimmt Informationen entgegen, die ihm von meldenden Plattformbetreibern nach § 13 und von den zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union nach Artikel 8ac Absatz 2 der Amtshilferichtlinie übermittelt werden, und speichert diese Informationen.
+(1) Das Bundeszentralamt für Steuern nimmt Informationen entgegen, die ihm von meldenden Plattformbetreibern nach § 13, von den zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union nach Artikel 8ac Absatz 2 der Amtshilferichtlinie und von den zuständigen Behörden von Drittstaaten im Sinne von § 1 Absatz 1 Nummer 2 übermittelt werden, und speichert diese Informationen.
 
 (2) Das Bundeszentralamt für Steuern übermittelt entgegengenommene Informationen zu meldepflichtigen Anbietern nach § 4 Absatz 6 Satz 1 Nummer 1 zur Durchführung des Besteuerungsverfahrens an die zuständige Landesfinanzbehörde weiter. § 88 Absatz 4 Satz 1 der Abgabenordnung ist mit der Maßgabe anzuwenden, dass ein unverhältnismäßiger Aufwand bei der Zuordnung der Daten zu einem bestimmten Steuerpflichtigen oder einem bestimmten Finanzamt gegeben ist, wenn sich die Zuordnung nicht mittels verfügbarer automatisierter Verfahren vornehmen lässt. § 88 Absatz 4 Satz 2 der Abgabenordnung ist nicht anzuwenden.
 
-(3) Das Bundeszentralamt für Steuern übermittelt entgegengenommene Informationen zu meldepflichtigen Anbietern nach § 4 Absatz 6 Satz 1 Nummer 2 an
+(3) Das Bundeszentralamt für Steuern übermittelt entgegengenommene Informationen zu meldepflichtigen Anbietern nach § 4 Absatz 6 Satz 1 Nummer 2 und 3 an
 
-- 1. die zuständigen Behörden aller Mitgliedstaaten der Europäischen Union, in denen der jeweilige meldepflichtige Anbieter als ansässig gilt, und
+- 1. die zuständigen Behörden aller Mitgliedstaaten der Europäischen Union und aller Drittstaaten im Sinne von § 1 Absatz 1 Nummer 2, in denen der jeweilige meldepflichtige Anbieter als ansässig gilt, und
 
-- 2. die zuständigen Behörden aller Mitgliedstaaten der Europäischen Union, in denen das unbewegliche Vermögen belegen ist, wenn der meldepflichtige Anbieter relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 erbracht hat.
+- 2. die zuständigen Behörden aller Mitgliedstaaten der Europäischen Union und aller Drittstaaten im Sinne von § 1 Absatz 1 Nummer 2, in denen das unbewegliche Vermögen belegen ist, wenn der meldepflichtige Anbieter relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 erbracht hat.
 
 Die Übermittlung erfolgt mit Ablauf des zweiten Monats des Kalenderjahres, das auf den Meldezeitraum folgt. Eine Anhörung der Beteiligten nach § 117 Absatz 4 Satz 3 der Abgabenordnung findet nicht statt. In den Fällen des § 14 Absatz 2 Nummer 12 ist es nicht erforderlich, dem Mitgliedstaat der Europäischen Union, der die Kennung des Identifizierungsdienstes ausgestellt hat, die in § 14 Absatz 2 Nummer 2 bis 5 und Absatz 3 Nummer 2 bis 6 genannten Informationen zu übermitteln.
 
@@ -310,13 +314,13 @@ Die Übermittlung erfolgt mit Ablauf des zweiten Monats des Kalenderjahres, das 
 
 (6) Das Bundeszentralamt für Steuern veröffentlicht auf seiner Internetseite
 
-- 1. Mitteilungen der zuständigen Behörden anderer Mitgliedstaaten der Europäischen Union, die nach Artikel 8ac Absatz 2 Buchstabe h der Amtshilferichtlinie gemacht wurden. Das Bundesministerium der Finanzen teilt nach Artikel 8ac Absatz 2 Buchstabe h der Amtshilferichtlinie den zuständigen Behörden aller anderen Mitgliedstaaten der Europäischen Union mit, dass die zuständige Behörde der Bundesrepublik Deutschland die Kennung des Finanzkontos nicht zu verwenden beabsichtigt;
+- 1. Mitteilungen der zuständigen Behörden anderer Mitgliedstaaten der Europäischen Union, die nach Artikel 8ac Absatz 2 Buchstabe h der Amtshilferichtlinie gemacht wurden, sowie Notifikationen der zuständigen Behörden von Drittstaaten, die nach § 7 Absatz 1 Satz 1 Buchstabe j der von der Bundesrepublik Deutschland in Asunción unterzeichneten Mehrseitigen Vereinbarung zwischen den zuständigen Behörden über den automatischen Austausch von Informationen über Einkünfte, die mittels digitaler Plattformen erzielt wurden, gemacht wurden. Das Bundesministerium der Finanzen teilt den zuständigen Behörden aller anderen Mitgliedstaaten der Europäischen Union und aller Drittstaaten im Sinne des § 1 Absatz 1 Nummer 2 mit, dass die zuständige Behörde der Bundesrepublik Deutschland die Kennung des Finanzkontos nicht zu verwenden beabsichtigt;
 
 - 2. Feststellungen der Europäischen Kommission nach § 7 Absatz 3 Satz 2;
 
-- 3. eine Liste der Identifizierungsdienste, die von Mitgliedstaaten der Europäischen Union oder der Europäischen Union bereitgestellt sind, und
+- 3. eine Liste der Identifizierungsdienste, die von Mitgliedstaaten der Europäischen Union, der Europäischen Union oder Drittstaaten bereitgestellt sind, und
 
-- 4. eine Liste der von Mitgliedstaaten der Europäischen Union und der Europäischen Union kostenlos zur Verfügung gestellten elektronischen Schnittstellen zur Überprüfung der Gültigkeit der Steueridentifikationsnummer oder der Identifikationsnummer für Umsatzsteuerzwecke.
+- 4. eine Liste der von Mitgliedstaaten der Europäischen Union, der Europäischen Union und von Drittstaaten kostenlos zur Verfügung gestellten elektronischen Schnittstellen zur Überprüfung der Gültigkeit der Steueridentifikationsnummer oder der Identifikationsnummer für Umsatzsteuerzwecke.
 
 (7) Das Bundeszentralamt für Steuern führt das Verfahren zur Registrierung meldender Plattformbetreiber nach § 3 Absatz 4 Nummer 2 nach Maßgabe des § 12, einschließlich der damit verbundenen Mitteilungen an die Europäische Kommission und die zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union, durch. Das Bundeszentralamt für Steuern berücksichtigt dabei die Durchführungsrechtsakte der Europäischen Kommission nach Artikel 8ac Absatz 4 Unterabsatz 3 der Amtshilferichtlinie.
 
@@ -416,7 +420,7 @@ Dem Antrag sind die erforderlichen Unterlagen beizufügen.
 
   2006/112/EG;
 
-- 6. alle Mitgliedstaaten der Europäischen Union, in denen
+- 6. alle Mitgliedstaaten der Europäischen Union und Drittstaaten im Sinne des § 1 Absatz 1 Nummer 2, in denen
 
   - a) die meldepflichtigen Anbieter nach § 4 Absatz 6 als ansässig gelten, oder
 
@@ -454,7 +458,7 @@ Das Bundeszentralamt für Steuern weist dem meldenden Plattformbetreiber vorbeha
 
 - 2. § 15 Absatz 2 bis 4
 
-spätestens zum 31. Januar des Jahres, das auf das Kalenderjahr folgt, in dem der Anbieter als meldepflichtiger Anbieter identifiziert worden ist, dem Bundeszentralamt für Steuern zu melden. Wird einem meldenden Plattformbetreiber bekannt, dass eine Meldung entgegen des Satzes 1 innerhalb der dort genannten Frist nicht, nicht richtig oder nicht vollständig übermittelt worden ist, ist die Meldung unverzüglich nach dem Zeitpunkt der Kenntniserlangung von einer unterbliebenen, unrichtigen oder unvollständigen Meldung durch den meldenden Plattformbetreiber nachzuholen, zu korrigieren oder zu vervollständigen; dies gilt auch, wenn der meldende Plattformbetreiber den Anbieter pflichtwidrig nicht oder nicht rechtzeitig als meldepflichtigen Anbieter identifiziert hat. Ergänzend gelten
+spätestens zum 31. Januar des Jahres, das auf das Kalenderjahr folgt, in dem der Anbieter als meldepflichtiger Anbieter identifiziert worden ist, dem Bundeszentralamt für Steuern zu melden. Wird einem meldenden Plattformbetreiber bekannt, dass eine Meldung entgegen Satz 1 innerhalb der dort genannten Frist nicht, nicht richtig oder nicht vollständig übermittelt worden ist, ist die Meldung spätestens zum Ende des Kalenderhalbjahres, in dem der meldende Plattformbetreiber von einer unterbliebenen, unrichtigen oder unvollständigen Meldung Kenntnis erlangt, durch den meldenden Plattformbetreiber nachzuholen, zu korrigieren oder zu vervollständigen; dies gilt auch, wenn der meldende Plattformbetreiber den Anbieter pflichtwidrig nicht oder nicht rechtzeitig als meldepflichtigen Anbieter identifiziert hat. Ergänzend gelten
 
 - 1. für meldende Plattformbetreiber nach § 3 Absatz 4 Nummer 1 die Absätze 2 und 3 und
 
@@ -462,7 +466,7 @@ spätestens zum 31. Januar des Jahres, das auf das Kalenderjahr folgt, in dem de
 
 (2) Ein meldender Plattformbetreiber, der verpflichtet ist, die Informationen nach § 14 auch an die zuständige Behörde zumindest eines anderen Mitgliedstaats der Europäischen Union aufgrund der dort geltenden Rechtsvorschriften zu melden, hat zu entscheiden, an welche zuständige Behörde er die Informationen meldet. Der meldende Plattformbetreiber hat spätestens bis zu dem in Absatz 1 Satz 1 genannten Zeitpunkt seine Entscheidung den zuständigen Behörden der anderen Mitgliedstaaten der Europäischen Union mitzuteilen. Entscheidet ein meldender Plattformbetreiber nach Satz 2, die Informationen anstelle an das Bundeszentralamt für Steuern an die zuständige Behörde eines anderen Mitgliedstaats der Europäischen Union zu melden, ist er von der Meldepflicht nach Absatz 1 Satz 1 befreit.
 
-(3) Mehrere Betreiber derselben Plattform sind nebeneinander als meldende Plattformbetreiber nach Absatz 1 Satz 1 verpflichtet. Ein meldender Plattformbetreiber ist von der Meldepflicht befreit, wenn er nachweisen kann, dass ein anderer meldender Plattformbetreiber die Informationen nach § 14 dem Bundeszentralamt für Steuern oder der zuständigen Behörde eines anderen Mitgliedstaats der Europäischen Union im Einklang mit den dort geltenden Rechtsvorschriften gemeldet hat.
+(3) Mehrere Betreiber derselben Plattform sind nebeneinander als meldende Plattformbetreiber nach Absatz 1 Satz 1 verpflichtet. Ein meldender Plattformbetreiber ist von der Meldepflicht befreit, wenn er nachweisen kann, dass ein anderer meldender Plattformbetreiber die Informationen nach § 14 dem Bundeszentralamt für Steuern oder der zuständigen Behörde eines anderen Mitgliedstaats der Europäischen Union oder eines Drittstaats im Sinne von § 1 Absatz 1 Nummer 2 im Einklang mit den dort geltenden Rechtsvorschriften gemeldet hat.
 
 (4) Abweichend von Absatz 1 Satz 1 ist ein meldender Plattformbetreiber nur dann zur Meldung gegenüber dem Bundeszentralamt für Steuern verpflichtet, wenn er nach § 12 beim Bundeszentralamt für Steuern registriert ist.
 
@@ -496,7 +500,7 @@ spätestens zum 31. Januar des Jahres, das auf das Kalenderjahr folgt, in dem de
 
 - 2. die Anschrift des Wohnsitzes;
 
-- 3. jede Steueridentifikationsnummer, die dem Anbieter erteilt wurde, und den jeweiligen Mitgliedstaat der Europäischen Union, der sie erteilt hat, oder, sofern keine Steueridentifikationsnummer vorhanden ist, den Geburtsort;
+- 3. jede Steueridentifikationsnummer, die dem Anbieter erteilt wurde, und den jeweiligen Mitgliedstaat der Europäischen Union oder den Drittstaat im Sinne des § 1 Absatz 1 Nummer 2, der sie erteilt hat, oder, sofern keine Steueridentifikationsnummer vorhanden ist, den Geburtsort;
 
 - 4. sofern vorhanden, die Identifikationsnummer für Umsatzsteuerzwecke;
 
@@ -506,7 +510,7 @@ spätestens zum 31. Januar des Jahres, das auf das Kalenderjahr folgt, in dem de
 
 - 7. sofern vorhanden, den Namen des Inhabers des Finanzkontos, wenn er von dem Namen des Anbieters abweicht, sowie alle sonstigen der Identifizierung des Kontoinhabers dienlichen Informationen;
 
-- 8. jeden Mitgliedstaat der Europäischen Union, in dem der Anbieter als ansässig gilt oder in dem das unbewegliche Vermögen belegen ist, in Bezug auf das der Anbieter relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 erbracht hat;
+- 8. jeden Mitgliedstaat der Europäischen Union und jeden Drittstaat im Sinne des § 1 Absatz 1 Nummer 2, in dem der Anbieter als ansässig gilt oder in dem das unbewegliche Vermögen belegen ist, in Bezug auf das der Anbieter relevante Tätigkeiten nach § 5 Absatz 1 Satz 1 Nummer 1 erbracht hat;
 
 - 9. jegliche Gebühren, Provisionen oder Steuern, die in jedem Quartal des Meldezeitraums von dem Plattformbetreiber einbehalten oder berechnet wurden;
 
@@ -522,13 +526,13 @@ spätestens zum 31. Januar des Jahres, das auf das Kalenderjahr folgt, in dem de
 
 - 2. die Anschrift des Sitzes;
 
-- 3. jede Steueridentifikationsnummer, die diesem Anbieter erteilt wurde, und den jeweiligen Mitgliedstaat der Europäischen Union, der sie erteilt hat;
+- 3. jede Steueridentifikationsnummer, die diesem Anbieter erteilt wurde, und den jeweiligen Mitgliedstaat der Europäischen Union oder den Drittstaat im Sinne des § 1 Absatz 1 Nummer 2, der sie erteilt hat;
 
 - 4. sofern vorhanden, die Identifikationsnummer für Umsatzsteuerzwecke;
 
 - 5. die Handelsregisternummer;
 
-- 6. sofern vorhanden, das Bestehen einer Betriebsstätte in der Europäischen Union, über die relevante Tätigkeiten ausgeübt werden, und den jeweiligen Mitgliedstaat der Europäischen Union, in dem sich diese Betriebsstätte befindet;
+- 6. sofern vorhanden, das Bestehen einer Betriebsstätte in der Europäischen Union oder in einem Drittstaat im Sinne des § 1 Absatz 1 Nummer 2, über die relevante Tätigkeiten ausgeübt werden, und den jeweiligen Mitgliedstaat der Europäischen Union oder den jeweiligen Drittstaat im Sinne des § 1 Absatz 1 Nummer 2, in dem sich diese Betriebsstätte befindet;
 
 - 7. die in Absatz 2 Nummer 6 bis 12 genannten Informationen.
 
@@ -544,7 +548,7 @@ spätestens zum 31. Januar des Jahres, das auf das Kalenderjahr folgt, in dem de
 
 - 5. sofern vorhanden, die Anzahl der Tage, an denen jede inserierte Immobilieneinheit während des Meldezeitraums zur Nutzung nach § 5 Absatz 1 Satz 1 Nummer 1 überlassen wurde;
 
-- 6. sofern vorhanden, zu jeder inserierten Immobilieneinheit die Grundbuchnummer oder eine gleichwertige Angabe nach dem Recht des Mitgliedstaats der Europäischen Union, in dem das unbewegliche Vermögen belegen ist.
+- 6. sofern vorhanden, zu jeder inserierten Immobilieneinheit die Grundbuchnummer oder eine gleichwertige Angabe nach dem Recht des Mitgliedstaats der Europäischen Union oder des Drittstaats im Sinne des § 1 Absatz 1 Nummer 2, in dem das unbewegliche Vermögen belegen ist.
 
 (+++ § 14: Zur Anwendung vgl. § 29 +++)
 
@@ -552,7 +556,7 @@ spätestens zum 31. Januar des Jahres, das auf das Kalenderjahr folgt, in dem de
 
 (1) Die Meldung an das Bundeszentralamt für Steuern hat nach amtlich vorgeschriebenem Datensatz elektronisch im Wege der Datenfernübertragung über amtlich bestimmte Schnittstellen zu erfolgen. Das Bundesministerium der Finanzen gibt den amtlich vorgeschriebenen Datensatz im Bundessteuerblatt bekannt.
 
-(2) Die Informationen über die Vergütung sind in der Währung zu melden, in der die Vergütung gezahlt oder gutgeschrieben wurde. Wurde die Vergütung nicht in Fiat-Geld gezahlt oder gutgeschrieben, ist die Vergütung in einer von dem meldenden Plattformbetreiber einheitlich ausgeübten Weise zu bewerten oder umzurechnen und in der Landeswährung des Mitgliedstaats der Europäischen Union, in dem der meldepflichtige Anbieter als ansässig gilt, zu melden. Gilt der meldepflichtige Anbieter in mehreren Mitgliedstaaten der Europäischen Union als ansässig und ist in einem dieser Mitgliedstaaten der Europäischen Union der Euro die Landeswährung, ist die Vergütung in Euro zu melden. Ist im Fall des Satzes 2 in keinem der Mitgliedstaaten der Europäischen Union der Euro die Landeswährung, steht es dem meldenden Plattformbetreiber frei, in welcher Landeswährung er die Vergütung meldet.
+(2) Die Informationen über die Vergütung sind in der Währung zu melden, in der die Vergütung gezahlt oder gutgeschrieben wurde. Wurde die Vergütung nicht in Fiat-Geld gezahlt oder gutgeschrieben, ist die Vergütung in einer von dem meldenden Plattformbetreiber einheitlich ausgeübten Weise zu bewerten oder umzurechnen und in der Landeswährung des Mitgliedstaats der Europäischen Union oder des Drittstaates im Sinne von § 1 Absatz 1 Nummer 2, in dem der meldepflichtige Anbieter als ansässig gilt, zu melden. Gilt der meldepflichtige Anbieter in mehreren Mitgliedstaaten der Europäischen Union oder Drittstaaten im Sinne von § 1 Absatz 1 Nummer 2 als ansässig und ist in einem dieser Staaten der Euro die Landeswährung, ist die Vergütung in Euro zu melden. Ist im Fall des Satzes 2 in keinem der Mitgliedstaaten der Europäischen Union oder der Drittstaaten im Sinne von § 1 Absatz 1 Nummer 2, in denen der meldepflichtige Anbieter als ansässig gilt, der Euro die Landeswährung, steht es dem meldenden Plattformbetreiber frei, in welcher Landeswährung er die Vergütung meldet.
 
 (3) Die Informationen über die Vergütung und die anderen in § 5 Absatz 2 genannten Beträge sind für das Quartal des Meldezeitraums zu melden, in dem die Vergütung jeweils gezahlt oder gutgeschrieben wurde.
 
@@ -582,15 +586,15 @@ Es steht meldenden Plattformbetreibern frei, die Verfahren zur Erfüllung der So
 
 (4) Abweichend von Absatz 1 Nummer 1 und Absatz 2 Nummer 1 ist ein meldender Plattformbetreiber nicht verpflichtet, die folgenden Informationen zu erheben:
 
-- 1. nach § 14 Absatz 2 Nummer 3 und Absatz 3 Nummer 3 und 5, wenn der Mitgliedstaat der Europäischen Union, in dem der Anbieter als ansässig gilt, diese Informationen dem Anbieter nicht ausstellt und
+- 1. nach § 14 Absatz 2 Nummer 3 und Absatz 3 Nummer 3 und 5, wenn der Mitgliedstaat der Europäischen Union oder der Drittstaat im Sinne des § 1 Absatz 1 Nummer 2, in dem der Anbieter als ansässig gilt, diese Informationen dem Anbieter nicht ausstellt und
 
-- 2. nach § 14 Absatz 2 Nummer 3 und Absatz 3 Nummer 3, wenn der Mitgliedstaat der Europäischen Union, in dem der Anbieter als ansässig gilt, die Erhebung dieser Informationen nicht verlangt.
+- 2. nach § 14 Absatz 2 Nummer 3 und Absatz 3 Nummer 3, wenn der Mitgliedstaat der Europäischen Union oder der Drittstaat im Sinne des § 1 Absatz 1 Nummer 2, in dem der Anbieter als ansässig gilt, die Erhebung dieser Informationen nicht verlangt.
 
 (5) Abweichend von den Absätzen 1 bis 3 sind die Informationen nach § 14 Absatz 2 Nummer 4, Absatz 3 Nummer 4 und 6 und Absatz 4 Nummer 6 nur zu erheben, soweit der jeweilige Anbieter über diese verfügt.
 
 ### § 18 Überprüfung meldepflichtiger Informationen
 
-(1) Meldende Plattformbetreiber haben die Plausibilität der in § 14 Absatz 2 Nummer 1 bis 5 und Absatz 3 Nummer 1 bis 5 genannten Informationen anhand aller ihnen aus anderen Zusammenhängen zur Erfüllung vertraglicher Verpflichtungen oder fachgesetzlicher Vorgaben zur Verfügung stehenden Informationen und Unterlagen zu überprüfen; soweit erforderlich und angemessen, darf auch eine Weiterverarbeitung bereits erhobener Informationen zum Zweck der Überprüfung erfolgen. Stellt ein Mitgliedstaat der Europäischen Union oder die Europäische Union kostenlos eine elektronische Schnittstelle zur Überprüfung der Gültigkeit einer Steueridentifikationsnummer oder einer Identifikationsnummer für Umsatzsteuerzwecke zur Verfügung, ist diese Schnittstelle von meldenden Plattformbetreibern zur Überprüfung der Gültigkeit der Steueridentifikationsnummer oder der Identifikationsnummer für Umsatzsteuerzwecke zu nutzen. Ergibt die Überprüfung, dass Informationen nicht plausibel sind, hat der meldende Plattformbetreiber nach § 17 neue Informationen unverzüglich nach Abschluss der Überprüfung zu erheben.
+(1) Meldende Plattformbetreiber haben die Plausibilität der in § 14 Absatz 2 Nummer 1 bis 5 und Absatz 3 Nummer 1 bis 5 genannten Informationen anhand aller ihnen aus anderen Zusammenhängen zur Erfüllung vertraglicher Verpflichtungen oder fachgesetzlicher Vorgaben zur Verfügung stehenden Informationen und Unterlagen zu überprüfen; soweit erforderlich und angemessen, darf auch eine Weiterverarbeitung bereits erhobener Informationen zum Zweck der Überprüfung erfolgen. Stellt ein Mitgliedstaat der Europäischen Union, die Europäische Union oder ein Drittstaat im Sinne des § 1 Absatz 1 Nummer 2 kostenlos eine elektronische Schnittstelle zur Überprüfung der Gültigkeit einer Steueridentifikationsnummer oder einer Identifikationsnummer für Umsatzsteuerzwecke zur Verfügung, ist diese Schnittstelle von meldenden Plattformbetreibern zur Überprüfung der Gültigkeit der Steueridentifikationsnummer oder der Identifikationsnummer für Umsatzsteuerzwecke zu nutzen. Ergibt die Überprüfung, dass Informationen nicht plausibel sind, hat der meldende Plattformbetreiber nach § 17 neue Informationen unverzüglich nach Abschluss der Überprüfung zu erheben.
 
 (2) Meldenden Plattformbetreibern steht es frei, die Plausibilität der in § 14 Absatz 2 Nummer 1 bis 5 und Absatz 3 Nummer 1 bis 5 genannten Informationen zu bestehenden Anbietern abweichend von Absatz 1 anhand ihrer elektronisch durchsuchbaren Informationen und Unterlagen zu überprüfen.
 
@@ -632,7 +636,7 @@ Grund zu der Annahme im Sinne des Satzes 1 besteht, wenn dem Bundeszentralamt f�
 
 (1) Meldende Plattformbetreiber haben vor einer erstmaligen Meldung der Informationen nach § 13 Absatz 1 jedem meldepflichtigen Anbieter in allgemeiner Form mitzuteilen:
 
-- 1. dass zu dem Anbieter nach diesem Gesetz Informationen für Zwecke der Durchführung des Besteuerungsverfahrens erhoben und dem Bundeszentralamt für Steuern zur Weiterleitung an die zuständigen Landesfinanzbehörden oder die zuständigen Behörden anderer Mitgliedstaaten der Europäischen Union gemeldet werden,
+- 1. dass zu dem Anbieter nach diesem Gesetz Informationen für Zwecke der Durchführung des Besteuerungsverfahrens erhoben und dem Bundeszentralamt für Steuern zur Weiterleitung an die zuständigen Landesfinanzbehörden oder die zuständigen Behörden anderer Mitgliedstaaten der Europäischen Union und an Drittstaaten im Sinne des § 1 Absatz 1 Nummer 2 gemeldet werden,
 
 - 2. alle Informationen, auf die der Anbieter seitens des Datenverantwortlichen Anspruch hat, und zwar so rechtzeitig, dass der Anbieter seine Datenschutzrechte wahrnehmen kann.
 
@@ -732,4 +736,4 @@ Das Bundeszentralamt für Steuern arbeitet im Rahmen der gegenseitigen Amtshilfe
 
 ### § 29 Anwendungsbestimmungen
 
-Die Pflichten nach den Abschnitten 2 und 3 sind erstmals für den Meldezeitraum zu beachten, der dem Kalenderjahr 2023 entspricht. § 6 Absatz 3 in der Fassung des Artikels 38 des Gesetzes vom 2. Dezember 2024 (BGBl. 2024 I Nr. 387) ist auf Meldezeiträume anzuwenden, die am oder nach dem 1. Januar 2024 beginnen. § 9 Absatz 3 Satz 4 und § 14 Absatz 2 Nummer 12 sind erstmals für Meldezeiträume anzuwenden, die am oder nach dem 1. Januar 2026 beginnen.
+Die Pflichten nach den Abschnitten 2 und 3 sind erstmals für den Meldezeitraum zu beachten, der dem Kalenderjahr 2023 entspricht. § 6 Absatz 3 in der Fassung des Artikels 38 des Gesetzes vom 2. Dezember 2024 (BGBl. 2024 I Nr. 387) ist auf Meldezeiträume anzuwenden, die am oder nach dem 1. Januar 2024 beginnen. § 9 Absatz 3 Satz 4 und § 14 Absatz 2 Nummer 12 sind erstmals für Meldezeiträume anzuwenden, die am oder nach dem 1. Januar 2026 beginnen. § 1 Absatz 1, § 3 Absatz 3, § 4 Absatz 6, § 6 Absatz 4 und 9, § 9 Absatz 1, 3 und 6, § 12 Absatz 2 Satz 1 Nummer 6, § 14 Absatz 2 bis 4, § 15 Absatz 2, § 17 Absatz 4, § 18 Absatz 1 Satz 2 und § 22 Absatz 1 Nummer 1 in der Fassung des Artikels 28 des Gesetzes vom 21. Dezember 2026 (BGBl. 2026 I Nr. 408) sind auf Meldezeiträume anzuwenden, die am oder nach dem 1. Januar 2027 beginnen.

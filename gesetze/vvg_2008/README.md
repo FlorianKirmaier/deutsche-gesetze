@@ -172,7 +172,7 @@ Der Versicherer verpflichtet sich mit dem Versicherungsvertrag, ein bestimmtes R
 
 (+++ § 7a Abs. 5: Zur Anwendung in der ab 1.1.2025 geltenden Fassung vgl. Art. 9 VVGEG +++)
 
-### § 7b Information bei Versicherungsanlageprodukten
+### § 7b Information bei Versicherungsanlageprodukten und Altersvorsorgeverträgen
 
 (1) Bei Produkten, die Versicherungsanlageprodukte im Sinne von Artikel 2 Absatz 1 Nummer 17 der Richtlinie (EU) 2016/97 sind, sind dem Versicherungsnehmer angemessene Informationen über den Vertrieb von Versicherungsanlageprodukten und sämtliche Kosten und Gebühren rechtzeitig vor Abschluss des Vertrags zur Verfügung zu stellen. Diese Informationen enthalten mindestens das Folgende:
 
@@ -186,7 +186,9 @@ Der Versicherer verpflichtet sich mit dem Versicherungsvertrag, ein bestimmtes R
 
 (2) Die Informationen über alle Kosten und Gebühren, einschließlich Kosten und Gebühren im Zusammenhang mit dem Vertrieb des Versicherungsanlageprodukts, die nicht durch das zugrunde liegende Marktrisiko verursacht werden, sind in zusammengefasster Form zu erteilen; die Gesamtkosten sowie die kumulative Wirkung auf die Anlagerendite müssen verständlich sein; ferner ist dem Versicherungsnehmer auf sein Verlangen eine Aufstellung der Kosten und Gebühren zur Verfügung zu stellen. Diese Informationen werden dem Versicherungsnehmer während der Laufzeit der Anlage regelmäßig, mindestens aber jährlich, zur Verfügung gestellt.
 
-### § 7c Beurteilung von Versicherungsanlageprodukten; Berichtspflicht
+(3) Der Versicherungsnehmer eines zertifizierten Altersvorsorgevertrages im Sinne des Altersvorsorgeverträge-Zertifizierungsgesetzes kann eine Aufstellung der Kosten und Gebühren verlangen. Bei der Bereitstellung des individuellen Produktinformationsblatts nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes und der jährlichen Information nach § 7a des Altersvorsorgeverträge-Zertifizierungsgesetzes ist der Versicherungsnehmer jeweils ausdrücklich auf das Recht nach Satz 1 hinzuweisen.
+
+### § 7c Beurteilung von Versicherungsanlageprodukten und Altersvorsorgeverträgen; Berichtspflicht
 
 (1) Bei einer Beratung zu einem Versicherungsanlageprodukt hat der Versicherer zu erfragen:
 
@@ -223,6 +225,8 @@ Der Versicherer darf dem Versicherungsnehmer nur Versicherungsanlageprodukte emp
 - 2. der Versicherer hat dem Versicherungsnehmer angeboten, den Zeitpunkt des Vertragsabschlusses zu verschieben, damit der Versicherungsnehmer die Angemessenheitserklärung vorher erhalten kann.
 
 Hat der Versicherer dem Versicherungsnehmer mitgeteilt, dass er eine regelmäßige Beurteilung der Eignung vornehmen werde, muss der regelmäßige Bericht jeweils eine aktualisierte Erklärung dazu enthalten, inwieweit das Versicherungsanlageprodukt den Präferenzen, Zielen und anderen kundenspezifischen Merkmalen des Versicherungsnehmers entspricht.
+
+(6) Die Absätze 1, 2, 3 und 5 Satz 3 bis 5 sind auf Altersvorsorgeverträge im Sinne des Altersvorsorgeverträge-Zertifizierungsgesetzes entsprechend anzuwenden.
 
 ### § 7d (weggefallen)
 
@@ -622,13 +626,13 @@ Wird ein Vertrag in der Weise geschlossen, dass das versicherte Interesse bei Ve
 
 ### § 59 Begriffsbestimmungen
 
-(1) Versicherungsvermittler im Sinn dieses Gesetzes sind Versicherungsvertreter und Versicherungsmakler. Die §§ 1a, 6a, 7a, 7b und 7c gelten für Versicherungsvermittler entsprechend. Versicherungsvermittler ist auch, wer eine Vertriebstätigkeit im Sinne von § 1a Absatz 2 ausführt, ohne dass die Voraussetzungen des nachfolgenden Absatzes 2 oder 3 vorliegen.
+(1) Versicherungsvermittler im Sinn dieses Gesetzes sind Versicherungsvertreter und Versicherungsmakler. Die §§ 1a, 6a, 7a, 7b Absatz 1 bis 3 Satz 1 und § 7c gelten für Versicherungsvermittler entsprechend. Versicherungsvermittler ist auch, wer eine Vertriebstätigkeit im Sinne von § 1a Absatz 2 ausführt, ohne dass die Voraussetzungen des nachfolgenden Absatzes 2 oder 3 vorliegen.
 
 (2) Versicherungsvertreter im Sinn dieses Gesetzes ist, wer von einem Versicherer oder einem Versicherungsvertreter damit betraut ist, gewerbsmäßig Versicherungsverträge zu vermitteln oder abzuschließen.
 
 (3) Versicherungsmakler im Sinn dieses Gesetzes ist, wer gewerbsmäßig für den Auftraggeber die Vermittlung oder den Abschluss von Versicherungsverträgen übernimmt, ohne von einem Versicherer oder von einem Versicherungsvertreter damit betraut zu sein. Als Versicherungsmakler gilt, wer gegenüber dem Versicherungsnehmer den Anschein erweckt, er erbringe seine Leistungen als Versicherungsmakler nach Satz 1.
 
-(4) Versicherungsberater im Sinn dieses Gesetzes ist, wer gewerbsmäßig Dritte bei der Vereinbarung, Änderung oder Prüfung von Versicherungsverträgen oder bei der Wahrnehmung von Ansprüchen aus Versicherungsverträgen im Versicherungsfall berät oder gegenüber dem Versicherer außergerichtlich vertritt, ohne von einem Versicherer einen wirtschaftlichen Vorteil zu erhalten oder in anderer Weise von ihm abhängig zu sein. Die §§ 1a, 6a, 7a, 7b und 7c gelten für Versicherungsberater entsprechend.
+(4) Versicherungsberater im Sinn dieses Gesetzes ist, wer gewerbsmäßig Dritte bei der Vereinbarung, Änderung oder Prüfung von Versicherungsverträgen oder bei der Wahrnehmung von Ansprüchen aus Versicherungsverträgen im Versicherungsfall berät oder gegenüber dem Versicherer außergerichtlich vertritt, ohne von einem Versicherer einen wirtschaftlichen Vorteil zu erhalten oder in anderer Weise von ihm abhängig zu sein. Die §§ 1a, 6a, 7a, 7b Absatz 1 bis 3 Satz 1 und § 7c gelten für Versicherungsberater entsprechend.
 
 ### § 60 Beratungsgrundlage des Versicherungsvermittlers
 
@@ -1932,7 +1936,7 @@ Ist ein Versicherungsvertrag mit den bei Lloyd´s vereinigten Einzelversicherern
 |  | Für die Lebensversicherung und für die Berufsunfähigkeitsversicherung, auf die § 152 VVG nach § 176 VVG entsprechend anzuwenden ist, lautet der Klammerzusatz: „30“. |
 |  | Bei Versicherungsprodukten, für die nach der Verordnung (EU) Nr. 1286/2014 ein Basisinformationsblatt zu erstellen ist, sind hier die Wörter **„das Basisinformationsblatt zur Verfügung gestellt worden ist und“** einzusetzen. Bei Versicherungsprodukten, bei denen nach der Verordnung (EU) 2019/1238 ein PEPP-Basisinformationsblatt zu erstellen ist, sind hier die Wörter **„das PEPP-Basisinformationsblatt zur Verfügung gestellt worden ist und“** einzusetzen. |
 |  | Der Punkt **„der Versicherungsschein,“** entfällt bei Belehrung der versicherten Person eines Vertrages gemäß § 7a Absatz 5 Satz 3 und 4 des Versicherungsvertragsgesetzes (VVG). |
-|  | Der Punkt **„das Informationsblatt zu Versicherungsprodukten“** ist nur aufzunehmen, wenn ein Informationsblatt zu Versicherungsprodukten nach § 4 der VVG-Informationspflichtenverordnung zur Verfügung zu stellen ist. Bei Altersvorsorge- und Basisrentenverträgen, für die ein individuelles Produktinformationsblatt nach § 7 Absatz 1 des Altersvorsorgeverträge-Zertifizierungsgesetzes zu erstellen ist, sind die Wörter **„das Informationsblatt zu Versicherungsprodukten“** durch die Wörter **„das Produktinformationsblatt“** zu ersetzen. |
+|  | Der Punkt **„das Informationsblatt zu Versicherungsprodukten“** ist nur aufzunehmen, wenn ein Informationsblatt zu Versicherungsprodukten nach § 4 der VVG-Informationspflichtenverordnung zur Verfügung zu stellen ist. Bei Altersvorsorgeverträgen, für die ein individuelles Produktinformationsblatt nach § 7 Absatz 1 des Altersvorsorgeverträge-Zertifizierungsgesetzes zu erstellen ist, sind die Wörter **„das Informationsblatt zu Versicherungsprodukten“** durch die Wörter **„das Produktinformationsblatt“** zu ersetzen. |
 |  | (weggefallen) |
 |  | Hier sind einzusetzen: Name/Firma und ladungsfähige Anschrift des Widerrufsadressaten. Zusätzlich können angegeben werden: Telefaxnummer und E-Mail-Adresse. Wenn Sie eine Funktion, mit der der Versicherungsnehmer seine Vertragserklärung widerrufen kann, bereitstellen oder zur Bereitstellung verpflichtet sind, fügen Sie danach folgenden Satz an: |
 |  | **„Sie können Ihr Widerrufsrecht auch online unter … [Internetadresse oder anderen geeigneten Hinweis darüber eingeben, wo die Widerrufsfunktion verfügbar ist] ausüben. Wenn Sie diese Online-Funktion nutzen, übermitteln wir Ihnen auf einem dauerhaften Datenträger (z. B. durch eine E-Mail) unverzüglich eine Eingangsbestätigung mit Informationen zum Inhalt der Widerrufserklärung sowie dem Datum und der Uhrzeit ihres Eingangs. “** |

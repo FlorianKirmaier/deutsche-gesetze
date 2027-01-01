@@ -44,11 +44,9 @@ verordnet die Bundesregierung:
 
 - 3. nach Maßgabe des Kapitels 6 für die Übermittlung elektronischer Dokumente an die Notare nach den §§ 41a und 46 Absatz 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
 
-- *4.* nach Maßgabe des Kapitels 7 für die Übermittlung elektronischer Dokumente an die Behörden und die Notare im Rahmen des elektronischen Notar-Verwaltungs-Austauschs.
+- 4. nach Maßgabe des Kapitels 7 für die Übermittlung elektronischer Dokumente an die Behörden und die Notare im Rahmen des elektronischen Notar-Verwaltungs-Austauschs.
 
 (2) Besondere bundesrechtliche Vorschriften über die Übermittlung elektronischer Dokumente und strukturierter maschinenlesbarer Datensätze bleiben unberührt.
-
-§ 1 Abs. 1 Nr. 4 Kursivdruck: Tritt gem Art. 20 Abs. 3 Nr. 2 Buchst. a G v. 22.6.2026 I Nr. 192 mWv 1.1.2027 in Kraft
 
 ## Kapitel 2 – Technische Rahmenbedingungen des elektronischen Rechtsverkehrs
 
@@ -319,5 +317,113 @@ Der Bundesrat hat zugestimmt.
 - 5. die Sachentscheidung und
 
 - 6. die Angabe, ob formelle Rechtskraft eingetreten ist.
+
+(3) Ist die Übermittlung der in Absatz 1 genannten Dokumente als elektronische Dokumente aus technischen Gründen vorübergehend nicht möglich, so sind sie in Papierform zu übermitteln. Auf Anforderung sind sie als elektronische Dokumente nachzureichen.
+
+## Kapitel 7 – Elektronischer Notar-Verwaltungs-Austausch
+
+### § 18 Allgemeine Vorschriften
+
+(1) Im Rahmen des elektronischen Notar-Verwaltungs-Austauschs übermitteln Notare und Behörden elektronische Dokumente nach
+
+- 1. § 213a des Baugesetzbuchs,
+
+- 2. § 25 Absatz 1 und 2 sowie § 26 Absatz 8 Satz 1 des Grundstückverkehrsgesetzes und
+
+- 3. den §§ 12 und 13 Absatz 8 Satz 1 der Grundstücksverkehrsordnung.
+
+(2) Die §§ 3 bis 5 gelten für die Übermittlung elektronischer Dokumente im Rahmen des elektronischen Notar-Verwaltungs-Austauschs entsprechend.
+
+### § 19 Übermittlung an die Behörde
+
+(1) Für die Übermittlung der Abschrift einer Urkunde durch den Notar an eine Behörde im Rahmen des elektronischen Notar-Verwaltungs-Austauschs gilt § 2 Absatz 1 und 2 entsprechend.
+
+(2) Der in § 213a Absatz 1 Nummer 1 des Baugesetzbuchs, § 25 Absatz 1 des Grundstückverkehrsgesetzes und § 12 Absatz 1 der Grundstücksverkehrsordnung genannte Antrag ist als strukturierter maschinenlesbarer Datensatz im Dateiformat XML, der den nach § 5 Absatz 1 Nummer 2 und 6 bekanntgemachten Definitions- oder Schemadateien und technischen Eigenschaften entspricht, zu übermitteln. Der Datensatz muss mindestens die folgenden Angaben enthalten:
+
+- 1. den Namen und den Amtssitz des Notars,
+
+- 2. die Urkundenverzeichnisnummer und das Datum der Urkunde,
+
+- 3. die Bezeichnung des Amtsgerichts des Grundbuchamtes und die Grundbuchblattnummer,
+
+- 4. die Bezeichnung der Beteiligten,
+
+- 5. die Gemarkung, die Flur, die Flurstücknummer und die Größe der betroffenen Grundstücke, sofern diese Angaben dem Notar bekannt sind, und
+
+- 6. das Ersuchen um Sachentscheidung.
+
+(3) Die Mitteilung über den Inhalt des Kaufvertrags nach § 213a Absatz 1 Nummer 2 des Baugesetzbuchs ist als strukturierter maschinenlesbarer Datensatz im Dateiformat XML, der den nach § 5 Absatz 1 Nummer 2 und 6 bekanntgemachten Definitions- oder Schemadateien und technischen Eigenschaften entspricht, zu übermitteln. Der Datensatz muss mindestens die folgenden Angaben enthalten:
+
+- 1. den Namen und den Amtssitz des Notars,
+
+- 2. die Urkundenverzeichnisnummer und das Datum der Urkunde,
+
+- 3. die Bezeichnung des Amtsgerichts des Grundbuchamtes und die Grundbuchblattnummer,
+
+- 4. die Gemarkung, die Flur, die Flurstücknummer und die Größe der betroffenen Grundstücke, sofern diese Angaben dem Notar bekannt sind, und
+
+- 5. das Ersuchen um Sachentscheidung.
+
+(4) Den Abschriften der Urkunden über den Vertrag, das Angebot und die Annahme mit etwaigen dazugehörigen Anlagen, die der Notar nach § 213a Absatz 1 Nummer 3 des Baugesetzbuchs dem Gutachterausschuss übermittelt, ist ein strukturierter maschinenlesbarer Datensatz im Dateiformat XML, der den nach § 5 Absatz 1 Nummer 2 und 6 bekanntgemachten Definitions- oder Schemadateien und technischen Eigenschaften entspricht, beizufügen. Der Datensatz muss mindestens die folgenden Angaben enthalten:
+
+- 1. den Namen und den Amtssitz des Notars,
+
+- 2. die Urkundenverzeichnisnummer und das Datum der Urkunde,
+
+- 3. die Bezeichnung des Amtsgerichts des Grundbuchamtes und die Grundbuchblattnummer,
+
+- 4. die Bezeichnung der Beteiligten,
+
+- 5. den Anteil des Erwerbers am Erwerb,
+
+- 6. die Gegenleistung und
+
+- 7. sofern diese Angaben dem Notar bekannt sind:
+
+  - a) die Gemarkung, die Flur, die Flurstücksnummer, die Größe, die Lagebezeichnung und die Art des betroffenen Grundstücks,
+
+  - b) das Baujahr sowie die Wohn- und Nutzfläche aufstehender Gebäude und
+
+  - c) die Wohn- beziehungsweise Geschäftsanschriften und die E-Mail-Adressen der Beteiligten.
+
+(5) Ist die Übermittlung der in den Absätzen 1 bis 4 genannten Abschriften, Anträge und Mitteilungen als elektronische Dokumente aus technischen Gründen vorübergehend nicht möglich, so sind sie in Papierform zu übermitteln. Ist die Übermittlung des in Absatz 4 genannten Datensatzes als elektronisches Dokument aus technischen Gründen vorübergehend nicht möglich, so ist lediglich die Abschrift der Urkunde in Papierform zu übermitteln. Auf Anforderung sind sie als elektronische Dokumente nachzureichen.
+
+### § 20 Übermittlung an den Notar
+
+(1) Als strukturierter maschinenlesbarer Datensatz im Dateiformat XML sind zu übermitteln:
+
+- 1. aus dem Baugesetzbuch
+
+  - a) die in § 22 Absatz 1 Satz 1, § 51 Absatz 1 Satz 1, § 109 Absatz 1, § 144 Absatz 1 und 2, § 172 Absatz 1 Satz 4 und § 250 Absatz 1 Satz 1 und Absatz 6 Satz 1 genannten Genehmigungen,
+
+  - b) die in § 22 Absatz 5 Satz 5, § 28 Absatz 1 Satz 3 und § 145 Absatz 6 Satz 2 genannten Zeugnisse,
+
+- 2. aus dem Grundstückverkehrsgesetz
+
+  - a) die in § 2 Absatz 1 Satz 1 genannte Genehmigung,
+
+  - b) das in § 5 Satz 1 und § 6 Absatz 3 genannte Zeugnis,
+
+  - c) die in § 11 Absatz 2 genannte Bescheinigung,
+
+- 3. die in § 2 Absatz 1 Satz 1 der Grundstücksverkehrsordnung genannte Genehmigung.
+
+(2) Der strukturierte maschinenlesbare Datensatz muss den nach § 5 Absatz 1 Nummer 2 und 6 bekanntgemachten Definitions- oder Schemadateien und technischen Eigenschaften entsprechen. Er muss mindestens die folgenden Angaben enthalten:
+
+- 1. den Namen und den Amtssitz des Notars,
+
+- 2. die Urkundenverzeichnisnummer und das Datum der Urkunde,
+
+- 3. die Bezeichnung des Amtsgerichts des Grundbuchamtes und die Grundbuchblattnummer,
+
+- 4. die Gemarkung, die Flur und die Flurstücknummer der betroffenen Grundstücke, sofern diese Angaben vom Notar mitgeteilt wurden,
+
+- 5. die Bezeichnung der ausstellenden Körperschaft oder Behörde und die Bezeichnung der ausstellenden Person,
+
+- 6. das Datum und das Aktenzeichen des Bescheides,
+
+- 7. den Adressaten des Bescheides und
+
+- 8. die Sachentscheidung.
 
 (3) Ist die Übermittlung der in Absatz 1 genannten Dokumente als elektronische Dokumente aus technischen Gründen vorübergehend nicht möglich, so sind sie in Papierform zu übermitteln. Auf Anforderung sind sie als elektronische Dokumente nachzureichen.

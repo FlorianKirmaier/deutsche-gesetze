@@ -865,7 +865,7 @@ Die Veröffentlichungspflicht nach Satz 1 gilt nicht, wenn es sich um ein Gesch�
 
 - 4. 90 Masseprozent bei Aluminium, 95 Masseprozent ab dem 1. Januar 2028,
 
-- 5. 80 Masseprozent bei Getränkekartonverpackungen,
+- 5. 80 Masseprozent bei Flüssigkeitskartons,
 
 - 6. 70 Masseprozent bei sonstigen Verbundverpackungen,
 

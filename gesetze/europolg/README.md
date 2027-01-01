@@ -35,9 +35,9 @@ Trägt nach § 2 Absatz 2 innerstaatlich eine andere Stelle für die von einem A
 
 - 1. die Behörden der Bundespolizei,
 
-- 2. die Behörden des Zollfahndungsdienstes nach § 1 des Zollfahndungsdienstgesetzes,
+- 2. die Behörden der Zollverwaltung, soweit sie Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz wahrnehmen,
 
-- 3. die Hauptzollämter nach § 1 Nummer 3 des Finanzverwaltungsgesetzes,
+- 3. die Zolldirektionen,
 
 - 4. weitere Ermittlungsbehörden der Bundesfinanzverwaltung, soweit diese für die Verhütung und Bekämpfung von Straftaten nach Artikel 3 der Verordnung (EU) 2016/794 zuständig sind,
 

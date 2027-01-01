@@ -107,7 +107,7 @@ Behörden, die zur Nutzung von Daten aus dem Marktstammdatenregister nach § 16 
 
 ### § 5 Registrierung von Einheiten und von EEG- und KWK-Anlagen
 
-(1) Betreiber müssen ihre Einheiten, ihre EEG- und KWK-Anlagen im Marktstammdatenregister registrieren. Einheiten von Solaranlagen, die von demselben Betreiber am selben Standort gleichzeitig in Betrieb genommen werden, sind summarisch als eine Einheit zu registrieren; § 38b Absatz 2 Satz 1 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden. Betreiber von Strom- und Gasverbrauchseinheiten und Gaserzeugungseinheiten können Einheiten, die sich in derselben technischen Lokation befinden, zusammengefasst als eine Einheit registrieren.
+(1) Betreiber müssen ihre Einheiten, ihre EEG- und KWK-Anlagen im Marktstammdatenregister registrieren. Einheiten von Solaranlagen, die von demselben Betreiber am selben Standort gleichzeitig in Betrieb genommen werden, sind summarisch als eine Einheit zu registrieren; § 38b Absatz 1 des Erneuerbare-Energien-Gesetzes ist entsprechend anzuwenden. Betreiber von Strom- und Gasverbrauchseinheiten und Gaserzeugungseinheiten können Einheiten, die sich in derselben technischen Lokation befinden, zusammengefasst als eine Einheit registrieren.
 
 (2) Die Pflicht zur Registrierung nach den Absätzen 1, 3 und 4 Satz 1 entfällt
 

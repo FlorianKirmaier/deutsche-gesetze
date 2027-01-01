@@ -34,13 +34,13 @@ Die Erhebungen werden als Stichprobenerhebungen durchgeführt. Die Auswahl der E
 
 (1) Die Erhebung der Arbeitsverdienste wird im Kalenderjahr 2021 einmal für den Berichtsmonat April und ab dem Kalenderjahr 2022 monatlich durchgeführt.
 
-(2) Die Erhebung erstreckt sich auf die Wirtschaftszweige nach Anhang I der Verordnung (EG) Nr. 1893/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik (ABl. L 393 vom 30.12.2006, S. 1), die zuletzt durch die Verordnung (EU) 2019/1243 (ABL. L 198 vom 25.7.2019, S. 241) geändert worden ist, in der jeweils geltenden Fassung mit Ausnahme von
+(2) Die Erhebung erstreckt sich auf die Wirtschaftszweige nach Anhang I der Verordnung (EG) Nr. 1893/2006 in Verbindung mit der vom Statistischen Bundesamt daraus erstellten Klassifikation der Wirtschaftszweige mit Ausnahme von
 
-- 1. Abschnitt O – Öffentliche Verwaltung, Verteidigung; Sozialversicherung,
+- 1. Abschnitt P – Öffentliche Verwaltung, Verteidigung; Sozialversicherung,
 
-- 2. Abschnitt T – Private Haushalte mit Hauspersonal; Herstellung von Waren und Erbringung von Dienstleistungen durch private Haushalte für den Eigenbedarf ohne ausgeprägten Schwerpunkt,
+- 2. Abschnitt U – Private Haushalte mit Hauspersonal sowie Herstellung von Waren und Erbringung von Dienstleistungen durch private Haushalte für den Eigenbedarf ohne ausgeprägten Schwerpunkt,
 
-- 3. Abschnitt U – Exterritoriale Organisationen und Körperschaften.
+- 3. Abschnitt V – Exterritoriale Organisationen und Körperschaften.
 
 (3) Die Erhebung wird bei höchstens 58 000 Erhebungseinheiten durchgeführt. Gesamteinheiten werden nur dann für die Erhebung ausgewählt, wenn sie nicht aus mehreren Teileinheiten bestehen. Bei jeder Erhebungseinheit werden Angaben zu folgenden Erhebungsmerkmalen erfasst:
 

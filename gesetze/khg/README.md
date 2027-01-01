@@ -43,7 +43,7 @@ Im Sinne dieses Gesetzes sind
 
   - f) Gesundheits- und Kinderkrankenpflegerin, Gesundheits- und Kinderkrankenpfleger,
 
-  - g) im Bereich der Pflegehilfe und -assistenz, insbesondere für die Berufe Krankenpflegehelfer, Krankenpflegehelferin, Pflegehelfer, Pflegehelferin, Pflegeassistent, Pflegeassistentin, Pflegefachassistent, Pflegefachassistentin,
+  - g) Pflegefachassistentin, Pflegefachassistent, Pflegefachassistenzperson,
 
   - h) medizinischer Technologe für Laboratoriumsanalytik, medizinische Technologin für Laboratoriumsanalytik,
 
@@ -693,7 +693,7 @@ Auf der Grundlage eines Konzepts des Instituts für das Entgeltsystem im Kranken
 
 - 2. als Pflegehilfskräfte
 
-  - a) Personen, die erfolgreich eine landesrechtlich geregelte Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer abgeschlossen haben, die die von der 89. Arbeits- und Sozialministerkonferenz 2012 und der 86. Gesundheitsministerkonferenz 2013 als Mindestanforderungen beschlossenen Eckpunkte für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege (BAnz AT 17.02.2016 B3) erfüllt,
+  - a) Personen, denen die Erlaubnis zum Führen der Berufsbezeichnung nach § 1 des Pflegefachassistenzgesetzes erteilt worden ist oder deren Erlaubnis zum Führen der Berufsbezeichnung oder deren gleichwertiges ausgestelltes Abschlusszeugnis nach § 50 Satz 2 des Pflegefachassistenzgesetzes als Erlaubnis nach § 1 des Pflegefachassistenzgesetzes gilt,
 
   - b) (weggefallen)
 

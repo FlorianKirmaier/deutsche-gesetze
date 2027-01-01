@@ -1493,19 +1493,19 @@ Für die Zwecke dieses Unterabschnittes sind die in der Anlage 1 Spalte 2 bezeic
 
 - 3. die nach Maßgabe tierseuchenrechtlicher Vorschriften über den Verkehr mit Vieh für den Tierhaltungsbetrieb erteilte Registriernummer.
 
-(2) Ferner hat die Tierhalterin oder der Tierhalter von Tieren der in Absatz 1 Satz 1 bezeichneten Nutzungsarten für jeden Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, unter Berücksichtigung der Nutzungsart für jedes Halbjahr die Anzahl der Tiere der jeweiligen Tierart nach Maßgabe des Absatzes 2b mitzuteilen, die
+(2) Ferner hat die Tierhalterin oder der Tierhalter von Tieren der in Absatz 1 Satz 1 bezeichneten Nutzungsarten für jeden Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, unter Berücksichtigung der Nutzungsart für jedes Kalenderjahr die Anzahl der Tiere der jeweiligen Tierart nach Maßgabe des Absatzes 2b mitzuteilen, die
 
-- 1. in jedem Halbjahr zu Beginn im Betrieb gehalten worden sind,
+- 1. in jedem Kalenderjahr zu Beginn im Betrieb gehalten worden sind,
 
-- 2. im Verlauf eines jeden Halbjahres in den Betrieb aufgenommen worden sind gemäß Absatz 2a Satz 1,
+- 2. im Verlauf eines jeden Kalenderjahres in den Betrieb aufgenommen worden sind gemäß Absatz 2a Satz 1,
 
-- 3. im Verlauf eines jeden Halbjahres aus dem Betrieb abgegeben worden sind gemäß Absatz 2a Satz 2 und 3.
+- 3. im Verlauf eines jeden Kalenderjahres aus dem Betrieb abgegeben worden sind gemäß Absatz 2a Satz 2 und 3.
 
 Die Mitteilungspflicht nach Satz 1 Nummer 3 umfasst auch verendete und getötete Tiere.
 
-(2a) Die Mitteilungen nach Absatz 2 Satz 1 Nummer 2 sind unter Angabe des Datums der jeweiligen Aufnahme zu machen. Die Mitteilungen nach Absatz 2 Satz 1 Nummer 3 sind für Tiere, die im Verlauf eines jeden Halbjahres aus dem Betrieb abgegeben worden sind, unter Angabe des Datums der jeweiligen Abgabe zu machen. Abweichend von Satz 2 können für Tiere, die im Laufe eines Halbjahres verendet oder getötet aus dem Betrieb abgegeben worden sind, die Mitteilungen als Summe der Abgänge pro Kalenderwoche gemacht werden; in der Meldung ist das Tagesdatum des jeweiligen Donnerstags der betreffenden Kalenderwoche, für die die Mitteilung erfolgt, anzugeben.
+(2a) Die Mitteilungen nach Absatz 2 Satz 1 Nummer 2 sind unter Angabe des Datums der jeweiligen Aufnahme zu machen. Die Mitteilungen nach Absatz 2 Satz 1 Nummer 3 sind für Tiere, die im Verlauf eines jeden Kalenderjahres aus dem Betrieb abgegeben worden sind, unter Angabe des Datums der jeweiligen Abgabe zu machen. Abweichend von Satz 2 können für Tiere, die im Laufe eines Kalenderjahres verendet oder getötet aus dem Betrieb abgegeben worden sind, die Mitteilungen als Summe der Abgänge pro Kalenderwoche gemacht werden; in der Meldung ist das Tagesdatum des jeweiligen Donnerstags der betreffenden Kalenderwoche, für die die Mitteilung erfolgt, anzugeben.
 
-(2b) Die Mitteilungen nach Absatz 2 Satz 1 sind für das erste Kalenderhalbjahr jeweils spätestens am 14. Juli des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens am 14. Januar des Folgejahres zu machen.
+(2b) Die Mitteilungen nach Absatz 2 Satz 1 sind für das Kalenderjahr spätestens am 14. Januar des Folgejahres zu machen.
 
 (3) Wenn bei den in Absatz 2 Satz 1 bezeichneten Tieren keine antibiotisch wirksamen Arzneimittel angewendet worden sind, hat die Tierhalterin oder der Tierhalter abweichend von Absatz 2 Satz 1 nur mitzuteilen, dass keine antibiotisch wirksamen Tierarzneimittel angewendet worden sind.
 
@@ -1515,9 +1515,13 @@ Die Mitteilungspflicht nach Satz 1 Nummer 3 umfasst auch verendete und getötete
 
 ### § 56 Tierärztliche Mitteilungen über Arzneimittelverwendung
 
-(1) Tierärztinnen und Tierärzte, die Tiere einer der Nutzungsarten nach der Anlage 1 Spalte 4 mit den in den Nummern 3 und 4 Absatz 1 bis 5 und Absatz 10 des Anhangs der Delegierten Verordnung (EU) 2021/578 in der Fassung vom 29. Januar 2021 bezeichneten antibiotisch wirksamen Arzneimitteln behandeln, haben der zuständigen Behörde nach Maßgabe des Absatzes 2 Satz 1 mitzuteilen
+(1) Tierärztinnen und Tierärzte, die Tiere einer der Nutzungsarten nach der Anlage 1 Spalte 4 mit den in den Nummern 3 und 4 Absatz 1 bis 5 und 10 des Anhangs der Delegierten Verordnung (EU) 2021/578 in der Fassung vom 29. Januar 2021 bezeichneten antibiotisch wirksamen Arzneimitteln behandeln, haben der zuständigen Behörde für jedes Kalenderjahr nach Maßgabe des Absatzes 2 Satz 1 mitzuteilen:
 
-- 1. die Angaben nach den Nummern 4 bis 6 und 9 des Anhangs II der Durchführungsverordnung (EU) 2022/209 in der Fassung vom 16. Februar 2022 zum verschriebenen, angewendeten oder abgegebenen Arzneimittel,
+- 1. die Angaben nach den Nummern 4 bis 6 und 9 des Anhangs II der Durchführungsverordnung (EU)
+
+  2022/209
+
+  in der Fassung vom 16. Februar 2022 zur Festlegung des Formats der zu erhebenden und zu meldenden Daten für die Bestimmung des Verkaufsvolumens und der Anwendung von antimikrobiellen Arzneimitteln bei Tieren gemäß der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zum verschriebenen, angewendeten oder abgegebenen Arzneimittel,
 
 - 2. den Namen der behandelnden Tierärztin oder des behandelnden Tierarztes und die Praxisanschrift,
 
@@ -1535,23 +1539,23 @@ Die Mitteilungspflicht nach Satz 1 Nummer 3 umfasst auch verendete und getötete
 
 Die Angabe des Namens nach Satz 1 Nummer 2 kann durch die Angabe des Namens der Praxis ersetzt werden.
 
-(2) Die Mitteilung nach Absatz 1 Satz 1 ist für das erste Kalenderhalbjahr jeweils spätestens am 14. Juli des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens am 14. Januar des Folgejahres zu machen. § 55 Absatz 4 Satz 2 gilt entsprechend. Die vorgeschriebene Mitteilung kann durch Dritte vorgenommen werden, sofern die Tierärztin oder der Tierarzt dies unter Nennung des Dritten der zuständigen Behörde angezeigt hat.
+(2) Die Mitteilung nach Absatz 1 Satz 1 ist für das Kalenderjahr spätestens am 14. Januar des Folgejahres zu machen. § 55 Absatz 4 Satz 2 gilt entsprechend. Die vorgeschriebene Mitteilung kann durch Dritte vorgenommen werden, sofern die Tierärztin oder der Tierarzt dies unter Nennung des Dritten der zuständigen Behörde angezeigt hat.
 
 ### § 57 Ermittlung der Therapiehäufigkeit
 
-(1) Die zuständige Behörde hat für jedes Halbjahr die durchschnittliche Anzahl der Behandlungen mit den in § 56 Absatz 1 bezeichneten antibiotisch wirksamen Arzneimitteln zu ermitteln. Die Ermittlung hat zu erfolgen bezogen
+(1) Die zuständige Behörde hat für jedes Kalenderjahr die durchschnittliche Anzahl der Behandlungen mit den in § 56 Absatz 1 bezeichneten antibiotisch wirksamen Arzneimitteln zu ermitteln. Die Ermittlung hat zu erfolgen bezogen
 
 - 1. auf den jeweiligen Betrieb, für den nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, und
 
 - 2. auf die jeweilige Art der gehaltenen Tiere unter Zugrundelegen der jeweiligen Nutzungsart.
 
-Dabei sind entsprechend des Berechnungsverfahrens zur Ermittlung der Therapiehäufigkeit vom 21. Februar 2013 (BAnz AT 22.2.2013 B2)
+Dabei ist entsprechend dem Berechnungsverfahren zur Ermittlung der Therapiehäufigkeit vom 6. Oktober 2025 (BAnz AT 17.10.2025 B8)
 
-- 1. für jeden angewendeten antibiotisch wirksamen Wirkstoff die Anzahl der behandelten Tiere einer Nutzungsart mit der Anzahl der Behandlungstage zu multiplizieren und die so errechnete Zahl jeweils für alle verabreichten Wirkstoffe des Halbjahres zu addieren und
+- 1. für jeden angewendeten antibiotisch wirksamen Wirkstoff die Anzahl der behandelten Tiere einer Nutzungsart mit der Anzahl der Behandlungstage zu multiplizieren und die so errechnete Zahl jeweils für alle verabreichten Wirkstoffe des Kalenderjahres zu addieren und
 
-- 2. die nach Nummer 1 ermittelte Zahl anschließend durch die Anzahl der Tiere der betroffenen Nutzungsart, die durchschnittlich in dem Halbjahr gehalten worden sind, zu dividieren
+- 2. die nach Nummer 1 ermittelte Zahl anschließend durch die Anzahl der Tiere der betroffenen Nutzungsart, die durchschnittlich in dem Kalenderjahr gehalten worden sind, zu dividieren
 
-(betriebliche halbjährliche Therapiehäufigkeit).
+(betriebliche jährliche Therapiehäufigkeit).
 
 (2) Für die Berechnung nach Absatz 1 Satz 3 Nummer 1 gelten bei der Verabreichung eines zugelassenen Arzneimittels folgende Kombinationen als ein einziger Wirkstoff:
 
@@ -1563,25 +1567,25 @@ Enthält ein verabreichtes Arzneimittel Cephalosporine der 3. und 4. Generation,
 
 (3) Die zuständige Behörde hat dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit folgende Angaben mitzuteilen:
 
-- 1. für die Zwecke des Absatzes 6 und des § 60 die nach Absatz 1 jeweils ermittelte betriebliche halbjährliche Therapiehäufigkeit in anonymisierter Form sowie
+- 1. für die Zwecke des Absatzes 6 und des § 60 die nach Absatz 1 jeweils ermittelte betriebliche jährliche Therapiehäufigkeit in anonymisierter Form sowie
 
 - 2. für die Zwecke des Artikels 57 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 die Angaben nach § 56 Absatz 1 Satz 1 Nummer 1 und 3 bis 7.
 
-Die Mitteilung nach Satz 1 ist für das erste Kalenderhalbjahr jeweils spätestens am 1. August des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens am 1. Februar des Folgejahres zu machen. Die zuständige Behörde hat dem Bundesinstitut für Risikobewertung jeweils bis zu den in Satz 2 genannten Zeitpunkten in pseudonymisierter Form die in der Anlage 2 aufgeführten, halbjährlich ermittelten Daten zum Zweck der Risikobewertung auf dem Gebiet der Antibiotikaresistenz mitzuteilen.
+Die Mitteilung nach Satz 1 ist für das Kalenderjahr spätestens am 1. Februar des Folgejahres zu machen. Die zuständige Behörde hat dem Bundesinstitut für Risikobewertung jeweils bis zu dem in Satz 2 genannten Zeitpunkt in pseudonymisierter Form die in der Anlage 2 aufgeführten, jährlich ermittelten Daten zum Zweck der Risikobewertung auf dem Gebiet der Antibiotikaresistenz mitzuteilen.
 
 (4) Das Bundesinstitut für Risikobewertung hat das Verfahren zur Bildung des Pseudonyms nach Absatz 3 Satz 3 zu bestimmen. Das Verfahren ist so zu gestalten, dass das Bundesinstitut für Risikobewertung bei den ihm gemeldeten Daten den Personenbezug nicht wiederherstellen kann. Auf Grundlage der ihm übermittelten Daten hat das Bundesinstitut für Risikobewertung die Risikobewertung durchzuführen. Das Bundesinstitut für Risikobewertung hat jährlich zu den in der Anlage 2 aufgeführten, von den zuständigen Behörden übermittelten Daten des Vorjahres einen Bericht über die Ergebnisse der Risikobewertung zu erstellen. Der Berichtszeitraum ist ein Kalenderjahr. Das Bundesinstitut für Risikobewertung hat den erstellten Bericht bis zum 31. August des auf den Berichtszeitraum folgenden Jahres zu veröffentlichen.
 
-(5) Sofern die Länder für die Zwecke des Absatzes 1 eine gemeinsame Stelle einrichten, sind die in den §§ 55 und 56 genannten Angaben dieser Stelle zu übermitteln. Diese Stelle hat die betriebliche halbjährliche Therapiehäufigkeit nach Maßgabe des in Absatz 1 genannten Berechnungsverfahrens zur Ermittlung der Therapiehäufigkeit zu ermitteln und den in Absatz 3 Satz 1 und 3 genannten Behörden mitzuteilen.
+(5) Sofern die Länder für die Zwecke des Absatzes 1 eine gemeinsame Stelle einrichten, sind die in den §§ 55 und 56 genannten Angaben dieser Stelle zu übermitteln. Diese Stelle hat die betriebliche jährliche Therapiehäufigkeit nach Maßgabe des in Absatz 1 genannten Berechnungsverfahrens zur Ermittlung der Therapiehäufigkeit zu ermitteln und den in Absatz 3 Satz 1 und 3 genannten Behörden mitzuteilen.
 
-(6) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat aus den ihm mitgeteilten Angaben zur betrieblichen halbjährlichen Therapiehäufigkeit jährlich für jede der in der Anlage 1 Spalte 3 bezeichneten Nutzungsarten zu ermitteln:
+(6) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat aus den ihm mitgeteilten Angaben zur betrieblichen jährlichen Therapiehäufigkeit jährlich für jede der in der Anlage 1 Spalte 3 bezeichneten Nutzungsarten zu ermitteln:
 
-- 1. als bundesweite Kennzahl 1 den Wert, unter dem 50 Prozent aller erfassten betrieblichen halbjährlichen Therapiehäufigkeiten liegen (Median) und
+- 1. als bundesweite Kennzahl 1 den Wert, unter dem 50 Prozent aller erfassten betrieblichen jährlichen Therapiehäufigkeiten liegen (Median) und
 
-- 2. als bundesweite Kennzahl 2 den Wert, unter dem 75 Prozent aller erfassten betrieblichen halbjährlichen Therapiehäufigkeiten liegen (drittes Quartil).
+- 2. als bundesweite Kennzahl 2 den Wert, unter dem 75 Prozent aller erfassten betrieblichen jährlichen Therapiehäufigkeiten liegen (drittes Quartil).
 
 Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat die Kennzahlen nach Satz 1 im Internet auf seiner Homepage bis zum 15. Februar des Folgejahres für das jeweilige vorangegangene Kalenderjahr bekanntzumachen und unter Berücksichtigung der Nutzungsart aufzuschlüsseln.
 
-(7) Die zuständige Behörde oder die gemeinsame Stelle nach Absatz 5 hat der Tierhalterin oder dem Tierhalter die nach Absatz 1 ermittelte betriebliche halbjährliche Therapiehäufigkeit für die jeweiligen von ihr oder von ihm gehaltenen Tiere der Nutzungsarten nach der Anlage 1 Spalte 3 mitzuteilen. Die Mitteilung nach Satz 1 ist für das erste Kalenderhalbjahr jeweils spätestens am 1. August des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens am 1. Februar des Folgejahres zu machen.
+(7) Die zuständige Behörde oder die gemeinsame Stelle nach Absatz 5 hat der Tierhalterin oder dem Tierhalter die nach Absatz 1 ermittelte betriebliche jährliche Therapiehäufigkeit für die jeweiligen von ihr oder von ihm gehaltenen Tiere der Nutzungsarten nach der Anlage 1 Spalte 3 mitzuteilen. Die Mitteilung nach Satz 1 ist für das Kalenderjahr spätestens am 1. Februar des Folgejahres zu machen.
 
 (8) Die nach den §§ 55 und 56 erhobenen oder nach Absatz 7 mitgeteilten und jeweils bei der zuständigen Behörde oder der gemeinsamen Stelle nach Absatz 5 gespeicherten Daten sind für die Dauer von sechs Jahren aufzubewahren. Die Frist beginnt mit Ablauf des 15. Februar des Jahres, in dem die bundesweiten jährlichen Kennzahlen nach Absatz 6 bekannt gegeben worden sind. Nach Ablauf dieser Frist sind die Daten zu löschen.
 
@@ -1589,19 +1593,19 @@ Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat die Kennzahl
 
 (1) Zur wirksamen Verringerung der Anwendung von antibiotisch wirksamen Arzneimitteln hat die Person, die Tiere der Nutzungsarten nach der Anlage 1 Spalte 3 berufs- oder gewerbsmäßig hält,
 
-- 1. jeweils spätestens am 1. März und am 1. September eines jeden Jahres festzustellen, ob die betriebliche Therapiehäufigkeit im vorangegangenen Kalenderhalbjahr für die jeweilige von ihr oder von ihm gehaltene Nutzungsart nach Anlage 1 Spalte 3, bezogen auf den Tierhaltungsbetrieb, für den ihr nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, oberhalb der bundesweiten jährlichen Kennzahl 1 oder 2 liegt,
+- 1. jeweils spätestens am 1. März eines jeden Jahres festzustellen, ob die betriebliche jährliche Therapiehäufigkeit im vorangegangenen Kalenderjahr für die jeweilige von ihr oder ihm gehaltene Nutzungsart nach Anlage 1 Spalte 3, bezogen auf den Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, oberhalb der bundesweiten jährlichen Kennzahl 1 oder 2 liegt,
 
 - 2. die Feststellung nach Nummer 1 unverzüglich in ihren betrieblichen Unterlagen aufzuzeichnen.
 
-(2) Liegt die betriebliche halbjährliche Therapiehäufigkeit einer Tierhalterin oder eines Tierhalters bezogen auf den Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist,
+(2) Liegt die betriebliche jährliche Therapiehäufigkeit einer Tierhalterin oder eines Tierhalters bezogen auf den Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist,
 
 - 1. oberhalb der bundesweiten jährlichen Kennzahl 1, hat die Tierhalterin oder der Tierhalter unter Hinzuziehung einer Tierärztin oder eines Tierarztes zu prüfen, welche Gründe zu dieser Überschreitung geführt haben können und wie die Behandlung der jeweiligen Nutzungsart nach Anlage 1 Spalte 3 mit antibiotisch wirksamen Arzneimitteln verringert werden kann, oder
 
-- 2. oberhalb der bundesweiten jährlichen Kennzahl 2, hat die Tierhalterin oder der Tierhalter auf der Grundlage einer tierärztlichen Beratung für das erste Kalenderhalbjahr jeweils spätestens bis zum 1. Oktober des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens bis zum 1. April des Folgejahres einen Plan zu erstellen, der Maßnahmen enthält, die eine Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln zum Ziel haben.
+- 2. oberhalb der bundesweiten jährlichen Kennzahl 2, hat die Tierhalterin oder der Tierhalter auf der Grundlage einer tierärztlichen Beratung spätestens bis zum Ablauf des 1. April des betreffenden Jahres einen Plan zu erstellen, der Maßnahmen enthält, die eine Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln zum Ziel haben.
 
 Ergibt die Prüfung der Tierhalterin oder des Tierhalters nach Satz 1 Nummer 1, dass die Behandlung mit den betroffenen Arzneimitteln verringert werden kann, hat die Tierhalterin oder der Tierhalter Schritte zu ergreifen, die zu einer Verringerung führen können. Die Tierhalterin oder der Tierhalter hat dafür Sorge zu tragen, dass die Maßnahme nach Satz 1 Nummer 1 und die in dem Plan nach Satz 1 Nummer 2 aufgeführten Schritte unter Gewährleistung der notwendigen arzneilichen Versorgung der Tiere durchgeführt werden. Sofern die nach dem Plan zu ergreifenden Maßnahmen nicht innerhalb von sechs Monaten erfüllt werden können, ist der Plan nach Satz 1 Nummer 2 um einen Zeitplan zu ergänzen.
 
-(3) Der Plan nach Absatz 2 Satz 1 Nummer 2 ist der zuständigen Behörde unaufgefordert für das erste Kalenderhalbjahr jeweils spätestens bis zum 1. Oktober des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens bis zum 1. April des Folgejahres schriftlich oder elektronisch zu übermitteln. Soweit es zur wirksamen Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich ist, trifft die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter unter Berücksichtigung des Standes der veterinärmedizinischen Wissenschaft die notwendigen Anordnungen und Maßnahmen, die zur Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich sind. Die zuständigen Behörden können insbesondere anordnen,
+(3) Der Plan nach Absatz 2 Satz 1 Nummer 2 ist der zuständigen Behörde unaufgefordert spätestens bis zum Ablauf des 1. April des betreffenden Jahres schriftlich oder elektronisch zu übermitteln. Soweit es zur wirksamen Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich ist, trifft die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter unter Berücksichtigung des Standes der veterinärmedizinischen Wissenschaft die notwendigen Anordnungen und Maßnahmen, die zur Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich sind. Die zuständigen Behörden können insbesondere anordnen,
 
 - 1. dass der Plan unter Hinzuziehung einer anderen als der behandelnden Tierärztin oder eines anderen als des behandelnden Tierarztes zu ändern oder zu ergänzen ist,
 
@@ -1611,11 +1615,11 @@ Ergibt die Prüfung der Tierhalterin oder des Tierhalters nach Satz 1 Nummer 1, 
 
 - 4. im Hinblick auf die Vorbeugung vor Erkrankungen unter Berücksichtigung des Standes der guten fachlichen Praxis in der Landwirtschaft oder der guten hygienischen Praxis in der Tierhaltung Anforderungen an die Haltung der Tiere, insbesondere hinsichtlich der Fütterung, der Hygiene, der Art und Weise der Mast einschließlich der Mastdauer, der Ausstattung der Ställe sowie deren Einrichtung und der Besatzdichte, oder
 
-- 5. dass antibiotisch wirksame Arzneimittel für einen bestimmten Zeitraum in einem Tierhaltungsbetrieb nur durch eine Tierärztin oder einen Tierarzt angewendet werden dürfen, wenn die für die jeweilige von einer Tierhalterin oder einem Tierhalter gehaltene Nutzungsart nach Anlage 1 Spalte 3 festgestellte halbjährliche Therapiehäufigkeit zweimal in Folge erheblich oberhalb der bundesweiten jährlichen Kennzahl 2 liegt.
+- 5. dass antibiotisch wirksame Arzneimittel für einen bestimmten Zeitraum in einem Tierhaltungsbetrieb nur durch eine Tierärztin oder einen Tierarzt angewendet werden dürfen, wenn die für die jeweilige von einer Tierhalterin oder einem Tierhalter gehaltene Nutzungsart nach Anlage 1 Spalte 3 festgestellte betriebliche jährliche Therapiehäufigkeit zweimal in Folge erheblich oberhalb der bundesweiten jährlichen Kennzahl 2 liegt.
 
 In einer Anordnung nach Satz 3 Nummer 1 ist das Ziel der Änderung oder Ergänzung des Planes anzugeben. In Anordnungen nach Satz 2 und 3 ist Vorsorge dafür zu treffen, dass die Tiere jederzeit die notwendige arzneiliche Versorgung erhalten. Die zuständige Behörde kann der Tierhalterin oder dem Tierhalter gegenüber Maßnahmen nach Satz 3 Nummer 4 auch dann anordnen, wenn diese Rechte der Tierhalterin oder des Tierhalters aus Verwaltungsakten widerrufen oder aus anderen Rechtsvorschriften einschränken, sofern die erforderliche Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln nicht durch andere wirksame Maßnahmen erreicht werden kann. Satz 6 gilt nicht, soweit unmittelbar geltende Rechtsvorschriften der Europäischen Gemeinschaft oder der Europäischen Union entgegenstehen. Anordnungen nach Satz 2 können von der zuständigen Behörde nur getroffen werden, wenn die Richtigkeit der der Behörde nach § 56 mitgeteilten Informationen von der Tierhalterin oder vom Tierhalter bestätigt wurde. Die Tierhalterin oder der Tierhalter hat die Richtigkeit nach Aufforderung durch die zuständige Behörde unverzüglich festzustellen und zu bestätigen.
 
-(4) Hat die Tierhalterin oder der Tierhalter Anordnungen nach Absatz 3 Satz 2, auch in Verbindung mit Satz 3, im Fall des Absatzes 3 Satz 3 Nummer 3 auch in Verbindung mit Absatz 3 Satz 6, nicht befolgt und liegt die für die jeweilige von einer Tierhalterin oder einem Tierhalter gehaltene Tierart unter Berücksichtigung der Nutzungsart festgestellte betriebliche halbjährliche Therapiehäufigkeit deshalb wiederholt oberhalb der bundesweiten jährlichen Kennzahl 2, kann die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter anordnen,
+(4) Hat die Tierhalterin oder der Tierhalter Anordnungen nach Absatz 3 Satz 2, auch in Verbindung mit Satz 3, im Fall des Absatzes 3 Satz 3 Nummer 3 auch in Verbindung mit Absatz 3 Satz 6, nicht befolgt und liegt die für die jeweilige von einer Tierhalterin oder einem Tierhalter gehaltene Tierart unter Berücksichtigung der Nutzungsart festgestellte betriebliche jährliche Therapiehäufigkeit deshalb wiederholt oberhalb der bundesweiten jährlichen Kennzahl 2, kann die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter anordnen,
 
 - 1. dass der Tierhalter oder die Tierhalterin eine vertiefte mikrobiologische tierärztliche Diagnostik des im Betrieb auftretenden bakteriellen Infektionsgeschehens nach Maßgabe einer Rechtsverordnung nach § 61 Absatz 4 Nummer 4 zu veranlassen hat,
 
@@ -1623,7 +1627,7 @@ In einer Anordnung nach Satz 3 Nummer 1 ist das Ziel der Änderung oder Ergänzu
 
 Für die vertiefte mikrobiologische tierärztliche Diagnostik nach Satz 1 Nummer 1 müssen zu geeigneten Zeitpunkten Proben von Tieren und ihrer Haltungsumgebung gezogen werden, um diese auf das Vorkommen von vermutlich krankheitsverursachenden Bakterien einschließlich deren Resistenzeigenschaften zu untersuchen. Die Ergebnisse der nach Satz 1 Nummer 1 durchgeführten vertieften mikrobiologischen tierärztlichen Diagnostik sind nach ihrer Auswertung von der Tierhalterin oder dem Tierhalter unter Hinzuziehung einer Tierärztin oder eines Tierarztes im darauffolgenden Maßnahmenplan und bei einer weiteren Behandlung mit antibiotisch wirksamen Arzneimitteln zu berücksichtigen. Die Anordnung des Ruhens der Tierhaltung nach Satz 1 Nummer 2 ist aufzuheben, sobald sichergestellt ist, dass die in Satz 1 bezeichneten Anordnungen befolgt werden.
 
-(5) Bei einer wiederholten Überschreitung der bundesweiten jährlichen Kennzahl 2 im auf das Halbjahr der ersten Überschreitung folgenden Halbjahr ist keine Erstellung und Übermittlung eines Maßnahmenplans erforderlich.
+(5) (weggefallen)
 
 ### § 59 Verarbeitung und Übermittlung von Daten
 
@@ -1729,7 +1733,7 @@ mit den in den Nummern 3 und 4 Absatz 1 bis 5 und 10 des Anhangs der Delegierten
 
 Die Angabe des Namens nach Satz 1 Nummer 1 kann durch die Angabe des Namens der Praxis ersetzt werden.
 
-(3) Die Mitteilung hat elektronisch zu erfolgen. Die Mitteilung kann durch Dritte vorgenommen werden, sofern die Tierärztin oder der Tierarzt dies elektronisch unter Nennung des Dritten der zuständigen Bundesoberbehörde angezeigt hat. Die Mitteilung ist für jedes Kalenderhalbjahr bis zum Ablauf des 14. Januar des Folgejahres zu machen.
+(3) Die Mitteilung hat elektronisch zu erfolgen. Die Mitteilung kann durch Dritte vorgenommen werden, sofern die Tierärztin oder der Tierarzt dies elektronisch unter Nennung des Dritten der zuständigen Bundesoberbehörde angezeigt hat. Die Mitteilung ist für jedes Kalenderjahr bis zum Ablauf des 14. Januar des Folgejahres zu machen.
 
 (4) Die zuständige Bundesoberbehörde ist befugt, die in Absatz 2 genannten Daten zu den in Absatz 1 genannten Zwecken zu erheben, zu speichern und zu verwenden.
 
@@ -2461,7 +2465,7 @@ Das Bundesministerium für Ernährung und Landwirtschaft berichtet dem Deutschen
 
 ### Anlage 2 (zu § 57 Absatz 3 Satz 3)Dem Bundesinstitut für Risikobewertung zum Zweck der Durchführung einer Risikobewertung mitzuteilende Daten
 
-(Fundstelle: BGBl. 2026 I Nr. 160, S. 62)
+(Fundstelle: BGBl. 2026 I Nr. 160, S. 62; bzgl. einzelnder Änderungen vgl. Fußnote)
 
 - 1. Pseudonymisierte Angabe der Registriernummer des Tierhaltungsbetriebs (§ 55 Absatz 1 Satz 2 Nummer 3),
 
@@ -2471,23 +2475,23 @@ Das Bundesministerium für Ernährung und Landwirtschaft berichtet dem Deutschen
 
 - 4. Angaben nach § 55 Absatz 2 Satz 1 Nummer 1 bis 3:
 
-  für jedes Halbjahr die Anzahl der Tiere der jeweiligen Tierart, die
+  für jedes Kalenderjahr die Anzahl der Tiere der jeweiligen Tierart, die
 
-  - a) in jedem Halbjahr zu Beginn im Betrieb gehalten worden sind,
+  - a) in jedem Kalenderjahr zu Beginn im Betrieb gehalten worden sind,
 
-  - b) im Verlauf eines jeden Halbjahres in den Betrieb aufgenommen worden sind, mit Angabe des Datums der Aufnahme der Tiere,
+  - b) im Verlauf eines jeden Kalenderjahres in den Betrieb aufgenommen worden sind, mit Angabe des Datums der Aufnahme der Tiere,
 
-  - c) im Verlauf eines jeden Halbjahres aus dem Betrieb abgegeben worden sind, mit Angabe des Datums der Abgabe der Tiere,
+  - c) im Verlauf eines jeden Kalenderjahres aus dem Betrieb abgegeben worden sind, mit Angabe des Datums der Abgabe der Tiere,
 
 - 5. Angaben nach § 55 Absatz 3:
 
   Mitteilung, keine antibiotisch wirksamen Arzneimittel angewendet zu haben,
 
-- 6. Angabe des Halbjahres, in dem die Tierbewegung erfolgt ist (§ 55 Absatz 2 Satz 1),
+- 6. Angabe des Kalenderjahres, in dem die Tierbewegung erfolgt ist (§ 55 Absatz 2 Satz 1),
 
 - 7. Angaben nach § 56 Absatz 1 Satz 1 Nummer 1 bis 8 und Satz 2:
 
-  - a) die Angaben nach Nummer 4 bis 6 und 9 des Anhangs II der Verordnung (EU) 2022/209 in der Fassung vom 16. Februar 2022 zum verschriebenen, angewendeten oder abgegebenen Arzneimittel,
+  - a) die Angaben nach Nummer 4 bis 6 und 9 des Anhangs II der Verordnung (EU) 2022/209 zum verschriebenen, angewendeten oder abgegebenen Arzneimittel,
 
   - b) pseudonymisierte Angabe des Namens der behandelnden Tierärztin oder des behandelnden Tierarztes oder des Namens der Praxis und der Praxisanschrift,
 
@@ -2503,7 +2507,7 @@ Das Bundesministerium für Ernährung und Landwirtschaft berichtet dem Deutschen
 
   - h) die pseudonymisierten Angaben der Registriernummer des Betriebes, in dem die behandelten Tiere gehalten werden,
 
-- 8. Angabe der von der zuständigen Behörde für jedes Halbjahr ermittelten betrieblichen halbjährlichen Therapiehäufigkeit, bezogen auf den einzelnen Tierhaltungsbetrieb unter pseudonymisierter Angabe des Betriebs (§ 57 Absatz 1),
+- 8. Angabe der von der zuständigen Behörde für jedes Kalenderjahr ermittelten betrieblichen jährlichen Therapiehäufigkeit, bezogen auf den einzelnen Tierhaltungsbetrieb unter pseudonymisierter Angabe des Betriebs (§ 57 Absatz 1),
 
 - 9. Angaben nach § 61a Absatz 2 Satz 1 und 2:
 

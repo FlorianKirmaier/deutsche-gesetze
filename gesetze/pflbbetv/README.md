@@ -60,7 +60,7 @@ Hat der Spitzenverband Bund der Pflegekassen oder ein anderer Vereinbarungspartn
 
 (2) Der Antrag ist an die Geschäftsstelle nach § 113b Absatz 6 des Elften Buches Sozialgesetzbuch zu richten. Das Nähere regeln die Vereinbarungspartner nach § 113b Absatz 7 des Elften Buches Sozialgesetzbuch.
 
-(3) Die Kosten nach Absatz 1 werden aus den Mitteln des Ausgleichsfonds der Pflegeversicherung gemäß § 8 Absatz 4 des Elften Buches Sozialgesetzbuch getragen.
+(3) Die Kosten nach Absatz 1 werden aus den Mitteln des Ausgleichsfonds der Pflegeversicherung gemäß § 113b Absatz 11 des Elften Buches Sozialgesetzbuch getragen.
 
 ### § 8 Übergangsregelung
 

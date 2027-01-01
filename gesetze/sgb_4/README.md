@@ -30,7 +30,7 @@
 
 (1) Die Vorschriften dieses Buches gelten für die gesetzliche Kranken-, Unfall- und Rentenversicherung einschließlich der Alterssicherung der Landwirte sowie die soziale Pflegeversicherung (Versicherungszweige). Die Vorschriften dieses Buches gelten mit Ausnahme des Ersten und Zweiten Titels des Vierten Abschnitts und des Fünften Abschnitts auch für die Arbeitsförderung. Die Bundesagentur für Arbeit gilt im Sinne dieses Buches als Versicherungsträger.
 
-(2) Die §§ 18f, 18g und 19a gelten auch für die Grundsicherung für Arbeitsuchende.
+(2) Die §§ 18f, 18g, 19a und 109a gelten auch für die Grundsicherung für Arbeitsuchende.
 
 (3) Regelungen in den Sozialleistungsbereichen dieses Gesetzbuches, die in den Absätzen 1 und 2 genannt sind, bleiben unberührt, soweit sie von den Vorschriften dieses Buches abweichen.
 
@@ -651,7 +651,7 @@ Bei der Inanspruchnahme von Leistungen, die den Zugang zu allen Formen und allen
 |  | ![](bgbl1_2022_j1988_0010.jpg) |  |
 | --- | --- | --- |
 
-Dabei ist AE das Arbeitsentgelt in Euro, G die Geringfügigkeitsgrenze und F der Faktor, der sich berechnet, indem der Wert 28 Prozent geteilt wird durch den Gesamtsozialversicherungsbeitragssatz des Kalenderjahres, in dem der Anspruch auf das Arbeitsentgelt entstanden ist. Der Gesamtsozialversicherungsbeitragssatz eines Kalenderjahres ist die Summe der zum 1. Januar desselben Kalenderjahres geltenden Beitragssätze in der allgemeinen Rentenversicherung, in der sozialen Pflegeversicherung sowie zur Arbeitsförderung und des um den durchschnittlichen Zusatzbeitragssatz erhöhten allgemeinen Beitragssatzes in der gesetzlichen Krankenversicherung. Für die Zeit vom 1. Oktober 2022 bis zum 31. Dezember 2022 beträgt der Faktor F 0,7009. Der Gesamtsozialversicherungsbeitragssatz und der Faktor F sind vom Bundesministerium für Arbeit und Soziales bis zum 31. Dezember eines Jahres für das folgende Kalenderjahr im Bundesanzeiger bekannt zu geben. Zur Bestimmung des vom Arbeitnehmer zu tragenden Anteils am Sozialversicherungsbeitrag wird als beitragspflichtige Einnahme der Betrag zu Grunde gelegt, der sich nach folgender Formel berechnet:
+Dabei ist AE das Arbeitsentgelt in Euro, G die Geringfügigkeitsgrenze und F der Faktor, der sich berechnet, indem die sich aus der Addition des allgemeinen Beitragssatzes nach § 241 des Fünften Buches, des durchschnittlichen Zusatzbeitragssatzes nach § 242a des Fünften Buches und des in § 168 Absatz 1 Nummer 1b des Sechsten Buches festgelegten Prozentsatzes ergebende Summe geteilt wird durch den Gesamtsozialversicherungsbeitragssatz des Kalenderjahres, in dem der Anspruch auf das Arbeitsentgelt entstanden ist. Der Gesamtsozialversicherungsbeitragssatz eines Kalenderjahres ist die Summe der zum 1. Januar desselben Kalenderjahres geltenden Beitragssätze in der allgemeinen Rentenversicherung, in der sozialen Pflegeversicherung sowie zur Arbeitsförderung und des um den durchschnittlichen Zusatzbeitragssatz erhöhten allgemeinen Beitragssatzes in der gesetzlichen Krankenversicherung. Für die Zeit vom 1. Oktober 2022 bis zum 31. Dezember 2022 beträgt der Faktor F 0,7009. Der Gesamtsozialversicherungsbeitragssatz und der Faktor F sind vom Bundesministerium für Arbeit und Soziales bis zum 31. Dezember eines Jahres für das folgende Kalenderjahr im Bundesanzeiger bekannt zu geben. Zur Bestimmung des vom Arbeitnehmer zu tragenden Anteils am Sozialversicherungsbeitrag wird als beitragspflichtige Einnahme der Betrag zu Grunde gelegt, der sich nach folgender Formel berechnet:
 
 |  | ![](bgbl1_2022_j1988_0020.jpg) |  |
 | --- | --- | --- |
@@ -2551,19 +2551,13 @@ Die Aufteilung der Kosten innerhalb der gesetzlichen Krankenversicherung und der
 
 (5) Die Absätze 1 bis 4 gelten entsprechend für die Systemprüfung von Anwendungsprogrammen oder Anwendungsprogrammteilen, die für die Annahme, Verarbeitung und Weiterleitung von Beitragsnachweisen, Meldungen, Anträgen, Bescheinigungen und Abrufen der Meldepflichtigen oder der von ihnen beauftragten Stellen sowie für die Erstellung, Abgabe und Übermittlung von Meldungen, Bescheinigungen und elektronischen Anforderungen an die Meldepflichtigen oder der von ihnen beauftragten Stellen durch die Einzugsstellen zur Durchführung der Melde- und Beitrags-, Antrags- und Bescheinigungsverfahren nach diesem Buch und dem Aufwendungsausgleichsgesetz eingesetzt werden. Die Systemprüfung umfasst auch die Programme der von den Einzugsstellen für die Annahme und Weiterleitung der in Satz 1 genannten Daten errichteten Annahmestellen nach § 97 Absatz 1.
 
-### § 95c Datenaustausch zwischen den Sozialversicherungsträgern
+### § 95c Datenübermittlung zwischen den Sozialversicherungsträgern
 
-(1) Haben Sozialversicherungsträger zur Erfüllung einer gesetzlichen Aufgabe nach diesem Gesetzbuch Daten an einen Sozialversicherungsträger, das Bundesamt für Soziale Sicherung als Träger des Gesundheitsfonds oder eine Aufsichtsbehörde zu übermitteln, soll dies durch Datenübertragung geschehen; § 95 gilt.
+(1) Haben Sozialversicherungsträger zur Erfüllung einer gesetzlichen Aufgabe nach diesem Gesetzbuch Daten an einen Sozialversicherungsträger zu übermitteln, hat dies durch Datenübertragung zu geschehen; § 95 gilt. In den Fällen der Übermittlung von Daten nach Satz 1 an das Bundesamt für Soziale Sicherung als Träger des Gesundheitsfonds oder eine Aufsichtsbehörde soll dies durch Datenübertragung erfolgen.
 
-(2) Abweichend von Absatz 1 hat die Übermittlung durch Datenübertragung zu erfolgen, wenn
+(2) Eine Übermittlung durch Datenübertragung hat auch dann zu erfolgen, wenn die Künstlersozialkasse für die nach dem Künstlersozialversicherungsgesetz krankenversicherungspflichtigen Mitglieder monatlich die für den Nachweis der Beitragspflicht notwendigen Angaben, insbesondere die Versicherungsnummer, den Namen und Vornamen, den beitragspflichtigen Zeitraum, die Höhe des der Beitragspflicht zugrunde liegenden Arbeitseinkommens, ein Kennzeichen über die Ruhensanordnung gemäß § 16 Absatz 2 des Künstlersozialversicherungsgesetzes und den Verweis auf die Versicherungspflicht in der Rentenversicherung des Versicherten, an die zuständige Krankenkasse meldet oder die Krankenkassen der Künstlersozialkasse die zur Feststellung der Versicherungspflicht nach dem Künstlersozialversicherungsgesetz notwendigen Angaben, insbesondere über eine bestehende Arbeitsunfähigkeit, eine bestehende Vorrangversicherung, die Gewährung einer Rente, das Ende der Mitgliedschaft und den Bezug einer Entgeltersatzleistung, durch Datenübertragung mitteilen; die Einzelheiten des Verfahrens wie den Aufbau des Datensatzes regeln die Künstlersozialkasse und der Spitzenverband Bund der Krankenkassen in Gemeinsamen Grundsätzen entsprechend § 28b Absatz 1.
 
-- 1. dies in einer anderen Vorschrift dieses Gesetzbuches vorgeschrieben ist,
-
-- 2. die Künstlersozialkasse für die nach dem Künstlersozialversicherungsgesetz krankenversicherungspflichtigen Mitglieder monatlich die für den Nachweis der Beitragspflicht notwendigen Angaben, insbesondere die Versicherungsnummer, den Namen und Vornamen, den beitragspflichtigen Zeitraum, die Höhe des der Beitragspflicht zu Grunde liegenden Arbeitseinkommens, ein Kennzeichen über die Ruhensanordnung gemäß § 16 Absatz 2 des Künstlersozialversicherungsgesetzes und den Verweis auf die Versicherungspflicht in der Rentenversicherung des Versicherten, an die zuständige Krankenkasse meldet oder die Krankenkassen der Künstlersozialkasse die zur Feststellung der Versicherungspflicht nach dem Künstlersozialversicherungsgesetz notwendigen Angaben, insbesondere über eine bestehende Arbeitsunfähigkeit, eine bestehende Vorrangversicherung, die Gewährung einer Rente, das Ende der Mitgliedschaft und den Bezug einer Entgeltersatzleistung, durch Datenübertragung mitteilen; die Einzelheiten des Verfahrens wie den Aufbau des Datensatzes regeln die Künstlersozialkasse und der Spitzenverband Bund der Krankenkassen in Gemeinsamen Grundsätzen entsprechend § 28b Absatz 1,
-
-- 3. Sozialversicherungsträger Daten an einen anderen Sozialversicherungsträger oder an das Bundesamt für Soziale Sicherung als Träger des Gesundheitsfonds zur Erfüllung von Aufgaben nach diesem Buch weiterleiten oder
-
-- 4. Erstattungsansprüche nach den §§ 102 bis 105 des Zehnten Buches der gesetzlichen Krankenkassen oder der Bundesagentur für Arbeit gegenüber den Trägern der gesetzlichen Rentenversicherung nach dem Sechsten Buch bestehen.
+(3) Die jeweiligen Verfahrensbeteiligten können für einzelne Verfahren vereinbaren, dass eine Datenübertragung unterbleibt, wenn eine solche aus wirtschaftlichen oder technischen Gründen unverhältnismäßig wäre. Dies gilt nicht für die Übermittlung von Daten durch Datenübertragung, wenn Erstattungsansprüche nach den §§ 102 bis 105 des Zehnten Buches der gesetzlichen Krankenkassen oder der Bundesagentur für Arbeit gegenüber den Trägern der gesetzlichen Rentenversicherung nach dem Sechsten Buch oder Erstattungsansprüche der Träger der gesetzlichen Rentenversicherung gegenüber den gesetzlichen Krankenkassen oder der Bundesagentur für Arbeit bestehen.
 
 ## Zweiter Titel – Verarbeitung der Daten der Arbeitgeber durch die Sozialversicherungsträger
 
@@ -2827,9 +2821,9 @@ zuständige Deutsche Rentenversicherung Knappschaft-Bahn-See ausschließlich fü
 
 § 109 Abs. 1 Satz 2 Kursivdruck: Der Zitiername des "Gesetzes über den Ausgleich der Arbeitgeberzuwendungen für Entgeltfortzahlung" wurde aufgrund offensichtlicher Unrichtigkeit durch den des "Gesetzes über den Ausgleich der Arbeitgeberaufwendungen für Entgeltfortzahlung" ersetzt
 
-### § 109a Abruf von Arbeitsunfähigkeitsdaten und Daten zur stationären Krankenhausbehandlung durch die Bundesagentur für Arbeit
+### § 109a Abruf von Arbeitsunfähigkeitsdaten und Daten zur stationären Krankenhausbehandlung durch die Bundesagentur für Arbeit und die Jobcenter
 
-(1) Die Krankenkasse hat nach Eingang der Daten nach § 295 Absatz 1 Satz 1 Nummer 1 des Fünften Buches für Personen, für die nach den Vorschriften des Dritten Buches Anzeige- und Nachweispflichten bei Arbeitsunfähigkeit bestehen, eine Meldung zum Abruf für die Bundesagentur für Arbeit zu erstellen, die insbesondere die folgenden Daten enthält:
+(1) Die Krankenkasse hat nach Eingang der Daten nach § 295 Absatz 1 Satz 1 Nummer 1 des Fünften Buches für Personen, für die nach den Vorschriften des Zweiten oder des Dritten Buches Anzeige- und Nachweispflichten bei Arbeitsunfähigkeit bestehen, eine Meldung zum Abruf für die Bundesagentur für Arbeit und die Jobcenter zu erstellen, die insbesondere die folgenden Daten enthält:
 
 - 1. den Namen des Versicherten,
 
@@ -2841,7 +2835,7 @@ zuständige Deutsche Rentenversicherung Knappschaft-Bahn-See ausschließlich fü
 
 - 5. die Angabe, ob Anhaltspunkte dafür vorliegen, dass die Arbeitsunfähigkeit auf einem Arbeitsunfall oder sonstigen Unfall oder auf den Folgen eines Arbeitsunfalls oder sonstigen Unfalls beruht.
 
-(2) Das Nähere zu den Datensätzen und zum Verfahren regeln der Spitzenverband Bund der Krankenkassen und die Bundesagentur für Arbeit in gemeinsamen Grundsätzen. Die Grundsätze bedürfen der Genehmigung durch das Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium für Gesundheit.
+(2) Das Nähere zu den Datensätzen und zum Verfahren regeln der Spitzenverband Bund der Krankenkassen und die Bundesagentur für Arbeit in gemeinsamen Grundsätzen. Die Grundsätze bedürfen der Genehmigung durch das Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium für Gesundheit. In den Fällen, in denen die Grundsätze Auswirkungen auf die Verfahren mit den Jobcentern haben, ist der Bund-Länder-Ausschuss nach § 18c des Zweiten Buches zu beteiligen.
 
 (3) Absatz 1 gilt entsprechend bei Eingang der Daten nach § 301 Absatz 1 Satz 1 Nummer 3 und 7 des Fünften Buches mit der Maßgabe, dass die Meldung abweichend von Absatz 1 nur die Daten nach Absatz 1 Nummer 1 und den Beginn, die voraussichtliche Dauer und das Ende der stationären Krankenhausbehandlung zu enthalten hat.
 
@@ -3061,6 +3055,8 @@ Dies gilt auch für Erziehungsrenten, wenn der geschiedene Ehegatte vor dem 1. J
 
 (6) Der Rentenzuschlag nach § 307j des Sechsten Buches ist bei Renten wegen Todes kein zu berücksichtigendes Einkommen nach § 18a Absatz 3 Satz 1 Nummer 2.
 
+(7) Der für den Zeitraum vom 1. Januar 2027 bis zum 31. Dezember 2027 gewährte Zuschlag nach § 307d Absatz 1 Satz 4, Absatz 1a Satz 3, Absatz 1b, 1c und 5 Satz 2 des Sechsten Buches ist bei der Bestimmung der Höhe der nach § 18b Absatz 4 anzurechnenden Rentenleistung bis zum 31. Dezember 2027 unberücksichtigt zu lassen.
+
 ### § 115 (weggefallen)
 
 ### § 116 Übergangsregelungen für bestehende Wertguthaben
@@ -3105,7 +3101,7 @@ Bei der Anwendung von § 7 Absatz 3 Satz 3, § 18a Absatz 3 Satz 1 Nummer 1 und 
 
 ### § 126 Verzicht auf die elektronisch unterstützte Prüfung bei den Arbeitgebern
 
-Auf Antrag des Arbeitgebers bei dem für die Prüfung nach § 28p Absatz 1 Satz 1 zuständigen Rentenversicherungsträger kann für Zeiträume bis zum 31. Dezember 2026 auf eine elektronische Übermittlung der gespeicherten Daten nach § 28p Absatz 6a verzichtet werden.
+Auf Antrag des Arbeitgebers bei dem für die Prüfung nach § 28p Absatz 1 Satz 1 zuständigen Rentenversicherungsträger kann für Zeiträume bis zum 31. Dezember 2027 auf eine elektronische Übermittlung der gespeicherten Daten nach § 28p Absatz 6a verzichtet werden.
 
 ### § 127 Übergangsregelung für Lehrtätigkeiten
 

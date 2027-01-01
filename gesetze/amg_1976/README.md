@@ -604,7 +604,7 @@ Das Bundesministerium für Gesundheit hat bis zum 31. Dezember 2027 einen Berich
 
 ### § 10 Kennzeichnung
 
-(1) Fertigarzneimittel, die nicht zur klinischen Prüfung bestimmt sind und die nicht nach § 21 Absatz 2 Nummer 1a, 1b oder 3 von der Zulassungspflicht freigestellt sind, dürfen im Geltungsbereich dieses Gesetzes nur in den Verkehr gebracht werden, wenn auf den Behältnissen und, soweit verwendet, auf den äußeren Umhüllungen in gut lesbarer Schrift, allgemeinverständlich in deutscher Sprache und auf dauerhafte Weise und in Übereinstimmung mit den Angaben nach § 11a angegeben sind
+(1) Fertigarzneimittel, die nicht zur klinischen Prüfung bestimmt sind und die nicht nach § 21 Absatz 2 Nummer 1a, 1b, 1h, 1i oder 3 von der Zulassungspflicht freigestellt sind, dürfen im Geltungsbereich dieses Gesetzes nur in den Verkehr gebracht werden, wenn auf den Behältnissen und, soweit verwendet, auf den äußeren Umhüllungen in gut lesbarer Schrift, allgemeinverständlich in deutscher Sprache und auf dauerhafte Weise und in Übereinstimmung mit den Angaben nach § 11a angegeben sind
 
 - 1. der Name oder die Firma und die Anschrift des pharmazeutischen Unternehmers und, soweit vorhanden, der Name des von ihm benannten örtlichen Vertreters,
 
@@ -722,7 +722,7 @@ An die Stelle der Angabe nach Absatz 1 Satz 1 Nr. 3 tritt die Registrierungsnumm
 
 ### § 11 Packungsbeilage
 
-(1) Fertigarzneimittel, die nicht zur klinischen Prüfung bestimmt sind und die nicht nach § 21 Absatz 2 Nummer 1a, 1b oder 3 von der Zulassungspflicht freigestellt sind, dürfen im Geltungsbereich dieses Gesetzes nur mit einer Packungsbeilage in den Verkehr gebracht werden, die die Überschrift "Gebrauchsinformation" trägt sowie folgende Angaben in der nachstehenden Reihenfolge allgemein verständlich in deutscher Sprache, in gut lesbarer Schrift und in Übereinstimmung mit den Angaben nach § 11a enthalten muss:
+(1) Fertigarzneimittel, die nicht zur klinischen Prüfung bestimmt sind und die nicht nach § 21 Absatz 2 Nummer 1a, 1b, 1h, 1i oder 3 von der Zulassungspflicht freigestellt sind, dürfen im Geltungsbereich dieses Gesetzes nur mit einer Packungsbeilage in den Verkehr gebracht werden, die die Überschrift "Gebrauchsinformation" trägt sowie folgende Angaben in der nachstehenden Reihenfolge allgemein verständlich in deutscher Sprache, in gut lesbarer Schrift und in Übereinstimmung mit den Angaben nach § 11a enthalten muss:
 
 - 1. zur Identifizierung des Arzneimittels:
 
@@ -1226,11 +1226,21 @@ Einer Erlaubnis nach § 20b Absatz 1 und § 20c Absatz 1 bedarf nicht eine Perso
 
 - 1g. als Therapieallergene für einzelne Patienten auf Grund einer Rezeptur hergestellt werden,
 
+- 1h. auf Grund ärztlicher oder zahnärztlicher Verschreibung für den Praxisbedarf der verschreibenden Person, auf Grund ärztlicher oder zahnärztlicher Anforderung oder Verschreibung für den Bedarf einer Station eines Krankenhauses oder auf Grund ärztlicher oder zahnärztlicher Anforderung oder Verschreibung für den Bedarf einer Einrichtung oder von Teileinheiten einer Einrichtung des Rettungsdienstes in den wesentlichen Herstellungsschritten in einer Apotheke im Rahmen des üblichen Apothekenbetriebs hergestellt werden und zur Abgabe im Rahmen der bestehenden Apothekenbetriebserlaubnis bestimmt sind, sofern
+
+  - a) ein in der betreffenden Indikation zugelassenes Arzneimittel mit dem für die vorgesehene Anwendung erforderlichen Wirkstoff in der erforderlichen Stärke oder Darreichungsform im Geltungsbereich dieses Gesetzes nicht zur Verfügung steht und
+
+  - b) die Menge, die in der Apotheke je Arzneimittel gleicher Zusammensetzung und Darreichungsform hergestellt wird, die zur Behandlung von fünfhundert Patienten erforderliche Menge im Kalendermonat nicht übersteigt,
+
+- 1i. auf Grund ärztlicher oder zahnärztlicher Verschreibung in den wesentlichen Herstellungsschritten in einer Bundeswehrapotheke hergestellt werden und zur Abgabe zur Durchführung der besonderen Aufgaben der Bundeswehr bestimmt sind, sofern
+
+  - a) ein in der betreffenden Indikation zugelassenes Arzneimittel mit dem für die vorgesehene Indikation erforderlichen Wirkstoff in der erforderlichen Stärke und Darreichungsform im Geltungsbereich dieses Gesetzes nicht zur Verfügung steht und
+
+  - b) die Herstellung in einer Menge bis zu hundert abgabefertigen Packungen an einem Tag im Rahmen des üblichen Apothekenbetriebs erfolgt.
+
 - 2. zur klinischen Prüfung bestimmt sind oder
 
 - 3. unter den in Artikel 83 der Verordnung (EG) Nr. 726/2004 genannten Voraussetzungen kostenlos für eine Anwendung bei Patienten zur Verfügung gestellt werden, die an einer zu einer schweren Behinderung führenden Erkrankung leiden oder deren Krankheit lebensbedrohend ist, und die mit einem zugelassenen Arzneimittel nicht zufrieden stellend behandelt werden können; dies gilt auch für die nicht den Kategorien des Artikels 3 Absatz 1 oder 2 der Verordnung (EG) Nr. 726/2004 zugehörigen Arzneimittel; Verfahrensregelungen werden in einer Rechtsverordnung nach § 80 bestimmt.
-
-(2a) (weggefallen)
 
 (3) Die Zulassung ist vom pharmazeutischen Unternehmer zu beantragen. Für ein Fertigarzneimittel, das in Apotheken oder sonstigen Einzelhandelsbetrieben auf Grund einheitlicher Vorschriften hergestellt und unter einer einheitlichen Bezeichnung an Verbraucher abgegeben wird, ist die Zulassung vom Herausgeber der Herstellungsvorschrift zu beantragen. Wird ein Fertigarzneimittel für mehrere Apotheken oder sonstige Einzelhandelsbetriebe hergestellt und soll es unter deren Namen und unter einer einheitlichen Bezeichnung an Verbraucher abgegeben werden, so hat der Hersteller die Zulassung zu beantragen.
 

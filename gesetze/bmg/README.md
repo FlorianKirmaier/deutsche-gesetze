@@ -396,9 +396,9 @@ Auskunft über automatisierte Melderegisterauskünfte und über Datenübermittlu
 
 - 6. dem Militärischen Abschirmdienst,
 
-- 7. dem Zollfahndungsdienst,
+- 7. der Generalzolldirektion, soweit sie Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz wahrnimmt,
 
-- 8. den Hauptzollämtern oder
+- 8. den Zolldirektionen oder
 
 - 9. den Finanzbehörden, soweit sie strafverfolgend tätig sind.
 
@@ -900,13 +900,13 @@ Den in Absatz 4 Satz 1 genannten Behörden darf die Meldebehörde darüber hinau
 
 - 8. Militärischer Abschirmdienst,
 
-- 9. Zollfahndungsdienst,
+- 9. Generalzolldirektion, soweit sie Aufgaben nach dem Zollkriminalitätsbekämpfungsgesetz oder dem Sanktionsdurchsetzungsgesetz wahrnimmt,
 
-- 10. Hauptzollämter,
+- 10. Zolldirektionen,
 
-- 11. Finanzbehörden, soweit sie strafverfolgend tätig sind,
+- 11. Finanzbehörden, soweit sie strafverfolgend tätig sind, oder
 
-- 12. Zentralstelle für Sanktionsdurchsetzung oder
+- 12. (weggefallen)
 
 - 13. Bundesamt für Justiz, soweit es Aufgaben der Vollstreckungshilfe nach dem Rahmenbeschluss 2005/214/JI des Rates vom 24. Februar 2005 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung von Geldstrafen und Geldbußen (ABl. L 76 vom 22.3.2005, S. 16), der durch den Rahmenbeschluss 2009/299/JI (ABl. L 81 vom 27.3.2009, S. 24) geändert worden ist, sowie Aufgaben des Strafnachrichtenaustausches nach dem Rahmenbeschluss 2009/315/JI des Rates vom 26. Februar 2009 über die Durchführung und den Inhalt des Austauschs von Informationen aus dem Strafregister zwischen den Mitgliedstaaten (ABl. L 93 vom 7.4.2009, S. 23) wahrnimmt.
 

@@ -111,7 +111,7 @@ Auf Grund des § 78a Absatz 6 und 9 Satz 3 des Elften Buches Sozialgesetzbuch �
 
 (3) Die personenbezogenen Daten, die im Rahmen der Nutzung einer digitalen Pflegeanwendung und der sie ergänzenden Unterstützungsleistungen verarbeitet werden, dürfen nur aufgrund einer Einwilligung nach Artikel 9 Absatz 2 Buchstabe a der Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung) und ausschließlich zu den folgenden Zwecken verarbeitet werden:
 
-- 1. zur Gewährung und Erbringung der ergänzenden Unterstützungsleistungen nach § 39a des Elften Buches Sozialgesetzbuch sowie der bestimmungsgemäßen Versorgung mit der digitalen Pflegeanwendung nach § 40a des Elften Buches Sozialgesetzbuch,
+- 1. zur Gewährung und Erbringung der ergänzenden Unterstützungsleistungen nach § 40c des Elften Buches Sozialgesetzbuch sowie der bestimmungsgemäßen Versorgung mit der digitalen Pflegeanwendung nach § 40a des Elften Buches Sozialgesetzbuch,
 
 - 2. zu dem Nachweis des pflegerischen Nutzens im Rahmen einer Erprobung nach § 78a Absatz 6a des Elften Buches Sozialgesetzbuch,
 
@@ -293,7 +293,7 @@ Im Umfang geringfügige und lediglich redaktionelle Änderungen der Angaben und 
 
 - 4. den Mehrkosten, die Pflegebedürftige nach § 40a Absatz 2 des Elften Buches Sozialgesetzbuch selbst zu tragen haben, sofern zutreffend, und
 
-- 5. den vom Hersteller für erforderlich gehaltenen ergänzenden Unterstützungsleistungen nach § 39a des Elften Buches Sozialgesetzbuch.
+- 5. den vom Hersteller für erforderlich gehaltenen ergänzenden Unterstützungsleistungen nach § 40c des Elften Buches Sozialgesetzbuch.
 
 Neben den Angaben nach Satz 1 ist im Verzeichnis für digitale Pflegeanwendungen zu veröffentlichen, ob eine digitale Pflegeanwendung desselben Herstellers mit einer im Wesentlichen gleichen Zweckbestimmung, Wirkungsweise oder Funktion auch als digitale Gesundheitsanwendung in dem Verzeichnis für digitale Gesundheitsanwendungen nach § 139e Absatz 1 des Fünften Buches Sozialgesetzbuch gelistet ist.
 
@@ -531,7 +531,7 @@ Für die Erstattung von Auslagen gilt § 12 Absatz 1 des Bundesgebührengesetzes
 
 - 4. Informationen zu Schiedsverfahren;
 
-- 5. eine Darstellung, auf welche Art und in welchem Umfang Pflegekassen ihre Versicherten über Leistungen nach den §§ 39a, 40a und 40b des Elften Buches Sozialgesetzbuch informieren.
+- 5. eine Darstellung, auf welche Art und in welchem Umfang Pflegekassen ihre Versicherten über Leistungen nach den §§ 40a bis 40c des Elften Buches Sozialgesetzbuch informieren.
 
 Die Angaben nach Satz 1 Nummer 2 und 3 sind nach Alter, Geschlechtsidentität und Wohnort nach Bundesland zu erheben.
 

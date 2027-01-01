@@ -148,9 +148,9 @@ Die Dokumente sind unverzüglich zu übermitteln.
 
 - 11. Identitätsfeststellung nach § 15 Absatz 3 des AZR-Gesetzes,
 
-- 12. Unterstützung der Zollfahndungsämter,
+- 12. Unterstützung der Zolldirektionen,
 
-- 13. selbständige Ermittlungen des Zollkriminalamtes,
+- 13. selbständige Ermittlungen der Generalzolldirektion,
 
 - 14. Bekämpfung der illegalen Beschäftigung,
 

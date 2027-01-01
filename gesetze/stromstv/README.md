@@ -91,6 +91,7 @@ Auf Grund des § 11 Nr. 1 bis 6 und 11 bis 14 des Stromsteuergesetzes vom 24. M�
 |  |  |
 | **Schlussbestimmungen** |  |
 | § 21 | Übergangsregelung |
+| § 22 | Zeitlich begrenzte Fassungen einzelner Verordnungsvorschriften |
 
 ## - – Allgemeines
 
@@ -728,27 +729,27 @@ Die Vorlage einer Selbsterklärung nach Satz 1 Nummer 1 ist nicht erforderlich, 
 
 ### § 17d Steuerentlastung für den Öffentlichen Personennahverkehr, Allgemeines
 
-(1) Die Steuerentlastung nach § 9c des Gesetzes ist bei dem für den Antragsteller zuständigen Hauptzollamt mit einer Anmeldung nach amtlich vorgeschriebenem Vordruck für den Strom zu beantragen, der innerhalb eines Entlastungsabschnitts für begünstigte Zwecke entnommen worden ist. In der Anmeldung sind alle für die Bemessung der Steuerentlastung erforderlichen Angaben zu machen und die Steuerentlastung ist selbst zu berechnen (Steueranmeldung). Die Steuerentlastung wird nur gewährt, wenn der Antrag spätestens bis zum Ablauf der Festsetzungsfrist im Sinne des § 169 Absatz 2 Satz 1 Nummer 1 der Abgabenordnung beim Hauptzollamt gestellt wird.
+(1) Die Steuerentlastung nach § 9c des Stromsteuergesetzes ist bei dem für den Antragsteller zuständigen Hauptzollamt mit einer Anmeldung nach amtlich vorgeschriebenem Vordruck für den Strom zu beantragen, der innerhalb eines Entlastungsabschnitts entnommen worden ist. In der Anmeldung sind alle für die Bemessung der Steuerentlastung erforderlichen Angaben zu machen und die Steuerentlastung ist selbst zu berechnen (Steueranmeldung). Die Steuerentlastung wird nur gewährt, wenn der Antrag spätestens bis zum Ablauf der Festsetzungsfrist im Sinne des § 169 Absatz 2 Satz 1 Nummer 1 der Abgabenordnung beim Hauptzollamt gestellt wird. Abweichend von § 3 Absatz 4 der Verbrauch-und-Luftverkehrsteuerdaten-Übermittlungs-Verordnung ist der Antrag ab 1. Januar 2027 nach amtlich vorgeschriebenem Datensatz durch Datenfernübertragung an das zuständige Hauptzollamt zu übermitteln (elektronische Datenübermittlung).
 
-(2) Entlastungsabschnitt ist nach Wahl des Antragstellers ein Zeitraum von einem Kalendervierteljahr, einem Kalenderhalbjahr oder einem Kalenderjahr.
+(2) Entlastungsabschnitt ist nach Wahl des Antragstellers ein Zeitraum von einem Kalendermonat, einem Kalendervierteljahr, einem Kalenderhalbjahr oder einem Kalenderjahr. Das Wahlrecht kann einmalig für jeweils ein Kalenderjahr ausgeübt werden.
 
 (3) Unternehmen mit Geschäftssitz im Ausland wird eine Steuerentlastung nur gewährt, wenn nachgewiesen ist, dass eine den begünstigten Beförderungen entsprechende Menge Strom verwendet wurde, die im Steuergebiet des Gesetzes durch das Unternehmen versteuert worden ist oder versteuert geleistet worden ist. Das Hauptzollamt kann Regelungen über die Art des Nachweises festlegen.
 
-(4) Weicht der berechnete Entlastungsbetrag erheblich von dem Entlastungsbetrag ab, der für einen vergleichbaren vorhergehenden Entlastungsabschnitt gewährt worden ist, sind die Abweichungen zu erläutern.
+(4) (weggefallen)
 
-(5) Dem Antrag müssen die tatsächlich zurückgelegten begünstigten Strecken zugrunde gelegt werden, wie sie sich aus dem buchmäßigen Nachweis ergeben. Pauschalansätze sind nicht zulässig.
+(5) Dem Antrag müssen die tatsächlich zurückgelegten begünstigten Strecken zugrunde gelegt werden, wie sie sich aus dem buchmäßigen Nachweis oder aus den buchmäßigen Belegen ergeben. Pauschalansätze sind nicht zulässig.
 
 (6) Der Öffentliche Personennahverkehr mit Kraftfahrzeugen umfasst auch die damit zusammenhängenden notwendigen Betriebsfahrten sowie den Betrieb der sonstigen mit Strom betriebenen Anlagen des Fahrzeugs. Zum Umfang der notwendigen Betriebsfahrten gilt § 102 Absatz 6 der Energiesteuer-Durchführungsverordnung entsprechend.
 
 ### § 17e Steuerentlastung für den Öffentlichen Personennahverkehr, Nachweise
 
-(1) Der erstmalige Antrag auf Steuerentlastung nach § 17d Absatz 1 muss ergänzend zum amtlich vorgeschriebenen Vordruck die in § 102b Absatz 1 der Energiesteuer-Durchführungsverordnung vorgeschriebenen Angaben enthalten, soweit diese zutreffen.
+(1) Bei erstmaliger Antragstellung auf Steuerentlastung nach § 17d Absatz 1 ist dem Antrag eine Betriebserklärung nach amtlich vorgeschriebenem Vordruck beizufügen.
 
-(2) Änderungen der betrieblichen Verhältnisse, die für die Angaben nach Absatz 1 maßgeblich sind, sind dem zuständigen Hauptzollamt spätestens mit dem nächsten Antrag auf Steuerentlastung anzuzeigen.
+(2) Weiteren Anträgen muss eine Betriebserklärung nur beigefügt werden, wenn sich Änderungen gegenüber den dem Hauptzollamt bereits vorliegenden Angaben und Unterlagen ergeben haben. Das Hauptzollamt kann weitere Angaben und Unterlagen verlangen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich ist. Der Antragsteller hat Änderungen der nach Absatz 1 angegebenen Verhältnisse dem Hauptzollamt jeweils mit dem nächsten Antrag auf Steuerentlastung mitzuteilen.
 
-(3) Für jeden Entlastungsabschnitt nach § 17d Absatz 2 sind Berechnungsbögen zum Antrag auf Steuerentlastung zu erstellen. Die Berechnungsbögen müssen die in § 102b Absatz 3 der Energiesteuer-Durchführungsverordnung vorgeschriebenen Angaben enthalten.
+(3) Der Antragsteller hat auf Verlangen des zuständigen Hauptzollamts Berechnungsbögen mit den in § 102b Absatz 3 der Energiesteuer-Durchführungsverordnung vorgeschriebenen Angaben vorzulegen.
 
-(4) Der Antragsteller hat für jedes Fahrzeug, in dem der Strom verwendet worden ist, einen buchmäßigen Nachweis mit den in § 102b Absatz 4 der Energiesteuer-Durchführungsverordnung vorgeschriebenen Angaben zu führen.
+(4) Der Antragsteller hat für jedes Fahrzeug, für das der Strom entnommen worden ist, einen buchmäßigen Nachweis mit den in § 102b Absatz 4 der Energiesteuer-Durchführungsverordnung vorgeschriebenen Angaben zu führen. Werden betriebliche Aufzeichnungen geführt, die den Nachweis des begünstigten Stroms für jeden Entlastungsabschnitt auf andere Weise erbringen, so können diese Aufzeichnungen auf Antrag vom zuständigen Hauptzollamt als buchmäßiger Nachweis zugelassen werden.
 
 ## - – Zu § 9d des Gesetzes
 
@@ -817,3 +818,11 @@ Ordnungswidrig im Sinn des § 381 Absatz 1 Nummer 1 der Abgabenordnung handelt, 
 (1) Erlaubnisse nach § 4 des Stromsteuergesetzes, auch in Verbindung mit § 2 Absatz 3 und § 3 Absatz 2 Satz 1, gelten mit Ablauf des 31. Dezember 2025 als erloschen, sofern die Voraussetzungen des § 1a Absatz 5 vorliegen oder die angezeigten Tätigkeiten die Voraussetzungen des § 1a Absatz 5a in der am 1. Januar 2026 geltenden Fassung erfüllen.
 
 (2) Erlaubnisse nach § 9 Absatz 4 in Verbindung mit § 9 Absatz 1 Nummer 2 des Gesetzes erlöschen in den Fällen nach § 12 Absatz 3 Satz 2 und in den Fällen nach § 12 Absatz 4 mit Ablauf des 31. Dezember 2017. Der Erlaubnisschein ist unverzüglich zurückzugeben.
+
+### § 22 Zeitlich begrenzte Fassungen einzelner Verordnungsvorschriften
+
+(1) § 1d und § 1e sind mit der Maßgabe anzuwenden, dass diese im Hinblick auf die Steuerbegünstigungen nach § 9 Absatz 2 und § 9c des Stromsteuergesetzes für im Zeitraum vom 1. Januar 2027 bis zum 31. Dezember 2027 entnommenen Strom keine Anwendung finden.
+
+(2) § 13a Absatz 1 ist mit der Maßgabe anzuwenden, dass ein Leisten von Strom im Zeitraum vom 1. Januar 2027 bis zum 31. Dezember 2027 für in diesem Zeitraum nach § 3 des Stromsteuergesetzes versteuert bezogenen Strom weiterhin möglich ist. § 13a Absatz 2 und Absatz 3 finden im Zeitraum vom 1. Januar 2027 bis zum 31. Dezember 2027 keine Anwendung.
+
+(3) § 14a Absatz 1 Satz 2 ist mit der Maßgabe anzuwenden, dass die Steuerentlastung für im Zeitraum vom 1. Januar 2027 bis zum 31. Dezember 2027 entnommenen Strom 0,50 Euro je Megawattstunde beträgt.

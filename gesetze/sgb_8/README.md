@@ -2626,9 +2626,9 @@ gegliedert nach Geschlecht, Altersgruppen und zusätzlich bei Nummer 4 nach dem 
 
 - 2. für jede dort tätige Person
 
-  - a) Geschlecht und Beschäftigungsumfang,
+  - a) Geschlecht, Arbeitsbereiche und Beschäftigungsumfang,
 
-  - b) für das pädagogisch und in der Verwaltung tätige Personal zusätzlich Geburtsmonat und Geburtsjahr, die Art des Berufsausbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung und Arbeitsbereiche einschließlich Gruppenzugehörigkeit, Monat und Jahr des Beginns der Tätigkeit in der derzeitigen Einrichtung,
+  - b) für das pädagogisch tätige Personal zusätzlich Geburtsmonat und Geburtsjahr, die Art des Berufsbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung, einschließlich Gruppenzugehörigkeit je Arbeitsbereich, Monat und Jahr des Beginns der Tätigkeit in der derzeitigen Einrichtung, sowie zusätzlich bei Personen, die sich in berufsabschlussbezogenen Qualifizierungen, insbesondere in Ausbildung oder Studium, befinden, die Art und das Jahr der Qualifizierung,
 
 - 3. für die dort geförderten Kinder
 
@@ -2652,7 +2652,7 @@ gegliedert nach Geschlecht, Altersgruppen und zusätzlich bei Nummer 4 nach dem 
 
   - a) Geschlecht, Geburtsmonat und Geburtsjahr,
 
-  - b) Art und Umfang der Qualifikation, höchster allgemeinbildender Schulabschluss, höchster beruflicher Ausbildungs- und Hochschulabschluss, Anzahl der betreuten Kinder (Betreuungsverhältnisse am Stichtag) insgesamt und nach dem Ort der Betreuung,
+  - b) Art und Umfang der Qualifikation, höchster allgemeinbildender Schulabschluss, höchster beruflicher Ausbildungs- und Hochschulabschluss, Monat und Jahr der erstmaligen Erlaubnis zur Kindertagespflege, Stellung im Beruf, Anzahl der betreuten Kinder (Betreuungsverhältnisse am Stichtag) insgesamt und nach dem Ort der Betreuung,
 
 - 2. für die dort geförderten Kinder
 

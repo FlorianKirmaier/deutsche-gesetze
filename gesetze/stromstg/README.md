@@ -447,4 +447,16 @@ Rechtsverordnungen, die auf Grund der in diesem Gesetz enthaltenen Ermächtigung
 
 (3) Erlaubnisse, die nach § 9 Absatz 1 Nummer 1 und 3 in der am 1. Juli 2019 geltenden Fassung erforderlich werden, gelten bei Vorliegen der Voraussetzungen nach § 9 Absatz 1 Nummer 1 und 3 und vorbehaltlich des Satzes 2 ab dem 1. Juli 2019 auch ohne Antrag als widerruflich erteilt. Satz 1 gilt nur, wenn bis zum 31. Dezember 2019 der Antrag auf Erlaubnis nach § 9 Absatz 4 nachgereicht wird.
 
+### § 16 Zeitlich begrenzte Fassungen einzelner Gesetzesvorschriften
+
+(1) § 2a ist mit der Maßgabe anzuwenden, dass dieser im Hinblick auf die Steuerbegünstigungen nach § 9 Absatz 2 und § 9c für im Zeitraum vom 1. Januar 2027 bis zum 31. Dezember 2027 entnommenen Strom keine Anwendung findet.
+
+(2) § 3 ist mit der Maßgabe anzuwenden, dass die Steuer vom 1. Januar 2027 bis zum 31. Dezember 2027 1,00 Euro für eine Megawattstunde beträgt.
+
+(3) § 9 Absatz 2 ist mit der Maßgabe anzuwenden, dass der ermäßigte Steuersatz von 11,42 Euro je Megawattstunde für im Zeitraum vom 1. Januar 2027 bis zum 31. Dezember 2027 entnommenen Strom keine Anwendung findet. Erlaubnisse nach § 9 Absatz 4 Satz 1 Nummer 2 in Verbindung mit § 9 Absatz 2 gelten fort, berechtigen in diesem Zeitraum jedoch nur zur Entnahme von nach § 3 versteuertem Strom.
+
+(4) § 9b Absatz 2 Satz 1 ist mit der Maßgabe anzuwenden, dass die Steuerentlastung für im Zeitraum vom 1. Januar 2027 bis zum 31. Dezember 2027 entnommenen Strom 0,50 Euro je Megawattstunde beträgt.
+
+(5) § 9c ist mit der Maßgabe anzuwenden, dass keine Steuerentlastung für im Zeitraum vom 1. Januar 2027 bis zum 31. Dezember 2027 entnommenen Strom gewährt wird.
+
 ### Anlage (weggefallen)

@@ -123,63 +123,89 @@ Der QR-Code nach Satz 2 Nummer 2 und der strukturierte Teil nach Satz 2 Nummer 3
 
 (1) Die §§ 2 und 6 Satz 1 sind auf EU-Taxameter nicht anzuwenden.
 
-(2) Mit dem Umschalten von der Betriebseinstellung „Kasse“ auf die Betriebseinstellung „Frei“ muss unmittelbar eine neue Transaktion im Sicherheitsmodul gestartet werden. Die Transaktion bei EU-Taxametern hat zu enthalten:
+(2) Für jede Aufzeichnung eines Geschäftsvorfalls oder anderen Vorgangs im Sinne des § 146a Absatz 1 Satz 1 der Abgabenordnung muss von EU-Taxametern unmittelbar eine neue Transaktion gestartet werden. Die Transaktion bei EU-Taxametern hat zu enthalten:
 
-- 1. die Zählwerksdaten, die allgemeinen Daten, die Preisdaten einer Fahrt und die Tarifdaten im Sinne des Anhangs IX Nummer 4 der Richtlinie 2014/32/EU,
+- 1. den Zeitpunkt des Vorgangsbeginns,
 
-- 2. den Zeitpunkt der Beendigung der Betriebseinstellung „Kasse“,
+- 2. eine eindeutige und fortlaufende Transaktionsnummer,
 
-- 3. eine eindeutige und fortlaufende Transaktionsnummer sowie
+- 3. einen eindeutigen und fortlaufenden Signaturzähler,
 
-- 4. die Prüfwerte.
+- 4. die Art des Vorgangs,
 
-Die Daten nach Satz 2 Nummer 2 bis 4 werden manipulationssicher durch das Sicherheitsmodul festgelegt. Die Transaktionsnummer muss so beschaffen sein, dass Lücken in den Transaktionsaufzeichnungen erkennbar sind.
+- 5. die Daten des Vorgangs,
+
+- 6. den Zeitpunkt der Vorgangsbeendigung oder des Vorgangsabbruchs,
+
+- 7. die Prüfwerte sowie
+
+- 8. die Seriennummer des EU-Taxameters und die Seriennummer der zertifizierten technischen Sicherheitseinrichtung.
+
+Die Daten nach Satz 2 Nummer 1, 2, 6 und 7 werden manipulationssicher durch das Sicherheitsmodul festgelegt. Die Transaktionsnummer muss so beschaffen sein, dass Lücken in den Transaktionsaufzeichnungen erkennbar sind. Die Daten des Vorgangs haben bei EU-Taxametern insbesondere zu enthalten:
+
+- 1. die Zählwerksdaten,
+
+- 2. die allgemeinen Daten,
+
+- 3. die Preisdaten einer Fahrt und
+
+- 4. die Tarifdaten im Sinne des Anhangs IX Nummer 4 der Richtlinie 2014/32/EU.
+
+Die Daten des Vorgangs können auf mehrere Transaktionen aufgeteilt werden.
 
 (3) Bei EU-Taxametern hat der Beleg mindestens zu enthalten:
 
-- 1. die allgemeinen Daten und die Preisdaten einer Fahrt im Sinne des Anhangs IX Nummer 4 der Richtlinie 2014/32/EU,
+- 1. die allgemeinen Daten, ohne die Konstante des Wegstreckensignalgebers, und die Preisdaten einer Fahrt im Sinne des Anhangs IX Nummer 4 zu der Richtlinie 2014/32/EU,
 
-- 2. den Zeitpunkt der Beendigung der Betriebseinstellung „Kasse“ nach Absatz 2 Satz 2 Nummer 2,
+- 2. die Transaktionsnummer nach Absatz 2 Satz 2 Nummer 2,
 
-- 3. die Transaktionsnummer nach Absatz 2 Satz 2 Nummer 3,
+- 3. den Zeitpunkt des Vorgangsbeginns nach Absatz 2 Satz 2 Nummer 1 sowie der Vorgangsbeendigung nach Absatz 2 Satz 2 Nummer 6,
 
-- 4. den Prüfwert der Vorgangsbeendigung nach Absatz 2 Satz 2 Nummer 4 und
+- 4. den Prüfwert der Vorgangsbeendigung nach Absatz 2 Satz 2 Nummer 7 und
 
-- 5. die Seriennummer des Sicherheitsmoduls.
+- 5. die Seriennummer des elektronischen Aufzeichnungssystems sowie die Seriennummer der zertifizierten technischen Sicherheitseinrichtung.
 
 § 6 Satz 2 bis 4 gilt entsprechend. Ein Beleg kann in Papierform oder mit Zustimmung des Belegempfängers elektronisch in einem standardisierten Datenformat ausgegeben werden.
 
 (4) Verfügt ein EU-Taxameter nicht über einen Belegdrucker, so besteht keine Belegausgabepflicht. In diesen Fällen kann der Beleg außerhalb des EU-Taxameters in Papierform oder mit Zustimmung des Belegempfängers elektronisch in einem standardisierten Datenformat ausgegeben werden; andere gesetzliche Vorgaben bleiben unberührt. Die umsatzsteuerlichen Anforderungen an eine Rechnung bleiben unberührt.
 
-(+++ § 7: Zur Anwendung vgl. § 9 +++)
+(+++ § 7: Zur Anwendung vgl. § 9 Abs. 1 +++)
 
 ### § 8 Anforderungen an Wegstreckenzähler
 
 (1) Die §§ 2 und 6 Satz 1 sind auf Wegstreckenzähler nicht anzuwenden.
 
-(2) Die Transaktion bei Wegstreckenzählern hat
+(2) Für jede Aufzeichnung eines Geschäftsvorfalls oder eines anderen Vorgangs im Sinne des § 146a Absatz 1 Satz 1 der Abgabenordnung muss vom Wegstreckenzähler eine Transaktion gestartet werden. Die Transaktion bei Wegstreckenzählern hat zu enthalten:
 
-- 1. die Zählwerksdaten und die allgemeinen Daten nach § 7 Absatz 2 Satz 2 Nummer 1,
+- 1. den Zeitpunkt des Vorgangsbeginns,
 
-- 2. die Preisdaten einer Fahrt nach § 7 Absatz 2 Satz 2 Nummer 1,
+- 2. eine eindeutige und fortlaufende Transaktionsnummer,
 
-- 3. eine eindeutige und fortlaufende Transaktionsnummer sowie
+- 3. einen eindeutigen und fortlaufenden Signaturzähler,
 
-- 4. die Prüfwerte
+- 4. die Art des Vorgangs,
 
-zu enthalten.
+- 5. die Daten des Vorgangs, insbesondere die Zählwerksdaten, die allgemeinen Daten sowie die Preisdaten einer Fahrt nach § 7 Absatz 2 Satz 5, soweit diese durch den Wegstreckenzähler erzeugt werden,
 
-Die Daten nach Satz 1 Nummer 1 und 2 sind nur aufzuzeichnen, soweit diese durch den Wegstreckenzähler erzeugt werden. Die Daten nach Satz 1 Nummer 3 und 4 werden manipulationssicher durch das Sicherheitsmodul festgelegt. Die Transaktionsnummer muss so beschaffen sein, dass Lücken in den Transaktionsaufzeichnungen erkennbar sind.
+- 6. den Zeitpunkt der Vorgangsbeendigung oder des Vorgangsabbruchs,
+
+- 7. die Prüfwerte sowie
+
+- 8. die Seriennummer des Wegstreckenzählers und die Seriennummer der zertifizierten technischen Sicherheitseinrichtung.
+
+Die Daten nach Satz 2 Nummer 1, 2, 6 und 7 werden manipulationssicher durch das Sicherheitsmodul festgelegt. Die Transaktionsnummer muss so beschaffen sein, dass Lücken in den Transaktionsaufzeichnungen erkennbar sind. Die Daten des Vorgangs nach Satz 2 Nummer 5 können auf mehrere Transaktionen aufgeteilt werden.
 
 (3) Bei Wegstreckenzählern hat der Beleg mindestens zu enthalten:
 
-- 1. die allgemeinen Daten und die Preisdaten einer Fahrt nach § 7 Absatz 3 Satz 1 Nummer 1, soweit diese durch den Wegstreckenzähler erzeugt werden,
+- 1. die Daten nach § 7 Absatz 3 Satz 1 Nummer 1, ohne die Konstante des Wegstreckensignalgebers, oder vergleichbare Daten, soweit diese durch den Wegstreckenzähler erzeugt werden,
 
-- 2. die Transaktionsnummer nach Absatz 2 Satz 1 Nummer 3,
+- 2. die Transaktionsnummer nach Absatz 2 Satz 2 Nummer 2,
 
-- 3. den Prüfwert der Vorgangsbeendigung nach Absatz 2 Satz 1 Nummer 4 und
+- 3. den Zeitpunkt des Vorgangsbeginns nach Absatz 2 Satz 2 Nummer 1 sowie der Vorgangsbeendigung nach Absatz 2 Satz 2 Nummer 6,
 
-- 4. die Seriennummer des Sicherheitsmoduls.
+- 4. den Prüfwert der Vorgangsbeendigung nach Absatz 2 Satz 2 Nummer 7 und
+
+- 5. die Seriennummer des elektronischen Aufzeichnungssystems sowie die Seriennummer der zertifizierten technischen Sicherheitseinrichtung.
 
 § 6 Satz 2 bis 4 gilt entsprechend. Ein Beleg kann in Papierform oder mit Zustimmung des Belegempfängers elektronisch in einem standardisierten Datenformat ausgegeben werden.
 

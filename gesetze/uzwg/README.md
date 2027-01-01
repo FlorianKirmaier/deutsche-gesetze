@@ -77,7 +77,7 @@ Vollzugsbeamte des Bundes nach diesem Gesetz sind
 
 - 1. die Polizeivollzugsbeamten des Bundes (§ 1 des Bundespolizeibeamtengesetzes vom 19. Juli 1960 - Bundesgesetzbl. I S. 569);
 
-- 2. die Beamten des Zollgrenzdienstes (Grenzaufsichtsdienst und Grenzabfertigungsdienst), des Zollfahndungsdienstes, des Bewachungs- und Begleitungsdienstes und die übrigen Beamten der Bundesfinanzbehörden, die mit Vollzugsaufgaben betraut sind;
+- 2. die mit Vollzugsaufgaben betrauten Beamten der Zollverwaltung und der übrigen Bundesfinanzbehörden;
 
 - 3. (weggefallen)
 
@@ -121,7 +121,7 @@ Bei Anwendung unmittelbaren Zwanges ist der Gebrauch von Schußwaffen nur gestat
 
 - 1. den Polizeivollzugsbeamten des Bundes (§ 1 des Bundespolizeibeamtengesetzes vom 19. Juli 1960 - Bundesgesetzbl. I S. 569);
 
-- 2. den Beamten des Grenzaufsichtsdienstes und denen des Grenzabfertigungsdienstes, wenn sie Grenzaufsichtsdienst verrichten, des Zollfahndungsdienstes und des Bewachungs- und Begleitungsdienstes;
+- 2. den Beamten der Zollverwaltung, die mit der Wahrnehmung der Aufgaben nach § 1 des Zollverwaltungsgesetzes, nach dem Schwarzarbeitsbekämpfungsgesetz, dem Zollkriminalitätsbekämpfungsgesetz oder dem Sanktionsdurchsetzungsgesetz betraut sind;
 
 - 3. (weggefallen)
 

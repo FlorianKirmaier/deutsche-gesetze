@@ -326,7 +326,7 @@ Für Satz 1 Nummer 2 und 3 gilt Absatz 1 Satz 4 entsprechend, und zwar unabhäng
 
 (1) Arbeitgeber, tatsächlich oder scheinbar beschäftigte Arbeitnehmer und Arbeitnehmerinnen, Auftraggeber von Dienst- oder Werkleistungen, Entleiher, tatsächlich oder scheinbar selbstständig tätige Personen und Dritte haben bei einer Prüfung nach § 2 Absatz 1 und 3
 
-- 1. die Prüfung zu dulden und dabei mitzuwirken, insbesondere für die Prüfung erhebliche Auskünfte zu erteilen, die in den §§ 3 und 4 genannten Unterlagen und Daten vorzulegen und die Nutzung der Datenverarbeitungssysteme oder die Übermittlung der mit Hilfe eines Datenverarbeitungssystems erstellten und gespeicherten Daten zu ermöglichen,
+- 1. die Prüfung zu dulden und dabei mitzuwirken, insbesondere für die Prüfung erhebliche Auskünfte zu erteilen, die in den §§ 3 und 4 genannten Unterlagen und Daten vorzulegen sowie diese gemäß Nummer 4 und § 5a zur Verfügung zu stellen und die Nutzung der Datenverarbeitungssysteme oder die Übermittlung der mit Hilfe eines Datenverarbeitungssystems erstellten und gespeicherten Unterlagen und Daten zu ermöglichen,
 
 - 2. in den Fällen des § 3 Absatz 1, 2 und 6 sowie des § 4 Absatz 1, 2 und 3 auch das Betreten der Grundstücke und der Geschäftsräume zu dulden,
 
@@ -352,7 +352,7 @@ Auskünfte, die die verpflichtete Person oder einen ihrer in § 15 der Abgabenor
 
 ### § 5a Elektronische Einsichtnahme in und Übermittlung von Unterlagen und Daten
 
-(1) Der Prüfbeteiligte hat den Behörden der Zollverwaltung die elektronische Einsichtnahme in seine in § 3 Absatz 1 Satz 2 Nummer 2 genannten Unterlagen und Daten an Amtsstelle zu ermöglichen. Der Zugang für die Einsichtnahme ist den Behörden der Zollverwaltung kostenlos zu ermöglichen. Der Zugriff auf die in Satz 1 genannten Unterlagen und Daten richtet sich nach Absatz 2.
+(1) Der Prüfbeteiligte hat den Behörden der Zollverwaltung auf Verlangen die elektronische Einsichtnahme in seine in § 3 Absatz 1 Satz 2 Nummer 2 genannten Unterlagen und Daten gemäß Satz 2 an Amtsstelle zu ermöglichen. Der Zugang für die Einsichtnahme ist den Behörden der Zollverwaltung kostenlos zu ermöglichen. Der Zugriff auf die in Satz 1 genannten Unterlagen und Daten richtet sich nach Absatz 2.
 
 (2) Der Prüfbeteiligte hat den Behörden der Zollverwaltung auf Verlangen Unterlagen und Daten elektronisch zu übermitteln, sofern dies für den Prüfbeteiligten technisch möglich ist. Der Prüfbeteiligte hat den Behörden der Zollverwaltung nach ihren Vorgaben die Daten in einem maschinell auswertbaren Format zu übermitteln. Werden zwischen dem Prüfbeteiligten und den Behörden der Zollverwaltung Daten übermittelt, die dem Sozialdatenschutz unterliegen, so sind diese Daten mit einem sicheren und mit den Behörden der Zollverwaltung abgestimmten Verfahren zu verschlüsseln. Sofern alle betroffenen Personen schriftlich eingewilligt haben, nachdem sie über die möglichen Folgen ihrer Einwilligung durch den Arbeitgeber belehrt worden sind, kann auf eine Verschlüsselung verzichtet werden. Der Nachweis der schriftlichen Einwilligung nach Satz 4 ist den Behörden der Zollverwaltung unaufgefordert elektronisch zu übermitteln. Eine elektronische Benachrichtigung über die Bereitstellung von Daten zur elektronischen Einsichtnahme oder über den Zugang elektronisch an die Behörden der Zollverwaltung übermittelter Daten darf auch ohne Verschlüsselung übermittelt werden.
 
@@ -368,7 +368,7 @@ Auskünfte, die die verpflichtete Person oder einen ihrer in § 15 der Abgabenor
 
 (1) Die Behörden der Zollverwaltung und die sie gemäß § 2 Absatz 4 unterstützenden Stellen sind verpflichtet, einander die für deren Prüfungen oder für die Zusammenarbeit nach Absatz 6 erforderlichen Informationen einschließlich personenbezogener Daten und die Ergebnisse der Prüfungen und Ermittlungen unverzüglich zu übermitteln, soweit deren Kenntnis für die Erfüllung der Aufgaben der Behörden oder Stellen erforderlich ist. Die Behörden der Zollverwaltung einerseits und die Strafverfolgungsbehörden und die Polizeivollzugsbehörden andererseits sind verpflichtet, einander die erforderlichen Informationen, einschließlich personenbezogener Daten, für die Verhütung und Verfolgung von Straftaten und Ordnungswidrigkeiten, die in Zusammenhang mit einem der in § 2 Abs. 1 genannten Prüfgegenstände stehen, zu übermitteln. An Strafverfolgungsbehörden und Polizeivollzugsbehörden sind darüber hinaus Informationen einschließlich personenbezogener Daten zu übermitteln, sofern tatsächliche Anhaltspunkte dafür vorliegen, dass diese Informationen für die Verhütung und Verfolgung von Straftaten, die nicht in Zusammenhang mit einem der in § 2 Abs. 1 genannten Prüfgegenstände stehen, erforderlich sind.
 
-(1a) Die Behörden der Zollverwaltung übermitteln dem Zollkriminalamt die zur Erfüllung seiner Aufgabe als Zentralstelle gemäß § 3 Absatz 7 Satz 1 Nummer 4 des Zollfahndungsdienstgesetzes erforderlichen Informationen einschließlich personenbezogener Daten.
+(1a) Die Behörden der Zollverwaltung übermitteln der Generalzolldirektion die zur Erfüllung ihrer Aufgabe als Zentralstelle gemäß § 3 Absatz 7 Satz 1 Nummer 4 des Zollkriminalitätsbekämpfungsgesetzes erforderlichen Informationen einschließlich personenbezogener Daten.
 
 (2) Die Behörden der Zollverwaltung dürfen zur Wahrnehmung ihrer Aufgaben nach § 2 Abs. 1 sowie zur Verfolgung von Straftaten oder Ordnungswidrigkeiten die Dateisysteme der Bundesagentur für Arbeit über erteilte Arbeitsgenehmigungen-EU und Zustimmungen zur Beschäftigung, über im Rahmen von Werkvertragskontingenten beschäftigte ausländische Arbeitnehmer und Arbeitnehmerinnen sowie über Leistungsempfänger nach dem Dritten Buch Sozialgesetzbuch automatisiert abrufen; die Strafverfolgungsbehörden sind zum automatisierten Abruf nur berechtigt, soweit dies zur Verfolgung von Straftaten oder Ordnungswidrigkeiten erforderlich ist. § 79 Abs. 2 bis 4 des Zehnten Buches Sozialgesetzbuch gilt entsprechend. Die Behörden der Zollverwaltung dürfen, soweit dies zur Durchführung von Prüfungen nach § 2 oder zur Verfolgung von Straftaten oder Ordnungswidrigkeiten, die mit einem der in § 2 genannten Prüfgegenstände zusammenhängen, erforderlich ist, Daten aus dem Dateisystem der Datenstelle nach § 150 Absatz 5 Satz 1 des Sechsten Buches Sozialgesetzbuch automatisiert abrufen. Die Behörden der Zollverwaltung dürfen, soweit dies zur Vorbereitung und Durchführung von Prüfungen nach § 2 Absatz 1 Satz 1 Nummer 2 und 3 und zur Verhütung und Verfolgung von Straftaten und Ordnungswidrigkeiten, die mit dieser Prüfungsaufgabe zusammenhängen, erforderlich ist, Daten aus folgenden Datenbeständen automatisiert abrufen:
 
@@ -474,7 +474,7 @@ Nach § 5 Absatz 3 Satz 1 in Verwahrung genommene Urkunden sind der Ausländerbe
 
 (1b) Absatz 1a gilt entsprechend für die in § 2 Absatz 3 genannten Behörden, sofern Anhaltspunkte dafür vorliegen, dass Schwarzarbeit im Sinne des § 1 Absatz 2 Satz 1 Nummer 4 und 5 geleistet wird.
 
-(2) Die Behörden der Zollverwaltung und die nach Landesrecht für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach diesem Gesetz zuständigen Behörden können zur Erfüllung ihrer Aufgaben nach § 2 Absatz 1 und 3 Auskunft verlangen von demjenigen, der geschäftsmäßig eigene oder fremde digitale Dienste nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes zur Nutzung bereithält oder den Zugang zur Nutzung vermittelt, über Bestandsdaten gemäß § 2 Absatz 2 Nummer 2 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes (§ 22 Absatz 1 Satz 1 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes). Die Auskunft nach Satz 1 darf nur verlangt werden, sofern im Einzelfall bei der Veröffentlichung von Angeboten oder Werbemaßnahmen ohne Angabe von Name und Anschrift tatsächliche Anhaltspunkte für Schwarzarbeit oder illegale Beschäftigung nach § 1 vorliegen und die zu erhebenden Daten zur Identifizierung des Auftraggebers erforderlich sind, um Schwarzarbeit oder illegale Beschäftigung aufzudecken. Die Auskunft darf auch anhand einer zu einem bestimmten Zeitpunkt zugewiesenen Internetprotokoll-Adresse verlangt werden (§ 22 Absatz 1 Satz 3 und 4 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes), wenn tatsächliche Anhaltspunkte dafür vorliegen, dass die betroffene Person Nutzer des digitalen Dienstes ist, bei dem die Daten erhoben werden sollen, mit der Maßgabe, dass ein Auskunftsverlangen die Verhütung einer Straftat nach den §§ 10, 10a oder 11 dieses Gesetzes oder § 266a des Strafgesetzbuches voraussetzt. Die rechtlichen und tatsächlichen Grundlagen des Auskunftsverlangens sind aktenkundig zu machen.
+(2) Die Behörden der Zollverwaltung und die nach Landesrecht für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach diesem Gesetz zuständigen Behörden können zur Erfüllung ihrer Aufgaben nach § 2 Absatz 1 und 3 Auskunft verlangen von demjenigen, der geschäftsmäßig eigene oder fremde digitale Dienste nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes zur Nutzung bereithält oder den Zugang zur Nutzung vermittelt, über Bestandsdaten gemäß § 2 Absatz 2 Nummer 2 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes (§ 22 Absatz 1 Satz 1 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes). Die Auskunft nach Satz 1 darf nur verlangt werden, sofern im Einzelfall bei der Veröffentlichung von Angeboten oder Werbemaßnahmen ohne Angabe von Name und Anschrift tatsächliche Anhaltspunkte für Schwarzarbeit oder illegale Beschäftigung nach § 1 vorliegen und die zu erhebenden Daten zur Identifizierung des Auftraggebers erforderlich sind, um Schwarzarbeit oder illegale Beschäftigung aufzudecken. Die Auskunft darf auch anhand einer zu einem bestimmten Zeitpunkt zugewiesenen Internetprotokoll-Adresse verlangt werden (§ 22 Absatz 1 Satz 3 und 4 des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes), wenn tatsächliche Anhaltspunkte dafür vorliegen, dass die betroffene Person Nutzer des digitalen Dienstes ist, bei dem die Daten erhoben werden sollen, mit der Maßgabe, dass ein Auskunftsverlangen die Verhütung einer Straftat nach den §§ 9, 10, 10a oder 11 dieses Gesetzes oder § 266a des Strafgesetzbuches voraussetzt. Die rechtlichen und tatsächlichen Grundlagen des Auskunftsverlangens sind aktenkundig zu machen.
 
 (3) Die betroffene Person ist in den Fällen des Absatzes 2 Satz 3 über die Beauskunftung zu benachrichtigen. Die Benachrichtigung erfolgt, soweit und sobald hierdurch der Zweck der Auskunft nicht vereitelt wird. Sie unterbleibt, wenn ihr überwiegende schutzwürdige Belange Dritter oder der betroffenen Person selbst entgegenstehen. Wird die Benachrichtigung nach Satz 2 zurückgestellt oder nach Satz 3 von ihr abgesehen, sind die Gründe aktenkundig zu machen.
 
@@ -510,7 +510,7 @@ Nach § 5 Absatz 3 Satz 1 in Verwahrung genommene Urkunden sind der Ausländerbe
 
 - 3. entgegen
 
-  - a) § 5 Absatz 1 Satz 1 Nummer 1 oder
+  - a) § 5 Absatz 1 Satz 1 Nummer 1 oder 2
 
   - b) § 5 Absatz 4 Satz 1
 
@@ -520,7 +520,7 @@ Nach § 5 Absatz 3 Satz 1 in Verwahrung genommene Urkunden sind der Ausländerbe
 
 - 5. entgegen § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe b eine dort genannte Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bereitstellt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
 
-- 6. entgegen § 5 Absatz 1 Satz 1 Nummer 4 die Einsicht in eine dort genannte Unterlage nicht, nicht richtig oder nicht rechtzeitig ermöglicht,
+- 6. (weggefallen)
 
 - 7. entgegen § 5 Absatz 3 Satz 1 ein dort genanntes Dokument nicht oder nicht rechtzeitig vorlegt,
 
@@ -538,7 +538,7 @@ Nach § 5 Absatz 3 Satz 1 in Verwahrung genommene Urkunden sind der Ausländerbe
 
 und dadurch Schwarzarbeit im Sinne des § 1 Absatz 2 oder illegale Beschäftigung im Sinne des § 1 Absatz 3 ermöglicht.
 
-(5) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 4 mit einer Geldbuße bis zu hunderttausend Euro, in den Fällen des Absatzes 1 Nummer 1 Buchstabe d und e und Nummer 2 sowie in den Fällen des Absatzes 3 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 2 Nummer 3 Buchstabe a und Nummer 9 mit einer Geldbuße bis zu dreißigtausend Euro, in den Fällen des Absatzes 2 Nummer 1 und 8 mit einer Geldbuße bis zu fünftausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu tausend Euro geahndet werden.
+(5) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 4 mit einer Geldbuße bis zu einhunderttausend Euro, in den Fällen der Absätze 1 und 3 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 2 Nummer 3 Buchstabe a, Nummer 4, 5 und 9 mit einer Geldbuße bis zu dreißigtausend Euro, in den Fällen des Absatzes 2 Nummer 1 und 8 mit einer Geldbuße bis zu fünftausend Euro und in den übrigen Fällen des Absatzes 2 mit einer Geldbuße bis zu eintausend Euro geahndet werden.
 
 (6) Absatz 1 findet keine Anwendung für nicht nachhaltig auf Gewinn gerichtete Dienst- oder Werkleistungen, die
 
@@ -564,7 +564,7 @@ erbracht werden. Als nicht nachhaltig auf Gewinn gerichtet gilt insbesondere ein
 
 ### § 9 Strafvorschriften
 
-(1) Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer eine in § 8 Absatz 4 bezeichnete Handlung begeht und gewerbsmäßig oder als Mitglied einer Bande handelt, die sich zur fortgesetzten Begehung solcher Taten verbunden hat.
+Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer eine in § 8 Absatz 4 bezeichnete Handlung begeht und gewerbsmäßig oder als Mitglied einer Bande handelt, die sich zur fortgesetzten Begehung solcher Taten verbunden hat.
 
 ### § 10 Beschäftigung von Ausländerinnen und Ausländern ohne Genehmigung, Aufenthaltstitel, Erlaubnis oder Berechtigung und zu ungünstigen Arbeitsbedingungen
 
@@ -588,7 +588,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer en
 
   - b) § 404 Abs. 2 Nr. 4 des Dritten Buches Sozialgesetzbuch,
 
-  - c) § 98 Absatz 2b Nummer 1 des Aufenthaltsgesetzes oder
+  - c) § 98 Absatz 2a Nummer 1 des Aufenthaltsgesetzes oder
 
   - d) § 98 Abs. 3 Nr. 1 des Aufenthaltsgesetzes
 
@@ -706,19 +706,19 @@ Besteht bei den Behörden der Zollverwaltung Unsicherheit darüber, ob ein Ermit
 
 ### § 14c Sachliche und örtliche Zuständigkeit bei der selbstständigen Durchführung von Ermittlungsverfahren
 
-(1) Sachlich zuständig für die Durchführung des selbstständigen Ermittlungsverfahrens nach § 14a ist das Hauptzollamt.
+(1) Sachlich zuständig für die Durchführung des selbstständigen Ermittlungsverfahrens nach § 14a ist die Zolldirektion.
 
-(2) Örtlich zuständig für die Durchführung des selbstständigen Ermittlungsverfahrens ist das Hauptzollamt,
+(2) Örtlich zuständig für die Durchführung des selbstständigen Ermittlungsverfahrens ist diejenige Zolldirektion,
 
-- 1. in dessen Bezirk die Straftat begangen oder entdeckt worden ist,
+- 1. in deren Bezirk die Straftat begangen oder entdeckt worden ist,
 
-- 2. das zum Zeitpunkt der Einleitung des Ermittlungsverfahrens für die Prüfung gemäß § 2 Absatz 1 zuständig ist oder
+- 2. die zum Zeitpunkt der Einleitung des Ermittlungsverfahrens für die Prüfung gemäß § 2 Absatz 1 zuständig ist oder
 
-- 3. in dessen Bezirk der Beschuldigte zum Zeitpunkt der Einleitung des Ermittlungsverfahrens seinen Wohnsitz hat; hat der Beschuldigte im räumlichen Geltungsbereich dieses Gesetzes keinen Wohnsitz, so wird die Zuständigkeit durch den Ort des gewöhnlichen Aufenthalts bestimmt.
+- 3. in deren Bezirk der Beschuldigte zum Zeitpunkt der Einleitung des Ermittlungsverfahrens seinen Wohnsitz hat; hat der Beschuldigte keinen Wohnsitz im räumlichen Geltungsbereich dieses Gesetzes, so wird die Zuständigkeit durch den Ort des gewöhnlichen Aufenthalts bestimmt.
 
-Sind nach Satz 1 mehrere Hauptzollämter zuständig, so gebührt der Vorzug demjenigen Hauptzollamt, das wegen der Tat zuerst ein Strafverfahren eingeleitet hat. Auf Ersuchen dieses Hauptzollamts hat ein anderes zuständiges Hauptzollamt die Strafsache zu übernehmen, wenn dies für die Ermittlungen sachdienlich erscheint. In Zweifelsfällen entscheidet die Zentralstelle.
+Sind nach Satz 1 mehrere Zolldirektionen zuständig, so gebührt der Vorzug derjenigen Zolldirektion, die wegen der Tat zuerst ein Strafverfahren eingeleitet hat. Auf Ersuchen dieser Zolldirektion hat eine andere zuständige Zolldirektion die Strafsache zu übernehmen, wenn dies für die Ermittlungen sachdienlich erscheint. In Zweifelsfällen entscheidet die Zentralstelle.
 
-(3) Ändert sich in den Fällen des Absatzes 2 Satz 1 Nummer 3 der Wohnsitz oder der Ort des gewöhnlichen Aufenthalts des Beschuldigten nach Einleitung des Ermittlungsverfahrens, so ist auch das Hauptzollamt örtlich zuständig, in dessen Bezirk der neue Wohnsitz oder Ort des gewöhnlichen Aufenthalts liegt.
+(3) Ändert sich in den Fällen des Absatzes 2 Satz 1 Nummer 3 der Wohnsitz oder der Ort des gewöhnlichen Aufenthalts des Beschuldigten nach Einleitung des Ermittlungsverfahrens, so ist auch die Zolldirektion örtlich zuständig, in deren Bezirk der neue Wohnsitz oder Ort des gewöhnlichen Aufenthalts liegt.
 
 ## Abschnitt 5 – Datenschutz
 
@@ -834,7 +834,7 @@ Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit
 
 - 10. die Träger nach dem Zwölften Buch Sozialgesetzbuch zur Durchführung von Ordnungswidrigkeitenverfahren wegen Leistungsmissbrauchs und für die damit zusammenhängende Leistungsbearbeitung nach dem Zwölften Buch Sozialgesetzbuch oder
 
-- 11. das Zollkriminalamt zur Erfüllung seiner Aufgaben nach § 3 Absatz 7 Satz 1 Nummer 3 und 4 des Zollfahndungsdienstgesetzes.
+- 11. die Generalzolldirektion zur Erfüllung ihrer Aufgaben nach § 3 Absatz 7 Satz 1 Nummer 3 und 4 des Zollkriminalitätsbekämpfungsgesetzes.
 
 Soweit durch eine Übermittlung von Daten die Gefährdung des Untersuchungszwecks eines Ermittlungsverfahrens zu besorgen ist, kann die für dieses Verfahren zuständige Behörde der Zollverwaltung oder die zuständige Staatsanwaltschaft anordnen, dass keine Übermittlung von Daten erfolgen darf. § 480 Absatz 1 Satz 1 und 2 der Strafprozessordnung findet Anwendung, wenn die Daten Verfahren betreffen, die zu einem Strafverfahren geführt haben.
 
@@ -908,7 +908,7 @@ In öffentlich-rechtlichen Streitigkeiten über Verwaltungshandeln der Behörden
 
 (1) Die Generalzolldirektion ist die Zentralstelle der Behörden der Zollverwaltung für die Bekämpfung der Schwarzarbeit und der illegalen Beschäftigung (Zentralstelle).
 
-(2) Die Zentralstelle unterstützt die Hauptzollämter insbesondere
+(2) Die Zentralstelle unterstützt die Zolldirektionen insbesondere
 
 - 1. bei der Koordinierung der Prüfungs- und Ermittlungsverfahren sowie eingehender Ersuchen,
 
@@ -920,23 +920,23 @@ In öffentlich-rechtlichen Streitigkeiten über Verwaltungshandeln der Behörden
 
 Die Zentralstelle kann personenbezogene Daten verarbeiten, soweit dies zur Erfüllung der Aufgaben nach Satz 1 erforderlich ist und dieses Gesetz oder andere Vorschriften keine zusätzlichen Voraussetzungen vorsehen.
 
-(3) Die Zentralstelle kann den Hauptzollämtern zur Wahrnehmung ihrer Aufgaben und Befugnisse nach diesem Gesetz Weisungen erteilen.
+(3) Die Zentralstelle kann den Zolldirektionen zur Wahrnehmung ihrer Aufgaben und Befugnisse nach diesem Gesetz Weisungen erteilen.
 
 (4) Die Zentralstelle erstellt Statistiken über die Bekämpfung der Schwarzarbeit und der illegalen Beschäftigung nach diesem Gesetz. Die Zentralstelle hat die einheitliche und termingerechte Erstellung von Statistiken sicherzustellen, die Ergebnisse der Statistiken in angemessener Gliederung über das Internet zu veröffentlichen sowie die Daten der Statistiken zu analysieren.
 
 ### § 25 Zentrales Risikomanagement
 
-(1) Die Zentralstelle nimmt für die Hauptzollämter die Aufgaben des zentralen Risikomanagements für die Bekämpfung der Schwarzarbeit und illegalen Beschäftigung wahr. Die Zentralstelle arbeitet bei ihren Aufgaben des zentralen Risikomanagements mit den in § 2 Absatz 4 genannten Stellen sowie mit den Stellen, die für deren Datenhaltung verantwortlich sind, zusammen. Grundsätze dieser Zusammenarbeit werden im gegenseitigen Einvernehmen geregelt.
+(1) Die Zentralstelle nimmt für die Zolldirektionen die Aufgaben des zentralen Risikomanagements für die Bekämpfung der Schwarzarbeit und illegalen Beschäftigung wahr. Die Zentralstelle arbeitet bei ihren Aufgaben des zentralen Risikomanagements mit den in § 2 Absatz 4 genannten Stellen sowie mit den Stellen, die für deren Datenhaltung verantwortlich sind, zusammen. Grundsätze dieser Zusammenarbeit werden im gegenseitigen Einvernehmen geregelt.
 
 (2) Ziel des zentralen Risikomanagements ist die systematische Ermittlung von Risiken für das Auftreten von Schwarzarbeit und illegaler Beschäftigung und die Anwendung aller für die Risikobegrenzung erforderlichen Maßnahmen. Ein Risiko für das Auftreten von Schwarzarbeit und illegaler Beschäftigung liegt vor, wenn es nach objektiven Indikatoren wahrscheinlich ist, dass Schwarzarbeit nach § 1 Absatz 2 geleistet oder illegale Beschäftigung nach § 1 Absatz 3 ausgeübt wird (Risikoindikatoren). Als Risikoindikatoren für Schwarzarbeit und illegale Beschäftigung kommen insbesondere Auffälligkeiten und Anomalien im Zusammenhang mit der Beschäftigten- oder der Lohnstruktur, der Arbeitszeit, dem Umsatz oder dem Gewinn in Unternehmen oder der Art der Dienst- und Werkleistungen in Betracht. Von den Risikoindikatoren werden branchenabhängige Parameter als Werte abgeleitet, bei deren Über- oder Unterschreiten, abhängig vom Risikoindikator, ein erhöhtes Risiko für das Auftreten von Schwarzarbeit und illegaler Beschäftigung gegeben ist (Risikoparameter).
 
 (3) Zu den Aufgaben des zentralen Risikomanagements gehören insbesondere
 
-- 1. das Erheben von nach Absatz 4 erforderlichen Informationen einschließlich personenbezogener Daten bei den Hauptzollämtern sowie im gegenseitigen Einvernehmen bei den jeweils betroffenen in § 2 Absatz 4 genannten Stellen und den Stellen, die für deren Datenhaltung verantwortlich sind,
+- 1. das Erheben von nach Absatz 4 erforderlichen Informationen einschließlich personenbezogener Daten bei den Zolldirektionen sowie im gegenseitigen Einvernehmen bei den jeweils betroffenen in § 2 Absatz 4 genannten Stellen und den Stellen, die für deren Datenhaltung verantwortlich sind,
 
 - 2. die Analyse und Bewertung der erhobenen Informationen einschließlich personenbezogener Daten hinsichtlich der Risiken für das Auftreten von Schwarzarbeit und illegaler Beschäftigung,
 
-- 3. die Übermittlung der aus der Analyse und Bewertung gewonnenen Risikohinweise an die Hauptzollämter, die im Sinne des § 2 Absatz 5 Satz 4 bei der Auswahl der zu prüfenden Sachverhalte zu berücksichtigen sind, und
+- 3. die Übermittlung der aus der Analyse und Bewertung gewonnenen Risikohinweise an die Zolldirektionen, die im Sinne des § 2 Absatz 5 Satz 4 bei der Auswahl der zu prüfenden Sachverhalte zu berücksichtigen sind, und
 
 - 4. die Überwachung und Überprüfung des Risikomanagementprozesses und seiner Ergebnisse.
 

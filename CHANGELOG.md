@@ -2,6 +2,266 @@
 
 Was sich wann im Spiegel geändert hat. Automatisch erzeugt.
 
+## 2027-01-01
+
+### Neu (18)
+
+- [BASAPrV](gesetze/basaprv/) – Verordnung über die Durchführung der Abschlussprüfung in den staatlich anerkannten Ausbildungsberufen des öffentlichen Dienstes im Aufgabenbereich des Bundesamtes für Soziale Sicherung
+- [BMASAV](gesetze/bmasav/) – Verordnung zur Umsetzung von § 27 Absatz 7 Satz 1 des Bundesbeamtengesetzes im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales
+- [BMIPAktErmV 2027](gesetze/bmipaktermv_2027/) – Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums des Innern
+- [BMJVAV](gesetze/bmjvav/) – Verordnung zur Umsetzung von § 27 Absatz 7 Satz 1 des Bundesbeamtengesetzes im Geschäftsbereich des Bundesministeriums der Justiz und für Verbraucherschutz
+- [BMVgBVerfPAktV](gesetze/bmvgbverfpaktv/) – Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums der Verteidigung
+- [EinglMV 2027](gesetze/einglmv_2027/) – Verordnung über andere und ergänzende Maßstäbe zur Verteilung der Mittel für Eingliederungsleistungen und für Verwaltungskosten zur Durchführung der Grundsicherung für Arbeitsuchende im Jahr 2027
+- [ERPWiPlanG 2027](gesetze/erpwiplang_2027/) – Gesetz über die Feststellung des Wirtschaftsplans des ERP-Sondervermögens für das Jahr 2027
+- [EStSchlEV 2027](gesetze/estschlev_2027/) – Verordnung über die Ermittlung der Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Einkommensteuer für die Jahre 2027, 2028 und 2029
+- [FrühStRG](gesetze/fr_hstrg/) – Gesetz zur Förderung des frühen Aufbaus einer privaten Altersvorsorge
+- [FrZCuxAufhG](gesetze/frzcuxaufhg/) – Gesetz zur Aufhebung der Freizone Cuxhaven
+- [GKHV](gesetze/gkhv/) – Verordnung zur Verwendung von Kommunikationshilfen für Personen mit Hör- oder Sprachbehinderung in Gerichtsverfahren
+- [HG 2027](gesetze/hg_2027/) – Gesetz über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027
+- [ITKV](gesetze/itkv/) – Verordnung über IT-Komponenten für die elektronische Abwicklung von Verwaltungsverfahren
+- [KHPV](gesetze/khpv/) – Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen
+- [KSAbg2027V](gesetze/ksabg2027v/) – Künstlersozialabgabe-Verordnung 2027
+- [SGB7§178Abs1V 4](gesetze/sgb7_178abs1v_4/) – Vierte Verordnung zur Neufestsetzung der Neurenten-Faktoren nach § 178 Absatz 1 des Siebten Buches Sozialgesetzbuch
+- [SVBezGrV 2027](gesetze/svbezgrv_2027/) – Verordnung über maßgebende Rechengrößen der Sozialversicherung für 2027
+- [UStSchlFestV 2027](gesetze/ustschlfestv_2027/) – Verordnung über die Festsetzung der Länderschlüsselzahlen und die Ermittlung der Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Umsatzsteuer nach § 5a des Gemeindefinanzreformgesetzes für die Jahre 2027, 2028 und 2029
+
+### Geändert (204)
+
+- [AÜG](gesetze/a_g/) – Gesetz zur Regelung der Arbeitnehmerüberlassung — zuletzt geändert durch Art. 10 G v. 22.12.2025 I Nr. 369
+- [AEntG 2009](gesetze/aentg_2009/) – Gesetz über zwingende Arbeitsbedingungen für grenzüberschreitend entsandte und für regelmäßig im Inland beschäftigte Arbeitnehmer und Arbeitnehmerinnen — Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
+- [AgrStatV 2015](gesetze/agrstatv_2015/) – Verordnung zur Aussetzung und Ergänzung von Merkmalen sowie zur Einschränkung des Kreises der zu Befragenden nach dem Agrarstatistikgesetz — Zuletzt geändert durch Art. 1 V v. 4.8.2026 I Nr. 234
+- [AktG](gesetze/aktg/) – Aktiengesetz — Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 361
+- [AlkopopStG](gesetze/alkopopstg/) – Gesetz über die Erhebung einer Sondersteuer auf alkoholhaltige Süßgetränke (Alkopops) zum Schutz junger Menschen — Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 393
+- [AlkStG](gesetze/alkstg/) – Alkoholsteuergesetz — Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 393
+- [AlkStV](gesetze/alkstv/) – Verordnung zur Durchführung des Alkoholsteuergesetzes — Zuletzt geändert durch Art. 10 G v. 24.10.2022 I 1838
+- [AltTZG 1996](gesetze/alttzg_1996/) – Altersteilzeitgesetz — Zuletzt geändert durch Art. 11 Abs. 10 G v. 16.4.2026 I Nr. 107
+- [AltvDV](gesetze/altvdv/) – Verordnung zur Durchführung der steuerlichen Vorschriften des Einkommensteuergesetzes zur Altersvorsorge und zum Rentenbezugsmitteilungsverfahren sowie zum weiteren Datenaustausch mit der zentralen Stelle — zuletzt geändert durch Art. 7 G v. 8.12.2026 I Nr. 371
+- [AltZertG](gesetze/altzertg/) – Gesetz über die Zertifizierung von Altersvorsorge- und Basisrentenverträgen — Zuletzt geändert durch Art. 6 G v. 8.12.2026 I Nr. 371
+- [AMG 1976](gesetze/amg_1976/) – Gesetz über den Verkehr mit Arzneimitteln — zuletzt geändert durch Art. 5 G v. 14.12.2026 I Nr. 383
+- [AMPreisV](gesetze/ampreisv/) – Arzneimittelpreisverordnung — Zuletzt geändert durch Art. 2 V v. 16.9.2026 I Nr. 266
+- [AO 1977](gesetze/ao_1977/) – Abgabenordnung — zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 320
+- [AOEG 1977](gesetze/aoeg_1977/) – Einführungsgesetz zur Abgabenordnung — Zuletzt geändert durch Art. 4 G v. 29.6.2026 I Nr. 197
+- [ApoBetrO 1987](gesetze/apobetro_1987/) – Verordnung über den Betrieb von Apotheken — zuletzt geändert durch Art. 1 V v. 16.9.2026 I Nr. 266
+- [ArbGG](gesetze/arbgg/) – Arbeitsgerichtsgesetz — zuletzt geändert durch Art. 11 G v. 22.10.2026 I Nr. 321
+- [ArbSchG](gesetze/arbschg/) – Gesetz über die Durchführung von Maßnahmen des Arbeitsschutzes zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Beschäftigten bei der Arbeit — Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369
+- [ASchulG](gesetze/aschulg/) – Gesetz über die Förderung Deutscher Auslandsschulen — Geändert durch Art. 13 G v. 21.12.2026 I Nr. 393
+- [ASG](gesetze/asg/) – Gesetz zur Sicherstellung von Arbeitsleistungen für Zwecke der Verteidigung einschließlich des Schutzes der Zivilbevölkerung — Zuletzt geändert durch Art. 13 G v. 22.12.2025 I Nr. 370
+- [ASiG](gesetze/asig/) – Gesetz über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte für Arbeitssicherheit — Zuletzt geändert durch Art. 3 Abs. 5 G v. 20.4.2013 I 868
+- [AsylbLG](gesetze/asylblg/) – Asylbewerberleistungsgesetz — zuletzt geändert durch Art. 11 G v. 21.12.2026 I Nr. 393
+- [ATDG](gesetze/atdg/) – Gesetz zur Errichtung einer standardisierten zentralen Antiterrordatei von Polizeibehörden und Nachrichtendiensten von Bund und Ländern — Zuletzt geändert durch Art. 12 Abs. 6 G v. 22.10.2026 I Nr. 318
+- [AufenthG 2004](gesetze/aufenthg_2004/) – Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet — zuletzt geändert durch Art. 23 Abs. 11 G v. 21.12.2026 I Nr. 432
+- [AusglMechV 2015](gesetze/ausglmechv_2015/) – Verordnung zur Durchführung des Erneuerbare-Energien-Gesetzes und des Windenergie-auf-See-Gesetzes — Zuletzt geändert durch Art. 5 G v. 21.2.2025 I Nr. 51
+- [AuslPflKrGewQSG](gesetze/auslpflkrgewqsg/) – Gesetz zur Sicherung der Qualität der Gewinnung von Pflegekräften aus dem Ausland — Geändert durch Art. 9a G v. 22.12.2025 I Nr. 371
+- [AZRG](gesetze/azrg/) – Gesetz über das Ausländerzentralregister — Zuletzt geändert durch Art. 23 Abs. 7 G v. 21.12.2026 I Nr. 432
+- [AZRG-DV](gesetze/azrg-dv/) – Verordnung zur Durchführung des Gesetzes über das Ausländerzentralregister — Zuletzt geändert durch Art. 12 Abs. 8 G v. 22.10.2026 I Nr. 318
+- [BAB-KAbgV](gesetze/bab-kabgv/) – Verordnung über Höhe und Erhebung der Konzessionsabgabe für das Betreiben eines Nebenbetriebs an der Bundesautobahn — Zuletzt geändert durch Art. 12 Abs. 1 G v. 21.12.2026 I Nr. 412
+- [BArtSchV 2005](gesetze/bartschv_2005/) – Verordnung zum Schutz wild lebender Tier- und Pflanzenarten — Zuletzt geändert durch Art. 10 G v. 21.1.2013 I 95
+- [BattDG](gesetze/battdg/) – Gesetz zur Durchführung der Verordnung (EU) 2023/1542 betreffend Batterien und Altbatterien — Geändert durch Art. 2 G v. 25.11.2025 I Nr. 286
+- [BBauG](gesetze/bbaug/) – Baugesetzbuch — zuletzt geändert durch Art. 8 Abs. 2 G v. 23.7.2026 I Nr. 226
+- [BBesG](gesetze/bbesg/) – Bundesbesoldungsgesetz — Zuletzt geändert durch Art. 12 Abs. 18 G v. 22.10.2026 I Nr. 318
+- [BEEG](gesetze/beeg/) – Gesetz zum Elterngeld und zur Elternzeit — zuletzt geändert durch Art. 19 Abs. 2 G v. 22.12.2025 I Nr. 370
+- [BEHV](gesetze/behv/) – Verordnung zur Durchführung des Brennstoffemissionshandelsgesetzes — Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 359
+- [BeitrVV](gesetze/beitrvv/) – Verordnung über die Berechnung, Zahlung, Weiterleitung, Abrechnung und Prüfung des Gesamtsozialversicherungsbeitrages — Zuletzt geändert durch Art. 23 G v. 22.12.2025 I Nr. 355
+- [BetrAVG](gesetze/betravg/) – Gesetz zur Verbesserung der betrieblichen Altersversorgung — Zuletzt geändert durch Art. 9 Abs. 2 G v. 25.9.2026 I Nr. 275
+- [BGB](gesetze/bgb/) – Bürgerliches Gesetzbuch — zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 410
+- [BHO](gesetze/bho/) – Bundeshaushaltsordnung — Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393
+- [BImSchG](gesetze/bimschg/) – Gesetz zum Schutz vor schädlichen Umwelteinwirkungen durch Luftverunreinigungen, Geräusche, Erschütterungen und ähnliche Vorgänge — zuletzt geändert durch Art. 3 G v. 18.6.2026 I Nr. 183
+- [BImSchV 36](gesetze/bimschv_36/) – Sechsunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes — Zuletzt geändert durch Art. 4 G v. 1.6.2026 I Nr. 163
+- [BImSchV 37 2024](gesetze/bimschv_37_2024/) – Siebenunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Rohstoffen auf die Treibhausgasquote und zur Anrechnung auf die Verpflichtung nach Artikel 4 in Verbindung mit Anhang I der Verordnung (EU) 2023/2405) — Zuletzt geändert durch Art. 2 G v. 1.6.2026 I Nr. 163
+- [BImSchV 38 2017](gesetze/bimschv_38_2017/) – Achtunddreißigste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes — Zuletzt geändert durch Art. 3 G v. 1.6.2026 I Nr. 163
+- [BinSchG](gesetze/binschg/) – Gesetz über die Aufgaben des Bundes auf dem Gebiet der Binnenschiffahrt — Zuletzt geändert durch Art. 8 G v. 22.10.2026 I Nr. 320
+- [BKAG 2018](gesetze/bkag_2018/) – Gesetz über das Bundeskriminalamt und die Zusammenarbeit des Bundes und der Länder in kriminalpolizeilichen Angelegenheiten — Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 364
+- [BMDVBeihÜbertrAnO](gesetze/bmdvbeih_bertrano/) – Anordnung des Bundesministeriums für Digitales und Verkehr zur Übertragung von Zuständigkeiten in Angelegenheiten der Beihilfe auf die Postbeamtenkrankenkasse — Geändert durch Art. 1 AnO v. 22.12.2026 I Nr. 435
+- [BMG](gesetze/bmg/) – Bundesmeldegesetz — Zuletzt geändert durch Art. 10 G v. 22.7.2026 I Nr. 222
+- [BNatSchG 2009](gesetze/bnatschg_2009/) – Gesetz über Naturschutz und Landschaftspflege — Zuletzt geändert durch Art. 2 G v. 30.9.2026 I Nr. 286
+- [BPersVG 2021](gesetze/bpersvg_2021/) – Bundespersonalvertretungsgesetz — Zuletzt geändert durch Art. 13 G v. 9.1.2026 I Nr. 7
+- [BPflV 1994](gesetze/bpflv_1994/) – Verordnung zur Regelung der Krankenhauspflegesätze — Zuletzt geändert durch Art. 3c G v. 14.12.2026 I Nr. 383
+- [BVFG](gesetze/bvfg/) – Gesetz über die Angelegenheiten der Vertriebenen und Flüchtlinge — zuletzt geändert durch Art. 12 Abs. 1 G v. 29.6.2026 I Nr. 197
+- [BwFinSVermG](gesetze/bwfinsvermg/) – Gesetz zur Finanzierung der Bundeswehr und zur Errichtung eines „Sondervermögens Bundeswehr“ — Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 393
+- [BZRG](gesetze/bzrg/) – Gesetz über das Zentralregister und das Erziehungsregister — zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199
+- [CWÜAG](gesetze/cw_ag/) – Ausführungsgesetz zu dem Übereinkommen vom 13. Januar 1993 über das Verbot der Entwicklung, Herstellung, Lagerung und des Einsatzes chemischer Waffen und über die Vernichtung solcher Waffen — Zuletzt geändert durch Art. 1 G v. 27.2.2024 I Nr. 71
+- [DiPAV](gesetze/dipav/) – Verordnung zur Prüfung der Erstattungsfähigkeit digitaler Pflegeanwendungen nach dem Elften Buch Sozialgesetzbuch — Zuletzt geändert durch Art. 1 V v. 22.6.2026 I Nr. 190
+- [DRKG 2008](gesetze/drkg_2008/) – Gesetz über das Deutsche Rote Kreuz und andere freiwillige Hilfsgesellschaften im Sinne der Genfer Rotkreuz-Abkommen — Zuletzt geändert durch Art. 10 G v. 28.10.2025 I Nr. 259
+- [EEG 2014](gesetze/eeg_2014/) – Gesetz für den Ausbau erneuerbarer Energien — Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 425
+- [EESDG](gesetze/eesdg/) – Gesetz zur Durchführung des Einreise-/Ausreisesystems nach der Verordnung (EU) 2017/2226 — Zuletzt geändert durch Art. 23 Abs. 12 G v. 21.12.2026 I Nr. 432
+- [EF-VO 2008](gesetze/ef-vo_2008/) – Verordnung über die Einfuhrabgabenfreiheit von Waren im persönlichen Gepäck von Reisenden
+- [EGovG](gesetze/egovg/) – Gesetz zur Förderung der elektronischen Verwaltung — Zuletzt geändert durch Art. 11 G v. 2.12.2025 I Nr. 301
+- [EHV 2030/2](gesetze/ehv_2030_2/) – Verordnung zur Durchführung des Treibhausgas-Emissionshandelsgesetzes in der Handelsperiode 2021 bis 2030
+- [EKFG](gesetze/ekfg/) – Gesetz zur Errichtung eines Sondervermögens „Klima- und Transformationsfonds“ — Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 393
+- [ElektroGGebV](gesetze/elektroggebv/) – Gebührenverordnung zum Elektro- und Elektronikgerätegesetz und zum Batterierecht-Durchführungsgesetz — Zuletzt geändert durch Art. 1 V v. 2.12.2026 I Nr. 366
+- [EnergieStG](gesetze/energiestg/) – Energiesteuergesetz — Zuletzt geändert durch Art. 11 G v. 25.9.2026 I Nr. 275
+- [EnergieStV](gesetze/energiestv/) – Verordnung zur Durchführung des Energiesteuergesetzes — Zuletzt geändert durch Art. 12 G v. 25.9.2026 I Nr. 275
+- [EnFG](gesetze/enfg/) – Gesetz zur Finanzierung der Energiewende im Stromsektor durch Zahlungen des Bundes und Erhebung von Umlagen — Zuletzt geändert durch Art. 25 G v. 18.12.2025 I Nr. 347
+- [EnWG 2005](gesetze/enwg_2005/) – Gesetz über die Elektrizitäts- und Gasversorgung — Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 426
+- [ERVV](gesetze/ervv/) – Verordnung über die technischen Rahmenbedingungen des elektronischen Rechtsverkehrs und über das besondere elektronische Behördenpostfach — Zuletzt geändert durch Art. 2 G v. 22.6.2026 I Nr. 192
+- [ESanMV](gesetze/esanmv/) – Verordnung zur Bestimmung von Mindestanforderungen für energetische Maßnahmen bei zu eigenen Wohnzwecken genutzten Gebäuden nach § 35c des Einkommensteuergesetzes — Zuletzt geändert durch Art. 1 V v. 4.11.2024 I Nr. 341
+- [EStG](gesetze/estg/) – Einkommensteuergesetz — zuletzt geändert durch Art. 3 G v. 8.12.2026 I Nr. 371
+- [EuropolG](gesetze/europolg/) – Gesetz zur Anwendung der Verordnung (EU) 2016/794 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) und zur Ersetzung und Aufhebung der Beschlüsse 2009/371/JI, 2009/934/JI, 2009/935/JI, 2009/936/JI und 2009/968/JI des Rates — Zuletzt geändert durch Art. 1 G v. 3.2.2026 I Nr. 26
+- [EUStBV 1993](gesetze/eustbv_1993/) – Einfuhrumsatzsteuer-Befreiungsverordnung — Zuletzt geändert durch Art. 25 G v. 21.12.2020 I 3096
+- [EWKFondsG](gesetze/ewkfondsg/) – Gesetz über den Einwegkunststofffonds — Zuletzt geändert durch Art. 5 G v. 13.7.2026 I Nr. 207
+- [EWKFondsV](gesetze/ewkfondsv/) – Verordnung über die Abgabesätze und das Punktesystem des Einwegkunststofffonds — Geändert durch Art. 1 V v. 24.11.2026 I Nr. 363
+- [EZulV 1976](gesetze/ezulv_1976/) – Verordnung über die Gewährung von Erschwerniszulagen — zuletzt geändert durch Art. 23 G v. 22.12.2023 I Nr. 414
+- [FamFG](gesetze/famfg/) – Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit — Zuletzt geändert durch Art. 10 G v. 22.10.2026 I Nr. 321
+- [FANG](gesetze/fang/) – Gesetz zur Neuregelung des Fremdrenten- und Auslandsrentenrechts und zur Anpassung der Berliner Rentenversicherung an die Vorschriften des Arbeiterrentenversicherungs-Neuregelungsgesetzes und des Angestelltenversicherungs-Neuregelungsgesetzes — Zuletzt geändert durch Art. 16 G v. 22.12.2025 I Nr. 355
+- [FGO](gesetze/fgo/) – Finanzgerichtsordnung — zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408
+- [FlusAAGV](gesetze/flusaagv/) – Verordnung über die Erhebung von Kosten für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung beim An- und Abflug — Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 392a
+- [FoVG](gesetze/fovg/) – Forstvermehrungsgutgesetz — Zuletzt geändert durch Art. 414 V v. 31.8.2015 I 1474
+- [FVG 1971](gesetze/fvg_1971/) – Gesetz über die Finanzverwaltung — zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 371
+- [GÜG 2008](gesetze/g_g_2008/) – Gesetz zur Überwachung des Verkehrs mit Grundstoffen, die für die unerlaubte Herstellung von Betäubungsmitteln missbraucht werden können — Zuletzt geändert durch Art. 12 Abs. 3 G v. 22.10.2026 I Nr. 318
+- [GüKG 1998](gesetze/g_kg_1998/) – Güterkraftverkehrsgesetz — Zuletzt geändert durch Art. 1 G v. 23.2.2026 I Nr. 47
+- [GBO](gesetze/gbo/) – Grundbuchordnung — zuletzt geändert durch Art. 3 G v. 22.6.2026 I Nr. 192
+- [GBVfg](gesetze/gbvfg/) – Verordnung zur Durchführung der Grundbuchordnung — zuletzt geändert durch Art. 1 V v. 24.4.2025 I Nr. 122
+- [GEG](gesetze/geg/) – Gesetz zur Einsparung von Energie und zur Modernisierung der Wärmeversorgung in Gebäuden — Zuletzt geändert durch Art. 4 G v. 23.7.2026 I Nr. 226
+- [GEIG](gesetze/geig/) – Gesetz zum Aufbau einer gebäudeintegrierten Lade- und Leitungsinfrastruktur für die Elektromobilität — Geändert durch Art. 7 G v. 23.7.2026 I Nr. 226
+- [GewHG](gesetze/gewhg/) – Gesetz zur Sicherung des Zugangs zu Schutz und Beratung bei geschlechtsspezifischer und häuslicher Gewalt
+- [GmbHG](gesetze/gmbhg/) – Gesetz betreffend die Gesellschaften mit beschränkter Haftung — Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361
+- [GrdstVG](gesetze/grdstvg/) – Gesetz über Maßnahmen zur Verbesserung der Agrarstruktur und zur Sicherung land- und forstwirtschaftlicher Betriebe — Zuletzt geändert durch Art. 16 G v. 22.6.2026 I Nr. 192
+- [GrdstVV](gesetze/grdstvv/) – Grundstücksverkehrsordnung — zuletzt geändert durch Art. 17 G v. 22.6.2026 I Nr. 192
+- [GrenzAV 2014](gesetze/grenzav_2014/) – Verordnung über die Ausdehnung des grenznahen Raums und die der Grenzaufsicht unterworfenen Gebiete
+- [GVG](gesetze/gvg/) – Gerichtsverfassungsgesetz — zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360
+- [GWB](gesetze/gwb/) – Gesetz gegen Wettbewerbsbeschränkungen — Zuletzt geändert durch Art. 9 G v. 20.7.2026 I Nr. 215
+- [HdlDlStatG](gesetze/hdldlstatg/) – Gesetz über die Statistik im Handels- und Dienstleistungsbereich — Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 409
+- [HeilVfV 2020](gesetze/heilvfv_2020/) – Verordnung über die Durchführung von Heilverfahren nach § 33 des Beamtenversorgungsgesetzes — Zuletzt geändert durch Art. 12 G v. 22.12.2026 I Nr. 438
+- [HGB](gesetze/hgb/) – Handelsgesetzbuch — Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 412
+- [HGBEG](gesetze/hgbeg/) – Einführungsgesetz zum Handelsgesetzbuch — Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 412
+- [InvStG 2018](gesetze/invstg_2018/) – Investmentsteuergesetz — Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
+- [IRG](gesetze/irg/) – Gesetz über die internationale Rechtshilfe in Strafsachen — zuletzt geändert durch Art. 2 G v. 10.2.2026 I Nr. 39
+- [JVEG](gesetze/jveg/) – Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten — Zuletzt geändert durch Art. 13 G v. 8.12.2025 I Nr. 318
+- [KapResV](gesetze/kapresv/) – Verordnung zur Regelung des Verfahrens der Beschaffung, des Einsatzes und der Abrechnung einer Kapazitätsreserve — Zuletzt geändert durch Art. 15 G v. 18.12.2025 I Nr. 347
+- [KassenSichV](gesetze/kassensichv/) – Verordnung zur Bestimmung der technischen Anforderungen an elektronische Aufzeichnungs- und Sicherungssysteme im Geschäftsverkehr — Zuletzt geändert durch Art. 3 V v. 14.1.2026 I Nr. 10
+- [KGSG](gesetze/kgsg/) – Gesetz zum Schutz von Kulturgut — Zuletzt geändert durch Art. 1 G v. 17.7.2025 I Nr. 167
+- [KHEntgG](gesetze/khentgg/) – Gesetz über die Entgelte für voll- und teilstationäre Krankenhausleistungen — Zuletzt geändert durch Art. 3 G v. 24.7.2026 I Nr. 228
+- [KHG](gesetze/khg/) – Gesetz zur wirtschaftlichen Sicherung der Krankenhäuser und zur Regelung der Krankenhauspflegesätze — zuletzt geändert durch Art. 3a G v. 14.12.2026 I Nr. 383
+- [KraftNAV](gesetze/kraftnav/) – Verordnung zur Regelung des Netzanschlusses von Anlagen zur Erzeugung von elektrischer Energie — Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 425
+- [KredAnstWiAG](gesetze/kredanstwiag/) – Gesetz über die Kreditanstalt für Wiederaufbau — Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 412
+- [KrWaffKontrGDV 3](gesetze/krwaffkontrgdv_3/) – Dritte Verordnung zur Durchführung des Gesetzes über die Kontrolle von Kriegswaffen — Zuletzt geändert durch Art. 24 Abs. 4 G v. 21.12.2026 I Nr. 432
+- [KVLG 1989](gesetze/kvlg_1989/) – Zweites Gesetz über die Krankenversicherung der Landwirte — Zuletzt geändert durch Art. 7 G v. 24.7.2026 I Nr. 228
+- [KWKG 2016](gesetze/kwkg_2016/) – Gesetz für die Erhaltung, die Modernisierung und den Ausbau der Kraft-Wärme-Kopplung — Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 425
+- [LTV](gesetze/ltv/) – Verordnung über die Tarifordnung für die Seelotsreviere — Zuletzt geändert durch Art. 1 V v. 15.12.2025 I Nr. 328
+- [LuftSiG](gesetze/luftsig/) – Luftsicherheitsgesetz — Zuletzt geändert durch Art. 12 Abs. 16 G v. 22.10.2026 I Nr. 318
+- [LuftSiZÜV](gesetze/luftsiz_v/) – Luftsicherheits-Zuverlässigkeitsüberprüfungsverordnung — Zuletzt geändert durch Art. 5 G v. 22.4.2020 I 840
+- [LuftVG](gesetze/luftvg/) – Luftverkehrsgesetz — zuletzt geändert durch Art. 1 G v. 3.12.2026 I Nr. 368
+- [LuftVZO](gesetze/luftvzo/) – Luftverkehrs-Zulassungs-Ordnung — Neufassung durch Bek. v. 10.7.2008 I 1229;
+- [MADG 2026](gesetze/madg_2026/) – Gesetz über den Militärischen Abschirmdienst
+- [MaStRV](gesetze/mastrv/) – Verordnung über das zentrale elektronische Verzeichnis energiewirtschaftlicher Daten — Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 426
+- [MessbG](gesetze/messbg/) – Gesetz über den Messstellenbetrieb und die Datenkommunikation in intelligenten Energienetzen — Zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 426
+- [MiLoG](gesetze/milog/) – Gesetz zur Regelung eines allgemeinen Mindestlohns — Zuletzt geändert durch Art. 8 Abs. 3 G v. 12.5.2026 I Nr. 137
+- [MiLoMeldV](gesetze/milomeldv/) – Verordnung über Meldepflichten nach dem Mindestlohngesetz, dem Arbeitnehmer-Entsendegesetz und dem Arbeitnehmerüberlassungsgesetz — Zuletzt geändert durch Art. 19 Abs. 6 G v. 22.12.2025 I Nr. 369
+- [MinÖlDatG](gesetze/min_ldatg/) – Gesetz über die Erhebung von Meldungen in der Mineralölwirtschaft — Zuletzt geändert durch Art. 6 G v. 22.6.2026 I Nr. 191
+- [MinUhV](gesetze/minuhv/) – Verordnung zur Festlegung des Mindestunterhalts minderjähriger Kinder nach § 1612a Absatz 1 des Bürgerlichen Gesetzbuchs — Zuletzt geändert durch Art. 1 V v. 14.12.2026 I Nr. 376
+- [MntZollDVDV](gesetze/mntzolldvdv/) – Verordnung über den Vorbereitungsdienst für den mittleren nichttechnischen Zolldienst des Bundes — Zuletzt geändert durch Art. 24 Abs. 24 G v. 21.12.2026 I Nr. 432
+- [MOG](gesetze/mog/) – Gesetz zur Durchführung der gemeinsamen Marktorganisationen und der Direktzahlungen — zuletzt geändert durch Art. 23 Abs. 62 G v. 21.12.2026 I Nr. 432
+- [MuKStiftG](gesetze/mukstiftg/) – Gesetz zur Errichtung einer Stiftung "Mutter und Kind - Schutz des ungeborenen Lebens" — zuletzt geändert durch Art. 3 Abs. 1 G v. 22.11.2020 I 2466
+- [NOKBefAbgV](gesetze/nokbefabgv/) – Verordnung über die Befahrungsabgaben auf dem Nord-Ostsee-Kanal — Zuletzt geändert durch Art. 6 V v. 7.9.2026 I Nr. 257
+- [NpSG](gesetze/npsg/) – Neue-psychoaktive-Stoffe-Gesetz — Zuletzt geändert durch Art. 9a G v. 14.12.2026 I Nr. 383
+- [OWiG 1968](gesetze/owig_1968/) – Gesetz über Ordnungswidrigkeiten — Zuletzt geändert durch Art. 7 G v. 22.10.2026 I Nr. 321
+- [PaßG 1986](gesetze/pa_g_1986/) – Passgesetz — zuletzt geändert durch Art. 9 G v. 8.12.2026 I Nr. 372
+- [PAngV 2022](gesetze/pangv_2022/) – Preisangabenverordnung — Zuletzt geändert durch Art. 3 G v. 19.10.2026 I Nr. 314
+- [PAuswG](gesetze/pauswg/) – Gesetz über Personalausweise und den elektronischen Identitätsnachweis — Zuletzt geändert durch Art. 11 G v. 8.12.2026 I Nr. 372
+- [PflBBetV](gesetze/pflbbetv/) – Verordnung über die Beteiligung der maßgeblichen Organisationen der Pflegeberufe auf Bundesebene
+- [PflBG](gesetze/pflbg/) – Gesetz über die Pflegeberufe — Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 371
+- [PflFAssAPrV](gesetze/pflfassaprv/) – Ausbildungs- und Prüfungsverordnung für die Pflegefachassistenz
+- [PflFAssG](gesetze/pflfassg/) – Gesetz über den Pflegefachassistenzberuf
+- [PostBATZV](gesetze/postbatzv/) – Verordnung über die Bewilligung von Altersteilzeit und die Gewährung eines Altersteilzeitzuschlags für die Beamtinnen und Beamten bei der Deutschen Post AG — Zuletzt geändert durch Art. 1 V v. 16.12.2026 I Nr. 400
+- [PreisAngG](gesetze/preisangg/) – Gesetz über die Preisangaben — Zuletzt geändert durch Art. 1 G v. 19.10.2026 I Nr. 314
+- [ProdGewStatG](gesetze/prodgewstatg/) – Gesetz über die Statistik im Produzierenden Gewerbe — Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 409
+- [PStTG](gesetze/psttg/) – Gesetz über die Meldepflicht und den automatischen Austausch von Informationen meldender Plattformbetreiber in Steuersachen — Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 352
+- [PsychPbG](gesetze/psychpbg/) – Gesetz über die psychosoziale Prozessbegleitung im Strafverfahren — Geändert durch Art. 2 G v. 30.11.2026 I Nr. 360
+- [RED-G](gesetze/red-g/) – Gesetz zur Errichtung einer standardisierten zentralen Datei von Polizeibehörden und Nachrichtendiensten von Bund und Ländern zur Bekämpfung des gewaltbezogenen Rechtsextremismus — Zuletzt geändert Art. 12 Abs. 5 G v. 22.10.2026 I Nr. 318
+- [RSAV](gesetze/rsav/) – Verordnung über das Verfahren zum Risikostrukturausgleich in der gesetzlichen Krankenversicherung — Zuletzt geändert durch Art. 6 G v. 24.7.2026 I Nr. 228
+- [SchaumwZwStG 2009](gesetze/schaumwzwstg_2009/) – Schaumwein- und Zwischenerzeugnissteuergesetz — Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 393
+- [SchaumwZwStV 2010](gesetze/schaumwzwstv_2010/) – Verordnung zur Durchführung des Schaumwein- und Zwischenerzeugnissteuergesetzes — Zuletzt geändert durch Art. 8 G v. 24.10.2022 I 1838
+- [SchwarzArbG 2004](gesetze/schwarzarbg_2004/) – Gesetz zur Bekämpfung der Schwarzarbeit und illegalen Beschäftigung — Zuletzt geändert durch Art. 9 G v. 21.12.2026 I Nr. 432
+- [SeeArbG§119Abs4V](gesetze/seearbg_119abs4v/) – Verordnung nach § 119 Absatz 4 des Seearbeitsgesetzes — Geändert durch Art. 1 V v. 3.11.2026 I Nr. 329
+- [SeelotG](gesetze/seelotg/) – Gesetz über das Seelotswesen — zuletzt geändert durch Art. 72 Abs. 6 G v. 23.10.2024 I Nr. 323
+- [SeeZustBV](gesetze/seezustbv/) – Verordnung zur Bezeichnung der zuständigen Vollzugsbeamten des Bundes für bestimmte Aufgaben nach der Strafprozeßordnung auf dem Gebiet der Seeschiffahrt — Zuletzt geändert durch Art. 54 V v. 2.6.2016 I 1257
+- [SGB2§48aFKV](gesetze/sgb2_48afkv/) – Verordnung zur Festlegung der Kennzahlen nach § 48a des Zweiten Buches Sozialgesetzbuch — Zuletzt geändert durch Art. 1 V v. 12.6.2026 I Nr. 175
+- [SGB 10](gesetze/sgb_10/) – Zehntes Buch Sozialgesetzbuch - Sozialverwaltungsverfahren und Sozialdatenschutz - — zuletzt geändert durch Art. 2 G v. 15.10.2026 I Nr. 307
+- [SGB 11](gesetze/sgb_11/) – Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) — Zuletzt geändert durch Art. 3 G v. 14.12.2026 I Nr. 383
+- [SGB 14](gesetze/sgb_14/) – Sozialgesetzbuch Vierzehntes Buch - Soziale Entschädigung - — Zuletzt geändert durch Art. 1 V v. 17.6.2026 I Nr. 179
+- [SGB 2](gesetze/sgb_2/) – Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende — zuletzt geändert durch Art. 8 G v. 21.12.2026 I Nr. 393
+- [SGB 3](gesetze/sgb_3/) – Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594) — Zuletzt geändert durch Art. 10b G v. 14.12.2026 I Nr. 383
+- [SGB 4](gesetze/sgb_4/) – Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845) — zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228
+- [SGB 5](gesetze/sgb_5/) – Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477) — Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289
+- [SGB 6](gesetze/sgb_6/) – Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337) — zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307
+- [SGB 7](gesetze/sgb_7/) – Siebtes Buch Sozialgesetzbuch - Gesetzliche Unfallversicherung - (Artikel 1 des Gesetzes vom 7. August 1996, BGBl. I S. 1254) — Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 140
+- [SGB 8](gesetze/sgb_8/) – Sozialgesetzbuch (SGB) - Achtes Buch (VIII) - Kinder- und Jugendhilfe - (Artikel 1 des Gesetzes v. 26. Juni 1990, BGBl. I S. 1163) — zuletzt geändert durch Art. 9 G v. 23.4.2026 I Nr. 111
+- [SGG](gesetze/sgg/) – Sozialgerichtsgesetz — zuletzt geändert durch Art. 4 G v. 21.12.2026 I Nr. 424
+- [SokaSiG](gesetze/sokasig/) – Gesetz zur Sicherung der Sozialkassenverfahren im Baugewerbe
+- [StBerG](gesetze/stberg/) – Steuerberatungsgesetz — zuletzt geändert durch Art. 1 G v. 29.6.2026 I Nr. 197
+- [StGB](gesetze/stgb/) – Strafgesetzbuch — zuletzt geändert durch Art. 1 G v. 21.12.2026 I Nr. 396
+- [StPO](gesetze/stpo/) – Strafprozeßordnung — zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 360
+- [StPOEG](gesetze/stpoeg/) – Einführungsgesetz zur Strafprozeßordnung — Zuletzt geändert durch Art. 5 G v. 22.10.2026 I Nr. 321
+- [StromNEV](gesetze/stromnev/) – Verordnung über die Entgelte für den Zugang zu Elektrizitätsversorgungsnetzen — Zuletzt geändert durch Art. 6 G v. 21.12.2026 I Nr. 425
+- [StromStG](gesetze/stromstg/) – Stromsteuergesetz — Zuletzt geändert durch Art. 15 G v. 21.12.2026 I Nr. 393
+- [StromStV](gesetze/stromstv/) – Verordnung zur Durchführung des Stromsteuergesetzes — Zuletzt geändert durch Art. 16 G v. 21.12.2026 I Nr. 393
+- [StVollzG](gesetze/stvollzg/) – Gesetz über den Vollzug der Freiheitsstrafe und der freiheitsentziehenden Maßregeln der Besserung und Sicherung — Zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 321
+- [SUrlV 2016](gesetze/surlv_2016/) – Verordnung über den Sonderurlaub für Bundesbeamtinnen und Bundesbeamte sowie für Richterinnen und Richter des Bundes — Zuletzt geändert durch Art. 2 Abs. 3 V v. 11.3.2026 I Nr. 67
+- [SvEV](gesetze/svev/) – Verordnung über die sozialversicherungsrechtliche Beurteilung von Zuwendungen des Arbeitgebers als Arbeitsentgelt — Zuletzt geändert durch Art. 1 V v. 26.10.2026 I Nr. 324
+- [SVRV 1999](gesetze/svrv_1999/) – Verordnung über den Zahlungsverkehr, die Buchführung und die Rechnungslegung in der Sozialversicherung — Zuletzt geändert durch Art. 1 V v. 14.4.2026 I Nr. 99
+- [TabakerzG](gesetze/tabakerzg/) – Gesetz über Tabakerzeugnisse und verwandte Erzeugnisse — Zuletzt geändert durch Art. 3 G v. 8.12.2024 I Nr. 405
+- [TAMG](gesetze/tamg/) – Gesetz über den Verkehr mit Tierarzneimitteln und zur Durchführung unionsrechtlicher Vorschriften betreffend Tierarzneimittel
+- [TierHaltKennzG](gesetze/tierhaltkennzg/) – Gesetz zur Kennzeichnung von Lebensmitteln mit der Haltungsform der Tiere, von denen die Lebensmittel gewonnen wurden — Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 422
+- [TierSchG](gesetze/tierschg/) – Tierschutzgesetz — zuletzt geändert durch Art. 2 Abs. 20 G v. 20.12.2022 I 2752
+- [TKÜV 2005](gesetze/tk_v_2005/) – Verordnung über die technische und organisatorische Umsetzung von Maßnahmen zur Überwachung der Telekommunikation — Zuletzt geändert durch Art. 9 G v. 22.10.2026 I Nr. 318
+- [TKG 2021](gesetze/tkg_2021/) – Telekommunikationsgesetz — Zuletzt geändert durch Art. 2 G v. 20.11.2026 I Nr. 355
+- [TrZollV](gesetze/trzollv/) – Verordnung zur Durchführung des Truppenzollgesetzes — Geändert durch Art. 9 Abs. 11 G v. 3.12.2015 I 2178
+- [UnbilligkeitsV](gesetze/unbilligkeitsv/) – Verordnung zur Vermeidung unbilliger Härten durch Inanspruchnahme einer vorgezogenen Altersrente — Zuletzt geändert durch Art. 1 V v. 18.12.2026 I Nr. 416
+- [UStDV 1980](gesetze/ustdv_1980/) – Umsatzsteuer-Durchführungsverordnung — zuletzt geändert durch Art. 7 V v. 19.12.2025 I Nr. 372
+- [UStG 1980](gesetze/ustg_1980/) – Umsatzsteuergesetz — zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197
+- [UZwG](gesetze/uzwg/) – Gesetz über den unmittelbaren Zwang bei Ausübung öffentlicher Gewalt durch Vollzugsbeamte des Bundes — Zuletzt geändert durch Art. 1 G v. 25.11.2025 I Nr. 281
+- [VerbrVerbG](gesetze/verbrverbg/) – Gesetz zur Überwachung strafrechtlicher und anderer Verbringungsverbote — Zuletzt geändert durch Art. 5 G v. 22.12.2025 I Nr. 345
+- [VerdStatG](gesetze/verdstatg/) – Gesetz über die Statistik der Verdienste und Arbeitskosten — Zuletzt geändert durch Art. 7 G v. 21.12.2026 I Nr. 409
+- [VermBG 2](gesetze/vermbg_2/) – Fünftes Gesetz zur Förderung der Vermögensbildung der Arbeitnehmer — zuletzt geändert durch Art. 12 Abs. 3 G v. 21.12.2026 I Nr. 412
+- [VerpackDG](gesetze/verpackdg/) – Gesetz zur Durchführung der Verordnung (EU) 2025/40 betreffend Verpackungen — Geändert durch Art. 4 G v. 13.7.2026 I Nr. 207
+- [VFBAZV](gesetze/vfbazv/) – Verordnung über die Zuweisungen an das Sondervermögen „Versorgungsfonds der Bundesagentur für Arbeit“ — Zuletzt geändert durch Art. 1 V v. 15.10.2026 I Nr. 303
+- [VollstrPV](gesetze/vollstrpv/) – Verordnung über die Höhe und das Verfahren zur Erhebung einer Vollstreckungspauschale bei Inanspruchnahme von Behörden der Bundesfinanzverwaltung zur Vollstreckung öffentlich-rechtlicher Geldforderungen — Geändert durch Art. 1 V v. 9.10.2026 I Nr. 305
+- [VVG-InfoV](gesetze/vvg-infov/) – Verordnung über Informationspflichten bei Versicherungsverträgen — Zuletzt geändert durch Art. 13 G v. 26.5.2026 I Nr. 156
+- [VVG 2008](gesetze/vvg_2008/) – Gesetz über den Versicherungsvertrag — Zuletzt geändert durch Art. 12 G v. 26.5.2026 I Nr. 156
+- [WaffGHZAOWiV](gesetze/waffghzaowiv/) – Verordnung über die Zuständigkeit der Zolldirektionen zur Verfolgung und Ahndung bestimmter Ordnungswidrigkeiten nach dem Waffengesetz und dem Sprengstoffgesetz — Zuletzt geändert durch Art. 24 Abs. 6 G v. 21.12.2026 I Nr. 432
+- [WaStrG](gesetze/wastrg/) – Bundeswasserstraßengesetz — zuletzt geändert durch Art. 3 G v. 12.8.2025 I Nr. 189
+- [WindSeeG](gesetze/windseeg/) – Gesetz zur Entwicklung und Förderung der Windenergie auf See — Zuletzt geändert durch Art. 3 G v. 21.12.2026 I Nr. 425
+- [WiStrG 1954](gesetze/wistrg_1954/) – Gesetz zur weiteren Vereinfachung des Wirtschaftsstrafrechts — zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 314
+- [WoGG](gesetze/wogg/) – Wohngeldgesetz — Zuletzt geändert durch Art. 11 Abs. 8 G v. 16.4.2026 I Nr. 107
+- [WoGV](gesetze/wogv/) – Wohngeldverordnung — zuletzt geändert durch Art. 2 V v. 21.10.2024 I Nr. 314
+- [WoPG](gesetze/wopg/) – Wohnungsbau-Prämiengesetz — zuletzt geändert durch Art. 27 G v. 12.12.2019 I 2451
+- [WpHG](gesetze/wphg/) – Gesetz über den Wertpapierhandel — zuletzt geändert durch Art. 11 G v. 26.5.2026 I Nr. 156
+- [ZollKostV](gesetze/zollkostv/) – Zollkostenverordnung — Zuletzt geändert durch Art. 3 V v. 21.10.2019 I 1514
+- [ZPO](gesetze/zpo/) – Zivilprozessordnung — zuletzt geändert durch Art. 3 G v. 20.5.2026 I Nr. 152
+- [ZPOEG](gesetze/zpoeg/) – Gesetz, betreffend die Einführung der Zivilprozeßordnung — Zuletzt geändert durch Art. 9 G v. 22.10.2026 I Nr. 321
+- [ZStVBetrV](gesetze/zstvbetrv/) – Verordnung über den Betrieb des Zentralen Staatsanwaltschaftlichen Verfahrensregisters — Zuletzt geändert durch Art. 6 G v. 11.1.2026 I Nr. 6
+- [ZVALG](gesetze/zvalg/) – Gesetz über die Errichtung einer Zusatzversorgungskasse für Arbeitnehmer in der Land- und Forstwirtschaft — Zuletzt geändert durch Art. 14 G v. 21.12.2026 I Nr. 393
+
+### Entfernt (27)
+
+- `ab_f_g` – Gesetz zur befristeten Förderung einer Aktivierung des Bauüberhangs
+- `agrarfrostbeih2024v` – Verordnung für Beihilfen wegen Frostschäden für bestimmte Agrarerzeuger im Jahr 2024
+- `alkopopstv` – Verordnung über das Verfahren zur Berechnung des Netto-Mehraufkommens der nach dem Alkopopsteuergesetz erhobenen Alkopopsteuer
+- `ausbdienstlarbbv_6` – Sechste Verordnung über zwingende Arbeitsbedingungen für Aus- und Weiterbildungsdienstleistungen nach dem Zweiten oder Dritten Buch Sozialgesetzbuch
+- `bmfstrubvfpaktv` – Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Straf- und Bußgeldverfahren im Geschäftsbereich des Bundesministeriums der Finanzen
+- `bmipaktermv` – Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums des Innern
+- `bmlehstrubvfpaktv` – Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat
+- `bmvbverfpaktv` – Verordnung zur Ermöglichung der Anlegung, Führung oder Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Verkehr
+- `bmvgverfwdo2025ubverfpaktv` – Verordnung zur Anlegung, Führung und Weiterführung papiergebundener Akten in Verfahren nach der Wehrdisziplinarordnung und in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums der Verteidigung
+- `bmwiebverfpaktv` – Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie
+- `de-mail-g` – De-Mail-Gesetz
+- `einglmv_2026` – Verordnung über andere und ergänzende Maßstäbe zur Verteilung der Mittel für Eingliederungsleistungen und für Verwaltungskosten zur Durchführung der Grundsicherung für Arbeitsuchende im Jahr 2026
+- `emog` – Gesetz zur Bevorrechtigung der Verwendung elektrisch betriebener Fahrzeuge
+- `estschlev_2024` – Verordnung über die Ermittlung der Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Einkommensteuer für die Jahre 2024, 2025 und 2026
+- `frhfcuxgrv_2001` – Verordnung über die Grenze des Freihafens Cuxhaven
+- `geb_udearbbv_10` – Zehnte Verordnung über zwingende Arbeitsbedingungen in der Gebäudereinigung
+- `innausv` – Verordnung zu den Innovationsausschreibungen
+- `kpang` – Gesetz zur Anpassung von Kraftstoffpreisen
+- `ksabg2025v` – Künstlersozialabgabe-Verordnung 2025
+- `kugbev_4` – Vierte Verordnung über die Bezugsdauer für das Kurzarbeitergeld
+- `telefinv_2026` – Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2026
+- `tvmindestlohn_vflughsik_4` – Rechtsnormen des Entgelttarifvertrags für Sicherheitskräfte an Verkehrsflughäfen vom 8. April 2025
+- `tvmindestlohngeb_ude_2024` – Rechtsnormen des Tarifvertrags zur Regelung der Mindestlöhne für gewerbliche Arbeitnehmer in der Gebäudereinigung im Gebiet der Bundesrepublik Deutschland (TV Mindestlohn) vom 15. November 2024
+- `tvmindestlohnp_da_6` – Rechtsnormen des Tarifvertrags Nr. 7 zur Regelung des Mindestlohns für pädagogisches Personal vom 27. Juli 2022
+- `ustschlfestv_2024` – Verordnung über die Festsetzung der Länderschlüsselzahlen und die Ermittlung der Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Umsatzsteuer nach § 5a des Gemeindefinanzreformgesetzes für die Jahre 2024, 2025 und 2026
+- `vergmindv_2023` – Verordnung zur Festsetzung eines vergabespezifischen Mindestentgelts für Aus- und Weiterbildungsdienstleistungen nach dem Zweiten oder Dritten Buch Sozialgesetzbuch für die Kalenderjahre 2023 bis 2026
+- `vflughsikarbbv_4` – Vierte Verordnung über zwingende Arbeitsbedingungen für Sicherheitskräfte an Verkehrsflughäfen
+
 ## 2026-12-31
 
 ### Neu (7)

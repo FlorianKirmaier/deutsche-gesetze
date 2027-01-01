@@ -20,13 +20,7 @@ Nach § 80 Absatz 6, § 126 Absatz 3 Satz 2 und § 127 Absatz 3 Satz 1 des Bunde
 
 (3) Der Postbeamtenkrankenkasse, vertreten durch den Vorstand, wird gemäß § 127 Absatz 3 Satz 1 des Bundesbeamtengesetzes die Vertretung der Bundesrepublik Deutschland in gerichtlichen Verfahren der Beihilfeempfangenden des Bundesministeriums und dessen nachgeordneten Behörden in Beihilfeangelegenheiten übertragen, soweit die Postbeamtenkrankenkasse nach dieser Anordnung für den Erlass des Widerspruchsbescheids zuständig war.
 
-(4) Die Absätze 1 bis 3 gelten nicht für
-
-- 1. die bei der DFS Deutsche Flugsicherung GmbH tätigen Beamtinnen und Beamten des Luftfahrt-Bundesamtes und deren berücksichtigungsfähige Personen,
-
-- 2. die Beihilfeempfangenden der Dienststelle Flugsicherung beim Luftfahrt-Bundesamt und
-
-- 3. die Beihilfeempfangenden des Bundeseisenbahnvermögens.
+(4) Die Absätze 1 bis 3 gelten nicht für die Beihilfeempfangenden des Bundeseisenbahnvermögens.
 
 ### § 2 Vorbehaltsklausel
 

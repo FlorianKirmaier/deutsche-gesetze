@@ -36,7 +36,9 @@ Für die Einwegkunststoffabgabe nach § 12 des Einwegkunststofffondsgesetzes gel
 
 - 8. Luftballons 4,340,
 
-- 9. Tabakprodukte mit Filtern und Filter für Tabakprodukte 8,972.
+- 9. Tabakprodukte mit Filtern und Filter für Tabakprodukte 8,972,
+
+- 10. Feuerwerkskörper 0,691.
 
 ### § 3 Punktesystem des Einwegkunststofffonds
 

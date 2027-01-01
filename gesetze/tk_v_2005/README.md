@@ -25,7 +25,7 @@ Diese Verordnung regelt
 
   - b) in § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes,
 
-  - c) in § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes,
+  - c) in § 72 Absatz 1, 2 und 4 des Zollkriminalitätsbekämpfungsgesetzes,
 
   - d) in § 51 des Bundeskriminalamtgesetzes,
 
@@ -143,7 +143,7 @@ Im Sinne dieser Verordnung ist
 
   das vom Verpflichteten zu vergebende eindeutige, auch nichtnumerische Zuordnungsmerkmal, auf Grund dessen Teile der Überwachungskopie und die zugehörigen Daten einander zweifelsfrei zugeordnet werden können.
 
-## Teil 2 – Maßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 35 des BND-Gesetzes, § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht
+## Teil 2 – Maßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 35 des BND-Gesetzes, § 72 Absatz 1, 2 und 4 des Zollkriminalitätsbekämpfungsgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht
 
 ## Abschnitt 1 – Kreis der Verpflichteten, Grundsätze
 
@@ -167,7 +167,7 @@ Im Sinne dieser Verordnung ist
 
 Satz 1 Nummer 1 und 5 gilt nicht für Netzknoten, die der Vermittlung eines öffentlich zugänglichen Sprachkommunikationsdienstes ins Ausland dienen. Satz 1 Nummer 1 und 2 gilt nicht im Hinblick auf Vorkehrungen zur Erfüllung der Verpflichtung aus § 170 Absatz 1 Satz 1 Nummer 2 des Telekommunikationsgesetzes.
 
-(3) § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 13 Absatz 5 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 18a Absatz 2 des MAD-Gesetzes, § 72 Absatz 7 des Zollfahndungsdienstgesetzes, § 51 Absatz 6 Satz 1 des Bundeskriminalamtgesetzes, § 13 Absatz 5 des BND-Gesetzes sowie die Vorschriften des Landesrechts über Maßnahmen zur Überwachung der Telekommunikation bleiben von den Absätzen 1 und 2 unberührt.
+(3) § 100a Absatz 4 Satz 1 der Strafprozessordnung, § 13 Absatz 5 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 18a Absatz 2 des MAD-Gesetzes, § 72 Absatz 7 des Zollkriminalitätsbekämpfungsgesetzes, § 51 Absatz 6 Satz 1 des Bundeskriminalamtgesetzes, § 13 Absatz 5 des BND-Gesetzes sowie die Vorschriften des Landesrechts über Maßnahmen zur Überwachung der Telekommunikation bleiben von den Absätzen 1 und 2 unberührt.
 
 ### § 4 Grenzen des Anwendungsbereichs
 
@@ -189,7 +189,7 @@ Die technische Umsetzung derartiger Anordnungen ist vom Verpflichteten in Abstim
 
 ### § 5 Grundsätze
 
-(1) Die zu überwachende Telekommunikation umfasst bei Überwachungsmaßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, dem § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, dem § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 35 des BND-Gesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht die Telekommunikation, die
+(1) Die zu überwachende Telekommunikation umfasst bei Überwachungsmaßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, dem § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, dem § 72 Absatz 1, 2 und 4 des Zollkriminalitätsbekämpfungsgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 35 des BND-Gesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht die Telekommunikation, die
 
 - 1. von der zu überwachenden Kennung ausgeht,
 
@@ -433,7 +433,7 @@ Unterlagen, die Geschäfts- oder Betriebsgeheimnisse enthalten, sind entsprechen
 
 (3) Die Bundesnetzagentur bestätigt dem Verpflichteten den Eingang der Unterlagen. Sie prüft die Unterlagen darauf, ob die Überwachungseinrichtungen und die organisatorischen Vorkehrungen den Anforderungen der §§ 4, 5, 6 und 7 Absatz 1 bis 4, der §§ 8 bis 10, 12 und 13 Satz 4, des § 14 Absatz 1, 2 Satz 1 bis 4 und Absatz 3, der §§ 16 und 17 Absatz 1 Satz 1 bis 4 sowie den Anforderungen der Technischen Richtlinie nach § 36 entsprechen; dabei berücksichtigt sie die Zulässigkeit von älteren technischen Vorschriften nach § 36 Satz 4 und von Abweichungen gemäß § 22. Nach Prüfung der schriftlichen Unterlagen vereinbart die Bundesnetzagentur mit dem Verpflichteten einen Termin für eine technische Prüfung der Überwachungseinrichtungen und eine Prüfung der organisatorischen Vorkehrungen.
 
-(4) Die Bundesnetzagentur stellt die prüffähigen Unterlagen unverzüglich dem Generalbundesanwalt beim Bundesgerichtshof, dem Zollkriminalamt, dem Bundesamt für Verfassungsschutz als Koordinierungsstelle für die Nachrichtendienste und dem Bundeskriminalamt als Zentralstelle zur Stellungnahme innerhalb einer gesetzten angemessenen Frist zur Verfügung. Die rechtzeitig eingegangenen Stellungnahmen hat die Bundesnetzagentur bei ihrer Entscheidung über die vorübergehende Duldung von Abweichungen mit zu berücksichtigen.
+(4) Die Bundesnetzagentur stellt die prüffähigen Unterlagen unverzüglich dem Generalbundesanwalt beim Bundesgerichtshof, der Generalzolldirektion, dem Bundesamt für Verfassungsschutz als Koordinierungsstelle für die Nachrichtendienste und dem Bundeskriminalamt als Zentralstelle zur Stellungnahme innerhalb einer gesetzten angemessenen Frist zur Verfügung. Die rechtzeitig eingegangenen Stellungnahmen hat die Bundesnetzagentur bei ihrer Entscheidung über die vorübergehende Duldung von Abweichungen mit zu berücksichtigen.
 
 (5) Die Bundesnetzagentur kann von dem Verpflichteten verlangen, dass er unentgeltlich
 

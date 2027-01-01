@@ -442,7 +442,7 @@ Die Daten nach Satz 1 sind erstmals für das Verpflichtungsjahr 2021 zu übermit
 
 - 4. die Bekanntgabe nach § 7 Absatz 2 und § 8 Absatz 3.
 
-(2) Das Hauptzollamt Frankfurt (Oder) ist zuständig für
+(2) Die Zolldirektion Frankfurt (Oder) ist zuständig für
 
 - 1. eine Anrechnung von in Straßenfahrzeugen mit Elektroantrieb genutztem elektrischem Strom nach § 5 Absatz 1,
 
@@ -460,7 +460,7 @@ Die Daten nach Satz 1 sind erstmals für das Verpflichtungsjahr 2021 zu übermit
 
 - 8. die Übermittlung der Daten nach § 16.
 
-(3) Zuständige Stelle im Sinne des § 37m Absatz 1 Satz 1 des Bundes-Immissionsschutzgesetzes ist das Hauptzollamt Frankfurt (Oder).
+(3) Zuständige Stelle im Sinne des § 37m Absatz 1 Satz 1 des Bundes-Immissionsschutzgesetzes ist die Zolldirektion Frankfurt (Oder).
 
 ## Teil 6 – Übergangs- und Schlussbestimmungen
 

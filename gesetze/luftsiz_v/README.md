@@ -113,7 +113,7 @@ Zusätzlich sind anzugeben oder beizufügen:
 
 (1) Die Luftsicherheitsbehörde soll über den Antrag auf Überprüfung der Zuverlässigkeit innerhalb eines Monats entscheiden.
 
-(2) Die Luftsicherheitsbehörde darf zum Zwecke der Zuverlässigkeitsüberprüfung die Polizeivollzugs- und die Verfassungsschutzbehörden der Länder, die Bundespolizei sowie das Zollkriminalamt ersuchen, die für die Beurteilung der Zuverlässigkeit des Antragstellers nach dem Luftsicherheitsgesetz vorhandenen bedeutsamen Informationen zu übermitteln. Das Ersuchen an die Polizeivollzugs- und Verfassungsschutzbehörden ist an die nach Landesrecht zuständige Behörde zu richten. Die Luftsicherheitsbehörde darf die Registerbehörde nach dem Bundeszentralregistergesetz um eine unbeschränkte Auskunft aus dem Bundeszentralregister und dem Erziehungsregister sowie die Registerbehörde nach § 492 der Strafprozessordnung um eine Auskunft aus dem Zentralen Staatsanwaltschaftlichen Verfahrensregister ersuchen. Bei ausländischen Antragstellern darf sie zusätzlich das Bundesverwaltungsamt als Registerbehörde nach dem Ausländerzentralregistergesetz um Auskunft ersuchen. Soweit dies im Einzelfall erforderlich ist, darf die Luftsicherheitsbehörde auch bei den zuständigen Ausländerbehörden anfragen, ob diese Anhaltspunkte dafür haben, dass ausländische Antragsteller die öffentliche Sicherheit beeinträchtigen.
+(2) Die Luftsicherheitsbehörde darf zum Zwecke der Zuverlässigkeitsüberprüfung die Polizeivollzugs- und die Verfassungsschutzbehörden der Länder, die Bundespolizei sowie die Generalzolldirektion ersuchen, die für die Beurteilung der Zuverlässigkeit des Antragstellers nach dem Luftsicherheitsgesetz vorhandenen bedeutsamen Informationen zu übermitteln. Das Ersuchen an die Polizeivollzugs- und Verfassungsschutzbehörden ist an die nach Landesrecht zuständige Behörde zu richten. Die Luftsicherheitsbehörde darf die Registerbehörde nach dem Bundeszentralregistergesetz um eine unbeschränkte Auskunft aus dem Bundeszentralregister und dem Erziehungsregister sowie die Registerbehörde nach § 492 der Strafprozessordnung um eine Auskunft aus dem Zentralen Staatsanwaltschaftlichen Verfahrensregister ersuchen. Bei ausländischen Antragstellern darf sie zusätzlich das Bundesverwaltungsamt als Registerbehörde nach dem Ausländerzentralregistergesetz um Auskunft ersuchen. Soweit dies im Einzelfall erforderlich ist, darf die Luftsicherheitsbehörde auch bei den zuständigen Ausländerbehörden anfragen, ob diese Anhaltspunkte dafür haben, dass ausländische Antragsteller die öffentliche Sicherheit beeinträchtigen.
 
 (3) Die Polizeivollzugsbehörden übermitteln der Luftsicherheitsbehörde auf Ersuchen nach Absatz 2 Satz 1 bedeutsame Informationen für die Beurteilung der Zuverlässigkeit nach dem Luftsicherheitsgesetz, insbesondere aus
 
@@ -153,13 +153,13 @@ Die für den Sitz der Luftsicherheitsbehörde nach Landesrecht zuständige Verfa
 
 (1) Über das Ergebnis der Zuverlässigkeitsüberprüfung werden gemäß § 7 Abs. 7 Satz 2 des Luftsicherheitsgesetzes unterrichtet:
 
-- 1. bei Personen im Sinne des § 7 Abs. 1 Nr. 1 und 3 des Luftsicherheitsgesetzes der Betroffene, der gegenwärtige Arbeitgeber, das Flugplatz- oder Luftfahrtunternehmen sowie die beteiligten Polizeivollzugs- und Verfassungsschutzbehörden des Bundes und der Länder sowie das Zollkriminalamt,
+- 1. bei Personen im Sinne des § 7 Abs. 1 Nr. 1 und 3 des Luftsicherheitsgesetzes der Betroffene, der gegenwärtige Arbeitgeber, das Flugplatz- oder Luftfahrtunternehmen sowie die beteiligten Polizeivollzugs- und Verfassungsschutzbehörden des Bundes und der Länder sowie die Generalzolldirektion,
 
-- 2. bei Personen im Sinne des § 7 Abs. 1 Nr. 2 des Luftsicherheitsgesetzes der Betroffene, der gegenwärtige Arbeitgeber sowie die beteiligten Polizeivollzugs- und Verfassungsschutzbehörden des Bundes und der Länder sowie das Zollkriminalamt,
+- 2. bei Personen im Sinne des § 7 Abs. 1 Nr. 2 des Luftsicherheitsgesetzes der Betroffene, der gegenwärtige Arbeitgeber sowie die beteiligten Polizeivollzugs- und Verfassungsschutzbehörden des Bundes und der Länder sowie die Generalzolldirektion,
 
-- 3. bei Personen im Sinne des § 7 Abs. 1 Nr. 4 des Luftsicherheitsgesetzes der Betroffene und die beteiligten Polizeivollzugs- und Verfassungsschutzbehörden des Bundes und der Länder sowie das Zollkriminalamt oder
+- 3. bei Personen im Sinne des § 7 Abs. 1 Nr. 4 des Luftsicherheitsgesetzes der Betroffene und die beteiligten Polizeivollzugs- und Verfassungsschutzbehörden des Bundes und der Länder sowie die Generalzolldirektion oder
 
-- 4. bei Personen nach § 7 Abs. 1 Nr. 5 des Luftsicherheitsgesetzes der Betroffene, das Flugplatz- oder Luftfahrtunternehmen sowie die beteiligten Polizeivollzugs- und Verfassungsschutzbehörden des Bundes und der Länder sowie das Zollkriminalamt.
+- 4. bei Personen nach § 7 Abs. 1 Nr. 5 des Luftsicherheitsgesetzes der Betroffene, das Flugplatz- oder Luftfahrtunternehmen sowie die beteiligten Polizeivollzugs- und Verfassungsschutzbehörden des Bundes und der Länder sowie die Generalzolldirektion.
 
 (2) Die Unterrichtung nach Absatz 1 beinhaltet:
 

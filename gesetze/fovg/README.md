@@ -520,7 +520,7 @@ Wer entgegen § 14 Abs. 1 Nr. 3 Buchstabe a Vermehrungsgut in Verkehr bringt, wi
 
 - 1. die Bundesanstalt in den Fällen des Absatzes 2 Nr. 2, 6, 12 und 13, soweit die Ordnungswidrigkeit bei der Einfuhr oder beim Verbringen zwischen Mitgliedstaaten der Europäischen Union begangen worden ist,
 
-- 2. das Hauptzollamt, in dessen Bezirk das Vermehrungsgut erstmalig den Einfuhrvorschriften unterworfen ist, in den Fällen des Absatzes 2 Nr. 13 Buchstabe b bei Verstößen gegen eine Rechtsverordnung nach § 19 Abs. 2 Satz 1.
+- 2. die Zolldirektion, in deren Bezirk das Vermehrungsgut erstmalig den Einfuhrvorschriften unterworfen ist, in den Fällen des Absatzes 2 Nr. 13 Buchstabe b bei Verstößen gegen eine Rechtsverordnung nach § 19 Abs. 2 Satz 1.
 
 ### § 24 Übergangsvorschriften
 

@@ -4399,7 +4399,7 @@ um die Bereitschaft anderer zu fördern oder zu wecken, eine solche Tat zu begeh
 
 (8) Auf Freiheitsstrafe nicht unter fünf Jahren ist zu erkennen, wenn der Täter
 
-- 1. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug verwendet oder
+- 1. bei einer Tat nach den Absätzen 1 bis 7 eine Waffe oder ein anderes gefährliches Werkzeug oder Mittel verwendet oder
 
 - 2. das Opfer
 
@@ -5681,7 +5681,7 @@ Der Diebstahl und die Unterschlagung geringwertiger Sachen werden in den Fällen
 
 (2) Auf Freiheitsstrafe nicht unter fünf Jahren ist zu erkennen, wenn der Täter oder ein anderer Beteiligter am Raub
 
-- 1. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug verwendet,
+- 1. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug oder Mittel verwendet,
 
 - 2. in den Fällen des Absatzes 1 Nr. 2 eine Waffe bei sich führt oder
 

@@ -875,6 +875,12 @@ Das Steuerkontrollsystem muss die steuerlichen Risiken laufend abbilden.
 
 (7) § 14b Absatz 1 Satz 1 der Abgabenordnung in der am 6. Dezember 2024 geltenden Fassung ist in allen Fällen anzuwenden, in denen der Anspruch aus dem Steuerschuldverhältnis nach dem 5. Dezember 2024 entstanden ist.
 
+## Art 97
+
+### § 40 Aufbewahrungsfristen bestimmter Steuerpflichtiger
+
+§ 147a Absatz 1 der Abgabenordnung in der am 1. Januar 2027 geltenden Fassung ist erstmals für den Veranlagungszeitraum 2027 anzuwenden. Soweit Steuerpflichtige die Voraussetzungen des § 147a Absatz 1 Satz 1 der Abgabenordnung in der bis zum 31. Dezember 2026 geltenden Fassung im Veranlagungszeitraum 2026 oder früher erfüllen, ist § 147a Absatz 1 Satz 1 der Abgabenordnung in der bis zum 31. Dezember 2026 geltenden Fassung bis zum Auslaufen der Aufbewahrungsfrist nach § 147a Absatz 1 Satz 4 der Abgabenordnung weiter anzuwenden, soweit der Steuerpflichtige nicht § 147a Absatz 1 Satz 1 der Abgabenordnung in der am 1. Januar 2027 geltenden Fassung ab dem Veranlagungszeitraum 2027 erfüllt.
+
 ## Art 97a – Überleitungsregelungen aus Anlaß der Herstellung der Einheit Deutschlands
 
 ## Art 97a

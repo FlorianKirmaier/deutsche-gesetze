@@ -57,7 +57,7 @@ Im Sinne dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsveror
 
 - 9. Außenwerbung: jede Werbung außerhalb geschlossener Räume einschließlich Schaufensterwerbung,
 
-- 10. Zollbehörden: die Hauptzollämter und Zollfahndungsämter.
+- 10. Zollbehörden: die Zolldirektionen.
 
 ### § 3 Verantwortliche Personen
 

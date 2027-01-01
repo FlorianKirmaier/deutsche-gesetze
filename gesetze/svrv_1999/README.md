@@ -16,9 +16,9 @@ Auf Grund des § 78 Satz 1 des Vierten Buches Sozialgesetzbuch - Gemeinsame Vors
 
 ### § 1 Anwendungsbereich
 
-(1) Diese Verordnung gilt für die Träger der gesetzlichen Kranken-, Unfall- und Rentenversicherung einschließlich der Alterssicherung der Landwirte sowie für die Träger der sozialen Pflegeversicherung einschließlich des Ausgleichsfonds nach § 65 des Elften Buches Sozialgesetzbuch. Sie gilt entsprechend für die Kassenärztlichen und Kassenzahnärztlichen Vereinigungen und deren Bundesvereinigungen sowie für die Verbände und die sonstigen Vereinigungen auf dem Gebiet der Sozialversicherung, die Körperschaften des öffentlichen Rechts sind. Sie gilt ferner nach § 281 Abs. 2 des Fünften Buches Sozialgesetzbuch entsprechend für die Medizinischen Dienste der Krankenversicherung.
+(1) Diese Verordnung gilt für die Träger der gesetzlichen Kranken-, Unfall- und Rentenversicherung einschließlich der Alterssicherung der Landwirte sowie für die Träger der sozialen Pflegeversicherung einschließlich des Ausgleichsfonds nach § 65 des Elften Buches Sozialgesetzbuch. Sie gilt entsprechend für die Kassenärztlichen und Kassenzahnärztlichen Vereinigungen und deren Bundesvereinigungen sowie für die Verbände und die sonstigen Vereinigungen auf dem Gebiet der Sozialversicherung, die Körperschaften des öffentlichen Rechts sind. Sie gilt ferner nach § 281 Absatz 2 des Fünften Buches Sozialgesetzbuch entsprechend für die Medizinischen Dienste.
 
-(2) Für Unfallversicherungsträger nach § 114 Abs. 1 Nummer 4, 5 und 7 des Siebten Buches Sozialgesetzbuch, deren Rechnungsführung auf die einer Gebietskörperschaft abgestellt ist, und für Feuerwehr-Unfallkassen kann die Aufsichtsbehörde Ausnahmen von den Vorschriften der §§ 2 bis 17, 19 und 20 zulassen.
+(2) Für Unfallversicherungsträger nach § 114 Absatz 1 Nummer 4, 5 und 7 des Siebten Buches Sozialgesetzbuch, deren Rechnungsführung auf die einer Gebietskörperschaft abgestellt ist, und für Feuerwehr-Unfallkassen kann die Aufsichtsbehörde Ausnahmen von den Vorschriften der §§ 2 bis 17, 19 und 20 zulassen.
 
 ## Zweiter Abschnitt – Zahlungsverkehr
 
@@ -118,21 +118,23 @@ Alle Buchungen müssen belegt sein; bei Eröffnungs- und Abschlußbuchungen kann
 
 ### § 11 Aktivierung und Bewertung
 
-(1) Geldanlagen, Beteiligungen, Grundstücke, Gebäude, technische Anlagen sowie Gegenstände der beweglichen Einrichtung, die ohne Umsatzsteuer den Wert von 800 Euro übersteigen, sind nach Maßgabe allgemeiner Verwaltungsvorschriften mit den Anschaffungs- oder Herstellungskosten zu aktivieren.
+(1) Geldanlagen, Beteiligungen an Einrichtungen, Grundstücke, Gebäude, technische Anlagen sowie Gegenstände der beweglichen Einrichtung, die ohne Umsatzsteuer den Wert von 800 Euro übersteigen, sind nach Maßgabe allgemeiner Verwaltungsvorschriften mit den Anschaffungs- oder Herstellungskosten zu aktivieren.
 
 (1a) Abweichend von Absatz 1 kann für Gegenstände der beweglichen Einrichtung, deren Anschaffungs- oder Herstellungskosten ohne Umsatzsteuer den Wert von 250 Euro, aber nicht 1 000 Euro übersteigen, im Jahr der Anschaffung ein Sammelposten gebildet werden. Satz 1 ist für alle in einem Geschäftsjahr angeschafften Gegenstände der beweglichen Einrichtung einheitlich anzuwenden. Ein einmal gewähltes Verfahren muss in den folgenden Geschäftsjahren beibehalten werden. Das Verfahren kann nur mit Genehmigung der Aufsichtsbehörde geändert werden. Nähere Einzelheiten sind in der allgemeinen Verwaltungsvorschrift zu regeln.
 
-(2) Nachträgliche Anschaffungs- oder Herstellungskosten von Gebäuden, technischen Anlagen sowie von Gegenständen der beweglichen Einrichtung sind, wenn sie zu einer erheblichen Werterhöhung führen, nach Maßgabe allgemeiner Verwaltungsvorschriften zu aktivieren.
+(2) Nachträgliche Anschaffungs- oder Herstellungskosten von Gebäuden, technischen Anlagen sowie von Gegenständen der beweglichen Einrichtung sind, wenn sie zu einer erheblichen Werterhöhung führen, nach Maßgabe allgemeiner Verwaltungsvorschriften zu aktivieren. Zu den nachträglichen Anschaffungskosten zählen auch Zuführungen, die im Rahmen der Beteiligung an einer Einrichtung in die Kapitalrücklage der Einrichtung durch die in § 1 genannten Organisationen geleistet werden.
 
 (2a) Selbsterstellte und selbst genutzte Software kann nach Maßgabe allgemeiner Verwaltungsvorschriften mit den Herstellungskosten aktiviert werden.
 
 (3) Gebäude, technische Anlagen, Herstellungskosten für selbst erstellte und selbst genutzte Software sowie Gegenstände der beweglichen Einrichtung sind nach Maßgabe allgemeiner Verwaltungsvorschriften jährlich linear abzuschreiben.
 
-(4) Wird der Wert von Grundstücken, Gebäuden, technischen Anlagen, aktivierten Herstellungskosten für selbst erstellte und selbst genutzte Software sowie von Gegenständen der beweglichen Einrichtung dauerhaft erheblich gemindert, so ist eine außerplanmäßige Abschreibung nach Maßgabe allgemeiner Verwaltungsvorschriften vorzunehmen.
+(3a) Geldanlagen sind mindestens alle fünf Jahre auf ihre Werthaltigkeit zu prüfen.
+
+(4) Wird der Wert von Grundstücken, Gebäuden, technischen Anlagen, aktivierten Herstellungskosten für selbst erstellte und selbst genutzte Software sowie von Gegenständen der beweglichen Einrichtung dauerhaft erheblich gemindert, so ist eine außerplanmäßige Abschreibung nach Maßgabe allgemeiner Verwaltungsvorschriften vorzunehmen. Bei Geldanlagen und bei Beteiligungen an Einrichtungen ist eine außerplanmäßige Abschreibung nach Maßgabe allgemeiner Verwaltungsvorschriften vorzunehmen, wenn der Wert voraussichtlich dauerhaft erheblich gemindert wird. Bei Geldanlagen und bei Beteiligungen an Einrichtungen darf ein niedriger Wertansatz, der durch eine außerplanmäßige Abschreibung herbeigeführt wurde, nicht beibehalten werden, wenn die Gründe für den niedrigeren Wertansatz nicht mehr bestehen.
 
 (5) Technische Anlagen im Sinne der Absätze 1 bis 4 sind alle im Bauwerk eingebauten, daran angeschlossenen oder damit fest verbundenen technischen Anlagen oder Anlagenteile. Hierzu zählen auch technische Anlagen auf dem Grundstück einschließlich der Ver- und Entsorgung des Bauwerks.
 
-(6) Gewinne oder Verluste aus Preis- und Kursänderungen sind erst beim Verkauf als außerordentlicher Aufwand oder Ertrag in Ansatz zu bringen.
+(6) Gewinne und Verluste aus Preis- und Kursänderungen sind erst beim Verkauf als außerordentlicher Aufwand oder Ertrag in Ansatz zu bringen, sofern keine Wertberichtigungen nach Absatz 4 durchgeführt wurden.
 
 ### § 12 Rückstellungen
 
@@ -166,7 +168,7 @@ Alle Buchungen müssen belegt sein; bei Eröffnungs- und Abschlußbuchungen kann
 
 ### § 16 Bestandsverzeichnisse
 
-(1) Über Grundstücke, Gebäude sowie technische Anlagen nach § 11 Abs. 5 und Gegenstände der beweglichen Einrichtung, die Eigentum des Versicherungsträgers sind, ist ein Verzeichnis zu führen. Sind die in Satz 1 genannten Vermögensgegenstände vom Versicherungsträger geleast, gemietet oder gepachtet worden, ist ein gesondertes Verzeichnis zu führen.
+(1) Über Grundstücke, Gebäude sowie technische Anlagen nach § 11 Absatz 5 und Gegenstände der beweglichen Einrichtung, die Eigentum des Versicherungsträgers sind, ist ein Verzeichnis zu führen. Sind die in Satz 1 genannten Vermögensgegenstände vom Versicherungsträger geleast, gemietet oder gepachtet worden, ist ein gesondertes Verzeichnis zu führen.
 
 (2) Für Gegenstände der beweglichen Einrichtung, für die nach § 11 Absatz 1a ein Sammelposten gebildet werden kann, sowie für Gegenstände der beweglichen Einrichtung, die ohne Umsatzsteuer den Wert von 250 Euro nicht überschreiten, kann nach Maßgabe allgemeiner Verwaltungsvorschriften von der Aufnahme in das Verzeichnis abgesehen werden.
 
@@ -198,11 +200,13 @@ Soweit sich der Versicherungsträger bei der Erfüllung seiner gesetzlich vorges
 
 (1) Die gesonderte Aktivierung und Bewertung technischer Anlagen (§ 11) ist erstmals für solche Anlagen vorzunehmen, die nach dem 31. Dezember 1999 angeschafft werden. Nähere Einzelheiten sind in den Kontenrahmen zu regeln.
 
-(2) Die Kassenärztlichen und Kassenzahnärztlichen Vereinigungen und deren Bundesvereinigungen können abweichend von § 11 Abs. 1 Wertpapiere zum Rückkaufwert aktivieren, wenn dieser dauerhaft unter den Anschaffungskosten liegt. Die Differenz ist abweichend von § 11 Abs. 6 als außerordentlicher Verlust in Ansatz zu bringen. Gleiches gilt, wenn am Jahresende der Kurswert der Wertpapiere unter den Anschaffungskosten liegt.
+(2) Die Kassenärztlichen und Kassenzahnärztlichen Vereinigungen und deren Bundesvereinigungen können abweichend von § 11 Absatz 1 Wertpapiere zum Rückkaufwert aktivieren, wenn dieser dauerhaft unter den Anschaffungskosten liegt. Die Differenz ist abweichend von § 11 Absatz 6 als außerordentlicher Verlust in Ansatz zu bringen. Gleiches gilt, wenn am Jahresende der Kurswert der Wertpapiere unter den Anschaffungskosten liegt.
+
+(3) Für Anteile an Investmentvermögen zur Förderung der Entwicklung digitaler Innovationen nach § 263a des Fünften Buches Sozialgesetzbuch kann abweichend von § 11 Absatz 4 auf außerplanmäßige Abschreibungen verzichtet werden.
 
 ### § 21 Inkrafttreten, Außerkrafttreten
 
-(1) Diese Verordnung tritt am Tage nach der Verkündung in Kraft; § 16 Abs. 1 Satz 2 tritt am 1. Januar 2002 in Kraft.
+(1) Diese Verordnung tritt am Tage nach der Verkündung in Kraft; § 16 Absatz 1 Satz 2 tritt am 1. Januar 2002 in Kraft.
 
 (2)
 

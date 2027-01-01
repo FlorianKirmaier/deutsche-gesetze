@@ -50,9 +50,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 |  | § 15 | Datenübermittlung an Ausländerbehörden, das Bundesamt für Migration und Flüchtlinge, Polizeibehörden, Staatsanwaltschaften, Vollzugseinrichtungen, Luftsicherheitsbehörden, atomrechtliche Genehmigungs- und Aufsichtsbehörden, oberste Bundes- und Landesbehörden sowie das Bundesamt für Justiz |
 |  | § 15a | Automatisierte Datenübermittlung |
 |  | § 16 | Datenübermittlung an Gerichte |
-|  | § 17 | Datenübermittlung an das Zollkriminalamt |
+|  | § 17 | Datenübermittlung an die Generalzolldirektion |
 |  | § 17a | Datenübermittlung an die Zentralstelle für Finanztransaktionsuntersuchungen |
-|  | § 17b | Datenübermittlung an die Zentralstelle für Sanktionsdurchsetzung |
 |  | § 18 | Datenübermittlung an die Bundesagentur für Arbeit und die Behörden der Zollverwaltung |
 |  | § 18a | Datenübermittlung an die Träger der Sozialhilfe und die für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen |
 |  | § 18b | Datenübermittlung an die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen |
@@ -372,7 +371,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 - 3. das Bundesamt für Migration und Flüchtlinge in den Fällen des § 2 Absatz 1a und 2 Nummer 1, 3 und 6, Absatz 2a sowie Absatz 3 Nummer 2, 3 und 6, sofern nicht Absatz 2a etwas anderes regelt,
 
-- 4. das Bundeskriminalamt, die Landeskriminalämter, das Zollkriminalamt in den Fällen des § 2 Absatz 1a Nummer 2 und 3 sowie Absatz 2 Nummer 6 und, soweit es der Stand des Verfahrens zulässt, die ermittlungsführenden Polizeibehörden in den Fällen des § 2 Absatz 2 Nummer 7 und 7a sowie in den Fällen des Absatzes 3 Nummer 6 und 7,
+- 4. das Bundeskriminalamt, die Landeskriminalämter, die Generalzolldirektion in den Fällen des § 2 Absatz 1a Nummer 2 und 3 sowie Absatz 2 Nummer 6 und, soweit es der Stand des Verfahrens zulässt, die ermittlungsführenden Polizeibehörden in den Fällen des § 2 Absatz 2 Nummer 7 und 7a sowie in den Fällen des Absatzes 3 Nummer 6 und 7,
 
 - 4a. die Polizeivollzugsbehörden der Länder und die in § 71 Absatz 4a des Aufenthaltsgesetzes genannten Behörden in den Fällen des § 2 Absatz 1a sowie die Polizeivollzugsbehörden der Länder in den Fällen des § 2 Absatz 2 Nummer 6,
 
@@ -665,9 +664,9 @@ Die Erforderlichkeit der Übermittlung ist von der ersuchenden Stelle aktenkundi
 
 (3) Werden über die in den Absätzen 1 und 2 bezeichneten Daten hinaus weitere Daten zur Aufgabenerfüllung benötigt, ist deren Übermittlung auf erneutes Ersuchen zulässig. Absatz 2 Satz 2 gilt entsprechend. Ein Abruf im automatisierten Verfahren ist unzulässig.
 
-### § 17 Datenübermittlung an das Zollkriminalamt
+### § 17 Datenübermittlung an die Generalzolldirektion
 
-(1) An das Zollkriminalamt werden, soweit es die Zollfahndungsämter bei der Erledigung ihrer Aufgaben auf Grund der Abgabenordnung und anderer Gesetze unterstützt oder in Fällen von überörtlicher Bedeutung selbständig ermittelt, oder zur Erfüllung von Verpflichtungen aus völkerrechtlichen Verträgen, denen die gesetzgebenden Körperschaften gemäß Artikel 59 Abs. 2 des Grundgesetzes zugestimmt haben, zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+(1) An die Generalzolldirektion werden, soweit sie die Zolldirektionen bei der Erledigung ihrer Aufgaben auf Grund der Abgabenordnung und anderer Gesetze unterstützt oder in Fällen von überörtlicher Bedeutung selbständig ermittelt, oder zur Erfüllung von Verpflichtungen aus völkerrechtlichen Verträgen, denen die gesetzgebenden Körperschaften gemäß Artikel 59 Abs. 2 des Grundgesetzes zugestimmt haben, zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
 
 - 1. abweichende Namensschreibweisen,
 
@@ -699,6 +698,16 @@ Die Erforderlichkeit der Übermittlung ist von der ersuchenden Stelle aktenkundi
 
 - 14. die Feststellung, ob medizinische Bedenken gegen die Aufnahme in eine Einrichtung der gemeinschaftlichen Unterbringung bestehen.
 
+(1a) Soweit die Generalzolldirektion Aufgaben nach § 1 Absatz 1 des Sanktionsdurchsetzungsgesetzes wahrnimmt, werden ihr zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und, soweit vorhanden, folgende Daten übermittelt:
+
+- 1. abweichende Namensschreibweisen,
+
+- 2. andere Namen,
+
+- 3. Aliaspersonalien und
+
+- 4. Angaben zu Ausweisdokumenten.
+
 (2) Die Übermittlung von Daten nach Absatz 1 unterbleibt, mit Ausnahme der Grunddaten, wenn Daten der betroffenen Person nur aus einem der folgenden Anlässe im Register erfaßt sind:
 
 - 1. Zurückweisung, Zurückschiebung oder Abschiebung im Sinne des § 71 Absatz 3 Nummer 1a und 1b des Aufenthaltsgesetzes,
@@ -729,18 +738,6 @@ An die Zentralstelle für Finanztransaktionsuntersuchungen werden zur Erfüllung
 
 - 7. Daten nach § 3 Absatz 1 Nummer 7 in Verbindung mit § 2 Absatz 1a und 2 Nummer 1, 3, 7, 7a und 12.
 
-### § 17b Datenübermittlung an die Zentralstelle für Sanktionsdurchsetzung
-
-An die Zentralstelle für Sanktionsdurchsetzung werden zur Erfüllung ihrer Aufgaben nach § 1 Absatz 1 des Sanktionsdurchsetzungsgesetzes zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und, soweit vorhanden, folgende Daten übermittelt:
-
-- 1. abweichende Namensschreibweisen,
-
-- 2. andere Namen,
-
-- 3. Aliaspersonalien und
-
-- 4. Angaben zu Ausweisdokumenten.
-
 ### § 18 Datenübermittlung an die Bundesagentur für Arbeit und die Behörden der Zollverwaltung
 
 (1) An die Bundesagentur für Arbeit werden für die Erfüllung ihrer Aufgaben nach dem Achten Abschnitt des Zweiten Kapitels des Aufenthaltsgesetzes, zur Überwachung der zeitlichen und zahlenmäßigen Beschränkungen der Beschäftigungen auf Grund von zwischenstaatlichen Regierungsvereinbarungen und Vermittlungsabsprachen und zur Erhebung und Erstattung von Gebühren neben den Grunddaten folgende Daten der betroffenen Person übermittelt:
@@ -763,7 +760,11 @@ Daten von Unionsbürgern, bei denen eine Feststellung des Nichtbestehens oder de
 
 - 5. Ausschreibung zur Festnahme oder Aufenthaltsermittlung,
 
-- 6. Daten nach § 3 Absatz 1 Nummer 3 in Verbindung mit § 2 Absatz 2c.
+- 6. Daten nach § 3 Absatz 1 Nummer 3 in Verbindung mit § 2 Absatz 2c,
+
+- 7. Fingerabdruckdaten und die dazugehörigen Referenznummern,
+
+- 8. Angaben zum Bezug von existenzsichernden Leistungen nach dem Asylbewerberleistungsgesetz, dem Unterhaltsvorschussgesetz, dem Zweiten, dem Achten oder dem Zwölften Buch Sozialgesetzbuch.
 
 (3) Die Übermittlung von Daten nach Absatz 1 und 2 unterbleibt, mit Ausnahme der Grunddaten, wenn Daten der betroffenen Person nur aus einem der folgenden Anlässe im Register erfaßt sind:
 
@@ -1023,13 +1024,11 @@ Nach der Erhebung von Daten nach § 16 Absatz 1 Satz 1 des Asylgesetzes und § 4
 
 - 5c. die Abschiebungshafteinrichtungen,
 
-- 6. das Zollkriminalamt,
+- 6. die Generalzolldirektion,
 
 - 7. die Behörden der Zollverwaltung,
 
 - 7a. die Zentralstelle für Finanztransaktionsuntersuchungen,
-
-- 7b. die Zentralstelle für Sanktionsdurchsetzung,
 
 - 8. die Träger der Sozialhilfe und die für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen,
 
@@ -1305,9 +1304,7 @@ Folgende Daten werden gespeichert:
 
 - 12. die Zentralstelle für Finanztransaktionsuntersuchungen,
 
-- 13. die Zentralstelle für Sanktionsdurchsetzung,
-
-- 14. die deutschen Auslandsvertretungen und das Bundesamt für Auswärtige Angelegenheiten.
+- 13. die deutschen Auslandsvertretungen und das Bundesamt für Auswärtige Angelegenheiten.
 
 (2) § 21 Abs. 1 bis 3 und die Übermittlungsregelungen dieses Gesetzes gelten entsprechend.
 

@@ -70,7 +70,7 @@ Die Kosten für die Verwaltung des Sondervermögens trägt der Bund.
 
 (1) Das Sondervermögen gilt am 31. Dezember des Jahres als aufgelöst, in dem der Kreditrahmen nach § 4 vollständig ausgeschöpft wurde. Verbleibendes Vermögen fällt dem Bund zu. Verbleibende Schulden des Sondervermögens werden in die allgemeine Bundesschuld integriert.
 
-(2) Nach vollständiger Inanspruchnahme der Kreditermächtigung im Sondervermögen, spätestens ab dem 1. Januar 2031, sind die vom Sondervermögen aufgenommenen Kredite innerhalb eines angemessenen Zeitraums zurückzuführen.
+(2) Ab dem 1. Januar 2033 sind die vom Sondervermögen aufgenommenen Kredite innerhalb eines angemessenen Zeitraums zurückzuführen.
 
 ### Anlage (zu § 5 Absatz 1)Wirtschaftsplan 2022 des „Sondervermögens Bundeswehr“
 

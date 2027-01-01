@@ -604,7 +604,7 @@
 {
 "amtabk": "AÜG",
 "ausfertigung": "1972-08-07",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR113930972",
 "fundstelle": "BGBl I 1972, 1393",
 "jurabk": "AÜG",
@@ -802,19 +802,6 @@
 "slug": "aarkzustano",
 "stand": [],
 "titel": "Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und für die Vertretung des Dienstherrn bei Klagen von Beschäftigten des Auswärtigen Amts in Reisekostenangelegenheiten"
-},
-{
-"amtabk": "ABüFöG",
-"ausfertigung": "2026-07-20",
-"builddate": "20260727",
-"doknr": "BJNR0D60B0026",
-"fundstelle": "BGBl. I 2026, Nr. 214, 5",
-"jurabk": "ABüFöG",
-"letzte_aenderung": null,
-"normen": 2,
-"slug": "ab_f_g",
-"stand": [],
-"titel": "Gesetz zur befristeten Förderung einer Aktivierung des Bauüberhangs"
 },
 {
 "amtabk": "ABAG",
@@ -1623,7 +1610,7 @@
 {
 "amtabk": "AEntG",
 "ausfertigung": "2009-04-20",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR079900009",
 "fundstelle": "BGBl I 2009, 799",
 "jurabk": "AEntG 2009",
@@ -2123,28 +2110,6 @@
 "titel": "Dritte Verordnung zur Gewährung einer außergewöhnlichen Anpassungsbeihilfe für Erzeuger in bestimmten Agrarsektoren"
 },
 {
-"amtabk": "AgrarFrostBeih2024V",
-"ausfertigung": "2024-11-11",
-"builddate": "20260506",
-"doknr": "BJNR1600A0024",
-"fundstelle": "BGBl. I 2024, Nr. 352",
-"jurabk": "AgrarFrostBeih2024V",
-"letzte_aenderung": "2025-04-15",
-"normen": 11,
-"slug": "agrarfrostbeih2024v",
-"stand": [
-{
-"text": "Die V tritt gem. § 10 Abs. 2 Satz 1 idF d. Art. 2 V v. 15.4.2025 I Nr. 115 mit Ablauf d. 31.12.2026 außer Kraft",
-"typ": "Aufh"
-},
-{
-"text": "Geändert durch Art. 2 V v. 15.4.2025 I Nr. 115",
-"typ": "Stand"
-}
-],
-"titel": "Verordnung für Beihilfen wegen Frostschäden für bestimmte Agrarerzeuger im Jahr 2024"
-},
-{
 "amtabk": "AgrarGeoSchDG",
 "ausfertigung": "2026-01-11",
 "builddate": "20261124",
@@ -2276,12 +2241,12 @@
 {
 "amtabk": "AgrStatV",
 "ausfertigung": "2015-11-10",
-"builddate": "20260814",
+"builddate": "20261231",
 "doknr": "BJNR197900015",
 "fundstelle": "BGBl I 2015, 1979",
 "jurabk": "AgrStatV 2015",
 "letzte_aenderung": "2026-08-04",
-"normen": 6,
+"normen": 10,
 "slug": "agrstatv_2015",
 "stand": [
 {
@@ -2555,7 +2520,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1965-09-06",
-"builddate": "20261202",
+"builddate": "20261231",
 "doknr": "BJNR010890965",
 "fundstelle": "BGBl I 1965, 1089",
 "jurabk": "AktG",
@@ -2874,7 +2839,7 @@
 {
 "amtabk": "AlkopopStG",
 "ausfertigung": "2004-07-23",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR185710004",
 "fundstelle": "BGBl I 2004, 1857",
 "jurabk": "AlkopopStG",
@@ -2888,28 +2853,6 @@
 }
 ],
 "titel": "Gesetz über die Erhebung einer Sondersteuer auf alkoholhaltige Süßgetränke (Alkopops) zum Schutz junger Menschen"
-},
-{
-"amtabk": "AlkopopStV",
-"ausfertigung": "2004-11-01",
-"builddate": "20261221",
-"doknr": "BJNR271100004",
-"fundstelle": "BGBl I 2004, 2711",
-"jurabk": "AlkopopStV",
-"letzte_aenderung": "2026-12-21",
-"normen": 4,
-"slug": "alkopopstv",
-"stand": [
-{
-"text": "V aufgeh. durch § 3 idF d. Art. 12 G v. 21.12.2026 I Nr. 393 mWv 1.1.2027",
-"typ": "Stand"
-},
-{
-"text": "Zuletzt geändert durch Art. 12 G v. 21.12.2026 I Nr. 393",
-"typ": "Stand"
-}
-],
-"titel": "Verordnung über das Verfahren zur Berechnung des Netto-Mehraufkommens der nach dem Alkopopsteuergesetz erhobenen Alkopopsteuer"
 },
 {
 "amtabk": "",
@@ -2932,7 +2875,7 @@
 {
 "amtabk": "AlkStG",
 "ausfertigung": "2013-06-21",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR165100013",
 "fundstelle": "BGBl I 2013, 1650, 1651",
 "jurabk": "AlkStG",
@@ -2954,7 +2897,7 @@
 {
 "amtabk": "AlkStV",
 "ausfertigung": "2017-03-06",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR043100017",
 "fundstelle": "BGBl I 2017, 431",
 "jurabk": "AlkStV",
@@ -3183,7 +3126,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1996-07-23",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR107810996",
 "fundstelle": "BGBl I 1996, 1078",
 "jurabk": "AltTZG 1996",
@@ -3205,7 +3148,7 @@
 {
 "amtabk": "AltvDV",
 "ausfertigung": "2002-12-17",
-"builddate": "20261211",
+"builddate": "20261231",
 "doknr": "BJNR454400002",
 "fundstelle": "BGBl I 2002, 4544",
 "jurabk": "AltvDV",
@@ -3245,7 +3188,7 @@
 {
 "amtabk": "AltZertG",
 "ausfertigung": "2001-06-26",
-"builddate": "20261211",
+"builddate": "20261231",
 "doknr": "BJNR132200001",
 "fundstelle": "BGBl I 2001, 1310, 1322",
 "jurabk": "AltZertG",
@@ -3369,7 +3312,7 @@
 {
 "amtabk": "AMG",
 "ausfertigung": "1976-08-24",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR024480976",
 "fundstelle": "BGBl I 1976, 2445 (2448)",
 "jurabk": "AMG 1976",
@@ -3466,7 +3409,7 @@
 {
 "amtabk": "AMPreisV",
 "ausfertigung": "1980-11-14",
-"builddate": "20261109",
+"builddate": "20261231",
 "doknr": "BJNR021470980",
 "fundstelle": "BGBl I 1980, 2147",
 "jurabk": "AMPreisV",
@@ -4083,7 +4026,7 @@
 {
 "amtabk": "AO",
 "ausfertigung": "1976-03-16",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR006130976",
 "fundstelle": "BGBl I 1976, 613 (1977 I 269)",
 "jurabk": "AO 1977",
@@ -4141,12 +4084,12 @@
 {
 "amtabk": "EGAO",
 "ausfertigung": "1976-12-14",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR033419976",
 "fundstelle": "BGBl I 1976, 3341 (1977 I 667)",
 "jurabk": "AOEG 1977",
 "letzte_aenderung": "2026-06-29",
-"normen": 83,
+"normen": 84,
 "slug": "aoeg_1977",
 "stand": [
 {
@@ -4247,7 +4190,7 @@
 {
 "amtabk": "ApBetrO",
 "ausfertigung": "1987-02-09",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR005470987",
 "fundstelle": "BGBl I 1987, 547",
 "jurabk": "ApoBetrO 1987",
@@ -4299,7 +4242,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1953-09-03",
-"builddate": "20261203",
+"builddate": "20261231",
 "doknr": "BJNR012670953",
 "fundstelle": "BGBl I 1953, 1267",
 "jurabk": "ArbGG",
@@ -4432,7 +4375,7 @@
 {
 "amtabk": "ArbSchG",
 "ausfertigung": "1996-08-07",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR124610996",
 "fundstelle": "BGBl I 1996, 1246",
 "jurabk": "ArbSchG",
@@ -4754,7 +4697,7 @@
 {
 "amtabk": "ASchulG",
 "ausfertigung": "2013-08-26",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR330600013",
 "fundstelle": "BGBl I 2013, 3306",
 "jurabk": "ASchulG",
@@ -4790,7 +4733,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1968-07-09",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR007870968",
 "fundstelle": "BGBl I 1968, 787",
 "jurabk": "ASG",
@@ -4830,7 +4773,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1973-12-12",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR018850973",
 "fundstelle": "BGBl I 1973, 1885",
 "jurabk": "ASiG",
@@ -4923,7 +4866,7 @@
 {
 "amtabk": "AsylbLG",
 "ausfertigung": "1993-06-30",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR107410993",
 "fundstelle": "BGBl I 1993, 1074",
 "jurabk": "AsylbLG",
@@ -5173,7 +5116,7 @@
 {
 "amtabk": "ATDG",
 "ausfertigung": "2006-12-22",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR340910006",
 "fundstelle": "BGBl I 2006, 3409",
 "jurabk": "ATDG",
@@ -5527,7 +5470,7 @@
 {
 "amtabk": "AufenthG",
 "ausfertigung": "2004-07-30",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR195010004",
 "fundstelle": "BGBl I 2004, 1950",
 "jurabk": "AufenthG 2004",
@@ -6128,24 +6071,6 @@
 "titel": "Fünfte Verordnung über die Aufhebung der Anerkennung von Ausbildungsberufen"
 },
 {
-"amtabk": "6. AusbDienstLArbbV",
-"ausfertigung": "2023-01-24",
-"builddate": "20260506",
-"doknr": "BJNR0160A0023",
-"fundstelle": "BGBl I 2023, Nr. 22",
-"jurabk": "AusbDienstLArbbV 6",
-"letzte_aenderung": null,
-"normen": 4,
-"slug": "ausbdienstlarbbv_6",
-"stand": [
-{
-"text": "Die V tritt gem. § 2 am 31.12.2026 außer Kraft",
-"typ": "Aufh"
-}
-],
-"titel": "Sechste Verordnung über zwingende Arbeitsbedingungen für Aus- und Weiterbildungsdienstleistungen nach dem Zweiten oder Dritten Buch Sozialgesetzbuch"
-},
-{
 "amtabk": "",
 "ausfertigung": "2007-03-07",
 "builddate": "20260506",
@@ -6284,7 +6209,7 @@
 {
 "amtabk": "EEV",
 "ausfertigung": "2015-02-17",
-"builddate": "20261228",
+"builddate": "20261231",
 "doknr": "BJNR014610015",
 "fundstelle": "BGBl I 2015, 146",
 "jurabk": "AusglMechV 2015",
@@ -6422,7 +6347,7 @@
 {
 "amtabk": "",
 "ausfertigung": "2021-07-11",
-"builddate": "20260826",
+"builddate": "20261231",
 "doknr": "BJNR280100021",
 "fundstelle": "BGBl I 2021, 2754, 2801",
 "jurabk": "AuslPflKrGewQSG",
@@ -7257,12 +7182,12 @@
 {
 "amtabk": "",
 "ausfertigung": "1994-09-02",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR226500994",
 "fundstelle": "BGBl I 1994, 2265",
 "jurabk": "AZRG",
 "letzte_aenderung": "2026-12-21",
-"normen": 74,
+"normen": 73,
 "slug": "azrg",
 "stand": [
 {
@@ -7275,7 +7200,7 @@
 {
 "amtabk": "AZRG-DV",
 "ausfertigung": "1995-05-17",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR069500995",
 "fundstelle": "BGBl I 1995, 695",
 "jurabk": "AZRG-DV",
@@ -7628,7 +7553,7 @@
 {
 "amtabk": "BAB-KAbgV",
 "ausfertigung": "1997-06-24",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR151300997",
 "fundstelle": "BGBl I 1997, 1513",
 "jurabk": "BAB-KAbgV",
@@ -8376,7 +8301,7 @@
 {
 "amtabk": "BArtSchV",
 "ausfertigung": "2005-02-16",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR025810005",
 "fundstelle": "BGBl I 2005, 258 (896)",
 "jurabk": "BArtSchV 2005",
@@ -8390,6 +8315,19 @@
 }
 ],
 "titel": "Verordnung zum Schutz wild lebender Tier- und Pflanzenarten"
+},
+{
+"amtabk": "BASAPrV",
+"ausfertigung": "2026-08-21",
+"builddate": "20261231",
+"doknr": "BJNR0EF0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 239",
+"jurabk": "BASAPrV",
+"letzte_aenderung": null,
+"normen": 52,
+"slug": "basaprv",
+"stand": [],
+"titel": "Verordnung über die Durchführung der Abschlussprüfung in den staatlich anerkannten Ausbildungsberufen des öffentlichen Dienstes im Aufgabenbereich des Bundesamtes für Soziale Sicherung"
 },
 {
 "amtabk": "",
@@ -8456,7 +8394,7 @@
 {
 "amtabk": "BattDG",
 "ausfertigung": "2025-09-30",
-"builddate": "20260813",
+"builddate": "20261231",
 "doknr": "BJNR0E90B0025",
 "fundstelle": "BGBl. I 2025, Nr. 233",
 "jurabk": "BattDG",
@@ -9022,12 +8960,12 @@
 {
 "amtabk": "BauGB",
 "ausfertigung": "1960-06-23",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR003410960",
 "fundstelle": "BGBl I 1960, 341",
 "jurabk": "BBauG",
 "letzte_aenderung": "2026-07-23",
-"normen": 360,
+"normen": 362,
 "slug": "bbaug",
 "stand": [
 {
@@ -9070,7 +9008,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1975-05-23",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR011740975",
 "fundstelle": "BGBl I 1975, 1173, 1174",
 "jurabk": "BBesG",
@@ -10893,7 +10831,7 @@
 {
 "amtabk": "BEEG",
 "ausfertigung": "2006-12-05",
-"builddate": "20260506",
+"builddate": "20261231",
 "doknr": "BJNR274810006",
 "fundstelle": "BGBl I 2006, 2748",
 "jurabk": "BEEG",
@@ -11522,7 +11460,7 @@
 {
 "amtabk": "BEHV",
 "ausfertigung": "2020-12-17",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR302600020",
 "fundstelle": "BGBl I 2020, 3026",
 "jurabk": "BEHV",
@@ -11640,7 +11578,7 @@
 {
 "amtabk": "BVV",
 "ausfertigung": "2006-05-03",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR113800006",
 "fundstelle": "BGBl I 2006, 1138",
 "jurabk": "BeitrVV",
@@ -12360,7 +12298,7 @@
 {
 "amtabk": "BetrAVG",
 "ausfertigung": "1974-12-19",
-"builddate": "20260930",
+"builddate": "20261231",
 "doknr": "BJNR036100974",
 "fundstelle": "BGBl I 1974, 3610",
 "jurabk": "BetrAVG",
@@ -13381,7 +13319,7 @@
 {
 "amtabk": "BGB",
 "ausfertigung": "1896-08-18",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR001950896",
 "fundstelle": "RGBl 1896, 195",
 "jurabk": "BGB",
@@ -13848,7 +13786,7 @@
 {
 "amtabk": "BHO",
 "ausfertigung": "1969-08-19",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR012840969",
 "fundstelle": "BGBl I 1969, 1284",
 "jurabk": "BHO",
@@ -14152,7 +14090,7 @@
 {
 "amtabk": "BImSchG",
 "ausfertigung": "1974-03-15",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR007210974",
 "fundstelle": "BGBl I 1974, 721 (1193)",
 "jurabk": "BImSchG",
@@ -14593,7 +14531,7 @@
 {
 "amtabk": "36. BImSchV",
 "ausfertigung": "2007-01-29",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR006010007",
 "fundstelle": "BGBl I 2007, 60",
 "jurabk": "BImSchV 36",
@@ -14619,7 +14557,7 @@
 {
 "amtabk": "37. BImSchV",
 "ausfertigung": "2024-04-17",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR0830A0024",
 "fundstelle": "BGBl I 2024, Nr. 131",
 "jurabk": "BImSchV 37 2024",
@@ -14649,7 +14587,7 @@
 {
 "amtabk": "38. BImSchV",
 "ausfertigung": "2017-12-08",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR389200017",
 "fundstelle": "BGBl I 2017, 3892",
 "jurabk": "BImSchV 38 2017",
@@ -14986,7 +14924,7 @@
 {
 "amtabk": "BinSchAufgG",
 "ausfertigung": "1956-02-15",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR203170956",
 "fundstelle": "BGBl II 1956, 317",
 "jurabk": "BinSchG",
@@ -15742,12 +15680,12 @@
 {
 "amtabk": "BKAG",
 "ausfertigung": "2017-06-01",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR135410017",
 "fundstelle": "BGBl I 2017, 1354 (2019 I 400)",
 "jurabk": "BKAG 2018",
 "letzte_aenderung": "2026-11-30",
-"normen": 129,
+"normen": 130,
 "slug": "bkag_2018",
 "stand": [
 {
@@ -16805,6 +16743,19 @@
 "titel": "Anordnung zur Übertragung von Zuständigkeiten nach dem Beamtenversorgungsgesetz, zur Übertragung von Zuständigkeiten nach dem Altersgeldgesetz, zur Übertragung von Zuständigkeiten für die Nachversicherung bei einem Ausscheiden aus dem Beamtenverhältnis, zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und für die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales"
 },
 {
+"amtabk": "BMASAV",
+"ausfertigung": "2026-12-18",
+"builddate": "20261231",
+"doknr": "BJNR1A10A0026",
+"fundstelle": "BGBl. I 2026, Nr. 417",
+"jurabk": "BMASAV",
+"letzte_aenderung": null,
+"normen": 3,
+"slug": "bmasav",
+"stand": [],
+"titel": "Verordnung zur Umsetzung von § 27 Absatz 7 Satz 1 des Bundesbeamtengesetzes im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales"
+},
+{
 "amtabk": "BMASBGebV",
 "ausfertigung": "2021-08-10",
 "builddate": "20260506",
@@ -16882,7 +16833,7 @@
 {
 "amtabk": "BMDVBeihÜbertrAnO",
 "ausfertigung": "2025-03-26",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR0610A0025",
 "fundstelle": "BGBl. I 2025, Nr. 97",
 "jurabk": "BMDVBeihÜbertrAnO",
@@ -17132,24 +17083,6 @@
 "titel": "Anordnung des Bundesministeriums für Familie, Senioren, Frauen und Jugend zur Übertragung von Zuständigkeiten in Angelegenheiten der Besoldung, der Beihilfe und der Unfallfürsorge auf das Bundesverwaltungsamt"
 },
 {
-"amtabk": "",
-"ausfertigung": "2025-12-18",
-"builddate": "20260506",
-"doknr": "BJNR1530A0025",
-"fundstelle": "BGBl. I 2025, Nr. 339",
-"jurabk": "BMFStruBVfPAktV",
-"letzte_aenderung": null,
-"normen": 5,
-"slug": "bmfstrubvfpaktv",
-"stand": [
-{
-"text": "V aufgeh. durch § 3 dieser V mit Ablauf des 31.12.2026",
-"typ": "Aufh"
-}
-],
-"titel": "Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Straf- und Bußgeldverfahren im Geschäftsbereich des Bundesministeriums der Finanzen"
-},
-{
 "amtabk": "BMFSVZustAnO",
 "ausfertigung": "2013-09-13",
 "builddate": "20160406",
@@ -17201,7 +17134,7 @@
 {
 "amtabk": "BMG",
 "ausfertigung": "2013-05-03",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR108410013",
 "fundstelle": "BGBl I 2013, 1084",
 "jurabk": "BMG",
@@ -17642,17 +17575,17 @@
 },
 {
 "amtabk": "",
-"ausfertigung": "2025-12-30",
-"builddate": "20260506",
-"doknr": "BJNR17F0A0025",
-"fundstelle": "BGBl. I 2025, Nr. 383",
-"jurabk": "BMIPAktErmV",
+"ausfertigung": "2026-12-29",
+"builddate": "20261231",
+"doknr": "BJNR1B6AA0026",
+"fundstelle": "BGBl. I 2026, Nr. 438a",
+"jurabk": "BMIPAktErmV 2027",
 "letzte_aenderung": null,
-"normen": 5,
-"slug": "bmipaktermv",
+"normen": 4,
+"slug": "bmipaktermv_2027",
 "stand": [
 {
-"text": "Die V tritt gem. § 3 mit Ablauf des 31.12.2026 außer Kraft",
+"text": "V aufgeh. durch § 2 dieser V mWv 1.1.2028",
 "typ": "Aufh"
 }
 ],
@@ -17752,6 +17685,19 @@
 "titel": "Gesetz über die Nichtanwendung von Maßgaben des Einigungsvertrages im Zuständigkeitsbereich des Bundesministeriums der Justiz"
 },
 {
+"amtabk": "BMJVAV",
+"ausfertigung": "2026-09-10",
+"builddate": "20261231",
+"doknr": "BJNR1080A0026",
+"fundstelle": "BGBl. I 2026, Nr. 264",
+"jurabk": "BMJVAV",
+"letzte_aenderung": null,
+"normen": 3,
+"slug": "bmjvav",
+"stand": [],
+"titel": "Verordnung zur Umsetzung von § 27 Absatz 7 Satz 1 des Bundesbeamtengesetzes im Geschäftsbereich des Bundesministeriums der Justiz und für Verbraucherschutz"
+},
+{
 "amtabk": "BMJVBhWidVertrAnO",
 "ausfertigung": "2017-05-31",
 "builddate": "20260506",
@@ -17825,19 +17771,6 @@
 "slug": "bmlehbeih_bertrano",
 "stand": [],
 "titel": "Anordnung des Bundesministeriums für Landwirtschaft, Ernährung und Heimat zur Übertragung von Zuständigkeiten in Angelegenheiten der Beihilfe auf die Postbeamtenkrankenkasse"
-},
-{
-"amtabk": "",
-"ausfertigung": "2025-12-18",
-"builddate": "20260506",
-"doknr": "BJNR1660A0025",
-"fundstelle": "BGBl. I 2025, Nr. 358",
-"jurabk": "BMLEHStruBVfPAktV",
-"letzte_aenderung": null,
-"normen": 4,
-"slug": "bmlehstrubvfpaktv",
-"stand": [],
-"titel": "Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat"
 },
 {
 "amtabk": "",
@@ -18060,24 +17993,6 @@
 "titel": "Anordnung über die Übertragung beamtenrechtlicher Zuständigkeiten im Geschäftsbereich des Bundesministeriums für Verkehr, Bau und Stadtentwicklung"
 },
 {
-"amtabk": "",
-"ausfertigung": "2026-04-14",
-"builddate": "20260506",
-"doknr": "BJNR0680A0026",
-"fundstelle": "BGBl. I 2026, Nr. 104",
-"jurabk": "BMVBVerfPAktV",
-"letzte_aenderung": null,
-"normen": 4,
-"slug": "bmvbverfpaktv",
-"stand": [
-{
-"text": "Die V tritt gem. § 3 mit Ablauf des 31.12.2026 außer Kraft",
-"typ": "Aufh"
-}
-],
-"titel": "Verordnung zur Ermöglichung der Anlegung, Führung oder Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Verkehr"
-},
-{
 "amtabk": "BMVg-ArbSchGAnwV",
 "ausfertigung": "2002-06-03",
 "builddate": "20260506",
@@ -18157,6 +18072,24 @@
 "titel": "Besondere Gebührenverordnung des Bundesministeriums der Verteidigung für individuell zurechenbare öffentliche Leistungen in seinem Zuständigkeitsbereich"
 },
 {
+"amtabk": "",
+"ausfertigung": "2026-12-15",
+"builddate": "20261231",
+"doknr": "BJNR1820A0026",
+"fundstelle": "BGBl. I 2026, Nr. 386",
+"jurabk": "BMVgBVerfPAktV",
+"letzte_aenderung": null,
+"normen": 5,
+"slug": "bmvgbverfpaktv",
+"stand": [
+{
+"text": "Die V tritt gem. § 3 mit Ablauf des 31.12.2027 außer Kraft",
+"typ": "Aufh"
+}
+],
+"titel": "Verordnung zur Ermöglichung der Anlegung, Führung und Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums der Verteidigung"
+},
+{
 "amtabk": "BMVgSEGZustAnO",
 "ausfertigung": "2024-06-17",
 "builddate": "20241231",
@@ -18168,24 +18101,6 @@
 "slug": "bmvgsegzustano",
 "stand": [],
 "titel": "Anordnung zur Übertragung von Zuständigkeiten auf dem Gebiet der Soldatenentschädigung im Geschäftsbereich des Bundesministeriums der Verteidigung"
-},
-{
-"amtabk": "",
-"ausfertigung": "2025-12-19",
-"builddate": "20261020",
-"doknr": "BJNR1770A0025",
-"fundstelle": "BGBl. I 2025, Nr. 375",
-"jurabk": "BMVgVerfWDO2025uBVerfPAktV",
-"letzte_aenderung": null,
-"normen": 5,
-"slug": "bmvgverfwdo2025ubverfpaktv",
-"stand": [
-{
-"text": "V aufgeh. durch § 3 dieser V mit Ablauf d. 31.12.2026",
-"typ": "Aufh"
-}
-],
-"titel": "Verordnung zur Anlegung, Führung und Weiterführung papiergebundener Akten in Verfahren nach der Wehrdisziplinarordnung und in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums der Verteidigung"
 },
 {
 "amtabk": "BMVgVFAPrV",
@@ -18283,24 +18198,6 @@
 "slug": "bmwibhwidvertrano",
 "stand": [],
 "titel": "Anordnung zur Übertragung der Zuständigkeit für den Erlass von Widerspruchsbescheiden sowie der Vertretung des Bundes in verwaltungsgerichtlichen Verfahren von Beamtinnen und Beamten im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie in Beihilfeangelegenheiten"
-},
-{
-"amtabk": "",
-"ausfertigung": "2025-12-18",
-"builddate": "20260506",
-"doknr": "BJNR1780A0025",
-"fundstelle": "BGBl. I 2025, Nr. 376",
-"jurabk": "BMWiEBVerfPAktV",
-"letzte_aenderung": null,
-"normen": 4,
-"slug": "bmwiebverfpaktv",
-"stand": [
-{
-"text": "V aufgeh. durch § 2 dieser V mit Ablauf d. 31.12.2026",
-"typ": "Aufh"
-}
-],
-"titel": "Verordnung zur Weiterführung papiergebundener Akten in Bußgeldverfahren im Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie"
 },
 {
 "amtabk": "",
@@ -18440,7 +18337,7 @@
 {
 "amtabk": "BNatSchG",
 "ausfertigung": "2009-07-29",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR254210009",
 "fundstelle": "BGBl I 2009, 2542",
 "jurabk": "BNatSchG 2009",
@@ -18807,7 +18704,7 @@
 {
 "amtabk": "BPersVG",
 "ausfertigung": "2021-06-09",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR161410021",
 "fundstelle": "BGBl I 2021, 1614",
 "jurabk": "BPersVG 2021",
@@ -18855,7 +18752,7 @@
 {
 "amtabk": "BPflV",
 "ausfertigung": "1994-09-26",
-"builddate": "20261217",
+"builddate": "20261231",
 "doknr": "BJNR275010994",
 "fundstelle": "BGBl I 1994, 2750",
 "jurabk": "BPflV 1994",
@@ -22370,7 +22267,7 @@
 {
 "amtabk": "BVFG",
 "ausfertigung": "1953-05-19",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR002010953",
 "fundstelle": "BGBl I 1953, 201",
 "jurabk": "BVFG",
@@ -22853,7 +22750,7 @@
 {
 "amtabk": "BwFinSVermG",
 "ausfertigung": "2022-07-01",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR103010022",
 "fundstelle": "BGBl I 2022, 1030",
 "jurabk": "BwFinSVermG",
@@ -23128,7 +23025,7 @@
 {
 "amtabk": "BZRG",
 "ausfertigung": "1971-03-18",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR002430971",
 "fundstelle": "BGBl I 1971, 243",
 "jurabk": "BZRG",
@@ -23810,7 +23707,7 @@
 {
 "amtabk": "CWÜAG",
 "ausfertigung": "1994-08-02",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR195400994",
 "fundstelle": "BGBl I 1994, 1954",
 "jurabk": "CWÜAG",
@@ -24891,32 +24788,6 @@
 "titel": "Bekanntmachung über die Außerkurssetzung der im Beitrittsgebiet noch gültigen Umlaufmünzen der ehemaligen DDR zu 1, 5, 10, 20 und 50 Pfennig"
 },
 {
-"amtabk": "",
-"ausfertigung": "2011-04-28",
-"builddate": "20260717",
-"doknr": "BJNR066610011",
-"fundstelle": "BGBl I 2011, 666",
-"jurabk": "De-Mail-G",
-"letzte_aenderung": "2026-07-03",
-"normen": 32,
-"slug": "de-mail-g",
-"stand": [
-{
-"text": "G aufgeh. durch § 26 dieses G, dieser eingef. durch Art. 4 Nr. 2 G v. 3.7.2026 I Nr. 199, mit Ablauf des 31.12.2026",
-"typ": "Aufh"
-},
-{
-"text": "Zuletzt geändert durch Art. 4 G v. 3.7.2026 I Nr. 199",
-"typ": "Stand"
-},
-{
-"text": "Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war",
-"typ": "Sonst"
-}
-],
-"titel": "De-Mail-Gesetz"
-},
-{
 "amtabk": "DEÜV",
 "ausfertigung": "1998-02-10",
 "builddate": "20260630",
@@ -25546,7 +25417,7 @@
 {
 "amtabk": "DiPAV",
 "ausfertigung": "2022-09-29",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR156800022",
 "fundstelle": "BGBl I 2022, 1568",
 "jurabk": "DiPAV",
@@ -26078,7 +25949,7 @@
 {
 "amtabk": "DRKG",
 "ausfertigung": "2008-12-05",
-"builddate": "20260317",
+"builddate": "20261231",
 "doknr": "BJNR234610008",
 "fundstelle": "BGBl I 2008, 2346",
 "jurabk": "DRKG 2008",
@@ -26979,22 +26850,22 @@
 "titel": "Verordnung über die Berufsausbildung zum Edelsteinschleifer und zur Edelsteinschleiferin"
 },
 {
-"amtabk": "EEG 2023",
+"amtabk": "EEG 2027",
 "ausfertigung": "2014-07-21",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR106610014",
 "fundstelle": "BGBl I 2014, 1066",
 "jurabk": "EEG 2014",
 "letzte_aenderung": "2026-12-21",
-"normen": 236,
+"normen": 229,
 "slug": "eeg_2014",
 "stand": [
 {
-"text": "Zuletzt geändert durch 2 G v. 21.12.2026 I Nr. 425",
+"text": "Zuletzt geändert durch Art. 2 G v. 21.12.2026 I Nr. 425",
 "typ": "Stand"
 },
 {
-"text": "Änderung durch Art. 1 G v. 21.12.2026 I Nr. 426 mWv 1.1.2027 noch nicht berücksichtigt",
+"text": "Änderung durch Art. 1 G v. 21.12.2026 I Nr. 426 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
 "typ": "Hinweis"
 }
 ],
@@ -27057,7 +26928,7 @@
 {
 "amtabk": "EESDG",
 "ausfertigung": "2023-04-20",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR06A0B0023",
 "fundstelle": "BGBl I 2023, Nr. 106 (2025 I Nr. 202)",
 "jurabk": "EESDG",
@@ -27079,7 +26950,7 @@
 {
 "amtabk": "EF-VO",
 "ausfertigung": "2008-11-24",
-"builddate": "20261228",
+"builddate": "20261231",
 "doknr": "BJNR223500008",
 "fundstelle": "BGBl I 2008, 2235 (2009 I 403)",
 "jurabk": "EF-VO 2008",
@@ -27301,7 +27172,7 @@
 {
 "amtabk": "EGovG",
 "ausfertigung": "2013-07-25",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR274910013",
 "fundstelle": "BGBl I 2013, 2749; 2015, 678",
 "jurabk": "EGovG",
@@ -27678,7 +27549,7 @@
 {
 "amtabk": "EHV 2030",
 "ausfertigung": "2026-07-10",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR0C90B0026",
 "fundstelle": "BGBl. I 2026, Nr. 201",
 "jurabk": "EHV 2030/2",
@@ -27862,22 +27733,22 @@
 "titel": "Verordnung über die Mindestanforderungen an die Vereinbarungen über Leistungen der Eingliederung nach dem Zweiten Buch Sozialgesetzbuch"
 },
 {
-"amtabk": "EinglMV 2026",
-"ausfertigung": "2025-12-17",
-"builddate": "20260506",
-"doknr": "BJNR14F0A0025",
-"fundstelle": "BGBl. I 2025, Nr. 335",
-"jurabk": "EinglMV 2026",
+"amtabk": "EinglMV 2027",
+"ausfertigung": "2026-12-16",
+"builddate": "20261231",
+"doknr": "BJNR1870A0026",
+"fundstelle": "BGBl. I 2026, Nr. 391",
+"jurabk": "EinglMV 2027",
 "letzte_aenderung": null,
 "normen": 12,
-"slug": "einglmv_2026",
+"slug": "einglmv_2027",
 "stand": [
 {
-"text": "V aufgeh. durch § 4 dieser V mit Ablauf des 31.12.2026",
+"text": "Die V tritt gem. § 4 dieser V mit Ablauf des 31.12.2027 außer Kraft",
 "typ": "Aufh"
 }
 ],
-"titel": "Verordnung über andere und ergänzende Maßstäbe zur Verteilung der Mittel für Eingliederungsleistungen und für Verwaltungskosten zur Durchführung der Grundsicherung für Arbeitsuchende im Jahr 2026"
+"titel": "Verordnung über andere und ergänzende Maßstäbe zur Verteilung der Mittel für Eingliederungsleistungen und für Verwaltungskosten zur Durchführung der Grundsicherung für Arbeitsuchende im Jahr 2027"
 },
 {
 "amtabk": "EinhV",
@@ -28131,7 +28002,7 @@
 {
 "amtabk": "KTFG",
 "ausfertigung": "2010-12-08",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR180700010",
 "fundstelle": "BGBl I 2010, 1807",
 "jurabk": "EKFG",
@@ -28321,7 +28192,7 @@
 {
 "amtabk": "ElektroGBattDGGebV",
 "ausfertigung": "2015-10-20",
-"builddate": "20261207",
+"builddate": "20261231",
 "doknr": "BJNR177600015",
 "fundstelle": "BGBl I 2015, 1776",
 "jurabk": "ElektroGGebV",
@@ -28529,32 +28400,6 @@
 "titel": "Verordnung zum Schutz der Beschäftigten vor Gefährdungen durch elektromagnetische Felder"
 },
 {
-"amtabk": "EmoG",
-"ausfertigung": "2015-06-05",
-"builddate": "20261228",
-"doknr": "BJNR089800015",
-"fundstelle": "BGBl I 2015, 898",
-"jurabk": "EmoG",
-"letzte_aenderung": "2022-12-20",
-"normen": 6,
-"slug": "emog",
-"stand": [
-{
-"text": "Das G tritt gem. § 8 Abs. 2 dieses G mit Ablauf des 31.12.2026 außer Kraft",
-"typ": "Aufh"
-},
-{
-"text": "Zuletzt geändert durch Art. 2 Abs. 34 G v. 20.12.2022 I 2752",
-"typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 1 G v. 21.12.2026 I Nr. 428 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
-}
-],
-"titel": "Gesetz zur Bevorrechtigung der Verwendung elektrisch betriebener Fahrzeuge"
-},
-{
 "amtabk": "",
 "ausfertigung": "1986-03-17",
 "builddate": "20260506",
@@ -28704,7 +28549,7 @@
 {
 "amtabk": "EnergieStG",
 "ausfertigung": "2006-07-15",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR153410006",
 "fundstelle": "BGBl I 2006, 1534 (2008 I 660, 1007)",
 "jurabk": "EnergieStG",
@@ -28777,7 +28622,7 @@
 {
 "amtabk": "EnergieStV",
 "ausfertigung": "2006-07-31",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR175310006",
 "fundstelle": "BGBl I 2006, 1753",
 "jurabk": "EnergieStV",
@@ -28817,7 +28662,7 @@
 {
 "amtabk": "EnFG",
 "ausfertigung": "2022-07-20",
-"builddate": "20261228",
+"builddate": "20261231",
 "doknr": "BJNR127200022",
 "fundstelle": "BGBl I 2022, 1237, 1272",
 "jurabk": "EnFG",
@@ -29269,12 +29114,12 @@
 {
 "amtabk": "EnWG",
 "ausfertigung": "2005-07-07",
-"builddate": "20261228",
+"builddate": "20261231",
 "doknr": "BJNR197010005",
 "fundstelle": "BGBl I 2005, 1970 (3621)",
 "jurabk": "EnWG 2005",
 "letzte_aenderung": "2026-12-21",
-"normen": 363,
+"normen": 366,
 "slug": "enwg_2005",
 "stand": [
 {
@@ -29822,6 +29667,24 @@
 "titel": "Gesetz über die Feststellung des Wirtschaftsplans des ERP-Sondervermögens für das Jahr 2026"
 },
 {
+"amtabk": "ERPWiPlanG 2027",
+"ausfertigung": "2026-12-21",
+"builddate": "20261231",
+"doknr": "BJNR18B0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 395",
+"jurabk": "ERPWiPlanG 2027",
+"letzte_aenderung": null,
+"normen": 13,
+"slug": "erpwiplang_2027",
+"stand": [
+{
+"text": "Die §§ 2 bis 5 treten gem. § 6 am Tag der Verkündung des ERP-Wirtschaftsplangesetzes 2028, frühestens jedoch mit Ablauf d. 31.12.2027, außer Kraft",
+"typ": "Sonst"
+}
+],
+"titel": "Gesetz über die Feststellung des Wirtschaftsplans des ERP-Sondervermögens für das Jahr 2027"
+},
+{
 "amtabk": "ErrV",
 "ausfertigung": "2023-07-28",
 "builddate": "20260630",
@@ -29948,12 +29811,12 @@
 {
 "amtabk": "ERVV",
 "ausfertigung": "2017-11-24",
-"builddate": "20260930",
+"builddate": "20261231",
 "doknr": "BJNR380300017",
 "fundstelle": "BGBl I 2017, 3803",
 "jurabk": "ERVV",
 "letzte_aenderung": "2026-06-22",
-"normen": 26,
+"normen": 30,
 "slug": "ervv",
 "stand": [
 {
@@ -30014,7 +29877,7 @@
 {
 "amtabk": "ESanMV",
 "ausfertigung": "2020-01-02",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR000300020",
 "fundstelle": "BGBl I 2020, 3",
 "jurabk": "ESanMV",
@@ -30231,7 +30094,7 @@
 {
 "amtabk": "EStG",
 "ausfertigung": "1934-10-16",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR010050934",
 "fundstelle": "RGBl I 1934, 1005",
 "jurabk": "EStG",
@@ -30329,21 +30192,21 @@
 },
 {
 "amtabk": "EStSchlEV",
-"ausfertigung": "2023-10-17",
-"builddate": "20231231",
-"doknr": "BJNR11C0A0023",
-"fundstelle": "BGBl I 2023, Nr. 284",
-"jurabk": "EStSchlEV 2024",
+"ausfertigung": "2026-09-30",
+"builddate": "20261231",
+"doknr": "BJNR12D0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 301",
+"jurabk": "EStSchlEV 2027",
 "letzte_aenderung": null,
 "normen": 7,
-"slug": "estschlev_2024",
+"slug": "estschlev_2027",
 "stand": [
 {
-"text": "Die V tritt gem. § 5 Abs. 2 mit Ablauf des 31.12.2026 außer Kraft",
+"text": "Die V tritt gem. § 5 Abs. 2 am 1.1.2030 außer Kraft",
 "typ": "Aufh"
 }
 ],
-"titel": "Verordnung über die Ermittlung der Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Einkommensteuer für die Jahre 2024, 2025 und 2026"
+"titel": "Verordnung über die Ermittlung der Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Einkommensteuer für die Jahre 2027, 2028 und 2029"
 },
 {
 "amtabk": "EStZustV",
@@ -31339,7 +31202,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1997-12-16",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR215029997",
 "fundstelle": "BGBl II 1997, 2150",
 "jurabk": "EuropolG",
@@ -31418,7 +31281,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1992-08-11",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR015260992",
 "fundstelle": "BGBl I 1992, 1526",
 "jurabk": "EUStBV 1993",
@@ -31893,7 +31756,7 @@
 {
 "amtabk": "EWKFondsG",
 "ausfertigung": "2023-05-11",
-"builddate": "20261116",
+"builddate": "20261231",
 "doknr": "BJNR07C0B0023",
 "fundstelle": "BGBl I 2023, Nr. 124",
 "jurabk": "EWKFondsG",
@@ -31911,7 +31774,7 @@
 {
 "amtabk": "EWKFondsV",
 "ausfertigung": "2023-10-11",
-"builddate": "20261202",
+"builddate": "20261231",
 "doknr": "BJNR1120A0023",
 "fundstelle": "BGBl I 2023, Nr. 274",
 "jurabk": "EWKFondsV",
@@ -32154,7 +32017,7 @@
 {
 "amtabk": "EZulV",
 "ausfertigung": "1976-04-26",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR011010976",
 "fundstelle": "BGBl I 1976, 1101",
 "jurabk": "EZulV 1976",
@@ -32432,7 +32295,7 @@
 {
 "amtabk": "FamFG",
 "ausfertigung": "2008-12-17",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR258700008",
 "fundstelle": "BGBl I 2008, 2586, 2587",
 "jurabk": "FamFG",
@@ -32585,7 +32448,7 @@
 {
 "amtabk": "FANG",
 "ausfertigung": "1960-02-25",
-"builddate": "20260113",
+"builddate": "20261231",
 "doknr": "BJNR000939960",
 "fundstelle": "BGBl I 1960, 93",
 "jurabk": "FANG",
@@ -33222,7 +33085,7 @@
 {
 "amtabk": "FGO",
 "ausfertigung": "1965-10-06",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR014770965",
 "fundstelle": "BGBl I 1965, 1477",
 "jurabk": "FGO",
@@ -34983,7 +34846,7 @@
 {
 "amtabk": "FSAAKV",
 "ausfertigung": "1989-09-28",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR018090989",
 "fundstelle": "BGBl I 1989, 1809",
 "jurabk": "FlusAAGV",
@@ -35379,7 +35242,7 @@
 {
 "amtabk": "FoVG",
 "ausfertigung": "2002-05-22",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR165800002",
 "fundstelle": "BGBl I 2002, 1658",
 "jurabk": "FoVG",
@@ -35522,6 +35385,19 @@
 }
 ],
 "titel": "Gesetz über die Statistiken der öffentlichen Finanzen und des Personals im öffentlichen Dienst"
+},
+{
+"amtabk": "FrühStRG",
+"ausfertigung": "2026-12-08",
+"builddate": "20261231",
+"doknr": "BJNR1730B0026",
+"fundstelle": "BGBl. I 2026, Nr. 371",
+"jurabk": "FrühStRG",
+"letzte_aenderung": null,
+"normen": 35,
+"slug": "fr_hstrg",
+"stand": [],
+"titel": "Gesetz zur Förderung des frühen Aufbaus einer privaten Altersvorsorge"
 },
 {
 "amtabk": "FrühV",
@@ -35682,28 +35558,6 @@
 }
 ],
 "titel": "Verordnung über die Grenze des Freihafens Bremerhaven"
-},
-{
-"amtabk": "",
-"ausfertigung": "2001-11-28",
-"builddate": "20251222",
-"doknr": "BJNR377800001",
-"fundstelle": "BGBl I 2001, 3778",
-"jurabk": "FrHfCuxGrV 2001",
-"letzte_aenderung": "2009-09-18",
-"normen": 5,
-"slug": "frhfcuxgrv_2001",
-"stand": [
-{
-"text": "V aufgeh. durch Art. 8 G v. 22.12.2025 I Nr. 341 mWv 1.1.2027",
-"typ": "Aufh"
-},
-{
-"text": "Geändert durch Art. 1 V v. 18.9.2009 I 3048",
-"typ": "Stand"
-}
-],
-"titel": "Verordnung über die Grenze des Freihafens Cuxhaven"
 },
 {
 "amtabk": "",
@@ -35898,6 +35752,19 @@
 "slug": "frumrv_4",
 "stand": [],
 "titel": "Vierte Verordnung über den Umrechnungssatz für französische Franken bei Anwendung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts"
+},
+{
+"amtabk": "",
+"ausfertigung": "2025-12-22",
+"builddate": "20261231",
+"doknr": "BJNR1550B0025",
+"fundstelle": "BGBl. I 2025, Nr. 341",
+"jurabk": "FrZCuxAufhG",
+"letzte_aenderung": null,
+"normen": 1,
+"slug": "frzcuxaufhg",
+"stand": [],
+"titel": "Gesetz zur Aufhebung der Freizone Cuxhaven"
 },
 {
 "amtabk": "FS-AuftragsV",
@@ -36340,7 +36207,7 @@
 {
 "amtabk": "FVG",
 "ausfertigung": "1971-08-30",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR014270971",
 "fundstelle": "BGBl I 1971, 1426, 1427",
 "jurabk": "FVG 1971",
@@ -36624,12 +36491,12 @@
 {
 "amtabk": "GÜG",
 "ausfertigung": "2008-03-11",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR030610008",
 "fundstelle": "BGBl I 2008, 306",
 "jurabk": "GÜG 2008",
 "letzte_aenderung": "2026-10-22",
-"normen": 28,
+"normen": 29,
 "slug": "g_g_2008",
 "stand": [
 {
@@ -36650,7 +36517,7 @@
 {
 "amtabk": "GüKG",
 "ausfertigung": "1998-06-22",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR148510998",
 "fundstelle": "BGBl I 1998, 1485",
 "jurabk": "GüKG 1998",
@@ -37577,7 +37444,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1897-03-24",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR001390897",
 "fundstelle": "RGBl 1897, 139",
 "jurabk": "GBO",
@@ -37665,7 +37532,7 @@
 {
 "amtabk": "GBV",
 "ausfertigung": "1935-08-08",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR706370935",
 "fundstelle": "RMBl 1935, 637",
 "jurabk": "GBVfg",
@@ -37819,24 +37686,6 @@
 "slug": "gdtwahlvdvtrg",
 "stand": [],
 "titel": "Gesetz zu dem Vertrag vom 3. August 1990 zur Vorbereitung und Durchführung der ersten gesamtdeutschen Wahl des Deutschen Bundestages zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik sowie dem Änderungsvertrag vom 20. August 1990"
-},
-{
-"amtabk": "10. GebäudeArbbV",
-"ausfertigung": "2025-01-23",
-"builddate": "20250131",
-"doknr": "BJNR0160A0025",
-"fundstelle": "BGBl. I 2025, Nr. 22",
-"jurabk": "GebäudeArbbV 10",
-"letzte_aenderung": null,
-"normen": 4,
-"slug": "geb_udearbbv_10",
-"stand": [
-{
-"text": "Die V tritt gem. § 2 am 1.1.2027 außer Kraft",
-"typ": "Aufh"
-}
-],
-"titel": "Zehnte Verordnung über zwingende Arbeitsbedingungen in der Gebäudereinigung"
 },
 {
 "amtabk": "3. GebAV",
@@ -38054,12 +37903,12 @@
 {
 "amtabk": "GModG",
 "ausfertigung": "2020-08-08",
-"builddate": "20260928",
+"builddate": "20261231",
 "doknr": "BJNR172810020",
 "fundstelle": "BGBl I 2020, 1728",
 "jurabk": "GEG",
 "letzte_aenderung": "2026-07-23",
-"normen": 158,
+"normen": 162,
 "slug": "geg",
 "stand": [
 {
@@ -38076,7 +37925,7 @@
 {
 "amtabk": "GEIG",
 "ausfertigung": "2021-03-18",
-"builddate": "20260730",
+"builddate": "20261231",
 "doknr": "BJNR035400021",
 "fundstelle": "BGBl I 2021, 354",
 "jurabk": "GEIG",
@@ -38927,7 +38776,7 @@
 {
 "amtabk": "GewHG",
 "ausfertigung": "2025-02-24",
-"builddate": "20260506",
+"builddate": "20261231",
 "doknr": "BJNR0390B0025",
 "fundstelle": "BGBl. I 2025, Nr. 57",
 "jurabk": "GewHG",
@@ -39586,6 +39435,19 @@
 "titel": "Gerichtskostengesetz"
 },
 {
+"amtabk": "GKHV",
+"ausfertigung": "2026-10-09",
+"builddate": "20261231",
+"doknr": "BJNR1260A0026",
+"fundstelle": "BGBl. I 2026, Nr. 294",
+"jurabk": "GKHV",
+"letzte_aenderung": null,
+"normen": 9,
+"slug": "gkhv",
+"stand": [],
+"titel": "Verordnung zur Verwendung von Kommunikationshilfen für Personen mit Hör- oder Sprachbehinderung in Gerichtsverfahren"
+},
+{
 "amtabk": "GKrimDVDV",
 "ausfertigung": "2020-12-09",
 "builddate": "20260506",
@@ -40046,7 +39908,7 @@
 {
 "amtabk": "GmbHG",
 "ausfertigung": "1892-04-20",
-"builddate": "20261202",
+"builddate": "20261231",
 "doknr": "BJNR004770892",
 "fundstelle": "RGBl 1892, 477",
 "jurabk": "GmbHG",
@@ -41235,7 +41097,7 @@
 {
 "amtabk": "GrdstVG",
 "ausfertigung": "1961-07-28",
-"builddate": "20260626",
+"builddate": "20261231",
 "doknr": "BJNR010910961",
 "fundstelle": "BGBl I 1961, 1091 (1652, 2000)",
 "jurabk": "GrdstVG",
@@ -41253,12 +41115,12 @@
 {
 "amtabk": "GVO",
 "ausfertigung": "1977-12-15",
-"builddate": "20260629",
+"builddate": "20261231",
 "doknr": "DDNR000730978",
 "fundstelle": "GBl DDR I 1978, 73",
 "jurabk": "GrdstVV",
 "letzte_aenderung": "2026-06-22",
-"normen": 11,
+"normen": 13,
 "slug": "grdstvv",
 "stand": [
 {
@@ -41275,7 +41137,7 @@
 {
 "amtabk": "",
 "ausfertigung": "2014-08-14",
-"builddate": "20261228",
+"builddate": "20261231",
 "doknr": "BJNR144200014",
 "fundstelle": "BGBl I 2014, 1442",
 "jurabk": "GrenzAV 2014",
@@ -41835,7 +41697,7 @@
 {
 "amtabk": "GVG",
 "ausfertigung": "1950-09-12",
-"builddate": "20261202",
+"builddate": "20261231",
 "doknr": "BJNR005130950",
 "fundstelle": "BGBl 1950, 455, 513",
 "jurabk": "GVG",
@@ -41933,7 +41795,7 @@
 {
 "amtabk": "GWB",
 "ausfertigung": "1998-08-26",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR252110998",
 "fundstelle": "BGBl I 1998, 2521",
 "jurabk": "GWB",
@@ -41955,6 +41817,10 @@
 },
 {
 "text": "Änderung durch Art. 1 G v. 21.12.2026 I Nr. 424 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
+"typ": "Hinweis"
+},
+{
+"text": "Änderung durch Art. 2 G v. 21.12.2026 I Nr. 439 ist berücksichtigt",
 "typ": "Hinweis"
 },
 {
@@ -42637,7 +42503,7 @@
 {
 "amtabk": "HdlDlStatG",
 "ausfertigung": "2021-02-22",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR026610021",
 "fundstelle": "BGBl I 2021, 266",
 "jurabk": "HdlDlStatG",
@@ -42871,7 +42737,7 @@
 {
 "amtabk": "HeilVfV",
 "ausfertigung": "2020-11-09",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR234910020",
 "fundstelle": "BGBl I 2020, 2349",
 "jurabk": "HeilVfV 2020",
@@ -43173,9 +43039,22 @@
 "titel": "Gesetz über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2026"
 },
 {
+"amtabk": "HG 2027",
+"ausfertigung": "2026-12-21",
+"builddate": "20261231",
+"doknr": "BJNR18A0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 394",
+"jurabk": "HG 2027",
+"letzte_aenderung": null,
+"normen": 31,
+"slug": "hg_2027",
+"stand": [],
+"titel": "Gesetz über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2027"
+},
+{
 "amtabk": "",
 "ausfertigung": "1897-05-10",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR002190897",
 "fundstelle": "RGBl 1897, 219",
 "jurabk": "HGB",
@@ -43197,12 +43076,12 @@
 {
 "amtabk": "",
 "ausfertigung": "1897-05-10",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR004370897",
 "fundstelle": "RGBl 1897, 437",
 "jurabk": "HGBEG",
 "letzte_aenderung": "2026-12-21",
-"normen": 143,
+"normen": 145,
 "slug": "hgbeg",
 "stand": [
 {
@@ -45643,32 +45522,6 @@
 "titel": "Gesetz betreffend die Inhaberpapiere mit Prämien"
 },
 {
-"amtabk": "InnAusV",
-"ausfertigung": "2020-01-20",
-"builddate": "20261228",
-"doknr": "BJNR010610020",
-"fundstelle": "BGBl I 2020, 106",
-"jurabk": "InnAusV",
-"letzte_aenderung": "2025-02-21",
-"normen": 21,
-"slug": "innausv",
-"stand": [
-{
-"text": "Die V tritt nach § 20 idF d. Art. 6 G v. 21.12.2026 I Nr. 426 am 1.1.2027 außer Kraft",
-"typ": "Aufh"
-},
-{
-"text": "Zuletzt geändert durch Art. 6 G v. 21.2.2025 I Nr. 51",
-"typ": "Stand"
-},
-{
-"text": "Änderung durch Art. 6 G v. 21.12.2026 I Nr. 426 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet",
-"typ": "Hinweis"
-}
-],
-"titel": "Verordnung zu den Innovationsausschreibungen"
-},
-{
 "amtabk": "InSiFPrV",
 "ausfertigung": "2024-09-24",
 "builddate": "20260506",
@@ -46552,7 +46405,7 @@
 {
 "amtabk": "InvStG",
 "ausfertigung": "2016-07-19",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR173010016",
 "fundstelle": "BGBl I 2016, 1730",
 "jurabk": "InvStG 2018",
@@ -46816,7 +46669,7 @@
 {
 "amtabk": "IRG",
 "ausfertigung": "1982-12-23",
-"builddate": "20261030",
+"builddate": "20261231",
 "doknr": "BJNR020710982",
 "fundstelle": "BGBl I 1982, 2071",
 "jurabk": "IRG",
@@ -46966,6 +46819,19 @@
 }
 ],
 "titel": "Gesetz zur Errichtung eines Sondervermögens „Investitions- und Tilgungsfonds“"
+},
+{
+"amtabk": "ITKV",
+"ausfertigung": "2026-12-01",
+"builddate": "20261231",
+"doknr": "BJNR16D0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 365",
+"jurabk": "ITKV",
+"letzte_aenderung": null,
+"normen": 3,
+"slug": "itkv",
+"stand": [],
+"titel": "Verordnung über IT-Komponenten für die elektronische Abwicklung von Verwaltungsverfahren"
 },
 {
 "amtabk": "ITSEAusbV",
@@ -47554,7 +47420,7 @@
 {
 "amtabk": "JVEG",
 "ausfertigung": "2004-05-05",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR077600004",
 "fundstelle": "BGBl I 2004, 718, 776",
 "jurabk": "JVEG",
@@ -48085,7 +47951,7 @@
 {
 "amtabk": "KapResV",
 "ausfertigung": "2019-01-28",
-"builddate": "20260506",
+"builddate": "20261231",
 "doknr": "BJNR005800019",
 "fundstelle": "BGBl I 2019, 58",
 "jurabk": "KapResV",
@@ -48206,7 +48072,7 @@
 {
 "amtabk": "KassenSichV",
 "ausfertigung": "2017-09-26",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR351500017",
 "fundstelle": "BGBl I 2017, 3515",
 "jurabk": "KassenSichV",
@@ -49054,7 +48920,7 @@
 {
 "amtabk": "KGSG",
 "ausfertigung": "2016-07-31",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR191410016",
 "fundstelle": "BGBl I 2016, 1914",
 "jurabk": "KGSG",
@@ -49124,7 +48990,7 @@
 {
 "amtabk": "KHEntgG",
 "ausfertigung": "2002-04-23",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR142200002",
 "fundstelle": "BGBl I 2002, 1412, 1422",
 "jurabk": "KHEntgG",
@@ -49164,7 +49030,7 @@
 {
 "amtabk": "KHG",
 "ausfertigung": "1972-06-29",
-"builddate": "20261217",
+"builddate": "20261231",
 "doknr": "BJNR010090972",
 "fundstelle": "BGBl I 1972, 1009",
 "jurabk": "KHG",
@@ -49226,6 +49092,24 @@
 }
 ],
 "titel": "Kraftstoffhöchstpreisgesetz"
+},
+{
+"amtabk": "KHPV",
+"ausfertigung": "2026-12-28",
+"builddate": "20261231",
+"doknr": "BJNR1AF0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 431",
+"jurabk": "KHPV",
+"letzte_aenderung": null,
+"normen": 10,
+"slug": "khpv",
+"stand": [
+{
+"text": "V aufgeh. durch § 7 dieser V mWv 1.5.2027",
+"typ": "Aufh"
+}
+],
+"titel": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen"
 },
 {
 "amtabk": "KHSFV",
@@ -50578,24 +50462,6 @@
 "titel": "Gesetz zu dem Zusatzvertrag vom 7. Februar 1969 zur Durchführung und Ergänzung des Vertrags vom 7. Mai 1963 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Kriegsopferversorgung und Beschäftigung Schwerbeschädigter"
 },
 {
-"amtabk": "KPAnG",
-"ausfertigung": "2026-03-27",
-"builddate": "20261222",
-"doknr": "BJNR0520B0026",
-"fundstelle": "BGBl I 2026, Nr. 82",
-"jurabk": "KPAnG",
-"letzte_aenderung": null,
-"normen": 4,
-"slug": "kpang",
-"stand": [
-{
-"text": "G aufgeh. durch Art. 11 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027",
-"typ": "Aufh"
-}
-],
-"titel": "Gesetz zur Anpassung von Kraftstoffpreisen"
-},
-{
 "amtabk": "KPBV",
 "ausfertigung": "2017-07-12",
 "builddate": "20260528",
@@ -50677,7 +50543,7 @@
 {
 "amtabk": "KraftNAV",
 "ausfertigung": "2007-06-26",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR118700007",
 "fundstelle": "BGBl I 2007, 1187",
 "jurabk": "KraftNAV",
@@ -50863,12 +50729,12 @@
 {
 "amtabk": "",
 "ausfertigung": "1948-11-05",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR701230948",
 "fundstelle": "WiGBl 1948, 123",
 "jurabk": "KredAnstWiAG",
 "letzte_aenderung": "2026-12-21",
-"normen": 18,
+"normen": 19,
 "slug": "kredanstwiag",
 "stand": [
 {
@@ -51323,7 +51189,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1969-07-11",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR008410969",
 "fundstelle": "BGBl I 1969, 841",
 "jurabk": "KrWaffKontrGDV 3",
@@ -51429,28 +51295,6 @@
 },
 {
 "amtabk": "",
-"ausfertigung": "2024-08-30",
-"builddate": "20260915",
-"doknr": "BJNR1120A0024",
-"fundstelle": "BGBl. I 2024, Nr. 274",
-"jurabk": "KSAbg2025V",
-"letzte_aenderung": "2026-09-10",
-"normen": 3,
-"slug": "ksabg2025v",
-"stand": [
-{
-"text": "V aufgeh. durch § 2 dieser V, dieser idF d. Art. 2 V v. 10.9.2026 I Nr. 262, mit Ablauf des 31.12.2026",
-"typ": "Aufh"
-},
-{
-"text": "Geändert durch Art. 2 V v. 10.9.2026 I Nr. 262 mWv 16.9.2026",
-"typ": "Stand"
-}
-],
-"titel": "Künstlersozialabgabe-Verordnung 2025"
-},
-{
-"amtabk": "",
 "ausfertigung": "2025-09-22",
 "builddate": "20251231",
 "doknr": "BJNR0DC0A0025",
@@ -51461,6 +51305,24 @@
 "slug": "ksabg2026v",
 "stand": [],
 "titel": "Künstlersozialabgabe-Verordnung 2026"
+},
+{
+"amtabk": "",
+"ausfertigung": "2026-09-10",
+"builddate": "20261231",
+"doknr": "BJNR1060B0026",
+"fundstelle": "BGBl. I 2026, Nr. 262",
+"jurabk": "KSAbg2027V",
+"letzte_aenderung": null,
+"normen": 1,
+"slug": "ksabg2027v",
+"stand": [
+{
+"text": "Ersetzt V 8253-1-3-36 v. 30.8.2024 I Nr. 274 (KSAbg2025V)",
+"typ": "Sonst"
+}
+],
+"titel": "Künstlersozialabgabe-Verordnung 2027"
 },
 {
 "amtabk": "KSchG",
@@ -51764,24 +51626,6 @@
 "titel": "Verordnung über die Öffnung des Kurzarbeitergeldbezugs für Leiharbeitnehmerinnen und Leiharbeitnehmer"
 },
 {
-"amtabk": "4. KugBeV",
-"ausfertigung": "2025-12-17",
-"builddate": "20260506",
-"doknr": "BJNR1520A0025",
-"fundstelle": "BGBl. I 2025, Nr. 338",
-"jurabk": "KugBeV 4",
-"letzte_aenderung": null,
-"normen": 4,
-"slug": "kugbev_4",
-"stand": [
-{
-"text": "V aufgeh. durch § 2 dieser V mit Ablauf des 31.12.2026",
-"typ": "Aufh"
-}
-],
-"titel": "Vierte Verordnung über die Bezugsdauer für das Kurzarbeitergeld"
-},
-{
 "amtabk": "",
 "ausfertigung": "1964-10-12",
 "builddate": "20260506",
@@ -52020,7 +51864,7 @@
 {
 "amtabk": "KVLG 1989",
 "ausfertigung": "1988-12-20",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR025570988",
 "fundstelle": "BGBl I 1988, 2477, 2557",
 "jurabk": "KVLG 1989",
@@ -52142,7 +51986,7 @@
 {
 "amtabk": "KWKG 2025",
 "ausfertigung": "2015-12-21",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR249810015",
 "fundstelle": "BGBl I 2015, 2498",
 "jurabk": "KWKG 2016",
@@ -53679,12 +53523,12 @@
 {
 "amtabk": "LTV",
 "ausfertigung": "2009-01-26",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR009710009",
 "fundstelle": "BGBl I 2009, 97",
 "jurabk": "LTV",
 "letzte_aenderung": "2025-12-15",
-"normen": 10,
+"normen": 9,
 "slug": "ltv",
 "stand": [
 {
@@ -54075,7 +53919,7 @@
 {
 "amtabk": "LuftSiG",
 "ausfertigung": "2005-01-11",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR007810005",
 "fundstelle": "BGBl I 2005, 78",
 "jurabk": "LuftSiG",
@@ -54128,7 +53972,7 @@
 {
 "amtabk": "LuftSiZÜV",
 "ausfertigung": "2007-05-23",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR094700007",
 "fundstelle": "BGBl I 2007, 947",
 "jurabk": "LuftSiZÜV",
@@ -54181,7 +54025,7 @@
 {
 "amtabk": "LuftVG",
 "ausfertigung": "1922-08-01",
-"builddate": "20261208",
+"builddate": "20261231",
 "doknr": "BJNR006810922",
 "fundstelle": "RGBl I 1922, 681",
 "jurabk": "LuftVG",
@@ -55954,7 +55798,7 @@
 {
 "amtabk": "LuftVZO",
 "ausfertigung": "1964-06-19",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR003700964",
 "fundstelle": "BGBl I 1964, 370",
 "jurabk": "LuftVZO",
@@ -60806,7 +60650,7 @@
 {
 "amtabk": "MADG",
 "ausfertigung": "2026-01-09",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR0070B0026",
 "fundstelle": "BGBl. I 2026, Nr. 7, 2",
 "jurabk": "MADG 2026",
@@ -61569,7 +61413,7 @@
 {
 "amtabk": "MaStRV",
 "ausfertigung": "2017-04-10",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR084210017",
 "fundstelle": "BGBl I 2017, 842",
 "jurabk": "MaStRV",
@@ -62119,7 +61963,7 @@
 {
 "amtabk": "MsbG",
 "ausfertigung": "2016-08-29",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR203410016",
 "fundstelle": "BGBl I 2016, 2034",
 "jurabk": "MessbG",
@@ -62731,7 +62575,7 @@
 {
 "amtabk": "MiLoG",
 "ausfertigung": "2014-08-11",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR134810014",
 "fundstelle": "BGBl I 2014, 1348",
 "jurabk": "MiLoG",
@@ -62771,7 +62615,7 @@
 {
 "amtabk": "MiLoMeldV",
 "ausfertigung": "2014-11-26",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR182500014",
 "fundstelle": "BGBl I 2014, 1825",
 "jurabk": "MiLoMeldV",
@@ -62886,7 +62730,7 @@
 {
 "amtabk": "MinÖlDatG",
 "ausfertigung": "1988-12-20",
-"builddate": "20260731",
+"builddate": "20261231",
 "doknr": "BJNR023530988",
 "fundstelle": "BGBl I 1988, 2353",
 "jurabk": "MinÖlDatG",
@@ -63076,7 +62920,7 @@
 {
 "amtabk": "",
 "ausfertigung": "2015-12-03",
-"builddate": "20261214",
+"builddate": "20261231",
 "doknr": "BJNR218800015",
 "fundstelle": "BGBl I 2015, 2188",
 "jurabk": "MinUhV",
@@ -63376,7 +63220,7 @@
 {
 "amtabk": "MntZollDVDV",
 "ausfertigung": "2017-05-15",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR117910017",
 "fundstelle": "BGBl I 2017, 1179",
 "jurabk": "MntZollDVDV",
@@ -63469,7 +63313,7 @@
 {
 "amtabk": "MOG",
 "ausfertigung": "1972-08-31",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR016170972",
 "fundstelle": "BGBl I 1972, 1617",
 "jurabk": "MOG",
@@ -64115,7 +63959,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1984-07-13",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR008800984",
 "fundstelle": "BGBl I 1984, 880",
 "jurabk": "MuKStiftG",
@@ -65311,7 +65155,7 @@
 {
 "amtabk": "NOKBefAbgV",
 "ausfertigung": "1993-09-28",
-"builddate": "20261007",
+"builddate": "20261231",
 "doknr": "BJNR518500993",
 "fundstelle": "BAnz 1993, Nr 185, 9285",
 "jurabk": "NOKBefAbgV",
@@ -65625,7 +65469,7 @@
 {
 "amtabk": "NpSG",
 "ausfertigung": "2016-11-21",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR261510016",
 "fundstelle": "BGBl I 2016, 2615",
 "jurabk": "NpSG",
@@ -67106,7 +66950,7 @@
 {
 "amtabk": "OWiG",
 "ausfertigung": "1968-05-24",
-"builddate": "20261111",
+"builddate": "20261231",
 "doknr": "BJNR004810968",
 "fundstelle": "BGBl I 1968, 481",
 "jurabk": "OWiG 1968",
@@ -67194,7 +67038,7 @@
 {
 "amtabk": "PassG",
 "ausfertigung": "1986-04-19",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR105370986",
 "fundstelle": "BGBl I 1986, 537",
 "jurabk": "PaßG 1986",
@@ -67274,7 +67118,7 @@
 {
 "amtabk": "PAngV",
 "ausfertigung": "2021-11-12",
-"builddate": "20261119",
+"builddate": "20261231",
 "doknr": "BJNR492110021",
 "fundstelle": "BGBl I 2021, 4921",
 "jurabk": "PAngV 2022",
@@ -67927,7 +67771,7 @@
 {
 "amtabk": "PAuswG",
 "ausfertigung": "2009-06-18",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR134610009",
 "fundstelle": "BGBl I 2009, 1346",
 "jurabk": "PAuswG",
@@ -68922,7 +68766,7 @@
 {
 "amtabk": "PflBBetV",
 "ausfertigung": "2026-02-10",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR0290A0026",
 "fundstelle": "BGBl. I 2026, Nr. 41",
 "jurabk": "PflBBetV",
@@ -68966,7 +68810,7 @@
 {
 "amtabk": "PflBG",
 "ausfertigung": "2017-07-17",
-"builddate": "20260826",
+"builddate": "20261231",
 "doknr": "BJNR258110017",
 "fundstelle": "BGBl I 2017, 2581",
 "jurabk": "PflBG",
@@ -69069,12 +68913,12 @@
 {
 "amtabk": "PflFAssAPrV",
 "ausfertigung": "2026-06-02",
-"builddate": "20260914",
+"builddate": "20261231",
 "doknr": "BJNR0A60A0026",
 "fundstelle": "BGBl. I 2026, Nr. 166",
 "jurabk": "PflFAssAPrV",
 "letzte_aenderung": null,
-"normen": 46,
+"normen": 132,
 "slug": "pflfassaprv",
 "stand": [],
 "titel": "Ausbildungs- und Prüfungsverordnung für die Pflegefachassistenz"
@@ -69082,12 +68926,12 @@
 {
 "amtabk": "PflFAssG",
 "ausfertigung": "2025-10-28",
-"builddate": "20260305",
+"builddate": "20261231",
 "doknr": "BJNR1030B0025",
 "fundstelle": "BGBl. I 2025, Nr. 259, 2",
 "jurabk": "PflFAssG",
 "letzte_aenderung": null,
-"normen": 31,
+"normen": 69,
 "slug": "pflfassg",
 "stand": [],
 "titel": "Gesetz über den Pflegefachassistenzberuf"
@@ -70392,7 +70236,7 @@
 {
 "amtabk": "PostBATZV",
 "ausfertigung": "2015-12-07",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR220410015",
 "fundstelle": "BGBl I 2015, 2204",
 "jurabk": "PostBATZV",
@@ -70740,7 +70584,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1984-12-03",
-"builddate": "20261102",
+"builddate": "20261231",
 "doknr": "BJNR114290984",
 "fundstelle": "BGBl I 1984, 1429",
 "jurabk": "PreisAngG",
@@ -71016,7 +70860,7 @@
 {
 "amtabk": "ProdGewStatG",
 "ausfertigung": "1975-11-06",
-"builddate": "20261228",
+"builddate": "20261231",
 "doknr": "BJNR027790975",
 "fundstelle": "BGBl I 1975, 2779",
 "jurabk": "ProdGewStatG",
@@ -71416,7 +71260,7 @@
 {
 "amtabk": "PStTG",
 "ausfertigung": "2022-12-20",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR273010022",
 "fundstelle": "BGBl I 2022, 2730",
 "jurabk": "PStTG",
@@ -71473,7 +71317,7 @@
 {
 "amtabk": "PsychPbG",
 "ausfertigung": "2015-12-21",
-"builddate": "20261202",
+"builddate": "20261231",
 "doknr": "BJNR252900015",
 "fundstelle": "BGBl I 2015, 2525, 2529",
 "jurabk": "PsychPbG",
@@ -73071,7 +72915,7 @@
 {
 "amtabk": "RED-G",
 "ausfertigung": "2012-08-20",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR179810012",
 "fundstelle": "BGBl I 2012, 1798",
 "jurabk": "RED-G",
@@ -74485,7 +74329,7 @@
 {
 "amtabk": "RSAV",
 "ausfertigung": "1994-01-03",
-"builddate": "20261217",
+"builddate": "20261231",
 "doknr": "BJNR005500994",
 "fundstelle": "BGBl I 1994, 55",
 "jurabk": "RSAV",
@@ -76370,7 +76214,7 @@
 {
 "amtabk": "SchaumwZwStG",
 "ausfertigung": "2009-07-15",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR189600009",
 "fundstelle": "BGBl I 2009, 1870, 1896",
 "jurabk": "SchaumwZwStG 2009",
@@ -76392,7 +76236,7 @@
 {
 "amtabk": "SchaumwZwStV",
 "ausfertigung": "2009-10-05",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR330200009",
 "fundstelle": "BGBl I 2009, 3262, 3302",
 "jurabk": "SchaumwZwStV 2010",
@@ -77605,7 +77449,7 @@
 {
 "amtabk": "SchwarzArbG",
 "ausfertigung": "2004-07-23",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR184210004",
 "fundstelle": "BGBl I 2004, 1842",
 "jurabk": "SchwarzArbG 2004",
@@ -77967,7 +77811,7 @@
 {
 "amtabk": "",
 "ausfertigung": "2019-01-08",
-"builddate": "20261106",
+"builddate": "20261231",
 "doknr": "BJNR000900019",
 "fundstelle": "BGBl I 2019, 9",
 "jurabk": "SeeArbG§119Abs4V",
@@ -78202,7 +78046,7 @@
 {
 "amtabk": "SeeLG",
 "ausfertigung": "1954-10-13",
-"builddate": "20261215",
+"builddate": "20261231",
 "doknr": "BJNR210350954",
 "fundstelle": "BGBl II 1954, 1035",
 "jurabk": "SeelotG",
@@ -78608,7 +78452,7 @@
 {
 "amtabk": "ZustBV-See",
 "ausfertigung": "1994-03-04",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR044200994",
 "fundstelle": "BGBl I 1994, 442",
 "jurabk": "SeeZustBV",
@@ -79119,12 +78963,12 @@
 {
 "amtabk": "",
 "ausfertigung": "2010-08-12",
-"builddate": "20260806",
+"builddate": "20261231",
 "doknr": "BJNR115200010",
 "fundstelle": "BGBl I 2010, 1152",
 "jurabk": "SGB2§48aFKV",
 "letzte_aenderung": "2026-06-12",
-"normen": 11,
+"normen": 10,
 "slug": "sgb2_48afkv",
 "stand": [
 {
@@ -79338,6 +79182,19 @@
 },
 {
 "amtabk": "",
+"ausfertigung": "2026-11-19",
+"builddate": "20261231",
+"doknr": "BJNR15E0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 350",
+"jurabk": "SGB7§178Abs1V 4",
+"letzte_aenderung": null,
+"normen": 3,
+"slug": "sgb7_178abs1v_4",
+"stand": [],
+"titel": "Vierte Verordnung zur Neufestsetzung der Neurenten-Faktoren nach § 178 Absatz 1 des Siebten Buches Sozialgesetzbuch"
+},
+{
+"amtabk": "",
 "ausfertigung": "1993-02-16",
 "builddate": "20260506",
 "doknr": "BJNR023900993",
@@ -79413,7 +79270,7 @@
 {
 "amtabk": "SGB X",
 "ausfertigung": "1980-08-18",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR114690980",
 "fundstelle": "BGBl I 1980, 1469 (2218)",
 "jurabk": "SGB 10",
@@ -79479,12 +79336,12 @@
 {
 "amtabk": "",
 "ausfertigung": "1994-05-26",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR101500994",
 "fundstelle": "BGBl I 1994, 1014, 1015",
 "jurabk": "SGB 11",
 "letzte_aenderung": "2026-12-14",
-"normen": 301,
+"normen": 313,
 "slug": "sgb_11",
 "stand": [
 {
@@ -79531,7 +79388,7 @@
 {
 "amtabk": "SGB XIV",
 "ausfertigung": "2019-12-12",
-"builddate": "20260630",
+"builddate": "20261231",
 "doknr": "BJNR265210019",
 "fundstelle": "BGBl I 2019, 2652",
 "jurabk": "SGB 14",
@@ -79549,7 +79406,7 @@
 {
 "amtabk": "",
 "ausfertigung": "2003-12-24",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR295500003",
 "fundstelle": "BGBl I 2003, 2954, 2955",
 "jurabk": "SGB 2",
@@ -79575,7 +79432,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1997-03-24",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR059500997",
 "fundstelle": "BGBl I 1997, 594, 595",
 "jurabk": "SGB 3",
@@ -79625,7 +79482,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1976-12-23",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR138450976",
 "fundstelle": "BGBl I 1976, 3845",
 "jurabk": "SGB 4",
@@ -79667,7 +79524,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1988-12-20",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR024820988",
 "fundstelle": "BGBl I 1988, 2477, 2482",
 "jurabk": "SGB 5",
@@ -79733,7 +79590,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1989-12-18",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR122610989",
 "fundstelle": "BGBl I 1989, 2261 (1990 I 1337)",
 "jurabk": "SGB 6",
@@ -79771,7 +79628,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1996-08-07",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR125410996",
 "fundstelle": "BGBl I 1996, 1254",
 "jurabk": "SGB 7",
@@ -79793,7 +79650,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1990-06-26",
-"builddate": "20260731",
+"builddate": "20261231",
 "doknr": "BJNR111630990",
 "fundstelle": "BGBl I 1990, 1163",
 "jurabk": "SGB 8",
@@ -79917,7 +79774,7 @@
 {
 "amtabk": "SGG",
 "ausfertigung": "1953-09-03",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR012390953",
 "fundstelle": "BGBl I 1953, 1239",
 "jurabk": "SGG",
@@ -80407,7 +80264,7 @@
 {
 "amtabk": "SokaSiG",
 "ausfertigung": "2017-05-16",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR121000017",
 "fundstelle": "BGBl I 2017, 1210",
 "jurabk": "SokaSiG",
@@ -82480,7 +82337,7 @@
 {
 "amtabk": "StBerG",
 "ausfertigung": "1961-08-16",
-"builddate": "20260831",
+"builddate": "20261231",
 "doknr": "BJNR013010961",
 "fundstelle": "BGBl I 1961, 1301",
 "jurabk": "StBerG",
@@ -82649,7 +82506,7 @@
 {
 "amtabk": "StGB",
 "ausfertigung": "1871-05-15",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR001270871",
 "fundstelle": "RGBl 1871, 127",
 "jurabk": "StGB",
@@ -83040,7 +82897,7 @@
 {
 "amtabk": "StPO",
 "ausfertigung": "1950-09-12",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR006290950",
 "fundstelle": "BGBl 1950, 455, 629",
 "jurabk": "StPO",
@@ -83074,7 +82931,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1877-02-01",
-"builddate": "20261109",
+"builddate": "20261231",
 "doknr": "BJNR003460877",
 "fundstelle": "RGBl 1877, 346",
 "jurabk": "StPOEG",
@@ -83505,7 +83362,7 @@
 {
 "amtabk": "StromNEV",
 "ausfertigung": "2005-07-25",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR222500005",
 "fundstelle": "BGBl I 2005, 2225",
 "jurabk": "StromNEV",
@@ -83575,12 +83432,12 @@
 {
 "amtabk": "StromStG",
 "ausfertigung": "1999-03-24",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR037810999",
 "fundstelle": "BGBl I 1999, 378 (2000 I 147)",
 "jurabk": "StromStG",
 "letzte_aenderung": "2026-12-21",
-"normen": 24,
+"normen": 25,
 "slug": "stromstg",
 "stand": [
 {
@@ -83740,12 +83597,12 @@
 {
 "amtabk": "StromStV",
 "ausfertigung": "2000-05-31",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR079400000",
 "fundstelle": "BGBl I 2000, 794",
 "jurabk": "StromStV",
 "letzte_aenderung": "2026-12-21",
-"normen": 59,
+"normen": 60,
 "slug": "stromstv",
 "stand": [
 {
@@ -84302,7 +84159,7 @@
 {
 "amtabk": "StVollzG",
 "ausfertigung": "1976-03-16",
-"builddate": "20261109",
+"builddate": "20261231",
 "doknr": "BJNR005810976",
 "fundstelle": "BGBl I 1976, 581 (2088) (1977 I 436)",
 "jurabk": "StVollzG",
@@ -84821,7 +84678,7 @@
 {
 "amtabk": "SUrlV",
 "ausfertigung": "2016-06-01",
-"builddate": "20260506",
+"builddate": "20261231",
 "doknr": "BJNR128400016",
 "fundstelle": "BGBl I 2016, 1284",
 "jurabk": "SUrlV 2016",
@@ -85115,6 +84972,19 @@
 "titel": "Verordnung über maßgebende Rechengrößen der Sozialversicherung für 2026"
 },
 {
+"amtabk": "Sozialversicherungsrechengrößen-Verordnung 2027",
+"ausfertigung": "2026-12-18",
+"builddate": "20261231",
+"doknr": "BJNR1830A0026",
+"fundstelle": "BGBl. I 2026, Nr. 387",
+"jurabk": "SVBezGrV 2027",
+"letzte_aenderung": null,
+"normen": 7,
+"slug": "svbezgrv_2027",
+"stand": [],
+"titel": "Verordnung über maßgebende Rechengrößen der Sozialversicherung für 2027"
+},
+{
 "amtabk": "SVBLehrV",
 "ausfertigung": "2026-12-17",
 "builddate": "20261222",
@@ -85165,7 +85035,7 @@
 {
 "amtabk": "SvEV",
 "ausfertigung": "2006-12-21",
-"builddate": "20261029",
+"builddate": "20261231",
 "doknr": "BJNR338510006",
 "fundstelle": "BGBl I 2006, 3385",
 "jurabk": "SvEV",
@@ -85397,7 +85267,7 @@
 {
 "amtabk": "SVRV",
 "ausfertigung": "1999-07-15",
-"builddate": "20260506",
+"builddate": "20261231",
 "doknr": "BJNR162700999",
 "fundstelle": "BGBl I 1999, 1627",
 "jurabk": "SVRV 1999",
@@ -85713,7 +85583,7 @@
 {
 "amtabk": "TabakerzG",
 "ausfertigung": "2016-04-04",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR056910016",
 "fundstelle": "BGBl I 2016, 569",
 "jurabk": "TabakerzG",
@@ -85810,7 +85680,7 @@
 {
 "amtabk": "TAMG",
 "ausfertigung": "2021-09-27",
-"builddate": "20261214",
+"builddate": "20261231",
 "doknr": "BJNR453010021",
 "fundstelle": "BGBl I 2021, 4530",
 "jurabk": "TAMG",
@@ -86050,24 +85920,6 @@
 }
 ],
 "titel": "Gesetz über den Handel mit Berechtigungen zur Emission von Treibhausgasen"
-},
-{
-"amtabk": "TeleFinV 2026",
-"ausfertigung": "2025-12-05",
-"builddate": "20260506",
-"doknr": "BJNR1350A0025",
-"fundstelle": "BGBl. I 2025, Nr. 309",
-"jurabk": "TeleFinV 2026",
-"letzte_aenderung": null,
-"normen": 3,
-"slug": "telefinv_2026",
-"stand": [
-{
-"text": "V aufgeh. durch § 2 Satz 2 mWv 1.1.2027",
-"typ": "Aufh"
-}
-],
-"titel": "Verordnung zur Anpassung des Betrags zur Finanzierung der Gesellschaft für Telematik für das Jahr 2026"
 },
 {
 "amtabk": "TeleFinV 2027",
@@ -86888,7 +86740,7 @@
 {
 "amtabk": "TierHaltKennzG",
 "ausfertigung": "2023-08-17",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR0DC0A0023",
 "fundstelle": "BGBl I 2023, Nr. 220",
 "jurabk": "TierHaltKennzG",
@@ -87022,12 +86874,12 @@
 {
 "amtabk": "",
 "ausfertigung": "1972-07-24",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR012770972",
 "fundstelle": "BGBl I 1972, 1277",
 "jurabk": "TierSchG",
 "letzte_aenderung": "2022-12-20",
-"normen": 62,
+"normen": 63,
 "slug": "tierschg",
 "stand": [
 {
@@ -87345,7 +87197,7 @@
 {
 "amtabk": "TKÜV",
 "ausfertigung": "2005-11-03",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR313600005",
 "fundstelle": "BGBl I 2005, 3136",
 "jurabk": "TKÜV 2005",
@@ -87411,7 +87263,7 @@
 {
 "amtabk": "TKG",
 "ausfertigung": "2021-06-23",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR185810021",
 "fundstelle": "BGBl I 2021, 1858",
 "jurabk": "TKG 2021",
@@ -88083,7 +87935,7 @@
 {
 "amtabk": "TrZollV",
 "ausfertigung": "2009-08-24",
-"builddate": "20261228",
+"builddate": "20261231",
 "doknr": "BJNR294700009",
 "fundstelle": "BGBl I 2009, 2947",
 "jurabk": "TrZollV",
@@ -88297,24 +88149,6 @@
 "amtabk": "",
 "ausfertigung": "2025-12-17",
 "builddate": "20260506",
-"doknr": "BJNR14E0B0025",
-"fundstelle": "BGBl. I 2025, Nr. 334",
-"jurabk": "TVMindestlohn VFlughSiK 4",
-"letzte_aenderung": null,
-"normen": 5,
-"slug": "tvmindestlohn_vflughsik_4",
-"stand": [
-{
-"text": "Die zugehörige V v. 17.12.2025 I Nr. 334 (VFlughSiKArbbV 4) tritt gem. § 3 dieser V mit Ablauf des 31.12.2026 außer Kraft",
-"typ": "Aufh"
-}
-],
-"titel": "Rechtsnormen des Entgelttarifvertrags für Sicherheitskräfte an Verkehrsflughäfen vom 8. April 2025"
-},
-{
-"amtabk": "",
-"ausfertigung": "2025-12-17",
-"builddate": "20260506",
 "doknr": "BJNR14D0B0025",
 "fundstelle": "BGBl. I 2025, Nr. 333",
 "jurabk": "TVMindestlohnDachd 13",
@@ -88328,42 +88162,6 @@
 }
 ],
 "titel": "Rechtsnormen des Tarifvertrags zur Regelung eines Mindestlohnes im Dachdeckerhandwerk – Dach-, Wand- und Abdichtungstechnik – im Gebiet der Bundesrepublik Deutschland (TV Mindestlohn) vom 2. Oktober 2025"
-},
-{
-"amtabk": "",
-"ausfertigung": "2025-01-23",
-"builddate": "20250131",
-"doknr": "BJNR0160B0025",
-"fundstelle": "BGBl. I 2025, Nr. 22, 3",
-"jurabk": "TVMindestlohnGebäude 2024",
-"letzte_aenderung": null,
-"normen": 4,
-"slug": "tvmindestlohngeb_ude_2024",
-"stand": [
-{
-"text": "Die zugehörige V v. 23.1.2025 I Nr. 22 (GebäudeArbbV 10) tritt gem. § 2 dieser V am 1.1.2027 außer Kraft",
-"typ": "Aufh"
-}
-],
-"titel": "Rechtsnormen des Tarifvertrags zur Regelung der Mindestlöhne für gewerbliche Arbeitnehmer in der Gebäudereinigung im Gebiet der Bundesrepublik Deutschland (TV Mindestlohn) vom 15. November 2024"
-},
-{
-"amtabk": "",
-"ausfertigung": "2023-01-24",
-"builddate": "20230427",
-"doknr": "BJNR0160B0023",
-"fundstelle": "BGBl I 2023, Nr. 22",
-"jurabk": "TVMindestlohnPäda 6",
-"letzte_aenderung": null,
-"normen": 6,
-"slug": "tvmindestlohnp_da_6",
-"stand": [
-{
-"text": "Die zugehörige V v. 24.1.2023 I Nr. 22 (AusbDienstLArbbV 6) tritt gem. § 2 dieser V am 31.12.2026 außer Kraft",
-"typ": "Aufh"
-}
-],
-"titel": "Rechtsnormen des Tarifvertrags Nr. 7 zur Regelung des Mindestlohns für pädagogisches Personal vom 27. Juli 2022"
 },
 {
 "amtabk": "",
@@ -89254,7 +89052,7 @@
 {
 "amtabk": "UnbilligkeitsV",
 "ausfertigung": "2008-04-14",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR073400008",
 "fundstelle": "BGBl I 2008, 734",
 "jurabk": "UnbilligkeitsV",
@@ -90020,7 +89818,7 @@
 {
 "amtabk": "UStDV",
 "ausfertigung": "1979-12-21",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR023590979",
 "fundstelle": "BGBl I 1979, 2359",
 "jurabk": "UStDV 1980",
@@ -90076,12 +89874,12 @@
 {
 "amtabk": "UStG",
 "ausfertigung": "1979-11-26",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR119530979",
 "fundstelle": "BGBl I 1979, 1953",
 "jurabk": "UStG 1980",
 "letzte_aenderung": "2026-06-29",
-"normen": 101,
+"normen": 102,
 "slug": "ustg_1980",
 "stand": [
 {
@@ -90113,21 +89911,21 @@
 },
 {
 "amtabk": "UStSchlFestV",
-"ausfertigung": "2023-10-17",
-"builddate": "20260506",
-"doknr": "BJNR11D0A0023",
-"fundstelle": "BGBl I 2023, Nr. 285",
-"jurabk": "UStSchlFestV 2024",
+"ausfertigung": "2026-10-27",
+"builddate": "20261231",
+"doknr": "BJNR14B0A0026",
+"fundstelle": "BGBl. I 2026, Nr. 331",
+"jurabk": "UStSchlFestV 2027",
 "letzte_aenderung": null,
 "normen": 9,
-"slug": "ustschlfestv_2024",
+"slug": "ustschlfestv_2027",
 "stand": [
 {
-"text": "Die V tritt gem. § 7 Abs. 2 mit Ablauf des 31.12.2026 außer Kraft",
+"text": "Die V tritt gem. § 7 Abs. 2 dieser V mit Ablauf des 31.12.2029 außer Kraft",
 "typ": "Aufh"
 }
 ],
-"titel": "Verordnung über die Festsetzung der Länderschlüsselzahlen und die Ermittlung der Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Umsatzsteuer nach § 5a des Gemeindefinanzreformgesetzes für die Jahre 2024, 2025 und 2026"
+"titel": "Verordnung über die Festsetzung der Länderschlüsselzahlen und die Ermittlung der Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Umsatzsteuer nach § 5a des Gemeindefinanzreformgesetzes für die Jahre 2027, 2028 und 2029"
 },
 {
 "amtabk": "UStZustV",
@@ -90423,7 +90221,7 @@
 {
 "amtabk": "UZwG",
 "ausfertigung": "1961-03-10",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR001650961",
 "fundstelle": "BGBl I 1961, 165",
 "jurabk": "UZwG",
@@ -90759,7 +90557,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1961-05-24",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR006070961",
 "fundstelle": "BGBl I 1961, 607",
 "jurabk": "VerbrVerbG",
@@ -90825,7 +90623,7 @@
 {
 "amtabk": "VerdStatG",
 "ausfertigung": "2006-12-21",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR329100006",
 "fundstelle": "BGBl I 2006, 3291",
 "jurabk": "VerdStatG",
@@ -90892,24 +90690,6 @@
 "slug": "verfglasausbv_2026",
 "stand": [],
 "titel": "Verordnung über die Berufsausbildung zum Verfahrensmechaniker Glastechnik und zur Verfahrensmechanikerin Glastechnik"
-},
-{
-"amtabk": "VergMindV 2023",
-"ausfertigung": "2023-01-24",
-"builddate": "20260506",
-"doknr": "BJNR0170A0023",
-"fundstelle": "BGBl I 2023, Nr. 23",
-"jurabk": "VergMindV 2023",
-"letzte_aenderung": null,
-"normen": 8,
-"slug": "vergmindv_2023",
-"stand": [
-{
-"text": "Die V tritt gem. § 6 am 31.12.2026 außer Kraft",
-"typ": "Aufh"
-}
-],
-"titel": "Verordnung zur Festsetzung eines vergabespezifischen Mindestentgelts für Aus- und Weiterbildungsdienstleistungen nach dem Zweiten oder Dritten Buch Sozialgesetzbuch für die Kalenderjahre 2023 bis 2026"
 },
 {
 "amtabk": "VergMstrV",
@@ -91248,7 +91028,7 @@
 {
 "amtabk": "5. VermBG",
 "ausfertigung": "1965-07-01",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR005850965",
 "fundstelle": "BGBl I 1965, 585",
 "jurabk": "VermBG 2",
@@ -91385,7 +91165,7 @@
 {
 "amtabk": "VerpackDG",
 "ausfertigung": "2026-07-13",
-"builddate": "20261116",
+"builddate": "20261231",
 "doknr": "BJNR0CF0B0026",
 "fundstelle": "BGBl. I 2026, Nr. 207",
 "jurabk": "VerpackDG",
@@ -92310,7 +92090,7 @@
 {
 "amtabk": "VFBAZV",
 "ausfertigung": "2008-06-12",
-"builddate": "20261019",
+"builddate": "20261231",
 "doknr": "BJNR100400008",
 "fundstelle": "BGBl I 2008, 1004",
 "jurabk": "VFBAZV",
@@ -92324,24 +92104,6 @@
 }
 ],
 "titel": "Verordnung über die Zuweisungen an das Sondervermögen „Versorgungsfonds der Bundesagentur für Arbeit“"
-},
-{
-"amtabk": "4. VFlughSiKArbbV",
-"ausfertigung": "2025-12-17",
-"builddate": "20260506",
-"doknr": "BJNR14E0A0025",
-"fundstelle": "BGBl. I 2025, Nr. 334",
-"jurabk": "VFlughSiKArbbV 4",
-"letzte_aenderung": null,
-"normen": 6,
-"slug": "vflughsikarbbv_4",
-"stand": [
-{
-"text": "V aufgeh. durch § 3 dieser V mit Ablauf des 31.12.2026",
-"typ": "Aufh"
-}
-],
-"titel": "Vierte Verordnung über zwingende Arbeitsbedingungen für Sicherheitskräfte an Verkehrsflughäfen"
 },
 {
 "amtabk": "VFZV",
@@ -92835,7 +92597,7 @@
 {
 "amtabk": "VollstrPV",
 "ausfertigung": "2014-12-04",
-"builddate": "20261020",
+"builddate": "20261231",
 "doknr": "BJNR199600014",
 "fundstelle": "BGBl I 2014, 1996",
 "jurabk": "VollstrPV",
@@ -93362,7 +93124,7 @@
 {
 "amtabk": "VVG-InfoV",
 "ausfertigung": "2007-12-18",
-"builddate": "20260601",
+"builddate": "20261231",
 "doknr": "BJNR300400007",
 "fundstelle": "BGBl I 2007, 3004",
 "jurabk": "VVG-InfoV",
@@ -93380,7 +93142,7 @@
 {
 "amtabk": "VVG",
 "ausfertigung": "2007-11-23",
-"builddate": "20261119",
+"builddate": "20261231",
 "doknr": "BJNR263110007",
 "fundstelle": "BGBl I 2007, 2631",
 "jurabk": "VVG 2008",
@@ -93832,7 +93594,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1976-06-01",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR016160976",
 "fundstelle": "BGBl I 1976, 1616",
 "jurabk": "WaffGHZAOWiV",
@@ -94320,7 +94082,7 @@
 {
 "amtabk": "WaStrG",
 "ausfertigung": "1968-04-02",
-"builddate": "20261230",
+"builddate": "20261231",
 "doknr": "BJNR201730968",
 "fundstelle": "BGBl II 1968, 173",
 "jurabk": "WaStrG",
@@ -95400,7 +95162,7 @@
 {
 "amtabk": "WindSeeG",
 "ausfertigung": "2016-10-13",
-"builddate": "20261228",
+"builddate": "20261231",
 "doknr": "BJNR231000016",
 "fundstelle": "BGBl I 2016, 2258, 2310",
 "jurabk": "WindSeeG",
@@ -95735,7 +95497,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1954-07-09",
-"builddate": "20261022",
+"builddate": "20261231",
 "doknr": "BJNR001750954",
 "fundstelle": "BGBl I 1954, 175",
 "jurabk": "WiStrG 1954",
@@ -96024,7 +95786,7 @@
 {
 "amtabk": "WoGG",
 "ausfertigung": "2008-09-24",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR185610008",
 "fundstelle": "BGBl I 2008, 1856",
 "jurabk": "WoGG",
@@ -96046,7 +95808,7 @@
 {
 "amtabk": "WoGV",
 "ausfertigung": "1971-12-21",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR020650971",
 "fundstelle": "BGBl I 1971, 2065",
 "jurabk": "WoGV",
@@ -96107,7 +95869,7 @@
 {
 "amtabk": "WoPG 1996",
 "ausfertigung": "1952-03-17",
-"builddate": "20261222",
+"builddate": "20261231",
 "doknr": "BJNR001390952",
 "fundstelle": "BGBl I 1952, 139",
 "jurabk": "WoPG",
@@ -96544,7 +96306,7 @@
 {
 "amtabk": "WpHG",
 "ausfertigung": "1994-07-26",
-"builddate": "20261203",
+"builddate": "20261231",
 "doknr": "BJNR174910994",
 "fundstelle": "BGBl I 1994, 1749",
 "jurabk": "WpHG",
@@ -100536,7 +100298,7 @@
 {
 "amtabk": "ZollKostV",
 "ausfertigung": "2009-09-06",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR300100009",
 "fundstelle": "BGBl I 2009, 3001",
 "jurabk": "ZollKostV",
@@ -100707,7 +100469,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1950-09-12",
-"builddate": "20261223",
+"builddate": "20261231",
 "doknr": "BJNR005330950",
 "fundstelle": "BGBl 1950, 455, 533",
 "jurabk": "ZPO",
@@ -100733,7 +100495,7 @@
 {
 "amtabk": "",
 "ausfertigung": "1877-01-30",
-"builddate": "20261109",
+"builddate": "20261231",
 "doknr": "BJNR002440877",
 "fundstelle": "RGBl 1877, 244",
 "jurabk": "ZPOEG",
@@ -100889,7 +100651,7 @@
 {
 "amtabk": "ZStVBetrV",
 "ausfertigung": "2005-09-23",
-"builddate": "20261229",
+"builddate": "20261231",
 "doknr": "BJNR288500005",
 "fundstelle": "BGBl I 2005, 2885",
 "jurabk": "ZStVBetrV",
@@ -101267,7 +101029,7 @@
 {
 "amtabk": "ZVALG",
 "ausfertigung": "1974-07-31",
-"builddate": "20261221",
+"builddate": "20261231",
 "doknr": "BJNR016600974",
 "fundstelle": "BGBl I 1974, 1660",
 "jurabk": "ZVALG",

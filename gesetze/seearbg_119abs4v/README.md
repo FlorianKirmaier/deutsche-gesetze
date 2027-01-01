@@ -30,7 +30,7 @@ Auf Grund des § 119 Absatz 4 Satz 4 des Seearbeitsgesetzes, der durch Artikel 1
 
 (1) Die Gewährung des Anspruchs nach § 119 Absatz 4 Satz 2 des Seearbeitsgesetzes ist durch die Sozialeinrichtung bei der Berufsgenossenschaft zu beantragen.
 
-(2) Der Antrag ist schriftlich zu stellen.
+(2) Der Antrag ist elektronisch zu stellen.
 
 (3) Im Antrag sind die für die Gewährung erforderlichen Angaben zu machen. Auf Verlangen der Berufsgenossenschaft sind die Angaben nach Satz 1 durch geeignete Unterlagen nachzuweisen.
 

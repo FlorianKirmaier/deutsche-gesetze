@@ -677,11 +677,11 @@ Der Nachweispflichtige hat die Nachweise bei der Biokraftstoffquotenstelle vorzu
 
   - b) den Ort und das Datum, an dem sie die erneuerbaren Kraftstoffe nicht biogenen Ursprungs erhalten und weitergegeben haben.
 
-Bei der Dokumentation nach Satz 1 Nummer 2 sind die berechtigten Interessen der Schnittstellen und Lieferanten, insbesondere ihre Geschäftsgeheimnisse, zu wahren. Die Anforderung nach Satz 1 Nummer 1 gilt bis zum Ablauf des 31. Dezember 2026 auch als erfüllt, wenn Lieferanten ihre Lieferungen in einem Massenbilanzsystem erfassen, das regelmäßigen Prüfungen durch die Hauptzollämter zur Überwachung der Einhaltung der Verpflichtung nach § 37a Absatz 1 Satz 1 und 2 in Verbindung mit Absatz 4 unterliegt.
+Bei der Dokumentation nach Satz 1 Nummer 2 sind die berechtigten Interessen der Schnittstellen und Lieferanten, insbesondere ihre Geschäftsgeheimnisse, zu wahren. Die Anforderung nach Satz 1 Nummer 1 gilt bis zum Ablauf des 31. Dezember 2026 auch als erfüllt, wenn Lieferanten ihre Lieferungen in einem Massenbilanzsystem erfassen, das regelmäßigen Prüfungen durch die Zolldirektionen zur Überwachung der Einhaltung der Verpflichtung nach § 37a Absatz 1 Satz 1 und 2 in Verbindung mit Absatz 4 unterliegt.
 
 (3) Bis zur Aufnahme des Betriebs der elektronischen Datenbank der zuständigen Behörde können die Informationen nach Absatz 2 Satz 1 Nummer 2 auch in Textform der zuständigen Behörde vorgelegt werden.
 
-(4) Die Hauptzollämter unterrichten die zuständige Behörde über Unregelmäßigkeiten, die sie im Rahmen ihrer Prüfungen nach Absatz 2 Satz 1 Nummer 1 Buchstabe b festgestellt haben.
+(4) Die Zolldirektionen unterrichten die zuständige Behörde über Unregelmäßigkeiten, die sie im Rahmen ihrer Prüfungen nach Absatz 2 Satz 1 Nummer 1 Buchstabe b festgestellt haben.
 
 (5) Die Erfüllung der Anforderungen nach Absatz 1 ist von dem Lieferanten, der den erneuerbaren Kraftstoff nicht biogenen Ursprungs an den Nachweispflichtigen liefert, in dem Nachweis zu bestätigen.
 
@@ -1151,7 +1151,7 @@ Die zuständige Behörde löscht die zur Führung des Registers für erneuerbare
 
 ### § 45 Datenabgleich
 
-(1) Soweit es zur Sicherstellung der Richtigkeit der Daten im Register für erneuerbare Kraftstoffe nicht biogenen Ursprungs erforderlich ist, gleicht die zuständige Behörde diese Daten durch Einsichtnahme mit den Daten ab, die der Biokraftstoffquotenstelle, den Hauptzollämtern sowie den Organen der Europäischen Kommission vorliegen.
+(1) Soweit es zur Sicherstellung der Richtigkeit der Daten im Register für erneuerbare Kraftstoffe nicht biogenen Ursprungs erforderlich ist, gleicht die zuständige Behörde diese Daten durch Einsichtnahme mit den Daten ab, die der Biokraftstoffquotenstelle, den Zolldirektionen sowie den Organen der Europäischen Kommission vorliegen.
 
 (2) Bei Nachweisen nach § 21 kann die zuständige Behörde, soweit dies zur Sicherstellung der Richtigkeit der Daten im Register für erneuerbare Kraftstoffe nicht biogenen Ursprungs erforderlich ist, diese Daten durch Einsichtnahme mit den Daten abgleichen, die der Behörde oder Stelle nach § 21 Absatz 1 Nummer 2, die diese Nachweise ausgestellt hat, vorliegen. § 52 Satz 2 bleibt davon unberührt.
 
@@ -1161,7 +1161,7 @@ Die zuständige Behörde löscht die zur Führung des Registers für erneuerbare
 
 ### § 46 Auskunftsrecht der zuständigen Behörde
 
-Die zuständige Behörde kann von Nachweispflichtigen, Zertifizierungsstellen, Schnittstellen, Lieferanten, Hauptzollämtern, der Biokraftstoffquotenstelle und von Zertifizierungssystemen weitere Informationen, insbesondere die Erteilung von Auskünften oder die Herausgabe von Unterlagen, verlangen, soweit dies erforderlich ist, um die folgenden Aufgaben zu erfüllen:
+Die zuständige Behörde kann von Nachweispflichtigen, Zertifizierungsstellen, Schnittstellen, Lieferanten, Zolldirektionen, der Biokraftstoffquotenstelle und von Zertifizierungssystemen weitere Informationen, insbesondere die Erteilung von Auskünften oder die Herausgabe von Unterlagen, verlangen, soweit dies erforderlich ist, um die folgenden Aufgaben zu erfüllen:
 
 - 1. die der zuständigen Behörde nach dieser Verordnung übertragenen Aufgaben,
 
@@ -1193,7 +1193,7 @@ Soweit es zur Durchführung dieser Verordnung oder zur Erfüllung von Berichtspf
 
   - d) dem Bundesministerium für Landwirtschaft, Ernährung und Heimat,
 
-  - e) den nachgeordneten Behörden dieser Bundesministerien, insbesondere der Biokraftstoffquotenstelle, der Bundesnetzagentur und den Hauptzollämtern, und
+  - e) den nachgeordneten Behörden dieser Bundesministerien, insbesondere der Biokraftstoffquotenstelle, der Bundesnetzagentur und den Zolldirektionen, und
 
   - f) der Deutschen Energie-Agentur GmbH,
 

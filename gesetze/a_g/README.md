@@ -45,7 +45,7 @@
 
 ### § 1a Anzeige der Überlassung
 
-(1) Keiner Erlaubnis bedarf ein Arbeitgeber mit weniger als 50 Beschäftigten, der zur Vermeidung von Kurzarbeit oder Entlassungen an einen Arbeitgeber einen Arbeitnehmer, der nicht zum Zweck der Überlassung eingestellt und beschäftigt wird, bis zur Dauer von zwölf Monaten überläßt, wenn er die Überlassung vorher schriftlich der Bundesagentur für Arbeit angezeigt hat.
+(1) Keiner Erlaubnis bedarf ein Arbeitgeber mit weniger als 50 Beschäftigten, der zur Vermeidung von Kurzarbeit oder Entlassungen an einen Arbeitgeber einen Arbeitnehmer, der nicht zum Zweck der Überlassung eingestellt und beschäftigt wird, bis zur Dauer von zwölf Monaten überlässt, wenn er die Überlassung vorher elektronisch über das Fachportal der Bundesagentur für Arbeit angezeigt hat. Bis einschließlich 31. Dezember 2027 kann die Anzeige abweichend von Satz 1 auch schriftlich gestellt werden.
 
 (2) In der Anzeige sind anzugeben
 
@@ -69,7 +69,7 @@ Abweichend von Satz 2 ist für Betriebe des Baugewerbes mit Geschäftssitz in ei
 
 ### § 2 Erteilung und Erlöschen der Erlaubnis
 
-(1) Die Erlaubnis wird auf schriftlichen Antrag erteilt.
+(1) Die Erlaubnis wird auf Antrag erteilt. Der Antrag ist elektronisch über das Fachportal der Bundesagentur für Arbeit zu stellen. Bis einschließlich 31. Dezember 2027 kann der Antrag abweichend von Satz 2 auch schriftlich gestellt werden.
 
 (2) Die Erlaubnis kann unter Bedingungen erteilt und mit Auflagen verbunden werden, um sicherzustellen, daß keine Tatsachen eintreten, die nach § 3 die Versagung der Erlaubnis rechtfertigen. Die Aufnahme, Änderung oder Ergänzung von Auflagen sind auch nach Erteilung der Erlaubnis zulässig.
 
@@ -159,7 +159,7 @@ Werden Leiharbeitnehmer von einem Verleiher ohne die erforderliche Erlaubnis üb
 
 ### § 7 Anzeigen und Auskünfte
 
-(1) Der Verleiher hat der Erlaubnisbehörde nach Erteilung der Erlaubnis unaufgefordert die Verlegung, Schließung und Errichtung von Betrieben, Betriebsteilen oder Nebenbetrieben vorher anzuzeigen, soweit diese die Ausübung der Arbeitnehmerüberlassung zum Gegenstand haben. Wenn die Erlaubnis Personengesamtheiten, rechtsfähigen Personengesellschaften oder juristischen Personen erteilt ist und nach ihrer Erteilung eine andere Person zur Geschäftsführung oder Vertretung nach Gesetz, Satzung oder Gesellschaftsvertrag berufen wird, ist auch dies unaufgefordert anzuzeigen.
+(1) Der Verleiher hat der Erlaubnisbehörde nach Erteilung der Erlaubnis unaufgefordert die Verlegung, Schließung und Errichtung von Betrieben, Betriebsteilen oder Nebenbetrieben vorher anzuzeigen, soweit diese die Ausübung der Arbeitnehmerüberlassung zum Gegenstand haben. Wenn die Erlaubnis Personengesamtheiten, rechtsfähigen Personengesellschaften oder juristischen Personen erteilt ist und nach ihrer Erteilung eine andere Person zur Geschäftsführung oder Vertretung nach Gesetz, Satzung oder Gesellschaftsvertrag berufen wird, ist auch dies unaufgefordert vorher, oder, wenn eine vorherige Anzeige nicht möglich ist, unverzüglich nach der Berufung anzuzeigen.
 
 (2) Der Verleiher hat der Erlaubnisbehörde auf Verlangen die Auskünfte zu erteilen, die zur Durchführung des Gesetzes erforderlich sind. Die Auskünfte sind wahrheitsgemäß, vollständig, fristgemäß und unentgeltlich zu erteilen. Auf Verlangen der Erlaubnisbehörde hat der Verleiher die geschäftlichen Unterlagen vorzulegen, aus denen sich die Richtigkeit seiner Angaben ergibt, oder seine Angaben auf sonstige Weise glaubhaft zu machen. Der Verleiher hat seine Geschäftsunterlagen drei Jahre lang aufzubewahren.
 
@@ -239,7 +239,15 @@ Werden Arbeitnehmer entgegen § 1 Absatz 1 Satz 3 von einer anderen Person über
 
 - 2. Art und Höhe der Leistungen für Zeiten, in denen der Leiharbeitnehmer nicht verliehen ist.
 
-(2) Der Verleiher ist ferner verpflichtet, dem Leiharbeitnehmer bei Vertragsschluß ein Merkblatt der Erlaubnisbehörde über den wesentlichen Inhalt dieses Gesetzes auszuhändigen. Nichtdeutsche Leiharbeitnehmer erhalten das Merkblatt und den Nachweis nach Absatz 1 auf Verlangen in ihrer Muttersprache. Die Kosten des Merkblatts trägt der Verleiher. Der Verleiher hat den Leiharbeitnehmer vor jeder Überlassung darüber zu informieren, dass er als Leiharbeitnehmer tätig wird, und ihm die Firma und Anschrift des Entleihers, dem er überlassen wird, in Textform mitzuteilen.
+(2) Der Verleiher ist ferner verpflichtet, dem Leiharbeitnehmer bei Vertragsschluss ein Merkblatt der Erlaubnisbehörde über den wesentlichen Inhalt dieses Gesetzes vollständig in Textform zu übermitteln, wobei erkennbar sein muss, dass es sich um das aktuelle Merkblatt der Erlaubnisbehörde handelt. Nichtdeutsche Leiharbeitnehmer erhalten das Merkblatt und den Nachweis nach Absatz 1 auf Verlangen in ihrer Muttersprache. Die Kosten des Merkblatts trägt der Verleiher.
+
+(2a) Der Verleiher hat vor jeder Überlassung in Textform
+
+- 1. den Leiharbeitnehmer darüber zu informieren, dass er als Leiharbeitnehmer tätig wird, und
+
+- 2. dem Leiharbeitnehmer die Firma und Anschrift des Entleihers, dem er überlassen wird, mitzuteilen.
+
+Sieht der Arbeitsvertrag zwischen dem Verleiher und dem Leiharbeitnehmer vor, dass dieser für den Verleiher ausschließlich als Leiharbeitnehmer tätig wird, entfällt die Informationspflicht nach Satz 1 Nummer 1.
 
 (3) Der Verleiher hat den Leiharbeitnehmer unverzüglich über den Zeitpunkt des Wegfalls der Erlaubnis zu unterrichten. In den Fällen der Nichtverlängerung (§ 2 Abs. 4 Satz 3), der Rücknahme (§ 4) oder des Widerrufs (§ 5) hat er ihn ferner auf das voraussichtliche Ende der Abwicklung (§ 2 Abs. 4 Satz 4) und die gesetzliche Abwicklungsfrist (§ 2 Abs. 4 Satz 4 letzter Halbsatz) hinzuweisen.
 
@@ -351,7 +359,11 @@ wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft. Handelt
 
 - 8. einer Pflicht nach § 11 Abs. 1 oder Abs. 2 nicht nachkommt,
 
-- 8a. entgegen § 11 Absatz 5 Satz 1 einen Leiharbeitnehmer tätig werden lässt,
+- 8a. entgegen § 11 Absatz 2a Nummer 1 eine Information nicht oder nicht rechtzeitig gibt,
+
+- 8b. entgegen § 11 Absatz 2a Nummer 2 eine Mitteilung nicht oder nicht rechtzeitig macht,
+
+- 8c. entgegen § 11 Absatz 5 Satz 1 einen Leiharbeitnehmer tätig werden lässt,
 
 - 9. entgegen § 13a Absatz 1 Satz 1 den Leiharbeitnehmer nicht, nicht richtig oder nicht vollständig informiert,
 
@@ -365,7 +377,7 @@ wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft. Handelt
 
 - 14. entgegen § 17a Satz 1 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe b des Schwarzarbeitsbekämpfungsgesetzes eine dort genannte Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bereitstellt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
 
-- 15. entgegen § 17a Satz 1 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 4 des Schwarzarbeitsbekämpfungsgesetzes die Einsicht in eine dort genannte Unterlage nicht, nicht richtig oder nicht rechtzeitig ermöglicht,
+- 15. (weggefallen)
 
 - 16. entgegen § 17b Absatz 1 Satz 1 eine Anmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zuleitet,
 
@@ -375,7 +387,7 @@ wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft. Handelt
 
 - 19. entgegen § 17c Absatz 2 eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise bereithält.
 
-(2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 2, 7a, 7b und 8a mit einer Geldbuße bis zu fünfhunderttausend Euro, in den Fällen des Absatzes 1 Nummer 18 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 Nummer 1 bis 1f, 6, 11 bis 17 und 19 mit einer Geldbuße bis zu dreißigtausend Euro, in den Fällen des Absatzes 1 Nummer 2a, 3, 9 und 10 mit einer Geldbuße bis zu dreitausend Euro, in den Fällen des Absatzes 1 Nummer 8 mit einer Geldbuße bis zu zweitausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu eintausend Euro geahndet werden.
+(2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 2, 7a, 7b und 8c mit einer Geldbuße bis zu fünfhunderttausend Euro, in den Fällen des Absatzes 1 Nummer 18 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 Nummer 1 bis 1f, 6, 11 bis 17 und 19 mit einer Geldbuße bis zu dreißigtausend Euro, in den Fällen des Absatzes 1 Nummer 2a, 3, 9 und 10 mit einer Geldbuße bis zu dreitausend Euro, in den Fällen des Absatzes 1 Nummer 8, 8a und 8b mit einer Geldbuße bis zu zweitausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu eintausend Euro geahndet werden.
 
 (3) Verwaltungsbehörden im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten sind in den Fällen des Absatzes 1 Nummer 1, 1a, 1c, 1d, 1f, 2, 2a und 7b sowie 11 bis 19 die Behörden der Zollverwaltung jeweils für ihren Geschäftsbereich, in den Fällen des Absatzes 1 Nummer 1b, 1e, 3 bis 7a sowie 8 bis 10 die Bundesagentur für Arbeit.
 
@@ -391,7 +403,7 @@ wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft. Handelt
 
 ### § 17a Befugnisse der Behörden der Zollverwaltung
 
-Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsgesetzes sind entsprechend anzuwenden mit der Maßgabe, dass die dort genannten Behörden auch Einsicht in Arbeitsverträge, Niederschriften nach § 2 des Nachweisgesetzes und andere Geschäftsunterlagen nehmen können, die mittelbar oder unmittelbar Auskunft über die Einhaltung der Arbeitsbedingungen nach § 8 Absatz 5 geben. Entsandte Arbeitnehmerinnen und Arbeitnehmer können im Rahmen der Prüfungen nach dem Schwarzarbeitsbekämpfungsgesetz auch nach dem Abschluss der Entsendung kontaktiert werden.
+Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungsgesetzes sind entsprechend anzuwenden. Entsandte Arbeitnehmerinnen und Arbeitnehmer können im Rahmen der Prüfungen nach dem Schwarzarbeitsbekämpfungsgesetz auch nach dem Abschluss der Entsendung kontaktiert werden.
 
 ### § 17b Meldepflicht
 
@@ -470,6 +482,8 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 - 8. Verstöße gegen das Mindestlohngesetz,
 
 - 9. Verstöße gegen das Arbeitnehmer-Entsendegesetz,
+
+- 10. Verstöße gegen das Bundestariftreuegesetz,
 
 unterrichten sie die für die Verfolgung und Ahndung zuständigen Behörden, die Träger der Sozialhilfe sowie die Behörden nach § 71 des Aufenthaltsgesetzes.
 

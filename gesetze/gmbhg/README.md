@@ -386,9 +386,9 @@ Auf jeden Geschäftsanteil ist eine Einlage zu leisten. Die Höhe der zu leisten
 
 (2) Erwirbt ein Gesellschafter zu seinem ursprünglichen Geschäftsanteil weitere Geschäftsanteile, so behalten dieselben ihre Selbständigkeit.
 
-(3) Zur Abtretung von Geschäftsanteilen durch Gesellschafter bedarf es eines in notarieller Form geschlossenen Vertrags.
+(3) Zur Abtretung von Geschäftsanteilen durch Gesellschafter bedarf es eines in notarieller Form geschlossenen Vertrages. Die notarielle Beurkundung der Abtretung kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen. Bei der Erfüllung der Amtspflichten nach § 17 Absatz 1 des Beurkundungsgesetzes soll der Notar in besonderer Weise dafür Sorge tragen, dass unerfahrene und ungewandte Beteiligte durch das Beurkundungsverfahren mittels Videokommunikation nicht benachteiligt werden.
 
-(4) Der notariellen Form bedarf auch eine Vereinbarung, durch welche die Verpflichtung eines Gesellschafters zur Abtretung eines Geschäftsanteils begründet wird. Eine ohne diese Form getroffene Vereinbarung wird jedoch durch den nach Maßgabe des vorigen Absatzes geschlossenen Abtretungsvertrag gültig.
+(4) Der notariellen Form bedarf auch eine Vereinbarung, durch welche die Verpflichtung eines Gesellschafters zur Abtretung eines Geschäftsanteils begründet wird; Absatz 3 Satz 2 und 3 gilt entsprechend. Eine ohne diese Form getroffene Vereinbarung wird jedoch durch den nach Maßgabe des vorigen Absatzes geschlossenen Abtretungsvertrag gültig.
 
 (5) Durch den Gesellschaftsvertrag kann die Abtretung der Geschäftsanteile an weitere Voraussetzungen geknüpft, insbesondere von der Genehmigung der Gesellschaft abhängig gemacht werden.
 
@@ -680,7 +680,7 @@ Der Bestimmung der Gesellschafter unterliegen:
 
 (2) Jeder Euro eines Geschäftsanteils gewährt eine Stimme.
 
-(3) Vollmachten bedürfen zu ihrer Gültigkeit der Textform.
+(3) Vollmachten bedürfen zu ihrer Gültigkeit der Textform. Die notarielle Errichtung der Vollmacht kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen.
 
 (4) Ein Gesellschafter, welcher durch die Beschlußfassung entlastet oder von einer Verbindlichkeit befreit werden soll, hat hierbei kein Stimmrecht und darf ein solches auch nicht für andere ausüben. Dasselbe gilt von einer Beschlußfassung, welche die Vornahme eines Rechtsgeschäfts oder die Einleitung oder Erledigung eines Rechtsstreits gegenüber einem Gesellschafter betrifft.
 
@@ -762,7 +762,7 @@ Für die gerichtliche Entscheidung über das Auskunfts- und Einsichtsrecht finde
 
 ### § 55 Erhöhung des Stammkapitals
 
-(1) Wird eine Erhöhung des Stammkapitals beschlossen, so bedarf es zur Übernahme jedes Geschäftsanteils an dem erhöhten Kapital einer notariell aufgenommenen oder beglaubigten Erklärung des Übernehmers. Die notarielle Aufnahme oder Beglaubigung der Erklärung kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e und 40a des Beurkundungsgesetzes erfolgen.
+(1) Wird eine Erhöhung des Stammkapitals beschlossen, so bedarf es zur Übernahme jedes Geschäftsanteils an dem erhöhten Kapital einer notariell aufgenommenen oder beglaubigten Erklärung des Übernehmers. Die notarielle Aufnahme oder Beglaubigung der Erklärung kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e und 40a des Beurkundungsgesetzes erfolgen. Die in Satz 1 bestimmte Form gilt auch für eine Vollmacht zur Abgabe der Erklärung. Die notarielle Errichtung einer Vollmacht kann auch mittels Videokommunikation gemäß den §§ 16a bis 16e des Beurkundungsgesetzes erfolgen.
 
 (2) Zur Übernahme eines Geschäftsanteils können von der Gesellschaft die bisherigen Gesellschafter oder andere Personen, welche durch die Übernahme ihren Beitritt zu der Gesellschaft erklären, zugelassen werden. Im letzteren Fall sind außer dem Nennbetrag des Geschäftsanteils auch sonstige Leistungen, zu welchen der Beitretende nach dem Gesellschaftsvertrag verpflichtet sein soll, in der in Absatz 1 bezeichneten Urkunde ersichtlich zu machen.
 

@@ -112,3 +112,39 @@ Für die Erteilung der Genehmigung sind die Landkreise und die kreisfreien Städ
 (1) Eine Grundstücksverkehrsgenehmigung nach diesem Gesetz ist nicht deshalb nach Maßgabe des § 5 oder auf Grund eines Rechtsbehelfs aufzuheben, weil Ansprüche nach § 3 Abs. 1 oder § 6 des Vermögensgesetzes angemeldet waren, wenn das Grundstück im Zeitpunkt der Erteilung der Grundstücksverkehrsgenehmigung von dem Anmelder nicht entsprechend § 28 der Grundbuchordnung oder mit einer Angabe bezeichnet war, die diese Bezeichnung nach Rechtsvorschriften ersetzt, oder wenn diese Bezeichnung im Zeitpunkt der Erteilung der Grundstücksverkehrsgenehmigung anhand einer Anschrift oder anderer Angaben ohne Mitwirkung des Anmelders nicht ermittelt werden konnte.
 
 (2) Auf Grund einer Auskunft darüber, daß bei der in § 1 Abs. 2 Satz 1 Halbsatz 1 Nr. 1 bezeichneten Stelle keine Anträge auf Rückübertragung des Grundstücks nach § 30 Abs. 1 des Vermögensgesetzes oder keine Mitteilung über einen solchen Antrag eingegangen sind (Negativattest), kann eine Grundstücksverkehrsgenehmigung nach diesem Gesetz ohne weitere Nachforschung nach Ansprüchen gemäß § 3 Abs. 1 und § 6 des Vermögensgesetzes erteilt werden, wenn das Negativattest im Zeitpunkt der Erteilung des Bescheids nicht älter als ein Jahr ist und wenn der Anmelder nicht eine nähere Bezeichnung des Grundstücks im Sinne des Absatzes 1 der Genehmigungsbehörde mitgeteilt hat.
+
+### § 12 Elektronisches Verfahren
+
+(1) Notare übermitteln den Antrag auf Erteilung einer Genehmigung nach § 2 Absatz 1 Satz 1 nach Maßgabe des § 13 als elektronisches Dokument.
+
+(2) Die nach § 8 zuständige Stelle übermittelt an den Notar nach Maßgabe des § 13 die in § 2 Absatz 1 Satz 1 genannte Genehmigung als elektronisches Dokument. Das elektronische Dokument muss der Form des § 137 Absatz 2 der Grundbuchordnung genügen.
+
+### § 13 Elektronische Übermittlung; Verordnungsermächtigungen
+
+(1) Anträge nach § 12 Absatz 1 sind an das besondere elektronische Behördenpostfach der nach § 8 zuständigen Stelle zu übermitteln. Die für die elektronische Übermittlung erforderlichen Empfängerbezeichnungen der zuständigen Stellen einschließlich der eindeutigen technischen Postfachbezeichnungen sind in einer als solche zu benennenden „Liste für den elektronischen Notar-Verwaltungs-Austausch“ leicht auffindbar auf der Internetseite des jeweiligen Bauministeriums des Landes zu veröffentlichen.
+
+(2) Genehmigungen nach § 12 Absatz 2 sind an das besondere elektronische Notarpostfach zu übermitteln.
+
+(3) Die Landesregierungen können für Übermittlungen nach den Absätzen 1 und 2 durch Rechtsverordnung zusätzliche elektronische Übermittlungswege bestimmen. Die Landesregierungen können diese Ermächtigung durch Rechtsverordnung auf eine oberste Landesbehörde übertragen.
+
+(4) Ein Verstoß der nach § 8 zuständigen Stelle gegen die Verpflichtung, die in § 2 Absatz 1 Satz 1 genannte Genehmigung als elektronisches Dokument zu übermitteln, steht der Rechtswirksamkeit der Genehmigung nicht entgegen.
+
+(5) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
+
+- 1. Einzelheiten der Datenübermittlung zu regeln sowie Dateiformate und Anforderungen an die Barrierefreiheit für die zu übermittelnden Dokumente festzulegen,
+
+- 2. zu bestimmen, dass Notare neben dem elektronischen Dokument oder, wenn dieses in strukturierter maschinenlesbarer Form übermittelt wird, in dem elektronischen Dokument bestimmte Angaben in strukturierter maschinenlesbarer Form übermitteln müssen,
+
+- 3. zu bestimmen, dass die nach § 8 zuständigen Stellen neben dem elektronischen Dokument oder, wenn dieses in strukturierter maschinenlesbarer Form übermittelt wird, in dem elektronischen Dokument bestimmte Angaben in strukturierter maschinenlesbarer Form übermitteln müssen, und
+
+- 4. Regelungen für den Fall des Auftretens technischer Störungen zu treffen.
+
+(6) Die Abschrift der Urkunde über das genehmigungsbedürftige Rechtsgeschäft ist elektronisch zu übermitteln. Für die Übermittlung der Abschrift gelten Absatz 1 sowie die Bestimmungen in den nach den Absätzen 3 und 5 Nummer 1 und 4 erlassenen Rechtsverordnungen.
+
+(7) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, ohne Zustimmung des Bundesrates durch Rechtsverordnung Bestimmungen nach Absatz 3 Satz 1 zu erlassen, soweit
+
+- 1. die Bundesanstalt für vereinigungsbedingte Sonderaufgaben oder eines ihrer Unternehmen verfügungsbefugt ist oder
+
+- 2. eine Übertragung nach § 8 Satz 3 vorgenommen wurde oder wird.
+
+Das Bundesministerium der Justiz und für Verbraucherschutz kann die Ermächtigung nach Satz 1 durch Rechtsverordnung auf eine oder mehrere andere Stellen des Bundes übertragen.

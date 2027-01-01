@@ -2687,13 +2687,13 @@ Die Vorlage einer Selbsterklärung nach Satz 1 Nummer 1 ist nicht erforderlich, 
 
 ### § 102 Steuerentlastung für den öffentlichen Personennahverkehr, Allgemeines
 
-(1) Die Steuerentlastung nach § 56 des Gesetzes ist bei dem für den Antragsteller zuständigen Hauptzollamt mit einer Anmeldung nach amtlich vorgeschriebenem Vordruck für alle Energieerzeugnisse zu beantragen, die innerhalb eines Entlastungsabschnitts verwendet worden sind. Der Antragsteller hat in der Anmeldung alle für die Bemessung der Steuerentlastung erforderlichen Angaben zu machen und die Steuerentlastung selbst zu berechnen. Die Steuerentlastung wird nur gewährt, wenn der Antrag spätestens bis zum Ablauf der Festsetzungsfrist im Sinne des § 169 Absatz 2 Satz 1 Nummer 1 der Abgabenordnung beim Hauptzollamt gestellt wird.
+(1) Die Steuerentlastung nach § 56 des Energiesteuergesetzes ist bei dem für den Antragsteller zuständigen Hauptzollamt mit einer Anmeldung nach amtlich vorgeschriebenem Vordruck für alle Energieerzeugnisse zu beantragen, die innerhalb eines Entlastungsabschnitts verwendet worden sind. Der Antragsteller hat in der Anmeldung alle für die Bemessung der Steuerentlastung erforderlichen Angaben zu machen und die Steuerentlastung selbst zu berechnen. Die Steuerentlastung wird nur gewährt, wenn der Antrag spätestens bis zum Ablauf der Festsetzungsfrist im Sinne des § 169 Absatz 2 Satz 1 Nummer 1 der Abgabenordnung beim Hauptzollamt gestellt wird. Abweichend von § 3 Absatz 4 der Verbrauch-und-Luftverkehrsteuerdaten-Übermittlungs-Verordnung ist der Antrag ab 1. Januar 2027 nach amtlich vorgeschriebenem Datensatz durch Datenfernübertragung an das zuständige Hauptzollamt zu übermitteln (elektronische Datenübermittlung).
 
-(2) Entlastungsabschnitt ist nach Wahl des Antragstellers ein Zeitraum von einem Kalendervierteljahr, einem Kalenderhalbjahr oder einem Kalenderjahr. Das Hauptzollamt kann auf Antrag einen Zeitraum von einem Kalendermonat als Entlastungsabschnitt zulassen. Das Wahlrecht kann einmalig für jeweils ein Kalenderjahr ausgeübt werden.
+(2) Entlastungsabschnitt ist das Kalenderjahr. Hiervon abweichend kann der Antragsteller das Kalenderhalbjahr, das Kalendervierteljahr oder den Kalendermonat als Entlastungsabschnitt wählen. Das Wahlrecht kann einmalig für jeweils ein Kalenderjahr ausgeübt werden. Eine Steuerentlastung nach Satz 2 wird nur gewährt, wenn die nach § 80 Absatz 2 Satz 1 dem Steuerschuldner voraussichtlich zu gewährende Steuerentlastung nicht bereits bei der Festsetzung der Höhe der Vorauszahlungen für den gleichen Zeitraum berücksichtigt wurde.
 
 (3) Unternehmen mit Geschäftssitz im Ausland wird eine Steuerentlastung nur gewährt, wenn nachgewiesen ist, dass eine den begünstigten Beförderungen entsprechende Menge Kraftstoff verwendet wurde, die im Steuergebiet des Energiesteuergesetzes durch das Unternehmen versteuert worden ist oder versteuert bezogen worden ist. Das Hauptzollamt kann Regelungen über die Art des Nachweises festlegen.
 
-(4) Weicht der ermittelte Entlastungsbetrag erheblich von dem Entlastungsbetrag ab, der für einen vergleichbaren vorhergehenden Entlastungsabschnitt gewährt worden ist, sind die Abweichungen zu erläutern.
+(4) (weggefallen)
 
 (5) Dem Antrag müssen die tatsächlich zurückgelegten begünstigten Strecken zugrunde gelegt werden, wie sie sich aus dem buchmäßigen Nachweis ergeben. Pauschalansätze sind nicht zulässig.
 
@@ -2737,21 +2737,9 @@ Dabei ist es unerheblich, ob diese Fahrten mit Kraftfahrzeugen oder Schienenfahr
 
 ### § 102a Steuerentlastung für den öffentlichen Personennahverkehr mit Schienenbahnen
 
-(1) Der erstmalige Antrag auf Steuerentlastung muss – soweit zutreffend – folgende Angaben enthalten:
+(1) Bei erstmaliger Antragstellung ist dem Antrag eine Betriebserklärung nach amtlich vorgeschriebenem Vordruck beizufügen.
 
-- 1. den Namen und den Zweck des Unternehmens,
-
-- 2. den Namen des Betriebsinhabers (außer bei Kapitalgesellschaften) und, sofern ein solcher bestellt ist, des Betriebsleiters und gegebenenfalls seines Stellvertreters; bei juristischen Personen und Personengesellschaften sind die nach Gesetz, Gesellschaftsvertrag oder Satzung zur Vertretung berechtigten Personen anzugeben,
-
-- 3. die Bezeichnung der mit Schienenbahnen befahrenen Strecken (zum Beispiel Strecken-Nummer) und die Länge der befahrenen Strecken in Kilometern,
-
-- 4. die Angabe des Rechtsverhältnisses, sofern der Antragsteller für einen anderen Verkehrsunternehmer Beförderungen im öffentlichen Personennahverkehr durchführt,
-
-- 5. ein Verzeichnis der im Schienenverkehr eingesetzten Fahrzeuge, für deren Verbrauch an Kraftstoffen die Entlastung beansprucht wird, unter Angabe des Typs und der Baureihe, der Motornummer, der Fabriknummer und der installierten Leistung in Kilowatt sowie
-
-- 6. den spezifischen Kraftstoffverbrauch je Motortyp in Gramm je Kilowattstunde.
-
-(2) Änderungen der nach Absatz 1 maßgeblichen betrieblichen Verhältnisse sind dem Hauptzollamt spätestens mit dem nächsten Antrag auf Steuerentlastung anzuzeigen.
+(2) Weiteren Anträgen muss eine Betriebserklärung nur beigefügt werden, wenn sich Änderungen gegenüber den dem Hauptzollamt bereits vorliegenden Angaben und Unterlagen ergeben haben. Das Hauptzollamt kann weitere Angaben und Unterlagen verlangen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich ist. Der Antragsteller hat Änderungen der nach Absatz 1 angegebenen Verhältnisse dem Hauptzollamt jeweils mit dem nächsten Antrag auf Steuerentlastung mitzuteilen.
 
 (3) Der Antragsteller hat in den Fällen des § 56 Absatz 1 Satz 1 Nummer 1 des Gesetzes für jedes Schienenfahrzeug, in dem die Energieerzeugnisse verwendet worden sind, einen buchmäßigen Nachweis mit folgenden Angaben zu führen:
 
@@ -2767,53 +2755,21 @@ Der nach Satz 1 zu führende buchmäßige Nachweis ist entsprechend dem jeweilig
 
 ### § 102b Steuerentlastung für den öffentlichen Personennahverkehr mit Kraftfahrzeugen
 
-(1) Der erstmalige Antrag auf Steuerentlastung muss – soweit zutreffend – folgende Angaben enthalten:
+(1) Bei erstmaliger Antragstellung ist dem Antrag eine Betriebserklärung nach amtlich vorgeschriebenem Vordruck beizufügen.
 
-- 1. den Namen und den Zweck des Unternehmens,
+(2) Weiteren Anträgen muss eine Betriebserklärung nur beigefügt werden, wenn sich Änderungen gegenüber den dem Hauptzollamt bereits vorliegenden Angaben und Unterlagen ergeben haben. Das Hauptzollamt kann weitere Angaben und Unterlagen verlangen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich ist. Der Antragsteller hat Änderungen der nach Absatz 1 angegebenen Verhältnisse dem Hauptzollamt jeweils mit dem nächsten Antrag auf Steuerentlastung mitzuteilen.
 
-- 2. den Namen des Betriebsinhabers (außer bei Kapitalgesellschaften) und, sofern ein solcher bestellt ist, des Betriebsleiters und seines Stellvertreters; bei juristischen Personen und Personengesellschaften sind die nach Gesetz, Gesellschaftsvertrag oder Satzung zur Vertretung berechtigten Personen anzugeben,
+(3) Der Antragsteller hat auf Verlangen des zuständigen Hauptzollamts für jeden Entlastungsabschnitt nach § 102 Absatz 2 Berechnungsbögen vorzulegen, entweder für alle Fahrzeuge, für die eine Entlastung beantragt wird, gemeinsam (Berechnungsbogen A) oder für jede Fahrzeuggruppe (Berechnungsbogen B) oder für jedes Fahrzeug einzeln (Berechnungsbogen C). Die Berechnungsbögen müssen folgende Angaben enthalten:
 
-- 3. ein Verzeichnis der dem Antragsteller selbst genehmigten Linien und solcher Linien, für die ihm die Rechte und Pflichten übertragen worden sind, die aus der Genehmigung erwachsen (Genehmigungsübertragung), sowie derjenigen Linien, die der Antragsteller auf Grund einer Übertragung der Betriebsführung bedient; bei sämtlichen Linien sind die Linienlänge (längster Linienweg) und die Behörde anzugeben, die
+- 1. die sich aus dem buchmäßigen Nachweis nach Absatz 4 Satz 1 ergebenden im Entlastungszeitraum insgesamt gefahrenen Kilometer und die im Rahmen von begünstigten Beförderungen zurückgelegten Kilometer,
 
-  - a) die Genehmigung für den Linienverkehr nach den §§ 42 und 43 des Personenbeförderungsgesetzes in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), das zuletzt durch Artikel 4 des Gesetzes vom 5. April 2011 (BGBl. I S. 544) geändert worden ist, in der jeweils geltenden Fassung, erteilt hat,
+- 2. die Menge des insgesamt getankten Kraftstoffs in Litern, in Kilogramm oder in Kilowattstunden; Bruchteile eines Liters, eines Kilogramms oder einer Kilowattstunde sind auf den nächsten vollen Liter, das nächste volle Kilogramm oder die nächste volle Kilowattstunde aufzurunden,
 
-  - b) die Übertragung der aus der Genehmigung erwachsenden Rechte und Pflichten genehmigt hat oder
+- 3. den Durchschnittsverbrauch je 100 Kilometer Fahrleistung, der sich aus den Angaben zu den Nummern 1 und 2 ergibt, auf drei Dezimalstellen gerundet, wobei Teile von weniger als 0,0005 entfallen und Teile von 0,0005 und mehr als ein Tausendstel anzusetzen sind,
 
-  - c) die Übertragung der Betriebsführung nach § 2 Absatz 2 Nummer 3 des Personenbeförderungsgesetzes bewilligt hat,
+- 4. den Verbrauch bei den begünstigten Beförderungen, errechnet aus dem Durchschnittsverbrauch nach Nummer 3 und der Kilometerleistung für die begünstigten Beförderungen nach Nummer 1, auf volle Liter, auf volle Kilogramm oder auf volle Kilowattstunden gerundet, wobei Teile von weniger als 0,5 entfallen und Teile von 0,5 oder mehr als volle Einheit anzusetzen sind.
 
-- 4. ein Verzeichnis der vom Antragsteller in eigenem Namen, in eigener Verantwortung und für eigene Rechnung oder im Auftrag durchgeführten Beförderungen nach § 1 Nummer 4 Buchstabe d, g und i der Freistellungs-Verordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9240-1-1, veröffentlichten bereinigten Fassung, die durch Artikel 1 der Verordnung vom 30. Juni 1989 (BGBl. I S. 1273) geändert worden ist, in der jeweils geltenden Fassung, unter Angabe des Schulträgers oder der jeweiligen Einrichtung,
-
-- 5. die Angabe des Rechtsverhältnisses, sofern der Antragsteller für ein anderes Verkehrsunternehmen Beförderungen im öffentlichen Personennahverkehr durchführt,
-
-- 6. eine Erklärung, dass auf den einzelnen Linien oder Strecken, für die eine Entlastung beantragt wird, in der Mehrzahl der Beförderungsfälle die gesamte Reichweite 50 Kilometer oder die gesamte Reisezeit eine Stunde nicht übersteigt,
-
-- 7. ein Verzeichnis der Verkehrsunternehmen, die im Auftrag des Antragstellers begünstigte Beförderungen durchführen, unter Angabe der übertragenen Linien und Strecken.
-
-(2) Änderungen der für die Angaben nach Absatz 1 maßgeblichen betrieblichen Verhältnisse sind dem Hauptzollamt spätestens mit dem nächsten Antrag auf Steuerentlastung anzuzeigen.
-
-(3) Die für jeden Entlastungsabschnitt nach § 102 Absatz 2 zu erstellenden Berechnungsbögen zum Antrag auf Steuerentlastung müssen folgende Angaben enthalten:
-
-- 1. entweder für alle Fahrzeuge, für die eine Entlastung beantragt wird, gemeinsam (Berechnungsbogen A) oder für jede Fahrzeuggruppe (Berechnungsbogen B) oder für jedes Fahrzeug einzeln (Berechnungsbogen C)
-
-  - a) die sich aus dem buchmäßigen Nachweis nach Absatz 4 Satz 1 ergebenden im Entlastungszeitraum insgesamt gefahrenen Kilometer und die im Rahmen von begünstigten Beförderungen zurückgelegten Kilometer,
-
-  - b) die Menge des insgesamt getankten Kraftstoffs in Litern, in Kilogramm oder in Kilowattstunden; Bruchteile eines Liters, eines Kilogramms oder einer Kilowattstunde sind auf den nächsten vollen Liter, das nächste volle Kilogramm oder die nächste volle Kilowattstunde aufzurunden,
-
-  - c) den Durchschnittsverbrauch je 100 Kilometer Fahrleistung, der sich aus den Angaben zu den Buchstaben a und b ergibt, auf drei Dezimalstellen gerundet, wobei Teile von weniger als 0,0005 entfallen und Teile von 0,0005 und mehr als ein Tausendstel anzusetzen sind,
-
-  - d) den Verbrauch bei den begünstigten Beförderungen, errechnet aus dem Durchschnittsverbrauch nach Buchstabe c und der Kilometerleistung für die begünstigten Beförderungen nach Buchstabe a, auf volle Liter, auf volle Kilogramm oder auf volle Kilowattstunden gerundet, wobei Teile von weniger als 0,5 entfallen und Teile von 0,5 oder mehr als volle Einheit anzusetzen sind;
-
-- 2. für Kraftfahrzeuge, deren buchmäßiger Nachweis nach Absatz 4 Satz 2 geführt wird (Berechnungsbogen D für Taxen und Mietwagen im Anrufsammelverkehr, Berechnungsbogen E für sonstige im genehmigten Linienverkehr eingesetzte Kraftfahrzeuge)
-
-  - a) die sich aus dem buchmäßigen Nachweis nach Absatz 4 Satz 2 ergebenden Kilometer, die im Rahmen von begünstigten Beförderungen zurückgelegt wurden,
-
-  - b) den pauschalierten Durchschnittsverbrauch je 100 Kilometer Fahrleistung nach Absatz 4 Satz 2 Nummer 5,
-
-  - c) den Verbrauch bei den begünstigten Beförderungen, errechnet aus dem Durchschnittsverbrauch nach Buchstabe b und der Kilometerleistung für die begünstigten Beförderungen nach Buchstabe a, auf volle Liter, auf volle Kilogramm oder auf volle Kilowattstunden gerundet, wobei Teile von weniger als 0,5 entfallen und Teile von 0,5 oder mehr als volle Einheit anzusetzen sind.
-
-Bei der Ermittlung des pauschalierten Durchschnittsverbrauchs nach Satz 1 Nummer 2 Buchstabe b ist nur auf eine Dezimalstelle zu runden. Hierbei sind die kaufmännischen Rundungsregeln anzuwenden.
-
-(4) Der Antragsteller hat in den Fällen des § 56 Absatz 1 Nummer 2 und 3 des Gesetzes für jedes Fahrzeug, in dem die Energieerzeugnisse verwendet worden sind, einen buchmäßigen Nachweis mit folgenden Angaben zu führen:
+(4) Der Antragsteller hat in den Fällen des § 56 Absatz 1 Satz 1 Nummer 2 und 3 des Energiesteuergesetzes für jedes Fahrzeug, in dem die Energieerzeugnisse verwendet worden sind, einen buchmäßigen Nachweis mit folgenden Angaben zu führen:
 
 - 1. dem amtlichen Kennzeichen des Fahrzeugs,
 
@@ -2821,21 +2777,9 @@ Bei der Ermittlung des pauschalierten Durchschnittsverbrauchs nach Satz 1 Nummer
 
 - 3. der Zahl der einsatztäglich gefahrenen Kilometer, aufgeteilt nach begünstigten und nicht begünstigten Beförderungen,
 
-- 4. der Menge und der Art des getankten Kraftstoffs.
+- 4. der Menge und der Art des getankten Kraftstoffs sowie den Zeitpunkt der Betankung.
 
-Der buchmäßige Nachweis kann alternativ mit folgenden Angaben geführt werden:
-
-- 1. dem amtlichen Kennzeichen des Kraftfahrzeugs,
-
-- 2. den begünstigungsfähigen Einsatztagen während des jeweiligen Entlastungsabschnitts,
-
-- 3. der Zahl der während des Entlastungsabschnitts im Rahmen begünstigter Beförderungen gefahrenen Kilometer,
-
-- 4. dem Nachweis des Einsatzes für begünstigte Beförderungen im öffentlichen Personennahverkehr,
-
-- 5. der Menge des während des Entlastungsabschnitts im Rahmen begünstigter Beförderungen verbrauchten Kraftstoffs; für die Mengenermittlung kann der Durchschnittsverbrauch je 100 Kilometer Fahrleistung nach den Fahrzeugunterlagen zuzüglich eines pauschalen Zuschlags in Höhe von 20 Prozent des Durchschnittsverbrauchs zugrunde gelegt werden.
-
-Der nach Satz 1 und 2 zu führende buchmäßige Nachweis ist entsprechend dem jeweiligen Entlastungsabschnitt (§ 102 Absatz 2) abzuschließen. Werden betriebliche Aufzeichnungen geführt, die den Nachweis des begünstigten Kraftstoffverbrauchs für jeden Entlastungsabschnitt auf andere Weise erbringen, so können diese Aufzeichnungen auf Antrag vom zuständigen Hauptzollamt als buchmäßiger Nachweis zugelassen werden.
+Der nach Satz 1 zu führende buchmäßige Nachweis ist entsprechend dem jeweiligen Entlastungsabschnitt (§ 102 Absatz 2) abzuschließen. Werden betriebliche Aufzeichnungen geführt, die den Nachweis des begünstigten Kraftstoffverbrauchs für jeden Entlastungsabschnitt auf andere Weise erbringen, so können diese Aufzeichnungen auf Antrag vom zuständigen Hauptzollamt als buchmäßiger Nachweis zugelassen werden.
 
 ## - – Zu § 57 des Gesetzes
 

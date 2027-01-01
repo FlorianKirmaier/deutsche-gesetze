@@ -556,7 +556,7 @@ zu bestimmen.
 
 - 2. Verfolgung von Straftaten, die im Zusammenhang mit dem Schiffsverkehr oder sonst im Zusammenhang mit Wasserfahrzeugen oder Dokumenten, die das Schiff, seine Ladung oder Besatzung betreffen, stehen, oder von Ordnungswidrigkeiten auf dem Gebiet der Schifffahrt an Gerichte, Staatsanwaltschaften, Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes und Polizeidienststellen der Länder,
 
-- 3. Vollstreckung von Bußgeldbescheiden oder von Anordnungen der Einziehung des Wertes von Taterträgen im Sinne des § 29a des Gesetzes über Ordnungswidrigkeiten an Gerichte, Staatsanwaltschaften und Hauptzollämter oder
+- 3. Vollstreckung von Bußgeldbescheiden oder von Anordnungen der Einziehung des Wertes von Taterträgen im Sinne des § 29a des Gesetzes über Ordnungswidrigkeiten an Gerichte, Staatsanwaltschaften und Zolldirektionen oder
 
 - 4. Auswertung von Schiffsunfällen an Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes
 

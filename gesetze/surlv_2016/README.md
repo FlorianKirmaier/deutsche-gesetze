@@ -247,11 +247,7 @@ Als Sonderurlaub wird im Kalenderjahr innerhalb eines Zeitraums von zwei Monaten
 | 6. | Fälle, in denen für eine nahe Angehörige oder einen nahen Angehörigen im Sinne des § 7 Absatz 3 des Pflegezeitgesetzes in einer akut auftretenden Pflegesituation eine bedarfsgerechte Pflege organisiert oder eine pflegerische Versorgung sichergestellt werden muss, nach Verlangen unter Vorlage einer ärztlichen Bescheinigung über die Pflegebedürftigkeit im Sinne des § 14 Absatz 1 des Elften Buches Sozialgesetzbuch | für jede pflegebedürftige Person <br>bis zu neun Arbeitstage |
 | 7. | Spende von Organen und Geweben, die nach § 8 des Transplantationsgesetzes erfolgt, oder für eine Blutspende zur Separation von Blutstammzellen oder anderer Blutbestandteile im Sinne von § 1 des Transfusionsgesetzes, soweit eine ärztliche Bescheinigung vorgelegt wird | Dauer der notwendigen Abwesenheit |
 
-(2) Abweichend von Absatz 1 Nummer 4 beträgt die Dauer des gewährten Sonderurlaubs im Jahr 2026
-
-- 1. für jedes Kind bis zu 13 Arbeitstage im Urlaubsjahr, für alle Kinder zusammen höchstens 30 Arbeitstage im Urlaubsjahr,
-
-- 2. bei alleinerziehenden Beamtinnen und Beamten für jedes Kind bis zu 26 Arbeitstage im Urlaubsjahr, für alle Kinder zusammen höchstens 60 Arbeitstage im Urlaubsjahr.
+(2) (weggefallen)
 
 (3) In den Fällen des Absatzes 1 Nummer 3 bis 5 können auch halbe Sonderurlaubstage gewährt werden. Ein halber Sonderurlaubstag entspricht der Hälfte der für den jeweiligen Arbeitstag festgesetzten regelmäßigen Arbeitszeit.
 

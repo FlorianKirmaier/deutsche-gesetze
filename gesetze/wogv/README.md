@@ -100,7 +100,7 @@ Stehen bei der Entscheidung über den Mietzuschussantrag die Umlagen für Betrie
 
 - 3. für die übrigen Kosten der Haushaltsenergie für eine Bewohnerin oder einen Bewohner 41 Euro monatlich, für zwei Bewohnerinnen oder Bewohner 74 Euro monatlich und für jede weitere Bewohnerin oder jeden weiteren Bewohner 15 Euro monatlich;
 
-- 4. für die Überlassung einer Garage 36 Euro monatlich; für die Überlassung eines Stellplatzes zum Abstellen von Kraftfahrzeugen 25 Euro monatlich.
+- 4. für die Überlassung einer Garage oder eines Stellplatzes zum Abstellen von Kraftfahrzeugen 36 Euro monatlich.
 
 (3) Bei der Ermittlung des Mietwertes nach § 7 und der Untermiete sind die Absätze 1 und 2 entsprechend anzuwenden.
 
@@ -296,15 +296,15 @@ Die technischen Einzelheiten des automatisierten Datenabgleichsverfahrens nach �
 
 (3) Die übrigen Länder haben für das erste Kalenderjahr der Teilnahme eines Landes am automatisierten Datenabgleich pauschal einmalige Kosten in Höhe von 2 700 Euro zuzüglich 950 Euro je Kalendervierteljahr der Teilnahme zu erstatten. Die Erstattung ist am 31. Januar des folgenden Kalenderjahres fällig. Für jedes weitere Kalenderjahr der Teilnahme am automatisierten Datenabgleich sind die Kosten nach Absatz 2 Satz 1 in Verbindung mit Absatz 2 Satz 2 zu erstatten; Absatz 2 Satz 3 gilt entsprechend.
 
-### Anlage (zu § 1 Absatz 3)Mietenstufen der Gemeinden nach Ländern ab 1. Januar 2023
+### Anlage (zu § 1 Absatz 3)Mietenstufen der Gemeinden nach Ländern ab dem 1. Januar 2027
 
-(Fundstelle: BGBl. I 2022, 2166 – 2210;<br>bzgl. der einzelnen Änderungen vgl. Fußnote)
+(Fundstelle: BGBl. 2026 I Nr. 423, S. 8 - 54)
 
 Soweit die zu einem Kreis gehörenden Gemeinden in den Tabellen nicht gesondert aufgeführt sind, gilt die Mietenstufe des Kreises für diese Gemeinden.
 
-Zu Grunde liegen Daten der Wohngeldstatistik zum 31. Dezember 2019 und 31. Dezember 2020 einschließlich der bis zum 31. März 2021 erfolgten rückwirkenden Bewilligungen.
+Zu Grunde liegen Daten der Wohngeldstatistik zum 31. Dezember 2023 und 31. Dezember 2024 einschließlich der bis zum 31. März 2025 erfolgten rückwirkenden Bewilligungen.
 
-Relevanter Gebietsstand ist der 31. März 2021, der für die 10 000-Einwohner-Schwelle relevante Stichtag der Bevölkerung ist der 30. September 2020.
+Relevanter Gebietsstand ist der 31. März 2025, der für die 10 000-Einwohner-Schwelle relevante Stichtag der Bevölkerung ist der 30. September 2024.
 
 Land:
 
@@ -312,303 +312,307 @@ Baden-Württemberg
 
 | Gemeinde | Mietenstufe |
 | --- | --- |
-| Aalen, Stadt | III |
-| Achern, Stadt | II |
-| Albstadt, Stadt | II |
+| Aalen, Stadt | IV |
+| Achern, Stadt | III |
+| Albstadt, Stadt | III |
 | Altensteig, Stadt | II |
-| Ammerbuch | IV |
+| Ammerbuch | V |
 | Appenweier | II |
-| Asperg, Stadt | V |
-| Aulendorf, Stadt | II |
-| Backnang, Stadt | IV |
-| Bad Dürrheim, Stadt | III |
-| Bad Friedrichshall, Stadt | IV |
+| Asperg, Stadt | VI |
+| Aulendorf, Stadt | III |
+| Backnang, Stadt | V |
+| Bad Dürrheim, Stadt | IV |
+| Bad Friedrichshall, Stadt | V |
 | Bad Krozingen, Stadt | V |
 | Bad Mergentheim, Stadt | III |
-| Bad Rappenau, Stadt | III |
+| Bad Rappenau, Stadt | IV |
 | Bad Säckingen, Stadt | IV |
-| Bad Saulgau, Stadt | II |
+| Bad Saulgau, Stadt | III |
 | Bad Schönborn | IV |
 | Bad Urach, Stadt | IV |
-| Bad Waldsee, Stadt | II |
-| Bad Wildbad, Stadt | II |
+| Bad Waldsee, Stadt | III |
+| Bad Wildbad, Stadt | III |
 | Bad Wurzach, Stadt | II |
 | Baden-Baden, Stadt | IV |
 | Baiersbronn | II |
-| Balingen, Stadt | II |
-| Besigheim, Stadt | V |
-| Biberach an der Riß, Stadt | III |
+| Balingen, Stadt | III |
+| Besigheim, Stadt | VI |
+| Biberach an der Riß, Stadt | IV |
 | Bietigheim-Bissingen, Stadt | V |
 | Birkenfeld | III |
 | Blaubeuren, Stadt | III |
-| Blaustein, Stadt | V |
-| Blumberg, Stadt | I |
-| Böblingen, Stadt | VI |
+| Blaustein, Stadt | IV |
+| Blumberg, Stadt | III |
+| Böblingen, Stadt | VII |
 | Bopfingen, Stadt | II |
 | Brackenheim, Stadt | III |
 | Breisach am Rhein, Stadt | IV |
-| Bretten, Stadt | III |
-| Bretzfeld | II |
-| Bruchsal, Stadt | III |
-| Brühl | III |
+| Bretten, Stadt | IV |
+| Bretzfeld | III |
+| Bruchsal, Stadt | IV |
+| Brühl | IV |
 | Buchen (Odenwald), Stadt | II |
-| Bühl, Stadt | III |
-| Burladingen, Stadt | I |
+| Bühl, Stadt | IV |
+| Burladingen, Stadt | II |
 | Calw, Stadt | IV |
-| Crailsheim, Stadt | II |
+| Crailsheim, Stadt | III |
 | Denkendorf | V |
-| Denzlingen | IV |
-| Ditzingen, Stadt | V |
+| Denzlingen | V |
+| Dettingen an der Erms | V |
+| Ditzingen, Stadt | VI |
 | Donaueschingen, Stadt | II |
-| Donzdorf, Stadt | II |
+| Donzdorf, Stadt | III |
 | Dossenheim | V |
-| Durmersheim | IV |
+| Durmersheim | III |
 | Eberbach, Stadt | II |
-| Ebersbach an der Fils, Stadt | IV |
-| Edingen-Neckarhausen | III |
-| Eggenstein-Leopoldshafen | IV |
-| Ehingen (Donau), Stadt | III |
+| Ebersbach an der Fils, Stadt | V |
+| Edingen-Neckarhausen | IV |
+| Eggenstein-Leopoldshafen | V |
+| Ehingen (Donau), Stadt | IV |
 | Eislingen/Fils, Stadt | IV |
 | Ellwangen (Jagst), Stadt | III |
-| Emmendingen, Stadt | IV |
-| Endingen am Kaiserstuhl, Stadt | III |
+| Emmendingen, Stadt | V |
+| Endingen am Kaiserstuhl, Stadt | IV |
 | Engen, Stadt | III |
-| Eningen unter Achalm | IV |
+| Eningen unter Achalm | V |
 | Eppelheim, Stadt | V |
 | Eppingen, Stadt | III |
 | Erbach, Stadt | III |
-| Esslingen am Neckar, Stadt | V |
-| Ettenheim, Stadt | II |
+| Esslingen am Neckar, Stadt | VI |
+| Ettenheim, Stadt | III |
 | Ettlingen, Stadt | IV |
-| Fellbach, Stadt | V |
+| Fellbach, Stadt | VI |
 | Filderstadt, Stadt | V |
 | Freiberg am Neckar, Stadt | VI |
 | Freiburg im Breisgau, Stadt | VI |
 | Freudenstadt, Stadt | III |
-| Friedrichshafen, Stadt | V |
-| Friesenheim | II |
-| Gärtringen | IV |
+| Friedrichshafen, Stadt | VI |
+| Friesenheim | III |
 | Gaggenau, Stadt | III |
-| Gaildorf, Stadt | II |
+| Gaildorf, Stadt | III |
+| Gärtringen | VI |
 | Geislingen an der Steige, Stadt | III |
 | Gengenbach, Stadt | III |
-| Gerlingen, Stadt | VI |
-| Gernsbach, Stadt | III |
-| Gerstetten | I |
-| Giengen an der Brenz, Stadt | II |
-| Göppingen, Stadt | III |
+| Gerlingen, Stadt | VII |
+| Gernsbach, Stadt | IV |
+| Gerstetten | II |
+| Giengen an der Brenz, Stadt | III |
+| Göppingen, Stadt | IV |
 | Gottmadingen | III |
 | Graben-Neudorf | III |
 | Grenzach-Wyhlen | V |
-| Gundelfingen | V |
-| Haigerloch, Stadt | I |
+| Gundelfingen | VI |
+| Haigerloch, Stadt | II |
 | Hechingen, Stadt | IV |
 | Heddesheim | III |
 | Heidelberg, Stadt | V |
 | Heidenheim an der Brenz, Stadt | IV |
-| Heilbronn, Stadt | IV |
-| Hemsbach, Stadt | III |
-| Herbolzheim, Stadt | III |
-| Herbrechtingen, Stadt | II |
+| Heilbronn, Universitätsstadt | V |
+| Hemsbach, Stadt | IV |
+| Herbolzheim, Stadt | IV |
+| Herbrechtingen, Stadt | III |
 | Herrenberg, Stadt | V |
-| Hockenheim, Stadt | III |
+| Heubach, Stadt | III |
+| Hockenheim, Stadt | IV |
 | Holzgerlingen, Stadt | VI |
-| Horb am Neckar, Stadt | II |
-| Isny im Allgäu, Stadt | III |
-| Karlsbad | III |
-| Karlsdorf-Neuthard | III |
+| Horb am Neckar, Stadt | III |
+| Isny im Allgäu, Stadt | IV |
+| Karlsbad | IV |
+| Karlsdorf-Neuthard | IV |
 | Karlsruhe, Stadt | IV |
-| Kehl, Stadt | III |
-| Kenzingen, Stadt | IV |
+| Kehl, Stadt | IV |
+| Kenzingen, Stadt | V |
 | Kernen im Remstal | V |
 | Ketsch | IV |
 | Kirchheim unter Teck, Stadt | V |
-| Korb | V |
-| Königsbach-Stein | II |
+| Kirchzarten | V |
+| Königsbach-Stein | III |
 | Konstanz, Universitätsstadt | V |
+| Korb | V |
 | Korntal-Münchingen, Stadt | VI |
 | Kornwestheim, Stadt | VI |
-| Kraichtal, Stadt | I |
+| Kraichtal, Stadt | II |
 | Künzelsau, Stadt | III |
 | Ladenburg, Stadt | IV |
 | Lahr/Schwarzwald, Stadt | III |
 | Laichingen, Stadt | III |
 | Langenau, Stadt | III |
 | Lauda-Königshofen, Stadt | I |
-| Lauffen am Neckar, Stadt | IV |
-| Laupheim, Stadt | III |
-| Leimen, Stadt | IV |
+| Lauffen am Neckar, Stadt | V |
+| Laupheim, Stadt | IV |
+| Leimen, Stadt | V |
 | Leinfelden-Echterdingen, Stadt | VI |
 | Leingarten, Stadt | IV |
-| Leonberg, Stadt | VI |
-| Leutenbach | IV |
-| Leutkirch im Allgäu, Stadt | II |
-| Linkenheim-Hochstetten | III |
+| Leonberg, Stadt | VII |
+| Leutenbach | V |
+| Leutkirch im Allgäu, Stadt | III |
+| Linkenheim-Hochstetten | IV |
 | Lorch, Stadt | III |
 | Lörrach, Stadt | V |
 | Ludwigsburg, Stadt | VI |
 | Malsch | III |
 | Mannheim, Universitätsstadt | V |
-| Marbach am Neckar, Stadt | V |
+| Marbach am Neckar, Stadt | VI |
 | Markdorf, Stadt | V |
-| Markgröningen, Stadt | IV |
-| Meckenbeuren | IV |
+| Markgröningen, Stadt | VI |
+| Meckenbeuren | V |
+| Mengen, Stadt | II |
 | Meßstetten, Stadt | II |
 | Metzingen, Stadt | V |
-| Möglingen | V |
-| Mössingen, Stadt | IV |
+| Möglingen | VI |
 | Mosbach, Stadt | III |
-| Mühlacker, Stadt | III |
-| Müllheim, Stadt | IV |
-| Münsingen, Stadt | II |
-| Murrhardt, Stadt | II |
+| Mössingen, Stadt | IV |
+| Mühlacker, Stadt | IV |
+| Müllheim im Markgräflerland, Stadt | IV |
+| Münsingen, Stadt | III |
+| Murrhardt, Stadt | III |
 | Nagold, Stadt | IV |
-| Neckargemünd, Stadt | III |
+| Neckargemünd, Stadt | IV |
 | Neckarsulm, Stadt | IV |
 | Neuenburg am Rhein, Stadt | V |
 | Neuenstadt am Kocher, Stadt | II |
 | Neuhausen auf den Fildern | V |
-| Niefern-Öschelbronn | III |
-| Nürtingen, Stadt | IV |
+| Niefern-Öschelbronn | IV |
+| Nürtingen, Stadt | V |
 | Nußloch | V |
-| Oberderdingen | III |
-| Oberkirch, Stadt | II |
+| Oberderdingen, Stadt | IV |
+| Oberkirch, Stadt | III |
 | Oberndorf am Neckar, Stadt | II |
-| Obersulm | III |
-| Öhringen, Stadt | IV |
-| Östringen, Stadt | II |
+| Obersulm | IV |
 | Offenburg, Stadt | III |
 | Oftersheim | IV |
-| Ostfildern, Stadt | V |
-| Pfinztal | III |
+| Öhringen, Stadt | IV |
+| Ostfildern, Stadt | VI |
+| Östringen, Stadt | II |
+| Pfinztal | IV |
 | Pforzheim, Stadt | IV |
-| Pfullendorf, Stadt | II |
-| Pfullingen, Stadt | IV |
-| Phillipsburg, Stadt | II |
+| Pfullendorf, Stadt | III |
+| Pfullingen, Stadt | V |
+| Philippsburg, Stadt | III |
 | Plankstadt | IV |
-| Plochingen, Stadt | V |
-| Radolfzell am Bodensee, Stadt | IV |
+| Plochingen, Stadt | VI |
+| Radolfzell am Bodensee, Stadt | V |
 | Rastatt, Stadt | III |
 | Ravensburg, Stadt | V |
-| Remchingen | II |
-| Remseck am Neckar, Stadt | V |
-| Remshalden | III |
-| Renningen, Stadt | V |
+| Remchingen | III |
+| Remseck am Neckar, Stadt | VI |
+| Remshalden | IV |
+| Renningen, Stadt | VI |
 | Reutlingen, Stadt | IV |
-| Rheinfelden (Baden), Stadt | IV |
-| Rheinau, Stadt | II |
+| Rheinau, Stadt | I |
+| Rheinfelden (Baden), Stadt | V |
 | Rheinstetten, Stadt | IV |
 | Riedlingen, Stadt | II |
 | Rielasingen-Worblingen | IV |
-| Rottenburg am Neckar, Stadt | IV |
+| Rottenburg am Neckar, Stadt | V |
 | Rottweil, Stadt | III |
-| Rudersberg | II |
-| Rutesheim, Stadt | V |
-| Sachsenheim, Stadt | IV |
+| Rudersberg | III |
+| Rutesheim, Stadt | VI |
+| Sachsenheim, Stadt | V |
 | Salem | III |
-| Sandhausen | IV |
-| St. Georgen i. Schwarzwald, Stadt | II |
-| Sankt Leon-Rot | III |
-| Schopfheim, Stadt | III |
-| Schorndorf, Stadt | IV |
-| Schönaich | IV |
+| Sandhausen | V |
+| Schönaich | V |
+| Schopfheim, Stadt | IV |
+| Schorndorf, Stadt | V |
 | Schramberg, Stadt | II |
 | Schriesheim, Stadt | IV |
 | Schwäbisch Gmünd, Stadt | III |
-| Schwäbisch Hall, Stadt | III |
+| Schwäbisch Hall, Stadt | IV |
 | Schwaigern, Stadt | III |
+| Schwaikheim | V |
 | Schwetzingen, Stadt | IV |
 | Schwieberdingen | VI |
-| Sigmaringen, Stadt | II |
-| Sindelfingen, Stadt | IV |
-| Singen (Hohentwiel), Stadt | IV |
+| Sigmaringen, Stadt | III |
+| Sindelfingen, Stadt | V |
+| Singen (Hohentwiel), Stadt | V |
 | Sinsheim, Stadt | III |
-| Sinzheim | IV |
+| Sinzheim | III |
 | Spaichingen, Stadt | III |
+| St. Georgen im Schwarzwald, Stadt | II |
+| St. Leon-Rot | IV |
+| Steinen | V |
 | Steinheim an der Murr, Stadt | IV |
-| Stockach, Stadt | II |
-| Straubenhardt | II |
-| Stutensee, Stadt | III |
+| Stockach, Stadt | III |
+| Straubenhardt | III |
+| Stutensee, Stadt | IV |
 | Stuttgart, Landeshauptstadt | VI |
-| Süßen, Stadt | III |
 | Sulz am Neckar, Stadt | II |
-| Tamm | VI |
-| Tauberbischofsheim, Stadt | I |
-| Teningen | III |
+| Süßen, Stadt | IV |
+| Tamm, Stadt | VII |
+| Tauberbischofsheim, Stadt | II |
+| Teningen | IV |
 | Tettnang, Stadt | V |
-| Titisee-Neustadt, Stadt | II |
+| Titisee-Neustadt, Stadt | III |
 | Trossingen, Stadt | IV |
-| Tübingen, Universitätsstadt | VII |
+| Tübingen, Universitätsstadt | VI |
 | Tuttlingen, Stadt | IV |
+| Überlingen, Stadt | V |
 | Ubstadt-Weiher | III |
-| Überlingen, Stadt | IV |
-| Uhingen, Stadt | III |
+| Uhingen, Stadt | V |
 | Ulm, Universitätsstadt | IV |
-| Vaihingen an der Enz, Stadt | III |
-| Villingen-Schwenningen, Stadt | III |
+| Vaihingen an der Enz, Stadt | IV |
+| Villingen-Schwenningen, Stadt | IV |
 | Waghäusel, Stadt | III |
-| Waiblingen, Stadt | V |
+| Waiblingen, Stadt | VI |
 | Waldbronn | IV |
 | Waldkirch, Stadt | IV |
-| Waldshut-Tiengen, Stadt | III |
+| Waldshut-Tiengen, Stadt | IV |
 | Walldorf, Stadt | IV |
-| Walldürn, Stadt | I |
-| Wangen im Allgäu, Stadt | III |
+| Walldürn, Stadt | II |
+| Wangen im Allgäu, Stadt | IV |
 | Wehr, Stadt | IV |
-| Weil am Rhein, Stadt | V |
-| Weil der Stadt, Stadt | V |
-| Weilheim an der Teck, Stadt | III |
-| Weil im Schönbuch | VI |
-| Weingarten, Baden | III |
-| Weingarten, Stadt | V |
+| Weil am Rhein, Stadt | VI |
+| Weil der Stadt, Stadt | VI |
+| Weingarten (Baden) | III |
+| Weingarten, Stadt | VI |
 | Weinheim, Stadt | IV |
 | Weinsberg, Stadt | IV |
 | Weinstadt, Stadt | V |
-| Welzheim, Stadt | III |
-| Wendlingen am Neckar, Stadt | IV |
+| Welzheim, Stadt | IV |
+| Wendlingen am Neckar, Stadt | V |
 | Wernau (Neckar), Stadt | V |
 | Wertheim, Stadt | II |
 | Wiesloch, Stadt | IV |
-| Wildberg, Stadt | II |
+| Willstätt | II |
 | Winnenden, Stadt | V |
 
 | Kreis | Mietenstufe |
 | --- | --- |
 | Alb-Donau-Kreis | II |
 | Biberach | II |
-| Bodenseekreis | IV |
 | Böblingen | V |
+| Bodenseekreis | IV |
 | Breisgau-Hochschwarzwald | IV |
-| Calw | II |
-| Emmendingen | II |
+| Calw | III |
+| Emmendingen | III |
 | Enzkreis | III |
-| Esslingen | IV |
-| Freudenstadt | I |
-| Göppingen | II |
-| Heidenheim | II |
+| Esslingen | V |
+| Freudenstadt | II |
+| Göppingen | III |
+| Heidenheim | III |
 | Heilbronn | III |
-| Hohenlohekreis | I |
-| Karlsruhe | II |
-| Konstanz | III |
-| Lörrach | III |
-| Ludwigsburg | IV |
+| Hohenlohekreis | II |
+| Karlsruhe | III |
+| Konstanz | IV |
+| Lörrach | IV |
+| Ludwigsburg | V |
 | Main-Tauber-Kreis | I |
 | Neckar-Odenwald-Kreis | I |
 | Ortenaukreis | II |
 | Ostalbkreis | II |
-| Rastatt | II |
-| Ravensburg | II |
-| Rems-Murr-Kreis | III |
+| Rastatt | III |
+| Ravensburg | III |
+| Rems-Murr-Kreis | IV |
 | Reutlingen | III |
-| Rhein-Neckar-Kreis | II |
-| Rottweil | I |
-| Schwäbisch-Hall | I |
+| Rhein-Neckar-Kreis | III |
+| Rottweil | II |
+| Schwäbisch-Hall | II |
 | Schwarzwald-Baar-Kreis | II |
-| Sigmaringen | I |
+| Sigmaringen | II |
 | Tübingen | IV |
 | Tuttlingen | II |
 | Waldshut | II |
-| Zollernalbkreis | I |
+| Zollernalbkreis | II |
 
 Land:
 
@@ -617,88 +621,87 @@ Bayern
 | Gemeinde | Mietenstufe |
 | --- | --- |
 | Abensberg, Stadt | III |
-| Aichach, Stadt | III |
+| Aichach, Stadt | IV |
+| Altdorf b. Nürnberg, Stadt | III |
 | Altdorf, Markt | III |
-| Altdorf bei Nürnberg, Stadt | II |
 | Altötting, Stadt | II |
-| Altusried, Markt | I |
-| Alzenau i. Ufr., Stadt | II |
+| Altusried, Markt | III |
+| Alzenau, Stadt | III |
 | Amberg, Stadt | II |
 | Ansbach, Stadt | III |
 | Aschaffenburg, Stadt | IV |
 | Augsburg, Stadt | V |
 | Bad Abbach, Markt | III |
 | Bad Aibling, Stadt | V |
-| Bad Kissingen, Stadt | II |
+| Bad Kissingen, Große Kreisstadt | II |
 | Bad Neustadt a. d. Saale, Stadt | I |
-| Bad Reichenhall, Stadt | III |
-| Bad Staffelstein, Stadt | I |
+| Bad Reichenhall, Große Kreisstadt | IV |
+| Bad Staffelstein, Stadt | II |
 | Bad Tölz, Stadt | V |
 | Bad Windsheim, Stadt | II |
 | Bad Wörishofen, Stadt | III |
 | Bamberg, Stadt | III |
 | Bayreuth, Stadt | III |
+| Beilngries, Stadt | IV |
 | Bobingen, Stadt | IV |
-| Bogen | II |
+| Bogen, Stadt | II |
 | Bruckmühl, Markt | IV |
-| Buchloe, Stadt | IV |
-| Burgau, Stadt | II |
+| Buchloe, Stadt | V |
+| Burgau, Stadt | IV |
 | Burghausen, Stadt | III |
-| Burgkirchen a. d. Alz | I |
-| Burglengenfeld, Stadt | II |
+| Burgkirchen a. d. Alz | II |
+| Burglengenfeld, Stadt | III |
 | Burgthann | III |
 | Cadolzburg, Markt | III |
 | Cham, Stadt | I |
 | Coburg, Stadt | II |
-| Dachau, Stadt | VII |
-| Deggendorf, Stadt | II |
+| Dachau, Große Kreisstadt | VII |
+| Deggendorf, Große Kreisstadt | II |
 | Diedorf, Markt | IV |
-| Dießen a. Ammersee, Markt | V |
-| Dillingen a. d. Donau, Stadt | II |
+| Dießen am Ammersee, Markt | IV |
+| Dillingen a. d. Donau, Große Kreisstadt | II |
 | Dingolfing, Stadt | II |
-| Dinkelsbühl, Stadt | I |
-| Donauwörth, Stadt | II |
-| Dorfen, Stadt | IV |
+| Dinkelsbühl, Große Kreisstadt | II |
+| Donauwörth, Große Kreisstadt | II |
+| Dorfen, Stadt | V |
 | Ebersberg, Stadt | VI |
-| Eching | VII |
+| Eching, Landkreis Freising | VII |
 | Eckental, Markt | III |
 | Eggenfelden, Stadt | II |
 | Eichenau | VII |
-| Eichstätt, Stadt | III |
-| Erding, Stadt | VI |
+| Eichstätt, Große Kreisstadt | III |
+| Erding, Große Kreisstadt | VI |
 | Ergolding, Markt | IV |
 | Erlangen, Stadt | IV |
-| Erlenbach am Main, Stadt | II |
-| Essenbach, Markt | II |
+| Essenbach, Markt | III |
 | Feldkirchen-Westerham | V |
-| Feucht, Markt | IV |
+| Feucht, Markt | III |
 | Feuchtwangen, Stadt | II |
-| Forchheim, Stadt | III |
-| Freilassing, Stadt | III |
-| Freising, Stadt | VII |
-| Friedberg, Stadt | III |
-| Fürstenfeldbruck, Stadt | VII |
+| Forchheim, Große Kreisstadt | III |
+| Freilassing, Stadt | IV |
+| Freising, Große Kreisstadt | VII |
+| Friedberg, Stadt | IV |
+| Fürstenfeldbruck, Große Kreisstadt | VII |
 | Fürth, Stadt | IV |
-| Füssen, Stadt | III |
-| Gaimersheim, Markt | V |
-| Garching bei München, Stadt | VII |
+| Füssen, Stadt | IV |
+| Gaimersheim, Markt | VI |
+| Garching b. München, Stadt | VII |
 | Garmisch-Partenkirchen, Markt | VI |
 | Gauting | VI |
-| Geisenfeld, Stadt | III |
-| Gemünden am Main, Stadt | I |
-| Geretsried, Stadt | IV |
-| Germering, Stadt | VII |
-| Gersthofen, Stadt | III |
+| Geisenfeld, Stadt | IV |
+| Gemünden a. Main, Stadt | I |
+| Geretsried, Stadt | V |
+| Germering, Große Kreisstadt | VII |
+| Gersthofen, Stadt | IV |
 | Gilching | VII |
-| Goldbach, Markt | III |
 | Gräfelfing | VII |
-| Grafing bei München, Stadt | VII |
+| Grafing b. München, Stadt | VII |
 | Gröbenzell | VII |
-| Großostheim, Markt | II |
+| Großostheim, Markt | III |
 | Grünwald | VII |
-| Günzburg, Stadt | II |
-| Gunzenhausen, Stadt | I |
-| Haar | VII |
+| Günzburg, Große Kreisstadt | III |
+| Gunzenhausen, Stadt | II |
+| Haar, Stadt | VII |
 | Hallbergmoos | VII |
 | Hammelburg, Stadt | I |
 | Haßfurt, Stadt | II |
@@ -707,74 +710,72 @@ Bayern
 | Hersbruck, Stadt | III |
 | Herzogenaurach, Stadt | IV |
 | Hilpoltstein, Stadt | II |
-| Hirschaid, Markt | I |
-| Höchstadt a. d. Aisch, Stadt | III |
-| Höhenkirchen-Siegertsbrunn | VII |
-| Hösbach, Markt | II |
+| Hirschaid, Markt | II |
+| Höchstadt a. d. Aisch, Stadt | II |
 | Hof, Stadt | I |
+| Höhenkirchen-Siegertsbrunn | VII |
 | Holzkirchen, Markt | VI |
+| Hösbach, Markt | III |
 | Illertissen, Stadt | III |
 | Immenstadt i. Allgäu, Stadt | III |
-| Ingolstadt | V |
-| Ismaning | VI |
+| Markt Indersdorf, Markt | VI |
+| Ingolstadt, Stadt | V |
+| Ismaning | VII |
 | Karlsfeld | VII |
-| Karlstadt, Stadt | II |
+| Karlstadt, Stadt | I |
 | Kaufbeuren, Stadt | III |
 | Kaufering, Markt | IV |
 | Kelheim, Stadt | III |
-| Kempten (Allgäu), Stadt | IV |
-| Kirchheim bei München | VI |
-| Kirchseeon, Markt | VI |
-| Kissing | IV |
-| Kitzingen, Stadt | II |
-| Königsbrunn, Stadt | IV |
-| Kolbermoor, Stadt | IV |
+| Kempten (Allgäu) | IV |
+| Kirchheim b. München | VII |
+| Kirchseeon, Markt | VII |
+| Kissing | V |
+| Kitzingen, Große Kreisstadt | II |
+| Kolbermoor, Stadt | V |
+| Königsbrunn, Stadt | V |
 | Kronach, Stadt | II |
-| Krumbach (Schwaben), Stadt | II |
-| Kulmbach, Stadt | I |
-| Landau an der Isar, Stadt | I |
-| Landsberg a. Lech, Stadt | VI |
+| Krumbach (Schwaben), Stadt | III |
+| Kulmbach, Große Kreisstadt | II |
+| Landau a. d. Isar, Stadt | II |
+| Landsberg am Lech, Große Kreisstadt | VI |
 | Landshut, Stadt | IV |
-| Langenzenn, Stadt | III |
+| Langenzenn, Stadt | II |
 | Lappersdorf, Markt | III |
 | Lauf a. d. Pegnitz, Stadt | IV |
-| Lauingen (Donau), Stadt | II |
-| Lenggries | III |
+| Lauingen (Donau), Stadt | III |
+| Lenggries | V |
 | Lichtenfels, Stadt | I |
-| Lindau (Bodensee), Stadt | V |
-| Lindenberg i. Allgäu, Stadt | III |
-| Lohr am Main, Stadt | II |
-| Mainburg, Stadt | III |
-| Maisach | VI |
+| Lindau (Bodensee), Große Kreisstadt | V |
+| Lindenberg i. Allgäu, Stadt | IV |
+| Lohr a. Main, Stadt | III |
+| Mainburg, Stadt | IV |
+| Maisach | VII |
 | Manching, Markt | V |
-| Markt Indersdorf, Markt | VI |
-| Markt Schwaben, Markt | VII |
 | Marktheidenfeld, Stadt | II |
-| Marktoberdorf, Stadt | III |
-| Marktredwitz, Stadt | I |
+| Marktoberdorf, Stadt | IV |
+| Marktredwitz, Große Kreisstadt | I |
 | Maxhütte-Haidhof, Stadt | II |
 | Meitingen, Markt | III |
 | Memmingen, Stadt | III |
 | Mering, Markt | IV |
-| Miesbach, Stadt | IV |
-| Mindelheim, Stadt | III |
-| Mömbris, Markt | I |
-| Moosburg an der Isar, Stadt | VI |
-| Mühldorf am Inn, Stadt | III |
-| Münchberg, Stadt | I |
-| München | VII |
-| Murnau am Staffelsee, Markt | VI |
+| Miesbach, Stadt | V |
+| Mindelheim, Stadt | IV |
+| Mömbris, Markt | II |
+| Moosburg a. d. Isar, Stadt | VI |
+| Mühldorf a. Inn, Stadt | III |
+| München, Landeshauptstadt | VII |
+| Murnau a. Staffelsee, Markt | V |
 | Neubiberg | VII |
-| Neuburg an der Donau, Stadt | IV |
-| Neufahrn bei Freising | VII |
-| Neumarkt i. d. Oberpfalz, Stadt | III |
-| Neusäß, Stadt | IV |
-| Neustadt an der Aisch, Stadt | II |
-| Neustadt an der Donau, Stadt | II |
-| Neustadt bei Coburg, Stadt | I |
+| Neuburg a. d. Donau, Große Kreisstadt | IV |
+| Neufahrn b. Freising | VII |
+| Neumarkt i. d. OPf., Große Kreisstadt | III |
+| Neusäß, Stadt | V |
+| Neustadt a. d. Aisch, Stadt | II |
+| Neustadt a. d. Donau, Stadt | III |
+| Neustadt b. Coburg, Große Kreisstadt | I |
 | Neutraubling, Stadt | IV |
-| Neu-Ulm, Stadt | V |
-| Nördlingen, Stadt | II |
+| Neu-Ulm, Große Kreisstadt | V |
+| Nördlingen, Große Kreisstadt | II |
 | Nürnberg, Stadt | V |
 | Oberasbach, Stadt | IV |
 | Oberhaching | VII |
@@ -786,63 +787,63 @@ Bayern
 | Passau, Stadt | III |
 | Pegnitz, Stadt | II |
 | Peißenberg, Markt | IV |
-| Peiting, Markt | III |
+| Peiting, Markt | IV |
 | Penzberg, Stadt | IV |
-| Pfaffenhofen a. d. Ilm, Stadt | IV |
+| Pfaffenhofen a. d. Ilm, Stadt | V |
 | Pfarrkirchen, Stadt | II |
 | Planegg | VII |
 | Plattling, Stadt | II |
-| Pocking, Stadt | I |
-| Poing | VI |
-| Prien am Chiemsee, Markt | IV |
-| Puchheim | VII |
-| Raubling | III |
+| Pocking, Stadt | II |
+| Poing | VII |
+| Prien a. Chiemsee, Markt | V |
+| Puchheim, Stadt | VII |
+| Raubling | IV |
 | Regen, Stadt | I |
 | Regensburg, Stadt | V |
-| Regenstauf, Markt | II |
-| Roding, Stadt | I |
+| Regenstauf, Markt | III |
 | Rödental, Stadt | I |
+| Roding, Stadt | II |
+| Rosenheim, Stadt | VI |
+| Roth, Stadt | III |
 | Röthenbach a. d. Pegnitz, Stadt | III |
-| Rosenheim | V |
-| Roßtal, Markt | II |
-| Roth, Stadt | II |
-| Rothenburg ob der Tauber, Stadt | I |
-| Schongau, Stadt | III |
-| Schrobenhausen, Stadt | II |
-| Schwabach, Stadt | III |
-| Schwabmünchen, Stadt | III |
-| Schwandorf, Stadt | II |
-| Schweinfurt, Stadt | II |
-| Selb, Stadt | I |
-| Senden, Stadt | IV |
-| Simbach a. Inn, Stadt | I |
+| Rothenburg ob der Tauber, Große Kreisstadt | II |
+| Schongau, Stadt | IV |
+| Schrobenhausen, Stadt | IV |
+| Schwabach, Stadt | IV |
+| Markt Schwaben, Markt | VII |
+| Schwabmünchen, Stadt | IV |
+| Schwandorf, Große Kreisstadt | II |
+| Schweinfurt, Stadt | III |
+| Selb, Große Kreisstadt | I |
+| Senden, Stadt | V |
+| Simbach a. Inn, Stadt | II |
 | Sonthofen, Stadt | III |
-| Stadtbergen, Markt | IV |
+| Stadtbergen, Stadt | IV |
 | Starnberg, Stadt | VII |
 | Stein, Stadt | IV |
-| Stephanskirchen | IV |
+| Stephanskirchen | V |
 | Straubing, Stadt | II |
 | Sulzbach-Rosenberg, Stadt | I |
 | Taufkirchen | II |
 | Taufkirchen (Vils) | V |
 | Traunreut, Stadt | III |
-| Traunstein, Stadt | III |
-| Treuchtlingen, Stadt | I |
+| Traunstein, Große Kreisstadt | IV |
+| Treuchtlingen, Stadt | II |
 | Trostberg, Stadt | II |
 | Unterföhring | VII |
 | Unterhaching | VII |
-| Unterschleißheim | VII |
+| Unterschleißheim, Stadt | VII |
 | Vaterstetten | VII |
 | Vilsbiburg, Stadt | II |
-| Vilshofen a. d. Donau, Stadt | I |
+| Vilshofen an der Donau, Stadt | I |
 | Vöhringen, Stadt | IV |
 | Waldkirchen, Stadt | I |
-| Waldkraiburg, Stadt | II |
-| Wasserburg am Inn, Stadt | IV |
-| Weiden i. d. Oberpfalz, Stadt | I |
+| Waldkraiburg, Stadt | III |
+| Wasserburg a. Inn, Stadt | V |
+| Weiden i. d. OPf., Stadt | II |
 | Weilheim i. OB, Stadt | V |
-| Weißenburg i. Bayern, Stadt | I |
-| Weißenhorn, Stadt | III |
+| Weißenburg i. Bay., Große Kreisstadt | II |
+| Weißenhorn, Stadt | IV |
 | Wendelstein, Markt | IV |
 | Werneck, Markt | I |
 | Wolfratshausen, Stadt | VI |
@@ -853,61 +854,61 @@ Bayern
 | Kreis | Mietenstufe |
 | --- | --- |
 | Aichach-Friedberg | III |
-| Altötting | I |
+| Altötting | II |
 | Amberg-Sulzbach | I |
 | Ansbach | I |
-| Aschaffenburg | II |
-| Augsburg | II |
+| Aschaffenburg | III |
+| Augsburg | III |
 | Bad Kissingen | I |
-| Bad Tölz-Wolfratshausen | IV |
-| Bamberg | I |
+| Bad Tölz-Wolfratshausen | V |
+| Bamberg | II |
 | Bayreuth | I |
 | Berchtesgadener Land | III |
 | Cham | I |
 | Coburg | I |
 | Dachau | V |
 | Deggendorf | I |
-| Dillingen a. d. Donau | I |
+| Dillingen an der Donau | II |
 | Dingolfing-Landau | I |
 | Donau-Ries | I |
 | Ebersberg | VI |
 | Eichstätt | III |
-| Erding | IV |
+| Erding | V |
 | Erlangen-Höchstadt | III |
-| Forchheim | I |
+| Forchheim | II |
 | Freising | IV |
 | Freyung-Grafenau | I |
-| Fürth | II |
-| Fürstenfeldbruck | VI |
-| Garmisch-Partenkirchen | IV |
-| Günzburg | I |
+| Fürstenfeldbruck | VII |
+| Fürth | III |
+| Garmisch-Partenkirchen | V |
+| Günzburg | II |
 | Haßberge | I |
 | Hof | I |
 | Kelheim | I |
 | Kitzingen | I |
 | Kronach | I |
 | Kulmbach | I |
-| Landsberg a. Lech | III |
+| Landsberg am Lech | IV |
 | Landshut | II |
 | Lichtenfels | I |
-| Lindau (Bodensee) | II |
+| Lindau (Bodensee) | III |
 | Main-Spessart | I |
-| Miesbach | IV |
-| Miltenberg | I |
-| Mühldorf a. Inn | I |
+| Miesbach | V |
+| Miltenberg | II |
+| Mühldorf am Inn | II |
 | München | VII |
 | Neuburg-Schrobenhausen | II |
-| Neumarkt i. d. Oberpfalz | I |
-| Neustadt/Aisch-Bad Windsheim | I |
+| Neumarkt i. d. OPf. | II |
 | Neustadt a. d. Waldnaab | I |
+| Neustadt a. d. Aisch-Bad Windsheim | I |
 | Neu-Ulm | III |
 | Nürnberger Land | II |
-| Oberallgäu | II |
-| Ostallgäu | I |
+| Oberallgäu | III |
+| Ostallgäu | II |
 | Passau | I |
-| Pfaffenhofen a. d. Ilm | III |
+| Pfaffenhofen a. d. Ilm | IV |
 | Regen | I |
-| Regensburg | II |
+| Regensburg | III |
 | Rhön-Grabfeld | I |
 | Rosenheim | IV |
 | Roth | II |
@@ -918,11 +919,11 @@ Bayern
 | Straubing-Bogen | I |
 | Tirschenreuth | I |
 | Traunstein | II |
-| Unterallgäu | I |
+| Unterallgäu | II |
 | Weilheim-Schongau | III |
 | Weißenburg-Gunzenhausen | I |
-| Würzburg | II |
-| Wunsiedel im Fichtelgebirge | I |
+| Wunsiedel i. Fichtelgebirge | I |
+| Würzburg | III |
 
 Land:
 
@@ -938,87 +939,90 @@ Brandenburg
 
 | Gemeinde | Mietenstufe |
 | --- | --- |
-| Ahrensfelde-Blumberg | II |
+| Ahrensfelde | III |
 | Angermünde, Stadt | II |
+| Bad Belzig, Stadt | II |
 | Bad Freienwalde (Oder), Stadt | I |
-| Beelitz, Stadt | II |
-| Bad Belzig | II |
+| Beelitz, Stadt | III |
 | Bernau bei Berlin, Stadt | III |
 | Blankenfelde-Mahlow | IV |
-| Brandenburg a. d. Havel, Stadt | II |
+| Brandenburg an der Havel, Stadt | II |
 | Brieselang | IV |
-| Cottbus, Stadt | II |
+| Cottbus/Chóśebuz, Stadt | II |
 | Dallgow-Döberitz | V |
 | Eberswalde, Stadt | III |
 | Eisenhüttenstadt, Stadt | II |
-| Erkner, Stadt | IV |
+| Erkner, Stadt | III |
 | Falkensee, Stadt | IV |
-| Finsterwalde, Stadt | II |
-| Forst (Lausitz), Stadt | I |
+| Finsterwalde, Stadt | I |
+| Forst (Lausitz)/Baršć (Łužyca), Stadt | I |
 | Frankfurt (Oder), Stadt | II |
 | Fredersdorf-Vogelsdorf | IV |
 | Fürstenwalde/Spree, Stadt | II |
 | Glienicke/Nordbahn | VI |
 | Guben, Stadt | I |
-| Hennigsdorf, Stadt | III |
-| Hohen Neuendorf | IV |
+| Hennigsdorf, Stadt | II |
+| Hohen Neuendorf, Stadt | V |
 | Hoppegarten | V |
-| Jüterbog, Stadt | I |
-| Kleinmachnow | V |
-| Kloster Lehnin | III |
+| Jüterbog, Stadt | II |
+| Kleinmachnow | IV |
+| Kloster Lehnin | II |
 | Königs Wusterhausen, Stadt | III |
-| Lauchhammer, Stadt | I |
-| Lübben/Spreewald, Stadt | II |
-| Lübbenau/Spreewald, Stadt | I |
+| Lauchhammer, Stadt | II |
+| Lübben (Spreewald)/Lubin (Błota), Stadt | II |
+| Lübbenau/Spreewald/Lubnjow/Błota, Stadt | I |
 | Luckenwalde, Stadt | II |
 | Ludwigsfelde, Stadt | III |
 | Michendorf | V |
-| Mühlenbecker Land | III |
-| Nauen, Stadt | III |
-| Neuenhagen bei Berlin | III |
-| Neuruppin, Stadt | II |
+| Mittenwalde, Stadt | IV |
+| Mühlenbecker Land | IV |
+| Nauen, Stadt | IV |
+| Neuenhagen bei Berlin | IV |
+| Neuruppin, Stadt | III |
 | Oberkrämer | III |
 | Oranienburg, Stadt | III |
-| Panketal | IV |
+| Panketal | V |
 | Perleberg, Stadt | I |
-| Petershagen/Eggersdorf | III |
+| Petershagen/Eggersdorf | IV |
 | Potsdam, Stadt | IV |
 | Prenzlau, Stadt | II |
 | Pritzwalk, Stadt | I |
-| Rangsdorf | III |
+| Rangsdorf | IV |
 | Rathenow, Stadt | I |
 | Rüdersdorf bei Berlin | II |
+| Schönefeld | VI |
 | Schöneiche bei Berlin | IV |
-| Schönefeld | IV |
+| Schönwalde-Glien | III |
 | Schorfheide | II |
-| Schwedt/Oder, Stadt | II |
+| Schwedt/Oder, Stadt | I |
 | Schwielowsee | IV |
-| Senftenberg, Stadt | II |
-| Spremberg, Stadt | II |
-| Stahnsdorf | IV |
+| Senftenberg/Zły Komorow, Stadt | II |
+| Spremberg/Grodk, Stadt | I |
+| Stahnsdorf | V |
 | Strausberg, Stadt | II |
 | Teltow, Stadt | IV |
 | Templin, Stadt | II |
 | Velten, Stadt | III |
-| Wandlitz | IV |
-| Wittstock/Dosse, Stadt | I |
+| Wandlitz | III |
 | Werder (Havel), Stadt | IV |
-| Wildau | IV |
+| Wildau, Stadt | IV |
 | Wittenberge, Stadt | I |
+| Wittstock/Dosse, Stadt | I |
+| Wustermark | IV |
 | Zehdenick, Stadt | I |
-| Zeuthen | III |
-| Zossen | II |
+| Zeuthen | IV |
+| Zossen, Stadt | III |
 
 | Kreis | Mietenstufe |
 | --- | --- |
 | Barnim | II |
 | Dahme-Spreewald | II |
 | Elbe-Elster | I |
-| Havelland | II |
+| Havelland | I |
 | Märkisch-Oderland | I |
-| Oberhavel | I |
+| Oberhavel | II |
 | Oberspreewald-Lausitz | I |
-| Oder-Spree | III |
+| Oder-Spree | II |
 | Ostprignitz-Ruppin | I |
 | Potsdam-Mittelmark | II |
 | Prignitz | I |
@@ -1033,7 +1037,7 @@ Bremen
 | Gemeinde | Mietenstufe |
 | --- | --- |
 | Bremen, Stadt | IV |
-| Bremerhaven | II |
+| Bremerhaven, Stadt | II |
 
 Land:
 
@@ -1041,7 +1045,7 @@ Hamburg
 
 | Gemeinde | Mietenstufe |
 | --- | --- |
-| Hamburg, Freie und Hansestadt | VI |
+| Hamburg, Freie und Hansestadt | V |
 
 Land:
 
@@ -1049,16 +1053,15 @@ Hessen
 
 | Gemeinde | Mietenstufe |
 | --- | --- |
-| Alsfeld, Stadt | I |
-| Altenstadt | II |
-| Arolsen, Stadt | I |
-| Asslar, Stadt | III |
-| Babenhausen, Stadt | III |
-| Bad Camberg, Stadt | II |
-| Bad Hersfeld, Kreisstadt | I |
-| Bad Homburg v.d. Höhe, Stadt | VII |
+| Alsfeld, Stadt | II |
+| Altenstadt | III |
+| Aßlar, Stadt | III |
+| Babenhausen, Stadt | IV |
+| Bad Arolsen, Stadt | I |
+| Bad Camberg, Stadt | III |
+| Bad Hersfeld, Kreisstadt | II |
+| Bad Homburg v. d. Höhe, Stadt | VII |
 | Bad Nauheim, Stadt | V |
-| Bad Orb, Stadt | III |
 | Bad Schwalbach, Kreisstadt | IV |
 | Bad Soden am Taunus, Stadt | VI |
 | Bad Soden-Salmünster, Stadt | II |
@@ -1068,176 +1071,171 @@ Hessen
 | Bebra, Stadt | I |
 | Bensheim, Stadt | IV |
 | Biedenkopf, Stadt | I |
-| Biebertal | III |
-| Bischofsheim | IV |
+| Bischofsheim | V |
 | Borken (Hessen), Stadt | I |
 | Braunfels, Stadt | III |
-| Bruchköbel, Stadt | III |
+| Bruchköbel, Stadt | IV |
 | Büdingen, Stadt | II |
-| Bürstadt, Stadt | II |
-| Büttelborn | IV |
+| Bürstadt, Stadt | III |
 | Buseck | II |
-| Butzbach, Stadt | III |
-| Darmstadt, Stadt | VI |
+| Büttelborn | V |
+| Butzbach, Friedrich-Ludwig-Weidig-Stadt | III |
+| Darmstadt, Wissenschaftsstadt | VI |
 | Dautphetal | I |
 | Dieburg, Stadt | V |
-| Dietzenbach, Stadt | VI |
-| Dillenburg, Stadt | II |
+| Dietzenbach, Kreisstadt | VII |
+| Dillenburg, Oranienstadt | II |
 | Dreieich, Stadt | VI |
-| Egelsbach | IV |
-| Eichenzell | I |
+| Egelsbach | V |
+| Eichenzell | II |
 | Eltville am Rhein, Stadt | V |
 | Eppstein, Stadt | V |
 | Erbach, Kreisstadt | III |
-| Erlensee | IV |
+| Erlensee, Stadt | V |
 | Eschborn, Stadt | VI |
 | Eschwege, Kreisstadt | I |
 | Felsberg, Stadt | I |
 | Flörsheim am Main, Stadt | VI |
-| Frankenberg (Eder), Stadt | I |
+| Frankenberg (Eder), Philipp-Soldan-Stadt | I |
 | Frankfurt am Main, Stadt | VI |
 | Freigericht | III |
-| Friedberg (Hessen), Stadt | IV |
+| Friedberg (Hessen), Kreisstadt | IV |
 | Friedrichsdorf, Stadt | VI |
-| Fritzlar, Stadt | I |
+| Fritzlar, Dom- und Kaiserstadt | II |
+| Fulda, Stadt | III |
+| Fuldatal | III |
 | Fürth | II |
-| Fulda, Stadt | II |
-| Fuldatal | I |
-| Geisenheim, Stadt | IV |
-| Gelnhausen, Stadt | IV |
-| Gernsheim | III |
-| Giessen, Universitätsstadt | V |
-| Ginsheim-Gustavsburg | IV |
+| Geisenheim, Hochschulstadt | IV |
+| Gelnhausen, Barbarossastadt, Kreisstadt | IV |
+| Gernsheim, Schöfferstadt | IV |
+| Gießen, Universitätsstadt | IV |
+| Ginsheim-Gustavsburg, Stadt | V |
 | Gladenbach, Stadt | II |
-| Griesheim, Stadt | V |
-| Groß-Gerau, Stadt | V |
+| Griesheim, Stadt | VI |
+| Groß-Gerau, Stadt | VI |
 | Groß-Umstadt, Stadt | III |
-| Groß-Zimmern | IV |
+| Groß-Zimmern | V |
 | Grünberg, Stadt | I |
-| Gründau | II |
-| Hadamar, Stadt | I |
-| Haiger, Stadt | I |
+| Gründau | III |
+| Hadamar, Stadt | II |
+| Haiger, Stadt | II |
 | Hainburg | III |
-| Hanau, Stadt | V |
+| Hanau, Brüder-Grimm-Stadt | V |
 | Hattersheim am Main, Stadt | VI |
-| Heppenheim (Bergstr.), Stadt | III |
-| Herborn, Stadt | II |
+| Heppenheim (Bergstraße), Kreisstadt | IV |
+| Herborn, Stadt | III |
 | Hessisch Lichtenau, Stadt | I |
 | Heusenstamm, Stadt | VI |
-| Hochheim am Main, Stadt | V |
-| Höchst i. Odenwald | III |
+| Hochheim am Main, Stadt | VI |
 | Hofgeismar, Stadt | I |
-| Hofheim am Taunus, Stadt | V |
-| Homberg (Efze), Stadt | I |
-| Hünfeld, Stadt | I |
-| Hünstetten | II |
-| Hüttenberg | II |
+| Hofheim am Taunus, Kreisstadt | V |
+| Homberg (Efze), Reformationsstadt, Kreisstadt | I |
+| Hünfeld, Konrad-Zuse-Stadt | I |
 | Hungen, Stadt | II |
-| Idstein, Stadt | III |
-| Karben, Stadt | IV |
-| Kassel, Stadt | III |
+| Hünstetten | II |
+| Hüttenberg | III |
+| Idstein, Hochschulstadt | III |
+| Karben, Stadt | V |
+| Kassel, documenta-Stadt | III |
 | Kaufungen | II |
 | Kelkheim (Taunus), Stadt | VI |
 | Kelsterbach, Stadt | IV |
-| Kirchhain, Stadt | I |
+| Kirchhain, Stadt | II |
 | Königstein im Taunus, Stadt | VII |
-| Korbach, Stadt | I |
+| Korbach, Hansestadt, Kreisstadt | II |
 | Kriftel | V |
 | Kronberg im Taunus, Stadt | VI |
 | Künzell | II |
 | Lampertheim, Stadt | III |
 | Langen (Hessen), Stadt | VI |
-| Langenselbold, Stadt | III |
+| Langenselbold, Stadt | IV |
 | Langgöns | II |
-| Lauterbach (Hessen), Stadt | I |
-| Lich, Stadt | II |
-| Limburg an der Lahn, Stadt | II |
-| Linden, Stadt | III |
-| Lohfelden | II |
-| Lollar | III |
-| Lorsch, Stadt | III |
+| Lauterbach (Hessen), Kreisstadt | II |
+| Lich, Stadt | III |
+| Limburg a. d. Lahn, Kreisstadt | II |
+| Linden, Stadt | IV |
+| Lohfelden | III |
+| Lollar, Stadt | III |
+| Lorsch, Karolingerstadt | III |
 | Maintal, Stadt | V |
-| Marburg, Stadt | V |
+| Marburg, Universitätsstadt | IV |
 | Melsungen, Stadt | I |
 | Michelstadt, Stadt | III |
-| Mörfelden-Walldorf, Stadt | V |
-| Moerlenbach | II |
+| Mörfelden-Walldorf, Stadt | VI |
+| Mörlenbach | II |
 | Mühlheim am Main, Stadt | V |
 | Mühltal | VI |
-| Münster | IV |
-| Nauheim | IV |
-| Neu-Anspach | IV |
+| Münster (Hessen) | V |
+| Nauheim | V |
+| Neu-Anspach, Stadt | V |
 | Neuhof | I |
-| Neu-Isenburg, Stadt | VI |
-| Neustadt | I |
+| Neu-Isenburg, Hugenotten- und Waldenserstadt | VI |
 | Nidda, Stadt | II |
-| Nidderau, Stadt | III |
-| Niedernhausen | IV |
+| Nidderau, Stadt | IV |
+| Niedernhausen | V |
 | Niestetal | II |
 | Ober-Ramstadt, Stadt | V |
 | Obertshausen, Stadt | V |
 | Oberursel (Taunus), Stadt | VI |
-| Oberzent | I |
 | Oestrich-Winkel, Stadt | IV |
 | Offenbach am Main, Stadt | VI |
-| Petersberg | II |
-| Pfungstadt, Stadt | IV |
+| Petersberg | III |
+| Pfungstadt, Stadt | V |
 | Pohlheim, Stadt | II |
-| Raunheim, Stadt | VII |
+| Raunheim, Stadt | VI |
 | Reinheim, Stadt | IV |
 | Reiskirchen | II |
-| Riedstadt | IV |
-| Rodenbach | III |
-| Rodgau, Stadt | V |
+| Riedstadt, Büchnerstadt | IV |
+| Rodenbach | IV |
 | Rödermark, Stadt | V |
+| Rodgau, Stadt | V |
 | Rosbach v. d. Höhe, Stadt | IV |
-| Rossdorf | V |
+| Roßdorf | V |
 | Rotenburg a. d. Fulda, Stadt | I |
-| Rüsselsheim, Stadt | V |
-| Schauenburg | I |
-| Schlüchtern, Stadt | II |
+| Rüsselsheim am Main, Stadt | VI |
+| Schauenburg | II |
+| Schlüchtern, Stadt | III |
 | Schöneck | IV |
-| Schotten, Stadt | I |
 | Schwalbach am Taunus, Stadt | VI |
-| Schwalmstadt, Stadt | I |
-| Seeheim-Jugenheim | IV |
-| Seligenstadt, Stadt | III |
-| Solms, Stadt | I |
+| Schwalmstadt, Konfirmationsstadt | I |
+| Seeheim-Jugenheim | V |
+| Seligenstadt, Einhardstadt | IV |
+| Solms, Stadt | II |
 | Stadtallendorf, Stadt | II |
-| Steinau an der Straße, Stadt | II |
-| Steinbach (Taunus) | IV |
+| Steinau an der Straße, Brüder-Grimm-Stadt | II |
+| Steinbach (Taunus), Stadt | V |
 | Taunusstein, Stadt | IV |
-| Trebur | V |
+| Trebur | IV |
 | Usingen, Stadt | IV |
-| Vellmar, Stadt | II |
-| Viernheim, Stadt | III |
+| Vellmar, Stadt | III |
+| Viernheim, Stadt | IV |
 | Wächtersbach, Stadt | II |
-| Wald-Michelbach | I |
-| Weilburg, Stadt | I |
+| Wald-Michelbach | II |
+| Weilburg, Stadt | II |
 | Weiterstadt, Stadt | V |
 | Wettenberg | III |
 | Wetzlar, Stadt | III |
-| Wiesbaden, *Landeshaupstadt* | VI |
+| Wiesbaden, Landeshauptstadt | VI |
 | Witzenhausen, Stadt | I |
-| Wolfhagen, Stadt | I |
+| Wolfhagen, Hans-Staden-Stadt | I |
 
 | Kreis | Mietenstufe |
 | --- | --- |
-| Bergstraße | II |
+| Bergstraße | III |
 | Darmstadt-Dieburg | IV |
 | Fulda | I |
-| Giessen | II |
+| Gießen | II |
 | Groß-Gerau | IV |
 | Hersfeld-Rotenburg | I |
 | Hochtaunuskreis | IV |
 | Kassel | I |
 | Lahn-Dill-Kreis | I |
 | Limburg-Weilburg | I |
-| Main-Kinzig-Kreis | II |
-| Main-Taunus-Kreis | VII |
+| Main-Kinzig-Kreis | III |
+| Main-Taunus-Kreis | VI |
 | Marburg-Biedenkopf | I |
 | Odenwaldkreis | II |
-| Offenbach | III |
+| Offenbach | IV |
 | Rheingau-Taunus-Kreis | III |
 | Schwalm-Eder-Kreis | I |
 | Vogelsbergkreis | I |
@@ -1251,35 +1249,34 @@ Mecklenburg-Vorpommern
 
 | Gemeinde | Mietenstufe |
 | --- | --- |
-| Anklam, Stadt | II |
+| Anklam, Hansestadt | II |
 | Bad Doberan, Stadt | III |
 | Bergen auf Rügen, Stadt | II |
 | Boizenburg/Elbe, Stadt | II |
-| Demmin, Stadt | I |
-| Greifswald, Stadt | III |
+| Greifswald, Universitäts- und Hansestadt | III |
 | Grevesmühlen, Stadt | II |
-| Güstrow, Stadt | II |
+| Güstrow, Barlachstadt | II |
 | Hagenow, Stadt | I |
 | Ludwigslust, Stadt | I |
-| Neubrandenburg, Stadt | II |
-| Neustrelitz, Stadt | II |
-| Parchim, Stadt | II |
-| Ribnitz-Damgarten, Stadt | II |
-| Rostock, Hansestadt | III |
-| Schwerin, Landeshauptstadt | II |
-| Stralsund, Stadt | II |
+| Neubrandenburg, Vier-Tore-Stadt | II |
+| Neustrelitz, Residenzstadt | I |
+| Parchim, Stadt | I |
+| Ribnitz-Damgarten, Bernsteinstadt | II |
+| Rostock, Hanse- und Universitätsstadt | III |
+| Schwerin, Landeshauptstadt | III |
+| Stralsund, Hansestadt | III |
 | Waren (Müritz), Stadt | II |
-| Wismar, Stadt | III |
+| Wismar, Hansestadt | II |
 | Wolgast, Stadt | II |
 
 | Kreis | Mietenstufe |
 | --- | --- |
-| Mecklenburgische Seenplatte | I |
 | Landkreis Rostock | II |
-| Vorpommern-Rügen | II |
+| Ludwigslust-Parchim | I |
+| Mecklenburgische Seenplatte | I |
 | Nordwestmecklenburg | II |
 | Vorpommern-Greifswald | I |
-| Ludwigslust-Parchim | I |
+| Vorpommern-Rügen | II |
 
 Land:
 
@@ -1292,7 +1289,7 @@ Niedersachsen
 | Aerzen, Flecken | I |
 | Alfeld (Leine), Stadt | I |
 | Apen | I |
-| Aurich, Stadt | I |
+| Aurich, Stadt | II |
 | Bad Bentheim, Stadt | II |
 | Bad Essen | I |
 | Bad Fallingbostel, Stadt | I |
@@ -1300,11 +1297,11 @@ Niedersachsen
 | Bad Iburg, Stadt | II |
 | Bad Lauterberg im Harz, Stadt | I |
 | Bad Münder am Deister, Stadt | I |
-| Bad Nenndorf | II |
+| Bad Nenndorf, Stadt | II |
 | Bad Pyrmont, Stadt | I |
-| Bad Salzdetfurth, Stadt | II |
+| Bad Salzdetfurth, Stadt | I |
 | Bad Zwischenahn | II |
-| Barsinghausen, Stadt | II |
+| Barsinghausen, Stadt | III |
 | Barßel | I |
 | Bassum, Stadt | II |
 | Belm | II |
@@ -1317,31 +1314,30 @@ Niedersachsen
 | Bramsche, Stadt | I |
 | Braunschweig, Stadt | IV |
 | Bremervörde, Stadt | II |
-| Buchholz i. d. Nordheide, Stadt | VI |
-| Bückeburg, Stadt | I |
+| Buchholz in der Nordheide, Stadt | VI |
+| Bückeburg, Stadt | II |
 | Burgdorf, Stadt | III |
-| Burgwedel | III |
-| Buxtehude, Stadt | V |
+| Burgwedel, Stadt | IV |
+| Buxtehude, Hansestadt | V |
 | Celle, Stadt | III |
-| Clausthal-Zellerfeld | I |
+| Clausthal-Zellerfeld, Berg- und Universitätsstadt | I |
 | Cloppenburg, Stadt | II |
 | Cremlingen | II |
 | Cuxhaven, Stadt | II |
 | Damme, Stadt | I |
 | Delmenhorst, Stadt | III |
-| Diepholz, Stadt | I |
+| Diepholz, Stadt | II |
 | Dinklage, Stadt | I |
-| Dissen am Teutoburger Wald | II |
+| Dissen am Teutoburger Wald, Stadt | II |
 | Drochtersen | II |
 | Duderstadt, Stadt | I |
-| Edemissen | II |
+| Edemissen | I |
 | Edewecht | II |
 | Einbeck, Stadt | I |
 | Emden, Stadt | II |
-| Emsbueren | I |
+| Emsbüren | I |
 | Emstek | I |
 | Friedeburg | I |
-| Friedland | II |
 | Friesoythe, Stadt | I |
 | Ganderkesee | II |
 | Garbsen, Stadt | IV |
@@ -1351,64 +1347,66 @@ Niedersachsen
 | Gehrden, Stadt | III |
 | Georgsmarienhütte, Stadt | II |
 | Gifhorn, Stadt | III |
+| Goldenstedt | I |
 | Goslar, Stadt | II |
 | Göttingen, Stadt | IV |
 | Gronau (Leine), Stadt | I |
-| Grossefehn | I |
-| Grossenkneten | II |
-| Hagen im Bremischen | I |
+| Großefehn | I |
+| Großenkneten | II |
 | Hagen am Teutoburger Wald | I |
-| Hambühren | I |
+| Hagen im Bremischen | I |
+| Hambühren | II |
 | Hameln, Stadt | II |
+| Hann. Münden, Stadt | I |
 | Hannover, Landeshauptstadt | V |
 | Haren (Ems), Stadt | I |
-| Harsefeld, Flecken | III |
-| Harsum | II |
+| Harsefeld, Flecken | IV |
+| Harsum | I |
 | Hasbergen | II |
 | Haselünne, Stadt | I |
 | Hatten | II |
-| Helmstedt, Stadt | I |
-| Hemmingen | IV |
+| Helmstedt, Stadt | II |
+| Hemmingen, Stadt | III |
 | Herzberg am Harz, Stadt | I |
 | Hessisch Oldendorf, Stadt | I |
 | Hildesheim, Stadt | III |
 | Hilter am Teutoburger Wald | I |
 | Holzminden, Stadt | I |
-| Hude (Oldenburg) | I |
+| Hude (Oldb) | II |
 | Ihlow | I |
 | Ilsede | II |
-| Isernhagen | III |
+| Isernhagen | IV |
 | Jever, Stadt | I |
 | Jork | IV |
-| Königslutter am Elm, Stadt | II |
+| Kirchlinteln | I |
+| Königslutter am Elm, Stadt | I |
 | Krummhörn | I |
 | Laatzen, Stadt | IV |
 | Langelsheim, Stadt | I |
 | Langenhagen, Stadt | IV |
 | Langwedel, Flecken | II |
 | Leer (Ostfriesland), Stadt | II |
-| Lehre | III |
+| Lehre | II |
 | Lehrte, Stadt | III |
-| Lengede | II |
+| Lengede | III |
 | Lilienthal | III |
-| Lingen (Ems), Stadt | I |
+| Lingen (Ems), Stadt | II |
 | Lohne (Oldenburg), Stadt | II |
 | Löningen, Stadt | I |
-| Loxstedt | I |
-| Lüneburg, Stadt | IV |
-| Melle, Stadt | I |
-| Meppen, Stadt | I |
+| Loxstedt | II |
+| Lüneburg, Hansestadt | V |
+| Melle, Stadt | II |
+| Meppen, Stadt | II |
 | Moormerland | I |
-| Hann. Münden, Stadt | I |
 | Munster, Stadt | II |
-| Neuenhaus, Stadt | I |
 | Neu Wulmstorf | VI |
+| Neuenhaus, Stadt | I |
 | Neustadt am Rübenberge, Stadt | II |
 | Nienburg (Weser), Stadt | II |
-| Norden, Stadt | II |
-| Nordenham, Stadt | II |
+| Norden, Stadt | III |
+| Nordenham, Stadt | I |
 | Nordhorn, Stadt | II |
-| Nordstemmen | II |
+| Nordstemmen | I |
 | Northeim, Stadt | II |
 | Oldenburg (Oldenburg), Stadt | IV |
 | Osnabrück, Stadt | IV |
@@ -1422,24 +1420,23 @@ Niedersachsen
 | Peine, Stadt | III |
 | Quakenbrück, Stadt | II |
 | Rastede | II |
-| Rehburg-Loccum, Stadt | I |
 | Rhauderfehn | I |
 | Rinteln, Stadt | I |
 | Ritterhude | III |
 | Ronnenberg, Stadt | IV |
 | Rosdorf | III |
-| Rosengarten | IV |
-| Rotenburg (Wümme), Stadt | II |
+| Rosengarten | VI |
+| Rotenburg (Wümme), Stadt | III |
 | Salzgitter, Stadt | II |
 | Sarstedt, Stadt | II |
-| Sassenburg | I |
+| Sassenburg | II |
 | Saterland | I |
-| Scheeßel | I |
-| Schiffdorf | I |
+| Scheeßel | II |
+| Schiffdorf | II |
 | Schneverdingen, Stadt | II |
 | Schöningen, Stadt | I |
-| Schortens | I |
-| Schüttorf, Stadt | I |
+| Schortens, Stadt | II |
+| Schüttorf, Stadt | II |
 | Schwanewede | II |
 | Seelze, Stadt | III |
 | Seesen, Stadt | I |
@@ -1447,62 +1444,62 @@ Niedersachsen
 | Sehnde, Stadt | III |
 | Soltau, Stadt | II |
 | Springe, Stadt | II |
-| Stade, Stadt | IV |
+| Stade, Hansestadt | IV |
 | Stadthagen, Stadt | II |
 | Steinfeld (Oldenburg) | I |
 | Stelle | IV |
-| Stuhr | II |
+| Stuhr | III |
 | Südbrookmerland | I |
 | Südheide | I |
 | Sulingen, Stadt | II |
 | Syke, Stadt | II |
-| Tostedt | III |
-| Twistringen, Stadt | I |
-| Uelzen, Stadt | II |
+| Tostedt | IV |
+| Twistringen, Stadt | II |
+| Uelzen, Hansestadt | II |
 | Uetze | II |
 | Uplengen | I |
 | Uslar, Stadt | I |
 | Varel, Stadt | I |
-| Vechelde | I |
-| Vechta, Stadt | II |
+| Vechelde | II |
+| Vechta, Stadt | III |
 | Verden (Aller), Stadt | II |
-| Wallenhorst | I |
+| Wallenhorst | II |
 | Walsrode, Stadt | II |
 | Wardenburg | II |
 | Wedemark | III |
 | Weener, Stadt | I |
-| Wendeburg | I |
+| Wendeburg | II |
 | Wennigsen (Deister) | II |
-| Werlte | I |
-| Westerstede, Stadt | I |
+| Werlte, Stadt | I |
+| Westerstede, Stadt | II |
 | Westoverledingen | I |
 | Weyhe | III |
-| Wiefelstede | II |
-| Wiesmoor | I |
+| Wiefelstede | III |
+| Wiesmoor, Stadt | I |
 | Wietmarschen | I |
 | Wildeshausen, Stadt | II |
 | Wilhelmshaven, Stadt | II |
 | Winsen (Aller) | II |
-| Winsen (Luhe), Stadt | IV |
+| Winsen (Luhe), Stadt | V |
 | Wittingen, Stadt | I |
 | Wittmund, Stadt | I |
 | Wolfenbüttel, Stadt | III |
-| Wurster Nordseeküste | I |
 | Wolfsburg, Stadt | IV |
 | Wunstorf, Stadt | III |
+| Wurster Nordseeküste | II |
 | Zetel | I |
 | Zeven, Stadt | II |
 
 | Kreis | Mietenstufe |
 | --- | --- |
 | Aurich | I |
-| Celle | I |
+| Celle | II |
 | Cloppenburg | I |
 | Cuxhaven | I |
 | Diepholz | I |
 | Emsland | I |
 | Friesland | I |
-| Gifhorn | I |
+| Gifhorn | II |
 | Göttingen | I |
 | Goslar | I |
 | Grafschaft Bentheim | I |
@@ -1513,17 +1510,17 @@ Niedersachsen
 | Holzminden | I |
 | Leer | I |
 | Lüchow-Dannenberg | I |
-| Lüneburg | II |
+| Lüneburg | III |
 | Nienburg (Weser) | I |
 | Northeim | I |
-| Oldenburg | I |
+| Oldenburg (Oldenburg) | I |
 | Osnabrück | I |
 | Osterholz | I |
 | Peine | I |
 | Rotenburg (Wümme) | I |
 | Schaumburg | I |
-| Soltau-Fallingbostel (Heidekreis) | I |
-| Stade | II |
+| Heidekreis | I |
+| Stade | III |
 | Uelzen | I |
 | Vechta | I |
 | Verden | I |
@@ -1540,18 +1537,17 @@ Nordrhein-Westfalen
 | Aachen, Stadt | IV |
 | Ahaus, Stadt | II |
 | Ahlen, Stadt | II |
-| Aldenhoven | III |
+| Aldenhoven | II |
 | Alfter | IV |
-| Alpen | III |
-| Alsdorf, Stadt | II |
+| Alpen | II |
+| Alsdorf, Stadt | III |
 | Altena, Stadt | I |
 | Altenberge | II |
 | Anröchte | I |
 | Arnsberg, Stadt | I |
 | Ascheberg | II |
-| Attendorn, Stadt | II |
-| Augustdorf | I |
-| Bad Berleburg, Stadt | I |
+| Attendorn, Hansestadt | II |
+| Bad Berleburg, Stadt | II |
 | Bad Driburg, Stadt | I |
 | Bad Honnef, Stadt | IV |
 | Bad Laasphe, Stadt | I |
@@ -1564,10 +1560,10 @@ Nordrhein-Westfalen
 | Baesweiler, Stadt | II |
 | Balve, Stadt | I |
 | Beckum, Stadt | II |
-| Bedburg, Stadt | II |
+| Bedburg, Stadt | III |
 | Bedburg-Hau | II |
-| Bergheim, Stadt | III |
-| Bergisch-Gladbach, Stadt | V |
+| Bergheim, Stadt | IV |
+| Bergisch Gladbach, Stadt | V |
 | Bergkamen, Stadt | III |
 | Bergneustadt, Stadt | II |
 | Bestwig | I |
@@ -1581,99 +1577,99 @@ Nordrhein-Westfalen
 | Bonn, Stadt | V |
 | Borchen | I |
 | Borken, Stadt | II |
-| Bornheim, Stadt | IV |
+| Bornheim, Stadt | V |
 | Bottrop, Stadt | III |
 | Brakel, Stadt | I |
 | Brilon, Stadt | I |
-| Brüggen | II |
+| Brüggen, Burggemeinde | II |
 | Brühl, Stadt | V |
-| Bünde, Stadt | I |
-| Büren, Stadt | I |
+| Bünde, Stadt | II |
 | Burbach | II |
-| Burscheid, Stadt | IV |
+| Büren, Stadt | I |
+| Burscheid, Stadt | III |
 | Castrop-Rauxel, Stadt | III |
 | Coesfeld, Stadt | II |
 | Datteln, Stadt | II |
 | Delbrück, Stadt | II |
-| Detmold, Stadt | II |
+| Detmold, Stadt | III |
 | Dinslaken, Stadt | III |
-| Dormagen, Stadt | IV |
+| Dormagen, Stadt | V |
 | Dorsten, Stadt | II |
 | Dortmund, Stadt | III |
 | Drensteinfurt, Stadt | II |
 | Drolshagen, Stadt | II |
-| Dülmen, Stadt | II |
-| Düren, Stadt | II |
-| Düsseldorf, Stadt | VI |
 | Duisburg, Stadt | III |
+| Dülmen, Stadt | II |
+| Düren, Stadt | III |
+| Düsseldorf, Stadt | VI |
 | Eitorf | II |
-| Elsdorf | III |
+| Elsdorf, Stadt | III |
 | Emmerich am Rhein, Stadt | II |
 | Emsdetten, Stadt | II |
 | Engelskirchen | III |
 | Enger, Widukindstadt | I |
-| Ennepetal, Stadt | III |
+| Ennepetal, Stadt der Kluterthöhle | II |
 | Ennigerloh, Stadt | I |
 | Ense | I |
-| Erftstadt, Stadt | III |
+| Erftstadt, Stadt | IV |
 | Erkelenz, Stadt | II |
-| Erkrath, Stadt | IV |
+| Erkrath, Fundort des Neanderthalers, Stadt | IV |
 | Erwitte, Stadt | I |
 | Eschweiler, Stadt | III |
-| Espelkamp, Stadt | II |
-| Essen, Stadt | III |
+| Espelkamp, Stadt | I |
+| Essen, Stadt | IV |
 | Euskirchen, Stadt | III |
 | Extertal | I |
 | Finnentrop | I |
-| Frechen, Stadt | IV |
+| Frechen, Stadt | V |
 | Freudenberg, Stadt | II |
 | Fröndenberg/Ruhr, Stadt | II |
 | Gangelt | II |
 | Geilenkirchen, Stadt | II |
-| Geldern, Stadt | II |
+| Geldern, Stadt | III |
 | Gelsenkirchen, Stadt | II |
-| Gescher, Stadt | II |
-| Geseke, Stadt | I |
+| Gescher, Glockenstadt | II |
+| Geseke, Stadt | II |
 | Gevelsberg, Stadt | II |
-| Gladbeck, Stadt | II |
+| Gladbeck, Stadt | III |
 | Goch, Stadt | II |
 | Grefrath, Sport- und Freizeitgemeinde | II |
-| Greven, Stadt | II |
+| Greven, Stadt | III |
 | Grevenbroich, Stadt | III |
-| Gronau (Westfalen), Stadt | II |
-| Gütersloh, Stadt | III |
+| Gronau (Westf.), Stadt | II |
 | Gummersbach, Stadt | II |
+| Gütersloh, Stadt | III |
 | Haan, Stadt | IV |
-| Hagen, Stadt | II |
-| Halle (Westfalen), Stadt | II |
+| Hagen, Stadt der FernUniversität | II |
+| Halle (Westf.), Stadt | II |
 | Haltern am See, Stadt | III |
-| Halver, Stadt | III |
+| Halver, Stadt | II |
 | Hamm, Stadt | II |
 | Hamminkeln, Stadt | II |
-| Harsewinkel, Stadt | II |
+| Harsewinkel, Die Mähdrescherstadt | II |
 | Hattingen, Stadt | III |
 | Havixbeck | III |
 | Heiligenhaus, Stadt | IV |
 | Heinsberg, Stadt | II |
 | Hemer, Stadt | II |
 | Hennef (Sieg), Stadt | IV |
-| Herdecke, Stadt | III |
-| Herford, Stadt | II |
+| Herdecke, Stadt | II |
+| Herford, Hansestadt | III |
 | Herne, Stadt | II |
 | Herten, Stadt | II |
 | Herzebrock-Clarholz | II |
 | Herzogenrath, Stadt | III |
 | Hiddenhausen | II |
 | Hilchenbach, Stadt | II |
-| Hilden, Stadt | V |
+| Hilden, Stadt | IV |
 | Hille | I |
+| Holzwickede | II |
+| Horn-Bad Meinberg, Stadt | I |
 | Hörstel, Stadt | I |
 | Hövelhof, Sennegemeinde | I |
 | Höxter, Stadt | I |
-| Holzwickede | III |
-| Horn-Bad Meinberg, Stadt | I |
 | Hückelhoven, Stadt | II |
-| Hückeswagen, Stadt | III |
+| Hückeswagen, Schloss-Stadt | II |
 | Hüllhorst | I |
 | Hünxe | II |
 | Hürth, Stadt | V |
@@ -1681,7 +1677,7 @@ Nordrhein-Westfalen
 | Iserlohn, Stadt | II |
 | Isselburg, Stadt | I |
 | Issum | II |
-| Jüchen | III |
+| Jüchen, Stadt | II |
 | Jülich, Stadt | II |
 | Kaarst, Stadt | V |
 | Kalkar, Stadt | II |
@@ -1696,58 +1692,59 @@ Nordrhein-Westfalen
 | Kierspe, Stadt | II |
 | Kirchhundem | I |
 | Kirchlengern | I |
-| Kleve, Stadt | III |
+| Kleve, Stadt | II |
 | Köln, Stadt | VI |
 | Königswinter, Stadt | IV |
 | Korschenbroich, Stadt | III |
-| Kranenburg | II |
-| Krefeld, Stadt | IV |
+| Kranenburg | III |
+| Krefeld, Stadt | III |
 | Kreuzau | II |
 | Kreuztal, Stadt | II |
 | Kürten | III |
 | Lage, Stadt | I |
 | Langenfeld (Rheinland), Stadt | IV |
-| Langerwehe | I |
-| Leichlingen (Rheinland), Stadt | IV |
+| Langerwehe | II |
+| Leichlingen (Rheinland), Blütenstadt | IV |
 | Lemgo, Stadt | II |
 | Lengerich, Stadt | II |
-| Lennestadt, Stadt | II |
+| Lennestadt, Stadt | I |
 | Leopoldshöhe | II |
 | Leverkusen, Stadt | IV |
 | Lichtenau, Stadt | I |
-| Lindlar | II |
+| Lindlar | III |
 | Linnich, Stadt | II |
 | Lippetal | I |
 | Lippstadt, Stadt | II |
-| Löhne, Stadt | II |
 | Lohmar, Stadt | IV |
+| Löhne, Stadt | II |
 | Lotte | II |
 | Lübbecke, Stadt | I |
-| Lüdenscheid, Stadt | III |
+| Lüdenscheid, Stadt | II |
 | Lüdinghausen, Stadt | II |
 | Lünen, Stadt | III |
 | Marienheide | II |
 | Marl, Stadt | III |
 | Marsberg, Stadt | I |
 | Mechernich, Stadt | II |
-| Meckenheim, Stadt | III |
+| Meckenheim, Stadt | IV |
 | Meerbusch, Stadt | V |
 | Meinerzhagen, Stadt | II |
 | Menden (Sauerland), Stadt | II |
-| Meschede, Stadt | I |
-| Mettingen | I |
+| Merzenich | III |
+| Meschede, Kreis- und Hochschulstadt | I |
+| Mettingen | II |
 | Mettmann, Stadt | IV |
 | Minden, Stadt | II |
-| Möhnesee | I |
-| Mönchengladbach, Stadt | III |
 | Moers, Stadt | III |
+| Möhnesee | I |
+| Mönchengladbach, Stadt | IV |
 | Monheim am Rhein, Stadt | VI |
 | Monschau, Stadt | II |
 | Morsbach | I |
 | Much | III |
-| Mülheim an der Ruhr, Stadt | IV |
-| Münster, Stadt | IV |
-| Netphen | II |
+| Mülheim an der Ruhr, Stadt | III |
+| Münster, Stadt | V |
+| Netphen, Stadt | II |
 | Nettetal, Stadt | II |
 | Neuenkirchen | I |
 | Neuenrade, Stadt | II |
@@ -1759,46 +1756,48 @@ Nordrhein-Westfalen
 | Niederkassel, Stadt | IV |
 | Niederkrüchten | II |
 | Niederzier | II |
-| Nordkirchen | I |
+| Nordkirchen | II |
+| Nordwalde | II |
 | Nörvenich | II |
-| Nottuln | II |
+| Nottuln | III |
 | Nümbrecht | II |
 | Oberhausen, Stadt | II |
-| Ochtrup, Stadt | I |
+| Ochtrup, Stadt | II |
 | Odenthal | III |
-| Oelde, Stadt | I |
+| Oelde, Stadt | II |
 | Oer-Erkenschwick, Stadt | II |
 | Oerlinghausen, Stadt | II |
 | Olfen, Stadt | II |
 | Olpe, Stadt | II |
 | Olsberg, Stadt | I |
 | Ostbevern | II |
-| Overath | IV |
+| Overath, Stadt | IV |
 | Paderborn, Stadt | II |
 | Petershagen, Stadt | I |
-| Plettenberg, Stadt | I |
+| Plettenberg, Stadt | II |
 | Porta Westfalica, Stadt | I |
 | Preußisch Oldendorf, Stadt | I |
 | Pulheim, Stadt | V |
-| Radevormwald, Stadt auf der Höhe | III |
+| Radevormwald, Stadt auf der Höhe | II |
 | Raesfeld | I |
 | Rahden, Stadt | I |
 | Ratingen, Stadt | V |
 | Recke | I |
-| Recklinghausen, Stadt | III |
+| Recklinghausen, Stadt | II |
 | Rees, Stadt | II |
 | Reichshof | I |
 | Reken | I |
 | Remscheid, Stadt | III |
 | Rheda-Wiedenbrück, Stadt | III |
-| Rhede, Stadt | II |
-| Rheinbach, Stadt | III |
+| Rhede, Stadt | III |
+| Rheinbach, Stadt | IV |
 | Rheinberg, Stadt | III |
 | Rheine, Stadt | II |
-| Rietberg, Stadt | I |
-| Rösrath | V |
-| Rommerskirchen | IV |
+| Rietberg, Stadt | II |
+| Rödinghausen | I |
+| Rommerskirchen | III |
 | Rosendahl | I |
+| Rösrath, Stadt | V |
 | Ruppichteroth | II |
 | Rüthen, Stadt | I |
 | Salzkotten, Stadt | I |
@@ -1807,28 +1806,28 @@ Nordrhein-Westfalen
 | Schalksmühle | II |
 | Schermbeck | II |
 | Schleiden, Stadt | I |
-| Schloß Holte-Stukenbrock | II |
+| Schloß Holte-Stukenbrock, Stadt | II |
 | Schmallenberg, Stadt | I |
 | Schwalmtal | II |
-| Schwelm, Stadt | III |
-| Schwerte, Hansestadt a. d. Ruhr | III |
+| Schwelm, Stadt | II |
+| Schwerte, Hansestadt an der Ruhr | II |
 | Selfkant | II |
-| Selm, Stadt | II |
-| Senden | II |
+| Selm, Stadt | III |
+| Senden | III |
 | Sendenhorst, Stadt | II |
-| Siegburg, Stadt | IV |
+| Siegburg, Stadt | V |
 | Siegen, Universitätsstadt | III |
 | Simmerath | II |
 | Soest, Stadt | II |
 | Solingen, Klingenstadt | III |
-| Spenge, Stadt | I |
-| Sprockhövel, Stadt | III |
+| Spenge, Stadt | II |
+| Sprockhövel, Stadt | II |
 | Stadtlohn, Stadt | II |
 | Steinfurt, Stadt | II |
 | Steinhagen | II |
 | Steinheim, Stadt | I |
 | Stemwede | I |
-| Stolberg (Rheinland), Kupferstadt | III |
+| Stolberg (Rhld.), Kupferstadt | III |
 | Straelen, Stadt | II |
 | Sundern (Sauerland), Stadt | I |
 | Swisttal | III |
@@ -1836,19 +1835,19 @@ Nordrhein-Westfalen
 | Tönisvorst, Stadt | III |
 | Troisdorf, Stadt | IV |
 | Übach-Palenberg, Stadt | II |
-| Unna, Stadt | III |
+| Unna, Stadt | II |
 | Velbert, Stadt | III |
-| Velen | I |
-| Verl | II |
-| Versmold, Stadt | I |
+| Velen, Stadt | I |
+| Verl, Stadt | II |
+| Versmold, Stadt | II |
 | Viersen, Stadt | III |
 | Vlotho, Stadt | I |
-| Voerde (Niederrhein), Stadt | III |
-| Vreden, Stadt | I |
+| Voerde (Niederrhein), Stadt | II |
+| Vreden, Stadt | II |
 | Wachtberg | IV |
-| Wadersloh | I |
+| Wadersloh | II |
 | Waldbröl, Stadt | II |
-| Waltrop, Stadt | II |
+| Waltrop, Stadt | III |
 | Warburg, Hansestadt | I |
 | Warendorf, Stadt | II |
 | Warstein, Stadt | I |
@@ -1856,50 +1855,49 @@ Nordrhein-Westfalen
 | Weeze | II |
 | Wegberg, Stadt | II |
 | Weilerswist | III |
-| Welver | I |
+| Welver | II |
 | Wenden | I |
-| Werdohl, Stadt | I |
+| Werdohl, Stadt | II |
 | Werl, Stadt | II |
 | Wermelskirchen, Stadt | III |
 | Werne, Stadt | II |
-| Werther (Westf.), Stadt | I |
-| Wesel, Stadt | III |
+| Werther (Westf.), Stadt | II |
+| Wesel, Stadt | II |
 | Wesseling, Stadt | IV |
-| Westerkappeln | I |
+| Westerkappeln | II |
 | Wetter (Ruhr), Stadt | III |
 | Wickede (Ruhr) | II |
 | Wiehl, Stadt | II |
-| Willich, Stadt | IV |
-| Wilnsdorf | I |
-| Windeck | I |
+| Willich, Stadt | III |
+| Wilnsdorf | II |
+| Windeck | II |
 | Winterberg, Stadt | I |
-| Wipperfürth, Stadt | II |
+| Wipperfürth, Hansestadt | II |
 | Witten, Stadt | III |
 | Wülfrath, Stadt | III |
-| Würselen, Stadt | III |
 | Wuppertal, Stadt | III |
+| Würselen, Stadt | III |
 | Xanten, Stadt | III |
 | Zülpich, Stadt | II |
 
 | Kreis | Mietenstufe |
 | --- | --- |
-| Städteregion Aachen | II |
 | Borken | I |
 | Düren | II |
 | Ennepe-Ruhr-Kreis | II |
 | Euskirchen | I |
 | Gütersloh | II |
 | Heinsberg | I |
-| Herford | I |
 | Hochsauerlandkreis | I |
 | Höxter | I |
-| Kleve | II |
+| Kleve | I |
 | Lippe | I |
-| Märkischer Kreis | II |
+| Märkischer Kreis | I |
 | Paderborn | I |
-| Siegen-Wittgenstein | I |
+| Siegen-Wittgenstein | II |
+| Städteregion Aachen | II |
 | Steinfurt | I |
-| Warendorf | I |
+| Warendorf | II |
 | Wesel | II |
 
 Land:
@@ -1911,49 +1909,49 @@ Rheinland-Pfalz
 | Alzey, Stadt | III |
 | Andernach, Stadt | II |
 | Bad Dürkheim, Stadt | III |
+| Bad Ems, Stadt | II |
 | Bad Kreuznach, Stadt | III |
 | Bad Neuenahr-Ahrweiler, Stadt | III |
 | Bendorf, Stadt | II |
 | Betzdorf, Stadt | I |
-| Bingen am Rhein, Stadt | III |
+| Bingen am Rhein, Stadt | IV |
 | Bitburg, Stadt | II |
-| Bobenheim-Roxheim | II |
-| Böhl-Iggelheim | III |
-| Boppard, Stadt | I |
+| Bobenheim-Roxheim | III |
+| Böhl-Iggelheim | II |
+| Boppard, Stadt | II |
 | Diez, Stadt | II |
-| Frankenthal (Pfalz), Stadt | III |
-| Germersheim, Stadt | III |
-| Grafschaft | II |
-| Grünstadt, Stadt | II |
-| Hassloch | II |
-| Herxheim b. Landau/Pfalz | II |
+| Frankenthal (Pfalz), Stadt | IV |
+| Germersheim, Stadt | IV |
+| Grafschaft | III |
+| Grünstadt, Stadt | III |
+| Haßloch | II |
+| Herxheim bei Landau/Pfalz | III |
 | Idar-Oberstein, Stadt | I |
-| Ingelheim am Rhein, Stadt | IV |
+| Ingelheim am Rhein, Stadt | V |
 | Kaiserslautern, Stadt | II |
 | Koblenz, Stadt | III |
-| Konz, Stadt | II |
-| Lahnstein, Stadt | II |
-| Landau i. d. Pfalz, Stadt | III |
-| Limburgerhof | III |
+| Konz, Stadt | III |
+| Lahnstein, Stadt | III |
+| Landau in der Pfalz, Stadt | IV |
+| Limburgerhof | IV |
 | Ludwigshafen am Rhein, Stadt | IV |
 | Mainz, Stadt | VI |
 | Mayen, Stadt | II |
 | Montabaur, Stadt | II |
 | Morbach | I |
-| Mülheim-Kärlich, Stadt | I |
-| Mutterstadt | II |
-| Neustadt (a. d. Weinstr.), Stadt | III |
-| Neuwied, Stadt | II |
-| Nieder-Olm, Stadt | IV |
+| Mülheim-Kärlich, Stadt | II |
+| Mutterstadt | IV |
+| Neustadt an der Weinstraße, Stadt | III |
+| Neuwied, Stadt | III |
 | Pirmasens, Stadt | I |
 | Remagen, Stadt | III |
 | Schifferstadt, Stadt | III |
-| Sinzig, Stadt | II |
+| Sinzig, Stadt | III |
 | Speyer, Stadt | III |
 | Trier, Stadt | III |
 | Wittlich, Stadt | II |
-| Wörth am Rhein, Stadt | III |
 | Worms, Stadt | III |
+| Wörth am Rhein, Stadt | IV |
 | Zweibrücken, Stadt | I |
 
 | Kreis | Mietenstufe |
@@ -1967,20 +1965,20 @@ Rheinland-Pfalz
 | Birkenfeld | I |
 | Bitburg-Prüm | I |
 | Cochem-Zell | I |
-| Vulkaneifel | I |
-| Donnersbergkreis | I |
-| Germersheim | II |
+| Donnersbergkreis | II |
+| Germersheim | III |
 | Kaiserslautern | I |
 | Kusel | I |
-| Rhein-Pfalz-Kreis | III |
 | Mainz-Bingen | III |
 | Mayen-Koblenz | I |
 | Neuwied | I |
-| Südwestpfalz | I |
 | Rhein-Hunsrück-Kreis | I |
 | Rhein-Lahn-Kreis | I |
+| Rhein-Pfalz-Kreis | III |
 | Südliche Weinstraße | II |
+| Südwestpfalz | I |
 | Trier-Saarburg | I |
+| Vulkaneifel | I |
 | Westerwaldkreis | I |
 
 Land:
@@ -1994,46 +1992,48 @@ Saarland
 | Blieskastel, Stadt | I |
 | Dillingen/Saar, Stadt | II |
 | Eppelborn | I |
+| Friedrichsthal, Stadt | II |
 | Heusweiler | II |
-| Homburg, Stadt | II |
-| Illingen | I |
-| Kirkel | II |
-| Kleinblittersdorf | II |
+| Homburg, Kreisstadt | II |
+| Illingen | II |
+| Kirkel | I |
+| Kleinblittersdorf | I |
 | Lebach, Stadt | I |
-| Losheim am See | I |
+| Losheim am See | II |
 | Mandelbachtal | I |
+| Marpingen | I |
+| Merchweiler | I |
 | Merzig, Kreisstadt | II |
-| Mettlach | I |
-| Neunkirchen, Stadt | I |
-| Ottweiler, Stadt | I |
-| Püttlingen, Stadt | I |
+| Mettlach | II |
+| Neunkirchen, Kreisstadt | II |
+| Ottweiler, Stadt | II |
+| Püttlingen, Stadt | II |
 | Quierschied | I |
-| Rehlingen-Siersburg | II |
+| Rehlingen-Siersburg | I |
 | Riegelsberg | II |
 | Saarbrücken, Landeshauptstadt | III |
-| Saarlouis, Stadt | II |
+| Saarlouis, Kreisstadt | II |
 | Saarwellingen | I |
-| Sankt Ingbert, Stadt | II |
-| Sankt Wendel, Stadt | I |
 | Schiffweiler | I |
 | Schmelz | I |
 | Schwalbach | II |
 | Spiesen-Elversberg | I |
+| St. Ingbert, Stadt | II |
+| St. Wendel, Kreisstadt | I |
 | Sulzbach/Saar, Stadt | II |
 | Tholey | I |
-| Überherrn | II |
+| Überherrn | I |
 | Völklingen, Stadt | II |
 | Wadern, Stadt | I |
 | Wadgassen | II |
 
 | Kreis | Mietenstufe |
 | --- | --- |
-| Merzig-Wadern | I |
-| Neunkirchen | I |
-| Saarlouis | I |
-| Saar-Pfalz-Kreis | I |
-| Sankt Wendel | I |
+| Merzig-Wadern | II |
 | Regionalverband Saarbrücken | I |
+| Saarlouis | I |
+| Saarpfalz-Kreis | I |
+| Sankt Wendel | I |
 
 Land:
 
@@ -2042,11 +2042,11 @@ Sachsen
 | Gemeinde | Mietenstufe |
 | --- | --- |
 | Annaberg-Buchholz, Stadt | I |
-| Aue-Bad Schlema | I |
+| Aue-Bad Schlema, Stadt | I |
 | Auerbach/Vogtl., Stadt | I |
 | Bannewitz | III |
-| Bautzen, Stadt | I |
-| Bischofswerda, Stadt | II |
+| Bautzen / Budyšin, Hochschulstadt / Wysokošulske město | I |
+| Bischofswerda, Stadt | I |
 | Borna, Stadt | I |
 | Burgstädt, Stadt | I |
 | Chemnitz, Stadt | I |
@@ -2059,18 +2059,18 @@ Sachsen
 | Ebersbach-Neugersdorf, Stadt | I |
 | Eilenburg, Stadt | II |
 | Flöha, Stadt | I |
-| Frankenberg/Sachsen, Stadt | I |
-| Freiberg, Stadt | II |
+| Frankenberg/Sa., Garnisonsstadt | I |
+| Freiberg, Universitätsstadt | II |
 | Freital, Stadt | II |
-| Frohburg | I |
-| Glauchau, Stadt | II |
-| Görlitz, Stadt | I |
+| Frohburg, Stadt | I |
+| Glauchau, Hochschulstadt | I |
+| Görlitz, Hochschulstadt | I |
 | Grimma, Stadt | I |
 | Großenhain, Stadt | I |
 | Heidenau, Stadt | II |
-| Hohenstein-Ernstthal | I |
-| Hoyerswerda, Stadt | I |
-| Kamenz, Stadt | I |
+| Hohenstein-Ernstthal, Stadt | I |
+| Hoyerswerda / Wojerecy, Stadt | I |
+| Kamenz / Kamjenc, Stadt | I |
 | Klipphausen | II |
 | Leipzig, Stadt | II |
 | Lichtenstein/Sa., Stadt | I |
@@ -2081,47 +2081,47 @@ Sachsen
 | Markranstädt, Stadt | II |
 | Meerane, Stadt | I |
 | Meißen, Stadt | II |
-| Mittweida, Stadt | I |
+| Mittweida, Hochschulstadt | I |
 | Mülsen | I |
-| Neustadt i. Sa., Stadt | I |
+| Neustadt in Sachsen, Stadt | I |
 | Nossen, Stadt | I |
-| Oelsnitz/Vogtland, Stadt | I |
 | Oelsnitz/Erzgeb., Stadt | I |
+| Oelsnitz/Vogtl., Stadt | I |
 | Olbernhau, Stadt | I |
 | Oschatz, Stadt | II |
 | Pirna, Stadt | II |
-| Plauen, Stadt | I |
+| Plauen, Hochschulstadt | I |
 | Radeberg, Stadt | II |
-| Radebeul, Stadt | II |
-| Reichenbach/Vogtl., Stadt | I |
-| Riesa, Stadt | I |
+| Radebeul, Stadt | III |
+| Reichenbach im Vogtland, Stadt | I |
+| Riesa, Hochschulstadt | I |
 | Schkeuditz, Stadt | II |
 | Schneeberg, Stadt | I |
 | Schwarzenberg/Erzgeb., Stadt | I |
-| Stollberg/Erzgeb., Stadt | II |
+| Stollberg/Erzgeb., Stadt | I |
 | Taucha, Stadt | III |
 | Torgau, Stadt | I |
-| Weinböhla | II |
-| Weißwasser/O.L., Stadt | I |
+| Weinböhla | III |
+| Weißwasser/O.L. / Běła Woda, Stadt | I |
 | Werdau, Stadt | I |
 | Wilsdruff, Stadt | II |
 | Wurzen, Stadt | I |
-| Zittau, Stadt | I |
-| Zwickau, Stadt | I |
+| Zittau, Hochschulstadt | I |
+| Zwickau, Hochschulstadt | I |
 | Zwönitz, Stadt | I |
 
 | Kreis | Mietenstufe |
 | --- | --- |
+| Bautzen | I |
 | Erzgebirgskreis | I |
+| Görlitz | I |
+| Leipzig | I |
+| Meißen | I |
 | Mittelsachsen | I |
+| Nordsachsen | I |
+| Sächsische Schweiz-Osterzgebirge | I |
 | Vogtlandkreis | I |
 | Zwickau | I |
-| Bautzen | I |
-| Görlitz | I |
-| Meißen | I |
-| Sächsische Schweiz - Osterzgebirge | I |
-| Leipzig | I |
-| Nordsachsen | I |
 
 Land:
 
@@ -2129,74 +2129,73 @@ Sachsen-Anhalt
 
 | Gemeinde | Mietenstufe |
 | --- | --- |
-| Aschersleben, Stadt | II |
-| Bad Dürrenberg, Stadt | III |
-| Bernburg (Saale), Stadt | III |
-| Bitterfeld-Wolfen, Stadt | III |
+| Aschersleben, Stadt | I |
+| Bad Dürrenberg, Solestadt | II |
+| Bernburg (Saale), Stadt | I |
+| Bitterfeld-Wolfen, Stadt | II |
 | Blankenburg (Harz), Stadt | I |
-| Braunsbedra, Stadt | II |
-| Burg, Stadt | II |
+| Braunsbedra, Stadt | I |
+| Burg, Stadt | I |
 | Coswig (Anhalt), Stadt | I |
-| Dessau-Roßlau, Stadt | III |
-| Eisleben, Lutherstadt | III |
-| Gardelegen, Hansestadt | II |
-| Genthin, Stadt | II |
-| Gommern, Stadt | II |
-| Gräfenhainichen, Stadt | II |
-| Halberstadt, Stadt | II |
-| Haldensleben, Stadt | III |
-| Halle (Saale), Stadt | III |
-| Hettstedt, Stadt | III |
-| Hohe Börde | II |
-| Jessen (Elster), Stadt | II |
-| Köthen (Anhalt), Stadt | III |
-| Landsberg, Stadt | II |
-| Leuna, Stadt | III |
-| Magdeburg, Landeshauptstadt | III |
-| Merseburg, Stadt | III |
+| Dessau-Roßlau, Stadt | II |
+| Eisleben, Lutherstadt | I |
+| Gardelegen, Hansestadt | I |
+| Genthin, Stadt | I |
+| Gommern, Stadt | I |
+| Gräfenhainichen, Stadt | I |
+| Halberstadt, Stadt | I |
+| Haldensleben, Stadt | I |
+| Halle (Saale), Stadt | II |
+| Hettstedt, Stadt | I |
+| Hohe Börde | I |
+| Jessen (Elster), Stadt | I |
+| Köthen (Anhalt), Stadt | I |
+| Landsberg, Stadt | I |
+| Leuna, Stadt | II |
+| Magdeburg, Landeshauptstadt | II |
+| Merseburg, Stadt | II |
 | Möckern, Stadt | I |
-| Muldestausee | II |
-| Naumburg (Saale), Stadt | III |
-| Oberharz am Brocken | II |
-| Oebisfelde-Weferlingen | III |
-| Oschersleben (Bode), Stadt | II |
+| Muldestausee | I |
+| Naumburg (Saale), Stadt | II |
+| Oebisfelde-Weferlingen, Stadt | II |
+| Oschersleben (Bode), Stadt | I |
 | Osterwieck, Stadt | I |
-| Quedlinburg, Stadt | II |
-| Querfurt, Stadt | II |
-| Salzatal | II |
-| Salzwedel, Hansestadt | II |
-| Sandersdorf-Brehna | III |
-| Sangerhausen, Stadt | III |
-| Schkopau | III |
-| Schönebeck (Elbe), Stadt | III |
-| Staßfurt, Stadt | II |
-| Stendal, Hansestadt | II |
-| Südliches Anhalt, Stadt | II |
-| Tangerhütte, Stadt | III |
-| Tangermünde, Stadt | II |
-| Teutschenthal | II |
-| Thale, Stadt | II |
-| Wanzleben-Börde, Stadt | II |
-| Weißenfels, Stadt | III |
-| Wernigerode, Stadt | III |
-| Wittenberg, Lutherstadt | III |
-| Wolmirstedt, Stadt | II |
-| Zeitz, Stadt | II |
-| Zerbst/Anhalt, Stadt | II |
+| Quedlinburg, Welterbestadt | I |
+| Querfurt, Stadt | I |
+| Salzatal | I |
+| Salzwedel, Hansestadt | I |
+| Sandersdorf-Brehna, Stadt | II |
+| Sangerhausen, Stadt | II |
+| Schkopau | II |
+| Schönebeck (Elbe), Stadt | I |
+| Staßfurt, Stadt | I |
+| Stendal, Hansestadt | I |
+| Südliches Anhalt, Stadt | I |
+| Tangerhütte, Stadt | I |
+| Tangermünde, Stadt | I |
+| Teutschenthal | I |
+| Thale, Stadt | I |
+| Wanzleben-Börde, Stadt | I |
+| Weißenfels, Stadt | I |
+| Wernigerode, Stadt | II |
+| Wittenberg, Lutherstadt | II |
+| Wolmirstedt, Stadt | I |
+| Zeitz, Stadt | I |
+| Zerbst/Anhalt, Stadt | I |
 
 | Kreis | Mietenstufe |
 | --- | --- |
-| Anhalt-Bitterfeld | II |
-| Salzlandkreis | II |
-| Wittenberg | II |
-| Burgenlandkreis | II |
-| Mansfeld-Südharz | II |
-| Saalekreis | II |
-| Börde | II |
-| Jerichower Land | II |
-| Stendal | II |
-| Harz | I |
 | Altmarkkreis-Salzwedel | I |
+| Anhalt-Bitterfeld | I |
+| Börde | I |
+| Burgenlandkreis | I |
+| Harz | I |
+| Jerichower Land | I |
+| Mansfeld-Südharz | I |
+| Saalekreis | I |
+| Salzlandkreis | I |
+| Stendal | I |
+| Wittenberg | I |
 
 Land:
 
@@ -2205,43 +2204,43 @@ Schleswig-Holstein
 | Gemeinde | Mietenstufe |
 | --- | --- |
 | Ahrensburg, Stadt | VI |
-| Altenholz | IV |
-| Bad Bramstedt, Stadt | III |
+| Ammersbek | V |
+| Bad Bramstedt, Stadt | IV |
 | Bad Oldesloe, Stadt | IV |
-| Bad Schwartau, Stadt | IV |
+| Bad Schwartau, Stadt | V |
 | Bad Segeberg, Stadt | IV |
-| Bargteheide, Stadt | VI |
-| Barmstedt | IV |
+| Bargteheide, Stadt | V |
+| Barmstedt, Stadt | IV |
 | Barsbüttel | VI |
-| Brunsbüttel, Stadt | I |
-| Büdelsdorf | III |
+| Brunsbüttel, Stadt | II |
+| Büdelsdorf, Stadt | III |
 | Eckernförde, Stadt | IV |
-| Elmshorn, Stadt | IV |
+| Elmshorn, Stadt | V |
 | Eutin, Stadt | III |
+| Fehmarn, Stadt | IV |
 | Flensburg, Stadt | III |
-| Fehmarn, Stadt | III |
 | Geesthacht, Stadt | V |
-| Glinde, Stadt | V |
-| Glückstadt, Stadt | II |
+| Glinde, Stadt | VI |
+| Glückstadt, Stadt | IV |
 | Halstenbek | VI |
-| Handewitt | II |
+| Handewitt | III |
 | Harrislee | III |
-| Heide, Stadt | II |
+| Heide, Stadt | III |
 | Henstedt-Ulzburg | V |
 | Husum, Stadt | III |
 | Itzehoe, Stadt | III |
 | Kaltenkirchen, Stadt | IV |
-| Kiel, Landeshauptstadt | V |
+| Kiel, Landeshauptstadt | IV |
 | Kronshagen | IV |
 | Lauenburg/Elbe, Stadt | IV |
-| Lübeck, Stadt | IV |
+| Lübeck, Hansestadt | IV |
 | Malente | III |
 | Mölln, Stadt | III |
 | Neumünster, Stadt | III |
 | Neustadt in Holstein, Stadt | III |
-| Niebüll | II |
+| Niebüll, Stadt | III |
 | Norderstedt, Stadt | VI |
-| Pinneberg, Stadt | V |
+| Pinneberg, Stadt | VI |
 | Preetz, Stadt | IV |
 | Quickborn, Stadt | V |
 | Ratekau | IV |
@@ -2249,14 +2248,14 @@ Schleswig-Holstein
 | Reinbek, Stadt | VI |
 | Rellingen | VI |
 | Rendsburg, Stadt | III |
-| Scharbeutz | IV |
+| Scharbeutz | V |
 | Schenefeld, Stadt | VII |
 | Schleswig, Stadt | III |
-| Schwentinental | V |
-| Schwarzenbek, Stadt | IV |
-| Stockelsdorf | IV |
-| Sylt | V |
-| Tornesch | V |
+| Schwarzenbek, Stadt | V |
+| Schwentinental, Stadt | V |
+| Stockelsdorf | III |
+| Sylt | VI |
+| Tornesch, Stadt | V |
 | Uetersen, Stadt | IV |
 | Wedel, Stadt | VI |
 | Wentorf bei Hamburg | VI |
@@ -2264,16 +2263,16 @@ Schleswig-Holstein
 | Kreis | Mietenstufe |
 | --- | --- |
 | Dithmarschen | I |
-| Herzogtum Lauenburg | II |
-| Nordfriesland | I |
+| Herzogtum Lauenburg | III |
+| Nordfriesland | II |
 | Ostholstein | III |
 | Pinneberg | IV |
 | Plön | III |
 | Rendsburg-Eckernförde | II |
-| Schleswig-Flensburg | I |
-| Segeberg | II |
+| Schleswig-Flensburg | II |
+| Segeberg | III |
 | Steinburg | II |
-| Stormarn | IV |
+| Stormarn | V |
 
 Land:
 
@@ -2282,12 +2281,11 @@ Thüringen
 | Gemeinde | Mietenstufe |
 | --- | --- |
 | Altenburg, Stadt | I |
-| Apolda, Stadt | I |
+| Apolda, Stadt | II |
 | Arnstadt, Stadt | II |
-| Bad Frankenhausen/Kyff | I |
-| Bad Salzungen, Stadt | I |
 | Bad Langensalza, Stadt | I |
-| Bleicherode, Stadt | I |
+| Bad Salzungen, Stadt | I |
+| Dingelstädt, Stadt | I |
 | Eisenach, Stadt | II |
 | Eisenberg, Stadt | I |
 | Erfurt, Stadt | III |
@@ -2296,48 +2294,49 @@ Thüringen
 | Greiz, Stadt | I |
 | Heilbad Heiligenstadt, Stadt | II |
 | Hildburghausen, Stadt | I |
-| Ilmenau, Stadt | II |
+| Ilmenau, Stadt | I |
 | Jena, Stadt | III |
-| Leinefelde-Worbis | I |
+| Leinefelde-Worbis, Stadt | I |
 | Meiningen, Stadt | II |
+| Meuselwitz, Stadt | I |
 | Mühlhausen/Thüringen, Stadt | I |
-| Nordhausen, Stadt | II |
+| Nordhausen, Stadt | I |
 | Pößneck, Stadt | II |
 | Rudolstadt, Stadt | II |
-| Saalfeld/Saale, Stadt | II |
-| Schleusingen, Stadt | II |
-| Schmalkalden, Kurort, Stadt | I |
+| Saalfeld/Saale, Stadt | I |
+| Schleusingen, Stadt | I |
+| Schmalkalden, Stadt | I |
 | Schmölln, Stadt | I |
 | Sömmerda, Stadt | II |
-| Sondershausen, Stadt | II |
+| Sondershausen, Stadt | I |
 | Sonneberg, Stadt | I |
 | Suhl, Stadt | II |
 | Waltershausen, Stadt | I |
 | Weimar, Stadt | III |
 | Zella-Mehlis, Stadt | II |
-| Zeulenroda Triebes, Stadt | I |
+| Zeulenroda-Triebes, Stadt | I |
 
 | Kreis | Mietenstufe |
 | --- | --- |
+| Altenburger Land | I |
 | Eichsfeld | I |
-| Nordhausen | I |
-| Wartburgkreis | I |
-| Unstrut-Hainich-Kreis | I |
-| Kyffhäuserkreis | I |
-| Schmalkalden-Meiningen | I |
 | Gotha | I |
-| Sömmerda | I |
+| Greiz | I |
 | Hildburghausen | I |
 | Ilm-Kreis | I |
-| Weimarer Land | II |
-| Sonneberg | I |
-| Saalfeld-Rudolstadt | I |
+| Kyffhäuserkreis | I |
+| Nordhausen | I |
 | Saale-Holzland-Kreis | I |
 | Saale-Orla-Kreis | I |
-| Greiz | I |
-| Altenburger Land | I |
+| Saalfeld-Rudolstadt | I |
+| Schmalkalden-Meiningen | I |
+| Sömmerda | I |
+| Sonneberg | I |
+| Unstrut-Hainich-Kreis | I |
+| Wartburgkreis | I |
+| Weimarer Land | I |
 
-| **Gemeinsame Mietenstufe:** | **Mietenstufe** |
+| Gemeinsame Mietenstufe: | Mietenstufe |
 | --- | --- |
 | Inseln ohne Festlandanschluss | V |
 

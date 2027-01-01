@@ -974,9 +974,13 @@ Die für die Durchführung der Luftaufsicht auf Flugplätzen erforderlichen Räu
 
 (3) Der zur Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
-### § 29d
+### § 29d Abgabepflicht des Luftfahrzeugbetreibers nach der Verordnung (EU) 2023/2405
 
-(weggefallen)
+(1) Kommt ein Luftfahrzeugbetreiber gemäß Artikel 3 Nummer 3 der Verordnung (EU) 2023/2405 in der Fassung vom 31. Oktober 2023, für den das Luftfahrt-Bundesamt nach Artikel 11 Absatz 5 Satz 1 oder 2 der Verordnung (EU) 2023/2405 in der Fassung vom 31. Oktober 2023 zuständig ist, seiner Betankungspflicht nach Artikel 5 Absatz 1 an einem Flughafen der Union gemäß Artikel 3 Nummer 1 der Verordnung (EU) 2023/2405 in der Fassung vom 31. Oktober 2023 nicht oder nicht ausreichend nach, ohne nach Artikel 5 Absatz 2 oder 3 bis 6 der Verordnung (EU) 2023/2405 in der Fassung vom 31. Oktober 2023 von der Pflicht ganz oder teilweise befreit zu sein, so setzt das Luftfahrt-Bundesamt eine Abgabe für die jährliche nicht vertankte Gesamtmenge an Flugkraftstoff gemäß Artikel 3 Nummer 26 der Verordnung (EU) 2023/2405 in der Fassung vom 31. Oktober 2023 in Höhe von 1 332 Euro pro Tonne fest, sofern für den einschlägigen Zeitraum keine andere Abgabenhöhe durch Rechtsverordnung bestimmt ist. Das gilt nicht, wenn der Luftfahrzeugbetreiber durch das Luftfahrt-Bundesamt gemäß Artikel 12 Absatz 2 Satz 3 der Verordnung (EU) 2023/2405 in der Fassung vom 31. Oktober 2023 von der Abgabepflicht befreit ist.
+
+(2) Die Abgabenschuld des Luftfahrzeugbetreibers nach Absatz 1 entsteht mit Ablauf des 31. März des auf das Berichtsjahr folgenden Kalenderjahres. Der Luftfahrzeugbetreiber ist vor der Festsetzung der Abgabe anzuhören. Die Festsetzung der Abgabenschuld ist gemäß Artikel 12 Absatz 7 der Verordnung (EU) 2023/2405 in der Fassung vom 31. Oktober 2023 zu begründen.
+
+(3) Die Abgabenhöhe nach Absatz 1 Satz 1 ist durch Rechtsverordnung neu zu bestimmen und an den Durchschnittspreis anzupassen, wenn die Agentur der Europäischen Union für Flugsicherheit einen technischen Bericht nach Artikel 13 der Verordnung (EU) 2023/2405 in der Fassung vom 31. Oktober 2023 veröffentlicht, der einen abweichenden jährlichen Durchschnittspreis für Flugkraftstoff pro Tonne gemäß Artikel 12 Absatz 2 Satz 2 der Verordnung (EU) 2023/2405 in der Fassung vom 31. Oktober 2023 enthält.
 
 ### § 29e
 

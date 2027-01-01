@@ -128,9 +128,9 @@ und die Kenntnis der Daten für die Aufklärung oder Bekämpfung des gewaltbezog
 
 - 7. Maßnahmen nach den §§ 22 und 25 bis 27 des Bundesverfassungsschutzgesetzes,
 
-- 8. Maßnahmen innerhalb von Wohnungen nach § 62 Absatz 2 des Zollfahndungsdienstgesetzes,
+- 8. Maßnahmen innerhalb von Wohnungen nach nach § 51a des Zollkriminalitätsbekämpfungsgesetzes,
 
-- 9. Maßnahmen nach § 72 des Zollfahndungsdienstgesetzes oder
+- 9. Maßnahmen nach § 72 des Zollkriminalitätsbekämpfungsgesetzes oder
 
 durch Maßnahmen nach entsprechenden landesrechtlichen Regelungen erlangt wurden, sind verdeckt zu speichern. Sofern zu einer Person nach § 2 Satz 1 Nummer 1 und 2 oder einer Angabe nach § 2 Satz 1 Nummer 3 sowohl Daten nach Satz 1 als auch andere Daten zu speichern sind, müssen nur die Daten nach Satz 1 verdeckt gespeichert werden oder kann die einstellende Behörde von der Speicherung der Daten nach Satz 1 absehen (beschränkte Speicherung).
 
